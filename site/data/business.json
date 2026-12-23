@@ -1,0 +1,491 @@
+{
+ "meta": {
+  "generatedBy": "test/policy/build.mjs",
+  "date": "2026-12-23",
+  "scenario": "Our first plan (700 m): crash programme, all collectors on station",
+  "status": "Information for public discussion. Not an offer, a forecast or investment advice.",
+  "basis": "All costs are assumptions. They come from the shopping list of the first plan. New collectors together would give 566 GW. Sales are counted after ageing, relay losses and beam stops: 3,090 TWh a year. The cost is for the 700 m design, one in each rocket. The new design is 245 m wide with two in each rocket. For the same area it needs about four times as many flights. If a flight costs the same, the total goes up by about a third. A new cost table for a large swarm is still to be made."
+ },
+ "headline": {
+  "title": "Selling power to Earth does not pay for the swarm",
+  "text": "We did this sum for our first plan: 110,088 large collectors in ten years. Sales would cover at most about a third of the cost, before interest. Solar with batteries on the ground is cheaper. The new small steps do not earn much either: the first 24 collectors would sell power for about US$8 to 16 million a year. So the first steps are research. The public pays for them, or they do not happen."
+ },
+ "figures": [
+  {
+   "label": "First plan: electricity in a year, all collectors new",
+   "value": 4460,
+   "unit": "TWh",
+   "kind": "calculated",
+   "source": "Calculation, test/policy/economics.mjs",
+   "url": null,
+   "note": "About 14% of 2025 world generation. Assumes 90% availability."
+  },
+  {
+   "label": "First plan: the same, average over ten years",
+   "value": 3090,
+   "unit": "TWh",
+   "kind": "calculated",
+   "source": "Calculation, test/policy/economics.mjs",
+   "url": null,
+   "note": "After ageing (79%), relay losses (90%) and beam stops (97.5%). This is the amount that is sold."
+  },
+  {
+   "label": "First plan: sales in a year at wholesale prices",
+   "value": "148 to 295",
+   "unit": "billion US$",
+   "kind": "calculated",
+   "source": "Calculation, test/policy/economics.mjs",
+   "url": null,
+   "note": "3,090 TWh at US$48 to 95 for each MWh. So much new supply would lower prices, which is not counted."
+  },
+  {
+   "label": "First plan: total cost",
+   "value": "8.56 to 41.2",
+   "unit": "trillion US$",
+   "kind": "assumption",
+   "source": "research/materials.json",
+   "url": null,
+   "note": "Range of assumed unit costs, not a quotation. Excludes spares, launch losses, storage, land and interest."
+  },
+  {
+   "label": "Electricity delivered during the ten-year build",
+   "value": 6200,
+   "unit": "TWh",
+   "kind": "calculated",
+   "source": "Calculation, test/policy/economics.mjs",
+   "url": null,
+   "note": "Collectors count one year after launch. Most spending precedes most output."
+  },
+  {
+   "label": "Cost of delivered electricity, no interest",
+   "value": "190–920",
+   "unit": "US$/MWh",
+   "kind": "calculated",
+   "source": "Calculation, test/policy/economics.mjs",
+   "url": null,
+   "note": "All collectors new, ten-year hardware life. Operating cost is excluded."
+  },
+  {
+   "label": "Cost if ground assets and factories last 30 years, no interest",
+   "value": "205 to 1,070",
+   "unit": "US$/MWh",
+   "kind": "calculated",
+   "source": "Calculation, test/policy/economics.mjs",
+   "url": null,
+   "note": "After ageing and losses. Space hardware is still replaced every ten years. Sales would then cover at most 46% of annual cost."
+  },
+  {
+   "label": "Cost of delivered electricity, 8% discount rate",
+   "value": "290–1,400",
+   "unit": "US$/MWh",
+   "kind": "calculated",
+   "source": "Calculation, test/policy/economics.mjs",
+   "url": null,
+   "note": "All collectors new. Illustrative rate. Interest accrued during construction is excluded, so the true figure would be higher."
+  },
+  {
+   "label": "Renewal after year 10: replacement collectors, lasers and launches",
+   "value": "0.45–2.6",
+   "unit": "trillion US$ a year",
+   "kind": "calculated",
+   "source": "Calculation, test/policy/economics.mjs",
+   "url": null,
+   "note": "A continuing cost outside the ten-year total: about 11,000 collectors and 12,500 launches a year. Includes assurance and contingency; US$0.35–1.7 trillion before contingency and assurance."
+  },
+  {
+   "label": "Renewal per unit of electricity",
+   "value": "145 to 830",
+   "unit": "US$/MWh",
+   "kind": "calculated",
+   "source": "Calculation, test/policy/economics.mjs",
+   "url": null,
+   "note": "After ageing and losses. Even if the first investment is forgotten, sales cover at most 66% of the renewal."
+  },
+  {
+   "label": "Cost with ageing and relay losses, no interest",
+   "value": "280–1,300",
+   "unit": "US$/MWh",
+   "kind": "calculated",
+   "source": "Calculation, test/policy/economics.mjs",
+   "url": null,
+   "note": "Applies a ten-year mean output of 79%, relay slewing (90%) and beam stops (97.5%). Sales would then cover at most 34% of annual cost."
+  },
+  {
+   "label": "Share of annual cost covered by sales",
+   "value": "4 to 34",
+   "unit": "%",
+   "kind": "calculated",
+   "source": "Calculation, test/policy/economics.mjs",
+   "url": null,
+   "note": "Sales after ageing and losses. The best case pairs the lowest cost with the highest price. No interest."
+  },
+  {
+   "label": "Public benefit needed to break even",
+   "value": "0.56 to 4.0",
+   "unit": "trillion US$ a year",
+   "kind": "calculated",
+   "source": "Calculation, test/policy/economics.mjs",
+   "url": null,
+   "note": "After electricity sales, no interest. About US$69 to 485 a year for each of 8.2 billion people (population assumed)."
+  },
+  {
+   "label": "Benefit needed beyond that of ground solar with storage",
+   "value": "0.54 to 3.8",
+   "unit": "trillion US$ a year",
+   "kind": "calculated",
+   "source": "Calculation, test/policy/economics.mjs",
+   "url": null,
+   "note": "The stricter test: climate and energy-security benefits count only where the ground alternative cannot supply them."
+  },
+  {
+   "label": "Equal energy from ground solar with batteries",
+   "value": 320,
+   "unit": "billion US$ a year",
+   "kind": "calculated",
+   "source": "Calculation, test/policy/economics.mjs",
+   "url": null,
+   "note": "3,090 TWh at US$104 for each MWh. Lines between continents are not counted."
+  },
+  {
+   "label": "Earth-orbit alternative, screening estimate",
+   "value": "76–360",
+   "unit": "US$/MWh",
+   "kind": "calculated",
+   "source": "Calculation, test/policy/economics.mjs",
+   "url": null,
+   "note": "Microwave collectors in Earth orbit, no relays, transmitting one third of the time. No interest. Orbital capacity is limited and output coincides with midday ground solar."
+  },
+  {
+   "label": "Cost of power used on board a collector",
+   "value": "9.5–39",
+   "unit": "US$/MWh",
+   "kind": "calculated",
+   "source": "Calculation, test/policy/economics.mjs",
+   "url": null,
+   "note": "Before laser conversion. Includes contingency and new plants; excludes payload, cooling, data links and interest."
+  },
+  {
+   "label": "Electrical power on board the full swarm",
+   "value": 8.9,
+   "unit": "TW",
+   "kind": "calculated",
+   "source": "Calculation, test/policy/economics.mjs",
+   "url": null,
+   "note": "About 2.5 times mean world electric power and 16 times the power delivered to the grid."
+  },
+  {
+   "label": "European Union wholesale price, 2025",
+   "value": 95,
+   "unit": "US$/MWh",
+   "kind": "sourced",
+   "source": "IEA, Electricity 2026",
+   "url": "https://iea.org/reports/electricity-2026/prices",
+   "note": "Roughly double the US and Indian levels, which gives the lower price of about US$48/MWh used here."
+  },
+  {
+   "label": "Solar with batteries, near-constant supply, Las Vegas",
+   "value": 104,
+   "unit": "US$/MWh",
+   "kind": "sourced",
+   "source": "Ember, 2025",
+   "url": "https://ember-energy.org/latest-insights/solar-electricity-every-hour-of-every-day-is-here-and-it-changes-everything/",
+   "note": "Meets 97% of a constant load."
+  },
+  {
+   "label": "New utility-scale solar, United States",
+   "value": "40–98",
+   "unit": "US$/MWh",
+   "kind": "sourced",
+   "source": "Lazard LCOE+ 2026, reported by Utility Dive",
+   "url": "https://utilitydive.com/news/renewables-remain-cheapest-lcoe-rising-lazard/825443/",
+   "note": "Without storage."
+  },
+  {
+   "label": "New gas combined cycle, United States",
+   "value": "51–129",
+   "unit": "US$/MWh",
+   "kind": "sourced",
+   "source": "Lazard LCOE+ 2026, reported by Utility Dive",
+   "url": "https://utilitydive.com/news/renewables-remain-cheapest-lcoe-rising-lazard/825443/",
+   "note": ""
+  },
+  {
+   "label": "New nuclear, United States",
+   "value": "175–255",
+   "unit": "US$/MWh",
+   "kind": "sourced",
+   "source": "Lazard LCOE+ 2026, reported by Utility Dive",
+   "url": "https://utilitydive.com/news/renewables-remain-cheapest-lcoe-rising-lazard/825443/",
+   "note": ""
+  },
+  {
+   "label": "Space solar power, NASA reference designs",
+   "value": "610 and 1,590",
+   "unit": "US$/MWh",
+   "kind": "sourced",
+   "source": "NASA Office of Technology, Policy, and Strategy, 2024",
+   "url": "https://www.nasa.gov/wp-content/uploads/2024/01/otps-sbsp-report-final-tagged-approved-1-8-24-tagged-v2.pdf",
+   "note": "Two 2 GW geostationary designs. Combined favourable assumptions reduce the cost to several cents per kWh."
+  },
+  {
+   "label": "Space solar power, developer estimate at scale",
+   "value": "about 30",
+   "unit": "GBP/MWh",
+   "kind": "sourced",
+   "source": "Space Solar, reported by the Space Frontier Foundation",
+   "url": "https://www.spacefrontier.org/post/ssp-bulletin-august-2026",
+   "note": "A company claim carried by an advocacy group. Not demonstrated."
+  },
+  {
+   "label": "World energy investment, 2026 estimate",
+   "value": 3.4,
+   "unit": "trillion US$",
+   "kind": "sourced",
+   "source": "IEA, World Energy Investment 2026",
+   "url": "https://iea.org/files/64594543-cf6e-4fd9-8238-d3cae35daf48/WorldEnergyInvestment2026.pdf",
+   "note": "The programme would average 25–120% of this amount each year for ten years."
+  },
+  {
+   "label": "World grid investment, 2026 estimate",
+   "value": 550,
+   "unit": "billion US$",
+   "kind": "sourced",
+   "source": "IEA, World Energy Investment 2026",
+   "url": "https://iea.org/files/64594543-cf6e-4fd9-8238-d3cae35daf48/WorldEnergyInvestment2026.pdf",
+   "note": ""
+  },
+  {
+   "label": "World electricity valued at wholesale prices",
+   "value": "1.5–3",
+   "unit": "trillion US$ a year",
+   "kind": "calculated",
+   "source": "Calculation, test/policy/economics.mjs",
+   "url": null,
+   "note": "31,750 TWh at US$48–95/MWh. A scale indicator, not a measured market."
+  },
+  {
+   "label": "Global space economy, 2025",
+   "value": 686,
+   "unit": "billion US$",
+   "kind": "sourced",
+   "source": "Space Foundation, reported by Payload",
+   "url": "https://payloadspace.com/breaking-down-the-686b-space-economy/",
+   "note": "Read from the headline only. The programme would average 1.2–6 times this each year."
+  },
+  {
+   "label": "Apollo programme cost, 2025 dollars",
+   "value": 309,
+   "unit": "billion US$",
+   "kind": "sourced",
+   "source": "The Planetary Society",
+   "url": "https://www.planetary.org/space-policy/cost-of-apollo",
+   "note": "The programme would cost 28–130 times as much."
+  }
+ ],
+ "renewal": {
+  "title": "Renewal after year 10",
+  "collectorsPerYear": 11000,
+  "flightsPerYear": 12500,
+  "costPerYear": "US$0.45–2.6 trillion",
+  "kind": "calculated",
+  "text": "Hardware is planned to last ten years. Keeping the swarm at full size requires about 11,000 new collectors a year, indefinitely. The ten-year total excludes this. Relays, servicing vehicles and ground assets would need further renewal."
+ },
+ "stages": [
+  {
+   "name": "Definition and demonstration",
+   "years": "1–2",
+   "spend": "US$6.3–22 billion, almost all for pilot production capacity (calculated). Demonstration flights are not costed",
+   "delivers": "Ground and orbital tests of membrane deployment, laser and microwave links; a tested production line; open negotiations on spectrum and control.",
+   "customer": "Space agencies, defence and energy ministries, satellite operators buying lightweight power systems.",
+   "exit": "Stop if the ground transmission or material tests fail in year 2. Lightweight arrays and thrusters retain a commercial market."
+  },
+  {
+   "name": "Earth-orbit pilot",
+   "years": "3",
+   "spend": "At least US$4.8–26 billion for the pilot units; US$150–530 billion with stage 3 factories (calculated). Some orders fall in year 1",
+   "delivers": "Up to 88 collectors sending microwaves to rectennas, about 9.7 TWh a year, mostly around midday.",
+   "customer": "Utilities under a public contract; remote grids; agencies buying measured performance data.",
+   "exit": "Stop if the launch vehicle misses its gate. If the laser link fails, all collectors stay in Earth orbit as microwave units and the plan ends here."
+  },
+  {
+   "name": "First part of the arc",
+   "years": "4–5",
+   "spend": "US$0.94–3.6 trillion (calculated)",
+   "delivers": "2,728 collectors in total; about 110 TWh a year once on station. First relay stations.",
+   "customer": "Public energy agencies; operators of large orbital computing or research payloads.",
+   "exit": "Stop if measured cost, debris or link efficiency miss published limits. The collectors remain a power source for spacecraft."
+  },
+  {
+   "name": "Industrial scale-up",
+   "years": "6–7",
+   "spend": "US$2.6–11 trillion (calculated)",
+   "delivers": "22,088 collectors in total; about 900 TWh a year once on station.",
+   "customer": "Regional grid operators, subject to a ceiling on dependence.",
+   "exit": "Independent review in year 6 publishes cost, ozone and debris results. Launch rate stays level unless all are acceptable."
+  },
+  {
+   "name": "Full ten-year arc",
+   "years": "8–10",
+   "spend": "US$4.8–26 trillion (calculated)",
+   "delivers": "110,088 collectors in total; about 4,460 TWh a year once on station, 14% of 2025 world generation.",
+   "customer": "National and regional grids; in-space industry.",
+   "exit": "Reduce to the replacement rate, or retire collectors to a disposal orbit from a fund paid in advance."
+  }
+ ],
+ "revenue": [
+  {
+   "name": "Wholesale electricity",
+   "text": "Sale of delivered power at current prices. Near-constant supply may earn more than the average price; abundant supply would lower it.",
+   "valuePerYear": "US$148 to 295 billion",
+   "kind": "calculated"
+  },
+  {
+   "name": "Power used in space",
+   "text": "On-board power bypasses nearly all conversion losses, so it is cheaper to sell. But all satellites together use only about 100 MW today, by our estimate. That is about seven new collectors of 245 m. A larger market needs computers or factories in orbit that do not exist yet.",
+   "valuePerYear": "Not estimated",
+   "kind": "assumption"
+  },
+  {
+   "name": "Capacity and grid services",
+   "text": "Payments for firm supply and for restoring grids after failures. Value depends on proven reliability and on each national market design.",
+   "valuePerYear": "Not estimated",
+   "kind": "assumption"
+  },
+  {
+   "name": "Launch and manufacturing capacity",
+   "text": "Low-cost heavy launch, thin photovoltaics and electric propulsion have other customers. These gains may arrive without building Arc One, so they are not credited in full.",
+   "valuePerYear": "Not estimated",
+   "kind": "assumption"
+  },
+  {
+   "name": "Industrial-growth case",
+   "text": "With 2,535 collectors, the slower launch profile would deliver about 71 TWh a year after ageing and losses. It carries less risk, but the unit economics are no better.",
+   "valuePerYear": "US$3.4 to 6.8 billion",
+   "kind": "calculated"
+  }
+ ],
+ "financing": [
+  {
+   "title": "Direct public funding",
+   "source": "The Planetary Society",
+   "url": "https://www.planetary.org/space-policy/cost-of-apollo",
+   "evidence": "Source read.",
+   "text": "Apollo is the precedent: a state pays for capability, not for a financial return. It cost about US$309 billion in 2025 dollars. The low programme estimate is 28 times larger, so one treasury is unlikely to suffice."
+  },
+  {
+   "title": "Contributions in kind",
+   "source": "ITER Organization, In a few lines",
+   "url": "https://www.iter.org/proj/inafewlines",
+   "evidence": "The shares were read at the source. The delays are from memory, not checked.",
+   "text": "ITER members mostly deliver completed components instead of cash. Europe carries 45.6% of construction and six partners 9.1% each. The model protects national industry but adds interfaces, and ITER has suffered long delays."
+  },
+  {
+   "title": "Pension and sovereign wealth funds",
+   "source": null,
+   "url": null,
+   "evidence": "Our own judgement. No fund was asked.",
+   "text": "Long-term investors usually buy operating assets with contracted income. They could refinance rectennas and grid links after commissioning. Undemonstrated laser links and a ten-year hardware life do not match typical infrastructure mandates."
+  },
+  {
+   "title": "Private venture capital",
+   "source": "IET EngX (Star Catcher); TechCrunch (Aetherflux)",
+   "url": "https://engx.theiet.org/b/articles/posts/world-s-first-power-grid-in-space-set-to-be-reality-as-star-catcher-secures-65m",
+   "url2": "https://techcrunch.com/2025/04/02/space-solar-startup-aetherflux-raises-50m-to-launch-first-space-demo-in-2026",
+   "evidence": "Only the headlines were read.",
+   "text": "Headlines report US$65 million for Star Catcher and US$50 million for Aetherflux. Such sums support demonstrations. The first plan costs more than 100,000 times as much. So venture capital can pay for parts of the first tests only."
+  },
+  {
+   "title": "Recommended structure",
+   "text": "Public grants for the tests, the small pair and the first collector, with fixed ceilings and published results. Private money enters only where a customer has signed. No commitment to later steps before the laser link has worked in orbit."
+  },
+  {
+   "title": "Disposal and liability fund",
+   "text": "Each launch should pay into a protected fund for retirement, third-party damage and rectenna removal. States remain liable under treaty even when a private operator fails."
+  }
+ ],
+ "risks": [
+  {
+   "title": "Cheaper competitors",
+   "text": "Ground solar with batteries already undercuts the lowest Arc One estimate at US$104/MWh. Any further fall in battery or solar cost widens the gap."
+  },
+  {
+   "title": "Technology",
+   "text": "No power link over millions of kilometres has been demonstrated. Failure at the year-3 gate ends the Arc One business case, although the Earth-orbit units would remain usable."
+  },
+  {
+   "title": "Short asset life",
+   "text": "A ten-year life requires about 11,000 replacement collectors a year. This renewal costs about US$0.45–2.6 trillion a year including contingency, slightly above best-case electricity sales at its lowest value."
+  },
+  {
+   "title": "Cost estimate",
+   "text": "All unit costs are assumptions at volume production. Early units would cost more. NASA reference designs also use heavier hardware per unit area, which would raise launch cost."
+  },
+  {
+   "title": "Factories ordered before proof",
+   "text": "Items with 48-month lead times are ordered in year 1, before the year-3 link gate. Stage 3 plants represent about US$140–510 billion. Laser and relay lines should be ordered in funded instalments to limit losses."
+  },
+  {
+   "title": "Funding continuity",
+   "text": "The plan spans several election cycles and many governments. A pause after factories are built would leave idle plants and an incomplete swarm."
+  },
+  {
+   "title": "Price effect",
+   "text": "Supplying about 14% of world electricity from one source would reduce the prices on which its revenue depends. Existing generators and their workers would bear part of the loss."
+  },
+  {
+   "title": "Permission",
+   "text": "Spectrum coordination, export controls and beam agreements have no guaranteed timetable. States can delay or refuse. This risk cannot be insured or solved by spending."
+  },
+  {
+   "title": "Concentration",
+   "text": "A solar storm, cyberattack or launch-vehicle grounding could interrupt a large share of output at once. Grids would need retained reserve capacity, whose cost is excluded here."
+  }
+ ],
+ "forInvestors": [
+  {
+   "q": "Does the big plan make a profit?",
+   "a": "No. Sales cover at most about 34% of the yearly cost, before interest, with the lowest cost and the highest price. If ground stations and factories last 30 years, it is 46%."
+  },
+  {
+   "q": "Do the new small steps make a profit?",
+   "a": "No. One collector sells nothing. The first 24 sell power for about US$8 to 16 million a year and cost US$3.4 to 19 billion, without the relay and the field on the ground. Only light for the Moon could earn early, and nobody has signed for it."
+  },
+  {
+   "q": "When does it break even?",
+   "a": "Not before 2150, and probably never from sales to Earth alone. The reasons are in the 100-year plan."
+  },
+  {
+   "q": "What would have to change?",
+   "a": "Lower collector and laser cost, a service life well beyond ten years, higher link efficiency, and customers in space. Lower launch cost alone is insufficient: launch was about 9 to 12% of the cost in the old design and could be about a third in the new one."
+  },
+  {
+   "q": "Why build it at all?",
+   "a": "The rationale is strategic: learning to manufacture and operate power infrastructure in space at scale. Whether that merits public money is a political judgement, not a financial result."
+  },
+  {
+   "q": "Which step has value on its own?",
+   "a": "The tests and the small pair in orbit. Lightweight arrays, electric propulsion, robotic servicing and power beaming have customers without Arc One. The tests also show whether later spending is justified."
+  },
+  {
+   "q": "What happens after year 10 of the first plan?",
+   "a": "Collectors must be replaced continuously, at about US$0.45–2.6 trillion a year. Best-case sales are US$295 billion, about two-thirds of the lowest cost. Lasting public support would probably be needed."
+  },
+  {
+   "q": "Is Earth orbit a better business?",
+   "a": "Probably. A screening estimate gives US$76–360/MWh before interest, against US$190–920 through the arc of our first plan. It remains above most wholesale prices, and orbital capacity is limited."
+  },
+  {
+   "q": "Who else is working on this?",
+   "a": "Overview Energy, Star Catcher, Aetherflux, Space Solar and TerraSpark are active companies. Japan plans the OHISAMA satellite and ESA has studied SOLARIS. Overview has a reported agreement with Meta for up to 1 GW. None is a partner here."
+  },
+  {
+   "q": "How reliable are these figures?",
+   "a": "Energy output follows a published model. Costs are assumptions with a fivefold range. Prices are 2025 values. No supplier has quoted, and no independent auditor has reviewed the estimate."
+  },
+  {
+   "q": "Is this an offer to invest?",
+   "a": "No. It is a concept study for information. It is not investment advice and seeks no funds."
+  }
+ ],
+ "firstPlan": "The numbers below belong to our first plan (700 m): 110,088 collectors in ten years. We do not want to build it any more. The laser beam spreads too much over that distance, the film could not aim it, the air could not take so many launches, and it costs too much. We keep the sum because it shows that sales to Earth cannot pay for a rush."
+}

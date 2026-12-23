@@ -1,0 +1,44 @@
+{
+ "items": [
+  {
+   "title": "No rocket is ready today",
+   "text": "Two collectors together need a rocket that lifts 45 to 70 t. The first flight carries only one. We found no rocket for it that is ready today. New Glenn lost its launch pad in May 2026. The larger rocket is not built. Starship has no wide door, as far as we found."
+  },
+  {
+   "title": "The air could not take many launches",
+   "text": "Our first plan needed 40,000 rocket flights a year. That is not acceptable. Our own careful limit is about 235 flights a year, until somebody has measured the soot of methane engines high up. Even with clean engines it should never be more than about 4,000. With 235 flights, two collectors in each and ten years of life, about 5,000 collectors can work at one time."
+  },
+  {
+   "title": "No boom this long has been made",
+   "text": "The first design had four stiff booms of 495 m. They did not fit in the rocket. The new collector is 245 m wide and has four booms of 173 m that roll up like a tape measure. On paper they fit. But the longest stiff rolled booms tested so far are about 30 m long."
+  },
+  {
+   "title": "Nobody has shown the laser link",
+   "text": "No published work shows how to send much power over millions of kilometres. In the plan today a stiff frame, 4 m wide, sends the light over 1.5 million km. It needs a small correcting mirror that works while the lasers heat it. Nobody has shown that yet. It is the test to do first."
+  },
+  {
+   "title": "It is not the cheapest power for Earth",
+   "text": "The first 24 collectors give about 21 MW and need a field of 13 km² on the ground. Solar panels on the same field would give more and cost much less. We do it to learn how to build large things in space. In our first plan the same solar film in a desert would even have given about 3.8 times more electricity."
+  },
+  {
+   "title": "The trip is only a first sum",
+   "text": "In our sum the collector needs about four months to its place. The sum leaves out the pull of the Sun and the Moon and the shadow of the Earth. The argon to stay there for ten years and to leave at the end is not in the weight table yet."
+  },
+  {
+   "title": "The weight may grow",
+   "text": "The new collector weighs 205 g for each m², without argon. NASA’s 2024 design is about 2.6 times heavier for each m². The structure is already about 1.0 t over its budget. Our reserve of 20% must pay for that."
+  },
+  {
+   "title": "Hardware wears out",
+   "text": "We plan ten years of work. Then about 64% of the power is left, if the new solar cells age as slowly as we need. A cloud of 5,000 needs about 500 new collectors every year. That is 250 flights, a little more than our limit of 235. So the cloud can only reach this size if collectors last longer or if rockets prove cleaner."
+  },
+  {
+   "title": "We know too little about the high air",
+   "text": "Launches and falling parts add soot, water vapour and metals to the upper air. Nobody has measured well enough what that does to the ozone layer."
+  },
+  {
+   "title": "This is a concept study",
+   "text": "Nothing here has been built or tested. Several figures from sources are not checked yet, and we mark them. Real building would need qualified engineers and public offices to check every step."
+  }
+ ]
+}

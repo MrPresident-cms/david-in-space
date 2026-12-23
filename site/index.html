@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Arc One: Dyson swarm simulator</title>
+<meta name="claude:search" content="Arc One, a 3D simulator of the Sun and the first collectors of a Dyson swarm. It follows one solar collector of 245 m from the launch pad to the balance point 1.5 million km from Earth, then shows the first steps of a swarm and the far goal, the Dyson sphere. With a guided presentation, short films, big questions with simple answers, drawings, sources and open problems. Dark space scenes and a white research file.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Arc One is an open study of the first steps of a Dyson swarm. It is a plan: nothing has been built. Follow one collector from the launch pad to its place 1.5 million km away, and see the costs, the sources and everything that does not work yet.">
+<link rel="canonical" href="https://davidinspace.com/">
+<meta property="og:title" content="Arc One: the first piece of a Dyson swarm">
+<meta property="og:description" content="An open study with a true-scale 3D Sun, the costs, the sources, and everything that does not work yet.">
+<meta property="og:image" content="https://davidinspace.com/img/shots/open1.jpg">
+<meta property="og:url" content="https://davidinspace.com/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="img/icon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600&family=Saira+Semi+Condensed:wght@500;600&display=swap">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/intro.css">
+<link rel="stylesheet" href="css/plan-phone.css">
+</head>
+<body class="intro booting">
+<div id="boot" aria-hidden="true"><canvas id="bootSky"></canvas></div>
+<script src="js/boot.js"></script>
+<canvas id="view" tabindex="0" aria-label="Three-dimensional view. Drag to orbit, scroll or pinch to change distance."></canvas>
+<div id="labels" aria-hidden="true"></div>
+<div id="flight" hidden></div>
+<header>
+  <button id="home" type="button" aria-label="Arc One, back to the story" title="Back to the story">Arc One</button>
+  <p id="hud" aria-live="off"></p>
+  <button id="openStory" type="button" aria-label="Simple version"><span class="lg">Simple version</span><span class="sm">Film</span></button>
+  <button id="openAsk" type="button" aria-label="Big questions"><span class="lg">Big questions</span><span class="sm">Questions</span></button>
+  <button id="openPlan" type="button" aria-label="Research file"><span class="lg">Research file</span><span class="sm">Research</span></button>
+</header>
+<section id="card" aria-live="polite">
+  <button id="fold" type="button" aria-expanded="true" aria-controls="cardBody">Hide panel</button>
+  <h2 id="title">Loading the Sun</h2>
+  <div id="cardBody"><p id="text">Computing convection, limb darkening and the coronal field.</p><div id="controls"></div><dl id="facts"></dl><p id="note"></p></div>
+</section>
+<nav id="rail" aria-label="Scenes"></nav>
+<div id="plan" hidden role="dialog" aria-modal="true" aria-labelledby="planTitle">
+  <div class="top"><h2 id="planTitle">Research file</h2><button id="closePlan" type="button">Close</button></div>
+  <div id="groups" role="group" aria-label="Topics"></div>
+  <div id="tabs" role="tablist" aria-label="Pages in this topic"></div>
+  <div id="sheet" tabindex="0"></div>
+</div>
+<main id="intro" tabindex="-1"><section class="cover"><div><h1>Arc One</h1><p>Arc One is a plan for the first pieces of a Dyson swarm: many separate solar collectors around the Sun. Nothing has been built yet. Here you follow the first collector from the launch pad to its place 1.5 million km away.</p><p id="wait" role="status" aria-live="polite"><b id="bootNum">0%</b><span id="bootText">Fetching the simulator</span></p></div></section></main>
+<div id="stage" hidden aria-live="polite"><div><h2 id="pTitle"></h2><p id="pText"></p></div><div class="nav"><span id="pCount"></span><button id="pFile" type="button" hidden>Open the research file</button><button id="pBack" type="button">Back</button><button id="pNext" type="button">Next</button><button id="pSay" type="button" aria-pressed="false">Read aloud</button><button id="pFull" type="button">Full screen</button><button id="pExit" type="button">Exit</button></div></div>
+<div id="story" hidden></div>
+<p id="fail" hidden></p>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>

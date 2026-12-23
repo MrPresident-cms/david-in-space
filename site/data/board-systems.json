@@ -1,0 +1,651 @@
+{
+ "about": "Independent design review board: systems, robotics, crew, safety, economics and public interest. Kinds: sourced, calculated, assumption, unverified. Figures follow sim/js/model.js as modified 2026-12-23 00:13 UTC (chain with DC-to-DC stage, optical collection 0.70, 5.1 MW per collector). Scripts: test/board.",
+ "date": "2026-12-23",
+ "seats": [
+  {
+   "id": "robotics",
+   "name": "Robotics and autonomy specialist",
+   "remit": "Tests whether the servicing vehicle (Steward) can do the work assigned to it."
+  },
+  {
+   "id": "crew",
+   "name": "Human spaceflight specialist (devil's advocate)",
+   "remit": "Argues the strongest case for a crew."
+  },
+  {
+   "id": "systems",
+   "name": "Systems engineer",
+   "remit": "Checks interfaces, margins and consistency between documents."
+  },
+  {
+   "id": "safety",
+   "name": "Safety engineer",
+   "remit": "Examines hazards, fail-safe states and stop authority."
+  },
+  {
+   "id": "economist",
+   "name": "Energy economist",
+   "remit": "Compares cost, energy return and alternatives."
+  },
+  {
+   "id": "public",
+   "name": "Sceptical member of the public",
+   "remit": "Asks what a neighbour, taxpayer or voter would ask."
+  }
+ ],
+ "trades": [
+  {
+   "topic": "Crewed or uncrewed servicing at the co-orbital arc (Arc One)",
+   "forCrew": [
+    "Hubble is the strongest precedent. Shuttle crews serviced it five times between 1993 and 2009, on 23 spacewalks. They added corrective optics, replaced gyroscopes and solar arrays, and restored two failed instruments to operation.",
+    "Hubble crews also handled unplanned faults, including a damaged solar array that could not be stowed and was released. Improvisation on hardware in an unknown state remains the clearest human advantage.",
+    "Robots have a weak record on unprepared hardware. NASA discontinued its refuelling demonstrator OSAM-1 in March 2024 after technical, cost and schedule problems, and noted that the field had moved away from unprepared spacecraft.",
+    "Deployable structures jam. The 1.8 m Caltech structure needed recovery from a snagged wire and a mechanical jam. Each collector (Leaf) carries four 495 m booms, so jams should be expected.",
+    "A crew on site has no signal delay. An operator on Earth waits 2.3 to 2.9 minutes for each response from Arc One, which rules out direct manual control of contact tasks."
+   ],
+   "againstCrew": [
+    "Hubble was a single, irreplaceable observatory built for servicing by astronauts in low Earth orbit. One collector is one of about 110,000 identical units. Losing it removes 0.0009% of output, so rescue has little value.",
+    "Radiation limits each person to a single tour. At the 1.8 mSv a day measured on a Mars cruise, a 180-day tour gives 324 mSv and two tours give 648 mSv, above the 600 mSv NASA career limit.",
+    "The earlier plan of 100 vehicles with four crew needs about 810 people a year, none of whom could return for a second tour.",
+    "Food, water and oxygen alone total 6.7 kg per person per day without recycling, or 4.9 t for a crew of four on one tour. The radiation shelter adds about 19 t, 2.5 times the dry mass of a Steward.",
+    "A crew does not remove distance. Mean spacing is about 95 km and a low-thrust transfer to a collector within the same group takes days. A crew would also work mostly through robotic arms.",
+    "Robots already perform the relevant tasks when interfaces suit them. Dextre, controlled from the ground, exchanged station batteries in 2017. MEV-1 docked with a commercial satellite in 2020 and controlled it for about five years."
+   ],
+   "choice": "Uncrewed. No crew beyond Earth orbit. A crewed inspection in low Earth orbit is retained only as a contingency for the first full-scale deployments.",
+   "why": "The crew case is valid for a unique, valuable asset close to Earth. The swarm is the opposite: numerous, identical and distant. The correct response to an unforeseen fault is to retire the unit and analyse the fault on Earth.",
+   "rules": [
+    "Cooperative interfaces: every part a Steward may touch carries a grapple fixture, visual targets and captive fasteners.",
+    "Modular units: thruster pods, power units, avionics and tanks are replaceable in the hub region without contact with the membrane.",
+    "Fail-safe states: loss of command, attitude or relay beacon defocuses the optical power link first, then places the collector in a passive, stable attitude.",
+    "Supervised autonomy: operators approve goals and hold points; the Steward closes every contact loop on board. No contact task depends on a reply from Earth.",
+    "Abort by retreat: at any fault during contact, the Steward releases and withdraws along a pre-cleared corridor.",
+    "Overbuild instead of rescue: spare collectors operate in the arc and generate power until needed.",
+    "Learn early: the first 1,000 collectors carry extra cameras and strain gauges, because no person can inspect them.",
+    "Replace the crew docking port and its 0.8 m passage with a robotic capture ring carrying power, data and argon connections."
+   ],
+   "evidence": [
+    {
+     "claim": "Five Hubble servicing missions from December 1993 to May 2009, with 5, 5, 3, 5 and 5 spacewalks; content of each mission",
+     "kind": "sourced",
+     "source": "NASA Science, Hubble servicing missions timeline (total of 23 is a sum)",
+     "url": "https://science.nasa.gov/mission/hubble/overview/hubble-timeline/hubble-servicing-missions-timeline-full-text/"
+    },
+    {
+     "claim": "OSAM-1 discontinued on 1 March 2024, with the reasons stated",
+     "kind": "sourced",
+     "source": "NASA, update on OSAM-1",
+     "url": "https://www.nasa.gov/missions/update-on-status-of-nasas-osam-1-project"
+    },
+    {
+     "claim": "Dextre removed four of six old batteries and installed three new ones under ground control; planned spacewalks fell from about six to two",
+     "kind": "sourced",
+     "source": "NASASpaceflight.com, March 2017",
+     "url": "https://www.nasaspaceflight.com/2017/03/dextre-praised-iss-battery-upgrade/"
+    },
+    {
+     "claim": "MEV-1 docked with Intelsat 901 on 25 February 2020 and undocked on 9 April 2025",
+     "kind": "sourced",
+     "source": "Wikipedia, Mission Extension Vehicle (secondary source); duration calculated",
+     "url": "https://en.wikipedia.org/wiki/Mission_Extension_Vehicle"
+    },
+    {
+     "claim": "Robonaut 2 returned to Earth for repair after about seven years on the station",
+     "kind": "sourced",
+     "source": "Space.com, headline only; article not read",
+     "url": "https://www.space.com/40524-robonaut-returns-earth-after-seven-years.html"
+    },
+    {
+     "claim": "DOLCE deployment recovered from a snagged wire and a jam",
+     "kind": "sourced",
+     "source": "Caltech news, as recorded in research/power.json",
+     "url": "https://www.caltech.edu/about/news/space-solar-power-project-ends-first-in-space-mission-with-successes-and-lessons"
+    },
+    {
+     "claim": "1.8 mSv a day in interplanetary cruise",
+     "kind": "sourced",
+     "source": "Southwest Research Institute, as recorded in research/science.json",
+     "url": "https://www.swri.org/newsroom/press-releases/swri-led-team-calculates-the-radiation-exposure-associated-trip-mars"
+    },
+    {
+     "claim": "600 mSv career limit",
+     "kind": "sourced",
+     "source": "NASA radiation technical brief, as recorded in research/programme.json",
+     "url": "https://www.nasa.gov/wp-content/uploads/2023/03/radiation-protection-technical-brief-ochmo.pdf"
+    },
+    {
+     "claim": "Per person per day: food 2.36 kg, drinking water 2.79, hygiene water 0.40, flush water 0.30, oxygen 0.89",
+     "kind": "sourced",
+     "source": "NASA, Logistics beyond low Earth orbit, ASCEND 2023; total calculated, open loop",
+     "url": "https://ntrs.nasa.gov/api/citations/20230013896/downloads/Logistics_BeyondLEO-ASCEND2023-Pres.pdf"
+    },
+    {
+     "claim": "The James Webb Space Telescope deployed at 1.5 million km without any servicing provision. It shows that an unattended deployment can succeed, at a unit cost unsuitable for series production",
+     "kind": "unverified",
+     "source": "Recalled; no source consulted",
+     "url": null
+    },
+    {
+     "claim": "The STIS and ACS instruments repaired in 2009 were not designed for repair in orbit",
+     "kind": "unverified",
+     "source": "Recalled; the NASA page confirms the repairs only",
+     "url": "https://science.nasa.gov/mission/hubble/overview/hubble-timeline/hubble-servicing-missions-timeline-full-text/"
+    },
+    {
+     "claim": "Tour, transfer and consumable totals",
+     "kind": "calculated",
+     "source": "test/board/board_checks.mjs",
+     "url": null
+    }
+   ]
+  },
+  {
+   "topic": "Which failures an uncrewed system cannot handle",
+   "forCrew": [
+    "A partly deployed boom with a snag at an unknown point cannot be assumed recoverable. Force, access and cause must all be judged on the spot.",
+    "A tear moving through 25 µm membrane involves soft, loose material. Robotic handling of such material in orbit has very little precedent.",
+    "A design or software error common to all Stewards removes the servicing capability everywhere at once. A crew provides a different kind of redundancy."
+   ],
+   "againstCrew": [
+    "None of these faults threatens people or the swarm if the collector enters a passive state and drifts slowly. A failed unit takes about three days to cross one 95 km spacing.",
+    "A crew could not reach most of these faults in time and could not safely work beside a tearing 700 m membrane.",
+    "Common-cause failure is better controlled by two independently developed software sets and staged updates than by 400 people."
+   ],
+   "choice": "Accept these as losses of one collector. Control them by design, not by rescue.",
+   "why": "Jammed booms, propagating tears, structural fracture and unmodelled electrical faults are declared unrepairable. The programme budgets for them as an annual loss rate, assumed at 2%, and measures the true rate on the first units.",
+   "rules": [
+    "Boom deployment is reversible at every stage: the mechanism can stop, retract and repeat.",
+    "Each membrane quadrant can be released and jettisoned by command if a tear propagates.",
+    "Each collector retains argon for its own disposal: about 600 kg ahead of Earth (450 kg at first, corrected later) and 150 kg behind it, usable by two independent thruster pods.",
+    "Two software sets from separate teams fly on different Stewards. Updates reach 1% of vehicles first."
+   ],
+   "evidence": [
+    {
+     "claim": "Drift through one spacing in about three days",
+     "kind": "calculated",
+     "source": "research/science.json",
+     "url": null
+    },
+    {
+     "claim": "2% annual loss and 50 m/s disposal",
+     "kind": "assumption",
+     "source": "Board planning values",
+     "url": null
+    },
+    {
+     "claim": "153 kg of argon for disposal",
+     "kind": "calculated",
+     "source": "test/board/board_checks.mjs",
+     "url": null
+    }
+   ]
+  },
+  {
+   "topic": "Repair, replace or tolerate",
+   "forCrew": [
+    "Servicing extended the life of Hubble from 1993 onwards, and each visit also added capability.",
+    "A new collector costs an estimated US$34 to 168 million delivered. Discarding one for a failed power unit is wasteful."
+   ],
+   "againstCrew": [
+    "Each collector receives about 25 million membrane perforations a year. They remove at most 190 parts per million of area in 15 years, so patching them has no value.",
+    "Replacement requires about 14 months from launch to station, so repair in the arc is faster only where the fault is modular.",
+    "Units with structural damage create a hazard for any vehicle that approaches them."
+   ],
+   "choice": "Four tiers: tolerate perforations, isolate electrical faults by command, exchange hub modules by Steward, and retire collectors with structural damage.",
+   "why": "A service call costs roughly US$0.3 million, against US$4.2 million of annual output at US$104/MWh. Exchange is worthwhile if it restores more than about 7% of output for one year. It costs over 100 times less than replacement.",
+   "rules": [
+    "No routine membrane patching. Replace the patch rolls on the Steward with additional power units and tear-stop clamps.",
+    "Launch about 3% more collectors than the power target requires, covering a 2% annual loss and a 14-month resupply delay.",
+    "Retire a collector when it falls below 50% of rated output, or when it cannot hold its slot on one pod.",
+    "Plan for end of life: a 10-year service life requires about 11,000 replacements a year, 31% of the peak launch rate."
+   ],
+   "evidence": [
+    {
+     "claim": "Service call cost: US$30 million per Steward, ten years, ten calls a year; operations excluded",
+     "kind": "assumption",
+     "source": "Board planning values",
+     "url": null
+    },
+    {
+     "claim": "Break-even, spares and replacement cost",
+     "kind": "calculated",
+     "source": "test/board/board_checks.mjs",
+     "url": null
+    },
+    {
+     "claim": "Perforation count and area loss",
+     "kind": "calculated",
+     "source": "research/science.json",
+     "url": null
+    }
+   ]
+  },
+  {
+   "topic": "Number of Stewards",
+   "forCrew": [
+    "One Steward per 100 collectors leaves a group without any cover when that vehicle fails. On-site crews would offer depth of response that a single robot lacks."
+   ],
+   "againstCrew": [
+    "At ten calls and one dead collector per 100 units a year, one Steward is occupied for about 180 days, or 49% of its time. The ratio is workable for hub-level exchange.",
+    "The same ratio cannot support routine close inspection: one two-day visit to each collector takes 280 days a year. Inspection must use boom cameras and passing neighbours.",
+    "Towing is the largest single task. Moving a dead collector by 50 m/s takes about 74 days at the available thrust of 0.66 N."
+   ],
+   "choice": "Keep the average of one per 100, but operate pairs covering 200 collectors, with 10% spares: about 1,210 vehicles.",
+   "why": "Workload doubles if fault rates double, at which point one Steward per 100 collectors is saturated. The ratio is a planning assumption until the first 1,000 collectors provide measured fault rates. The full fleet needs about 100 flights, 0.1% of the programme.",
+   "rules": [
+    "Assign one pair per 50 collectors for the first 1,000 units, when early failures are most frequent.",
+    "Review the ratio at the year 5 gate using measured calls per collector-year.",
+    "Provide argon transfer: one load of 1.5 t lasts about 2.5 years at this workload.",
+    "Collectors perform their own disposal wherever possible, so that towing remains the exception."
+   ],
+   "evidence": [
+    {
+     "claim": "Steward thrust, transfer times, tow duration and occupancy",
+     "kind": "calculated",
+     "source": "test/board/board_checks.mjs (30 m² wings, 28% cells, specific impulse 1,500 s, 50% efficiency assumed)",
+     "url": null
+    },
+    {
+     "claim": "Fault rates of 5, 10 and 20 calls per 100 collectors a year give 25%, 49% and 98% occupancy",
+     "kind": "calculated",
+     "source": "test/board/board_checks.mjs",
+     "url": null
+    },
+    {
+     "claim": "Five working days per call plus one for planning",
+     "kind": "assumption",
+     "source": "Board planning values",
+     "url": null
+    }
+   ]
+  },
+  {
+   "topic": "Steward approach to the transmitting face",
+   "forCrew": [
+    "A crew would demand an inhibited transmitter before approach. The robot deserves the same rule, because its cameras are its only means of control."
+   ],
+   "againstCrew": [
+    "The capture port is on the rear face, which also carries the laser transmitter. Within about 300 m of the hub, a Steward stands inside the outgoing beam.",
+    "Power density there is about 127 W/m², a tenth of sunlight. It does not threaten structure but can blind cameras and lidar, and reflections leave in uncontrolled directions."
+   ],
+   "choice": "Switch off the transmitter of the collector being serviced before the Steward enters a 300 m radius.",
+   "why": "A six-day outage costs about 0.7 GWh, or US$75,000. That is small compared with the loss of a servicing vehicle.",
+   "rules": [
+    "Transmitter inhibit is a hardware interlock confirmed by the Steward, not a message from Earth.",
+    "Approach along the rear axis at 0.03 m/s or less; attitude thrusters never point at the membrane.",
+    "Radiators and wings stay outside a 5 m clearance from membrane and booms."
+   ],
+   "evidence": [
+    {
+     "claim": "Beam geometry, power density and outage energy",
+     "kind": "calculated",
+     "source": "test/board/board_checks.mjs",
+     "url": null
+    },
+    {
+     "claim": "Approach speed and clearance",
+     "kind": "assumption",
+     "source": "Board planning values",
+     "url": null
+    }
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "q": "Why is no person needed on site?",
+   "seat": "crew",
+   "answer": "Work on site consists of exchanging standard modules, which robots have done on the space station. Unforeseen faults cost one collector among about 110,000. A person would face months of travel, a radiation limit reached in about 11 months, and little work that a robotic arm would not do.",
+   "verdict": "Upheld",
+   "action": "Baseline the uncrewed Steward. Remove remaining crewed-vehicle content from the programme, science and glossary data.",
+   "basis": "calculated",
+   "sources": [
+    "https://science.nasa.gov/mission/hubble/overview/hubble-timeline/hubble-servicing-missions-timeline-full-text/",
+    "https://www.nasaspaceflight.com/2017/03/dextre-praised-iss-battery-upgrade/",
+    "https://www.swri.org/newsroom/press-releases/swri-led-team-calculates-the-radiation-exposure-associated-trip-mars"
+   ]
+  },
+  {
+   "q": "Which jobs still require people?",
+   "seat": "crew",
+   "answer": "Design, fault diagnosis, approval of non-routine actions, beam authority and accident investigation remain human tasks on Earth. At one anomaly per collector a year, control rooms receive about 300 reports a day. Automation must filter these reports, or operators approve plans without real review.",
+   "verdict": "Change required",
+   "action": "Define approval tiers: automatic, one operator, and two operators with a safety officer.",
+   "basis": "calculated; anomaly rate assumed",
+   "sources": [
+    "test/board/board_checks.mjs"
+   ]
+  },
+  {
+   "q": "Does a signal delay of almost three minutes make remote control impossible?",
+   "seat": "robotics",
+   "answer": "It rules out joystick control, not supervision. The operator approves a sequence with hold points, and the Steward controls contact itself. Loss of contact mid-task leads to release and retreat. This mode has little flight record for complex repairs at interplanetary range.",
+   "verdict": "Upheld",
+   "action": "Demonstrate a full module exchange in low Earth orbit with an artificial three-minute delay before year 4.",
+   "basis": "calculated",
+   "sources": [
+    "test/board/board_checks.mjs"
+   ]
+  },
+  {
+   "q": "What happens when a Steward itself breaks down?",
+   "seat": "robotics",
+   "answer": "Its partner takes over the group of 200 collectors. A failed Steward releases any grip by spring-loaded, power-off latches so that it does not remain attached. A software fault common to all Stewards stops servicing, but collectors continue to generate power without them.",
+   "verdict": "Change required",
+   "action": "Operate Stewards in pairs, add 10% spares and specify power-off release.",
+   "basis": "assumption",
+   "sources": []
+  },
+  {
+   "q": "What happens if contact with Earth is lost?",
+   "seat": "systems",
+   "answer": "A collector needs the relay beacon, not Earth, to transmit. Without the beacon the laser defocuses. Without commands, the collector holds its slot and continues for a fixed period, then enters safe mode. About 174 s of light is already committed when a relay fails.",
+   "verdict": "Change required",
+   "action": "Set and test the command-loss timer. The board proposes 14 days; the value is an assumption.",
+   "basis": "calculated",
+   "sources": [
+    "test/board/board_checks.mjs"
+   ]
+  },
+  {
+   "q": "Do all project documents describe the same programme?",
+   "seat": "systems",
+   "answer": "No. The programme file still schedules 75,000 flights a year, relays at 2 to 12 degrees and crew departures. The model uses 40,000 flights, 8 to 10 degrees and no crew. Readers who compare pages find contradictions.",
+   "verdict": "Change required",
+   "action": "Regenerate programme.json timeline, hazards and assembly steps from model.js. Block release until all files agree.",
+   "basis": "calculated from project files",
+   "sources": []
+  },
+  {
+   "q": "Why not build solar farms on the ground instead?",
+   "seat": "economist",
+   "answer": "For electricity alone, ground solar is the better choice. Installed near Las Vegas, the same cell area delivers about 40 W/m² to the grid with storage, against 10.5 W/m² through Arc One: 3.8 times more, without a single launch.",
+   "verdict": "Upheld",
+   "action": "State the factor of 3.8 on the main page. Present Arc One as a construction precursor, not as the cheapest supply.",
+   "basis": "calculated; ground module rating assumed",
+   "sources": [
+    "https://ember-energy.org/latest-insights/solar-electricity-every-hour-of-every-day-is-here-and-it-changes-everything/"
+   ]
+  },
+  {
+   "q": "Is the programme worth its cost?",
+   "seat": "economist",
+   "answer": "Not as an electricity investment. The estimate of US$81 to 395 million per collector gives about US$200 to 970 per MWh over ten years before interest. Ground solar with storage costs about US$104. The case rests on developing space industry, which is a policy choice.",
+   "verdict": "Open",
+   "action": "Publish the cost per MWh beside the cost total and fund only the pilot until the laser link is demonstrated.",
+   "basis": "calculated; unit costs assumed",
+   "sources": [
+    "https://ember-energy.org/latest-insights/solar-electricity-every-hour-of-every-day-is-here-and-it-changes-everything/"
+   ]
+  },
+  {
+   "q": "Does a collector repay the energy used to build it?",
+   "seat": "economist",
+   "answer": "Probably. Materials, processing and propellant require about 200 to 540 TJ per collector. Output averages about 102 TJ a year after ageing and stops, so payback takes 1.7 to 4.8 years, plus one year in transfer. A cost-based cross-check gives 3 to 15 years; the upper end exceeds the 10-year life.",
+   "verdict": "Open",
+   "action": "Publish the range with its assumptions. Measure membrane processing energy on the pilot line; it is the largest uncertainty.",
+   "basis": "calculated; most energy intensities assumed",
+   "sources": [
+    "test/board/energy_payback.mjs",
+    "https://ecm-academics.plymouth.ac.uk/jsummerscales/MATS347/MATS347A9%20NFETE.htm"
+   ]
+  },
+  {
+   "q": "Who pays when collectors wear out?",
+   "seat": "economist",
+   "answer": "With a ten-year life, a complete arc needs about 11,000 replacements a year. This requires about 12,500 flights a year indefinitely, 31% of the peak rate. The ten-year budget excludes it, so the published total understates the commitment.",
+   "verdict": "Change required",
+   "action": "Add a renewal line to cost, materials and launch totals. Study a 20-year life for the hub and booms.",
+   "basis": "calculated",
+   "sources": []
+  },
+  {
+   "q": "Why not keep the collectors in Earth orbit?",
+   "seat": "economist",
+   "answer": "Earth orbit is better for early supply. A collector there, transmitting microwaves directly, delivers about 8 times more while transmitting and about 2.7 times more on average at a one-third duty cycle. Arc One becomes useful only when Earth orbit is full or a larger swarm is intended.",
+   "verdict": "Change required",
+   "action": "Correct limits.json, which states ten times. Add an Earth-orbit-only programme as a formal alternative.",
+   "basis": "calculated",
+   "sources": []
+  },
+  {
+   "q": "Why orbit at 1 au instead of closer to the Sun?",
+   "seat": "systems",
+   "answer": "Sunlight is 6.25 times stronger at 0.4 au, but an idle collector facing the Sun reaches about 250 °C, near the melting point of its polyester film. The power link also lengthens from 26 to as much as 210 million km. One au allows cheap film and the shortest link.",
+   "verdict": "Upheld",
+   "action": "Keep 1 au. Reconsider 0.7 au only with high-temperature film and lasers.",
+   "basis": "calculated; melting point unverified",
+   "sources": [
+    "test/board/board_checks.mjs"
+   ]
+  },
+  {
+   "q": "Why not build from the Moon?",
+   "seat": "systems",
+   "answer": "Leaving the Moon needs about 2.8 MJ/kg, against 63 MJ/kg from Earth, and avoids exhaust in the atmosphere. Lunar industry able to make film, lasers and carbon fibre does not exist. It is the logical route for a larger swarm, not for the first ten years.",
+   "verdict": "Open",
+   "action": "Fund a lunar materials study in parallel, starting with aluminium structure and silica.",
+   "basis": "calculated; excludes propulsion losses",
+   "sources": [
+    "test/board/board_checks.mjs"
+   ]
+  },
+  {
+   "q": "Who controls the beams, and who can switch them off?",
+   "seat": "safety",
+   "answer": "Each beam needs a live pilot signal from its receiver. Removing that signal stops the microwave beam in about a quarter of a second. Several states should each hold an independent means to remove it. The legal agreement for this does not exist.",
+   "verdict": "Open",
+   "action": "No transmission above test power until at least three states hold independent shutdown authority.",
+   "basis": "calculated + assumption",
+   "sources": []
+  },
+  {
+   "q": "Could the laser be used as a weapon?",
+   "seat": "safety",
+   "answer": "Yes, in principle. One collector gives about 44 W/m² averaged over a 1.1 km beam. About 23 collectors aimed at one point would match full sunlight in infrared, and thousands far exceed it. Relays lie within 2 milliradians of Earth, so software limits are insufficient.",
+   "verdict": "Change required",
+   "action": "Require optical phase control that can form a beam only towards a relay beacon, with no stored steering capability and international inspection.",
+   "basis": "calculated",
+   "sources": [
+    "test/board/board_checks.mjs"
+   ]
+  },
+  {
+   "q": "Does any laser light reach Earth in normal operation?",
+   "seat": "safety",
+   "answer": "It can. About 30% of the light misses the relay. For roughly 90 days a year, each equatorial relay crosses in front of Earth for up to 69 minutes a day, as seen from the arc. Up to 1 GW of near-infrared light would then pass towards the ground.",
+   "verdict": "Change required",
+   "action": "Inhibit transmission during each crossing. Reserve up to 2.5% of annual output for crossings in front of and behind Earth.",
+   "basis": "calculated; equatorial relay orbit assumed",
+   "sources": [
+    "test/board/board_checks.mjs"
+   ]
+  },
+  {
+   "q": "What happens to dead collectors?",
+   "seat": "safety",
+   "answer": "A dead collector drifts through its neighbours’ slots within days, at low speed. The plan needs a disposal reserve on every unit and a named disposal orbit. Neither appears in the mass budget. A Steward tow is possible but occupies the vehicle for about 74 days.",
+   "verdict": "Change required",
+   "action": "Reserve 150 kg of argon for disposal, define a disposal orbit outside the arc, and fund removal before launch.",
+   "basis": "calculated; 50 m/s assumed",
+   "sources": [
+    "test/board/board_checks.mjs"
+   ]
+  },
+  {
+   "q": "What does a severe solar storm do?",
+   "seat": "safety",
+   "answer": "It does not push collectors out of orbit, but radiation can disable electronics on many units and Stewards at once. Correlated failure is the main concern, because spares and robots fail together. No test evidence exists for this film and electronics.",
+   "verdict": "Open",
+   "action": "Test electronics to an extreme-event dose. Limit any grid to a share of supply that its reserves can replace.",
+   "basis": "calculated + assumption",
+   "sources": []
+  },
+  {
+   "q": "Can an attacker take over the swarm?",
+   "seat": "safety",
+   "answer": "Attempts should be assumed. Signed commands and two-person approval reduce the risk, but a malicious update could reach all units. The final barrier must be physical: beams that cannot form without a beacon, and command rates that prevent simultaneous manoeuvres.",
+   "verdict": "Change required",
+   "action": "Separate command keys by group of at most 1,000 collectors. Limit updates to 1% of units a day during the first week.",
+   "basis": "assumption",
+   "sources": []
+  },
+  {
+   "q": "Is it safe to live near a receiving site?",
+   "seat": "public",
+   "answer": "At the boundary, power density must be below 10 W/m², the international public limit. At the centre it reaches 230 W/m², which is unsafe for prolonged exposure, so entry is prohibited. The present antenna pattern gives 10.9 W/m² in a side lobe outside the site, slightly above the limit.",
+   "verdict": "Change required",
+   "action": "Taper the antenna pattern to keep side lobes below 5 W/m², and publish continuous measurements at the boundary.",
+   "basis": "sourced limit; calculated power density",
+   "sources": [
+    "https://www.icnirp.org/cms/upload/publications/ICNIRPrfgdl2020.pdf"
+   ]
+  },
+  {
+   "q": "What happens to birds and aircraft?",
+   "seat": "public",
+   "answer": "Aircraft are kept out by restricted airspace. Birds cannot be kept out reliably. The peak beam carries about a quarter of the power density of sunlight, but heats tissue more deeply. Some harm to birds is likely, and its scale has not been measured.",
+   "verdict": "Open",
+   "action": "Site away from migration routes, use bird radar to reduce power, and run a two-year wildlife study at the first site.",
+   "basis": "calculated + assumption",
+   "sources": []
+  },
+  {
+   "q": "Does this change the night sky?",
+   "seat": "public",
+   "answer": "During departure, yes. A fully open collector at 2,000 km could outshine Venus. At the peak rate about 4,600 collectors are spiralling outwards at any time. In Arc One, Earth faces the unlit rear side at over 20 million km, so visibility is much lower.",
+   "verdict": "Change required",
+   "action": "Deploy fully only at much higher altitude than 2,000 km, fly edge-on near Earth, and set a brightness limit with observatories.",
+   "basis": "calculated; reflectance of 5 to 15% assumed",
+   "sources": [
+    "test/board/board_checks.mjs"
+   ]
+  },
+  {
+   "q": "Do so many launches damage the atmosphere?",
+   "seat": "public",
+   "answer": "They might. The peak rate is about 110 launches a day. Exhaust water, soot and nitrogen oxides from re-entry could affect ozone, and no study found covers this rate for methane vehicles. This hazard alone could stop the programme.",
+   "verdict": "Open",
+   "action": "Link launch rate to measured ozone and soot limits set by an independent body with authority to stop launches.",
+   "basis": "calculated; effects not established",
+   "sources": []
+  },
+  {
+   "q": "Who owns the swarm and the electricity?",
+   "seat": "public",
+   "answer": "This is unresolved. International space law makes states responsible for the objects they launch, but provides no model for one system supplying about 16% of world electricity. Control by one company or country would create strong political leverage.",
+   "verdict": "Open",
+   "action": "Propose a treaty organisation with open membership, public accounts and shared shutdown authority before volume production.",
+   "basis": "calculated share; legal summary unverified",
+   "sources": []
+  },
+  {
+   "q": "What happens if a rocket fails?",
+   "seat": "public",
+   "answer": "At one failure in 1,000 launches, 40 vehicles a year are lost at the peak rate. Pads must stand offshore, with no populated land under the early flight path. No heavy-lift reusable vehicle has demonstrated this reliability.",
+   "verdict": "Open",
+   "action": "Tie each increase in launch rate to demonstrated reliability, not to schedule.",
+   "basis": "calculated; failure rate assumed",
+   "sources": []
+  },
+  {
+   "q": "Does the relay station stay cool enough?",
+   "seat": "systems",
+   "answer": "Only just. With the current model each relay absorbs about 2.4 kW/m² and settles near 89 °C before direct sunlight is counted. With one face in full sun, the figure rises to about 140 °C. Laser converters lose efficiency well below that temperature.",
+   "verdict": "Change required",
+   "action": "Enlarge total relay area by at least 40%, or add sunshades, and include solar heating in the relay calculation.",
+   "basis": "calculated",
+   "sources": [
+    "test/board/board_checks.mjs"
+   ]
+  },
+  {
+   "q": "What if the laser link never works?",
+   "seat": "systems",
+   "answer": "Arc One then has no purpose, because no other way of returning the power has been identified. The collectors can still operate in Earth orbit with a different, microwave transmitter. This is a redesign of the rear face, not a software change.",
+   "verdict": "Change required",
+   "action": "Develop the microwave rear face in parallel, and commit no volume production before the year 3 link decision.",
+   "basis": "assumption",
+   "sources": []
+  }
+ ],
+ "energyPayback": {
+  "leafGridMW": 5.14,
+  "outputTJperYear": 162,
+  "outputNetTJperYear": 146,
+  "availability": 0.9,
+  "groupsTJ": {
+   "Leaf": [
+    11.5,
+    53.7
+   ],
+   "Argon": [
+    0.1,
+    0.3
+   ],
+   "Launch": [
+    4.5,
+    6.1
+   ],
+   "Relays": [
+    0.6,
+    1
+   ],
+   "Ground": [
+    34.9,
+    48.3
+   ],
+   "Robots": [
+    0,
+    0.2
+   ],
+   "Membrane processing": [
+    51.2,
+    307.2
+   ],
+   "Relay, unlisted mass": [
+    1.4,
+    4.7
+   ],
+   "Assembly and test": [
+    3.7,
+    14.7
+   ],
+   "Launch propellant": [
+    95.6,
+    102.1
+   ]
+  },
+  "totalTJ": [
+   203,
+   538
+  ],
+  "propellantShare": [
+   0.47,
+   0.19
+  ],
+  "paybackYearsDirect": [1.67, 4.75],
+  "paybackYearsPrimaryEquivalent": [
+   0.56,
+   1.48
+  ],
+  "withOneYearTransferDirect": [2.67, 5.75],
+  "energyReturnDirect10yr": [5.0, 1.9],
+  "topDown": {
+   "mjPerUSD": 5.5,
+   "costPerLeafMUSD": [
+    81,
+    395
+   ],
+   "TJ": [
+    444,
+    2155
+   ],
+   "paybackYearsDirect": [1.67, 4.75]
+  }
+ },
+ "summary": {
+  "upheld": 4,
+  "changeRequired": 14,
+  "open": 9
+ }
+}

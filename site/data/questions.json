@@ -1,0 +1,323 @@
+{
+ "why": {
+  "title": "One star shines on all of us",
+  "lead": "Every second the Sun gives off more energy than humanity has used in its whole history. Almost all of it flies past us into the dark. We have barely learned to reach out a hand.",
+  "reasons": [
+   [
+    "Light after sunset",
+    "Steady clean power, at night and in winter, for hospitals, water and homes."
+   ],
+   [
+    "Room for nature",
+    "Over time, some of the heaviest industry could move off a planet that also has to hold forests and seas."
+   ],
+   [
+    "An early warning",
+    "Telescopes on the swarm could spot asteroids that approach from the Sun’s side, where we are almost blind today."
+   ],
+   [
+    "A reason to work together",
+    "It is too large for one country. Every nation would own a share, and any child could read the plans."
+   ]
+  ],
+  "honest": "It may prove too costly or too risky, and cheaper clean energy on the ground must come first. But even if the swarm is never finished, better solar film, robots and power links would serve us here.",
+  "kids": "Imagine if the whole world built one thing together. Not a wall, and not a weapon. A lamp."
+ },
+ "groups": [
+  {
+   "name": "Our health",
+   "items": [
+    {
+     "q": "Are we going to get cancer from this?",
+     "short": "Not expected at the levels allowed for the public.",
+     "adult": "The beam to the ground is microwave energy, a relative of Wi-Fi. It cannot break DNA directly, as X-rays can; its proven effect is heat. The centre reaches 230 W/m² under a full station of 450 MW, above the public limit of 10. With the first 24 collectors it would be about 11 W/m², close to the limit. The field is fenced off in any case. The cancer agency IARC lists radio waves in Group 2B, “possibly carcinogenic”. That grade describes how strong the evidence is, not how large a risk is. Reviews commissioned by the WHO found that phones probably do not raise brain cancer risk in people, but that high exposure did cause some tumours in rats. Some scientists dispute both. Nobody has studied people living near a power beam. Long-term monitoring is therefore part of the plan.",
+     "kids": "We do not expect it. The beam is a cousin of Wi-Fi, only stronger. It can make things warm, like sunshine does. So nobody is allowed to stand in it, and there is a big fence all around. Doctors would keep checking, year after year.",
+     "see": "Safety",
+     "status": "Needs long-term study",
+     "source": [
+      "Review of cancer studies, Karipidis and others, 2024",
+      "https://doaj.org/article/35345ff775044948b211d60149e542a2"
+     ]
+    },
+    {
+     "q": "What if the beam misses and hits my house?",
+     "short": "It is meant to lose its target and shut down. This must be tested first.",
+     "adult": "Each transmitter follows a guide signal sent up from the receiving station. If the signal is lost, the beam is meant to spread out and switch off. This must be proven at small scale, in front of independent inspectors, before anyone builds more.",
+     "kids": "The beam plays “follow my torch”. The station on the ground shines a guide signal. No signal, no beam. It goes off, like a fridge light when you shut the door. We must test this first, many times.",
+     "see": "Transmission and storage",
+     "status": "Must be tested first",
+     "source": null
+    },
+    {
+     "q": "Does space radiation come down with the energy?",
+     "short": "No.",
+     "adult": "Radiation in space wears out the collectors: they keep about 64% of their power after ten years. The beam carries only light and then microwaves. It cannot carry radioactive particles, and nothing on the ground becomes radioactive.",
+     "kids": "No. Space radiation is hard on our robots and panels, so they get old and tired. But it stays up there. Only the energy comes down.",
+     "see": "Radiation and durability",
+     "status": "Solved in the design",
+     "source": null
+    }
+   ]
+  },
+  {
+   "name": "Asteroids, junk and shadows",
+   "items": [
+    {
+     "q": "Will it make a shadow and block our sunlight?",
+     "short": "No. It is far too small and too far away.",
+     "adult": "The first collectors do stand between us and the Sun, 1.5 million km away. One is 245 m wide, and its full shadow is only about 26 km long. After that the Sun shines round its edges. So no shadow reaches us. Even 5,000 collectors together take away only about 2 millionths of our sunlight. Nobody could see or feel that. The relay stations near Earth are about 1 km wide, and their full shadow ends about 110 km behind them, far above the ground.",
+     "kids": "Hold up a coin and it can hide the Sun. Let a bird carry it very far away, and the coin hides nothing. Our collectors are four times as far away as the Moon. That is much too far for a shadow. Your sunny spot stays sunny!",
+     "see": "Why so close to Earth?",
+     "status": "Calculated",
+     "source": null
+    },
+    {
+     "q": "What if an asteroid smashes into it?",
+     "short": "We lose one collector, not the swarm.",
+     "adult": "In the swarm of 110,000 large collectors of our first plan, a rock 10 m wide or more would hit one of them about once in 90,000 years. A small first swarm is hit far more rarely. Dust is the real enemy: grains of 1 mm or more hit each collector of 245 m about 50 times a year, and finer dust makes a huge number of pinholes. The sheet is divided into tiny separate cells, so a hole stays a hole.",
+     "kids": "Imagine a giant quilt. If a pebble makes a hole in one patch, all the other patches still keep you warm. And later there will be many quilts, not just one.",
+     "see": "Impacts and recovery",
+     "status": "Calculated, not tested",
+     "source": null
+    },
+    {
+     "q": "Will it make more space junk?",
+     "short": "It could, so it must clean up after itself.",
+     "adult": "The risky part is the way through the crowded orbits near Earth. So the collector crosses them folded, on a small rocket stage, in about an hour. Every spacecraft needs collision avoidance, fuel kept back for disposal, and a launch stop after any crash.",
+     "kids": "It could. So you have to tidy your room before you get new toys. Same rule in space: every spacecraft must bring its own broom.",
+     "see": "Impacts and recovery",
+     "status": "Needs strict rules",
+     "source": null
+    }
+   ]
+  },
+  {
+   "name": "Money and fairness",
+   "items": [
+    {
+     "q": "How do we make money from it?",
+     "short": "At first we do not. Space customers come first, Earth later.",
+     "adult": "Selling power to Earth alone loses money today. Power used in space is far cheaper, because it skips the long way to the ground. So the first steps would be paid by all countries together, from one shared fund. That is our proposal, and no country has agreed yet. The first customer could be a base on the Moon that needs light through a night of two weeks. Nobody has signed yet. Computing and industry in space could come next. Supplying Earth could break even in 2150 at the earliest, and only in the cheapest case. With upkeep it is more like 2180 to 2220. It may never happen.",
+     "kids": "At first we do not. All countries would pay together, into one shared fund, to learn how it works. Think of a lemonade stand on a mountain. First you sell to the climbers right there. Perhaps one day you sell to the town too.",
+     "see": "100-year plan",
+     "status": "Uncertain",
+     "source": null
+    },
+    {
+     "q": "Why not spend the money on schools and hospitals?",
+     "short": "Those come first.",
+     "adult": "The tests are a research project, about US$1 billion a year in our example, not trillions. All countries would pay into one shared fund, each by the size of its economy. This is our proposal: no country has agreed to it. Each later step needs a fresh vote. If the money would do more good elsewhere, the vote should say so.",
+     "kids": "You should eat dinner before you build a treehouse. So we start with a very small treehouse, and all countries share the cost. Before we make it bigger, we ask everybody again.",
+     "see": "Business",
+     "status": "A choice for voters",
+     "source": null
+    },
+    {
+     "q": "Who is the boss? What about politics and law?",
+     "short": "No single country.",
+     "adult": "Our proposal: all countries pay into one shared fund, each by the size of its economy. Each has one vote, and nobody owns the power alone. No country has agreed to this yet. For the budget, the members who pay two thirds of the cost must agree too. Beams need keys held by several members. No treaty like this exists yet, and present rules limit work between some of the countries we would need. It may be harder than the engineering.",
+     "kids": "It is like a playground that belongs to the whole school. Everyone helps to build it, everyone gets one vote, and no one can lock the gate alone.",
+     "see": "Politics and law",
+     "status": "Not solved yet",
+     "source": null
+    },
+    {
+     "q": "Could somebody use it as a weapon?",
+     "short": "The design keeps the beam weak and spread out, and lets others inspect it.",
+     "adult": "A power beam at a receiving station is weaker than midday sunlight. Countries would still worry, and rightly. Limits must be built into the hardware, with open inspection. Any member could stop its own beams. Three members together, or the safety authority alone, could stop them all.",
+     "kids": "The beam is made wide and soft, like a garden sprinkler, not like a fire hose. And lots of countries hold the tap together.",
+     "see": "Politics and law",
+     "status": "Needs a treaty",
+     "source": null
+    }
+   ]
+  },
+  {
+   "name": "Our planet",
+   "items": [
+    {
+     "q": "Do we have enough stuff on Earth to build it?",
+     "short": "For the first few collectors, probably. For many thousands, not at today’s production.",
+     "adult": "For one collector, yes, but the solar film and the small lasers must still be invented. Our first big plan was another story. In its busiest year it would need 136% of the heat-shield tiles, 120% of the carbon fibre and about 80% of the strong aramid yarn that the world can make now. Lasers and thin solar film are far worse: more than 200 times today’s output. New factories come first, or the work is spread over decades. A complete sphere would need more than half of the planet Mercury.",
+     "kids": "For the first few collectors: probably. For many thousands our factories are too small, so we must build more. For the whole giant sphere: no way! You would need more than half a planet.",
+     "see": "Bill of materials",
+     "status": "Main bottleneck",
+     "source": null
+    },
+    {
+     "q": "How does the energy get to Earth?",
+     "short": "As invisible light, then microwaves, then electricity.",
+     "adult": "Collectors turn sunlight into laser light. Relay stations in orbit catch it and send microwaves to fields of antennas, which feed the grid. About 1.1% of the sunlight arrives as electricity.",
+     "kids": "Sunshine in, invisible beam out. A station near Earth catches it and throws it down to a field. The field turns it into electricity, and your lamp goes on. A lot gets lost on the way, so we need many collectors.",
+     "see": "Transmission and storage",
+     "status": "Never done at this scale",
+     "source": null
+    },
+    {
+     "q": "Will all those rockets hurt the air?",
+     "short": "They might. It is one of our biggest worries.",
+     "adult": "Our first plan needed up to 40,000 launches a year. That would put exhaust and re-entry particles high in the atmosphere. The effect is poorly understood. So we dropped that plan. Now we count on about 235 launches a year. The 100-year plan keeps a launch limit until scientists know more, and moves some manufacturing off Earth.",
+     "kids": "Too many rockets could make the sky dirty. So we go slowly, and scientists check the air first. If it gets bad, we stop.",
+     "see": "Overview",
+     "status": "Not solved yet",
+     "source": null
+    },
+    {
+     "q": "Will it heat up the Earth?",
+     "short": "Hardly.",
+     "adult": "With the 110,000 large collectors of our first plan, the extra heat would average 0.002 watts per square metre, over a thousand times less than the warming effect of greenhouse gases today. If it replaces coal and gas, the net effect should be cooling.",
+     "kids": "A tiny bit, like one candle in a football stadium. Burning less coal and gas helps much, much more.",
+     "see": "Data and sources",
+     "status": "Calculated",
+     "source": null
+    },
+    {
+     "q": "Will we use up the Sun?",
+     "short": "No.",
+     "adult": "The Sun shines whether we catch the light or not. Even the 110,000 large collectors of our first plan would catch less than a trillionth of it.",
+     "kids": "No! Holding out a cup does not use up the rain. The Sun will keep shining for about five billion years.",
+     "see": "Full sphere",
+     "status": "Settled science",
+     "source": null
+    }
+   ]
+  },
+  {
+   "name": "Sceptics welcome",
+   "items": [
+    {
+     "q": "Can we really build it in ten years?",
+     "short": "Almost certainly not.",
+     "adult": "The big version with 110,088 collectors had a chance below 1 in 100, and we dropped it. We still show it, because it makes every bottleneck visible. The plan today starts with one collector, around 2040 by our guess.",
+     "kids": "Could you build a castle in one afternoon? Not a real one. But you can draw it today and lay the first stone. That is what we are doing.",
+     "see": "Overview",
+     "status": "Honest answer",
+     "source": null
+    },
+    {
+     "q": "Why not just put solar panels on roofs?",
+     "short": "Do that first. It is cheaper.",
+     "adult": "Solar panels with batteries cost about US$104/MWh in sunny places and work now. The swarm only makes sense later, for steady power where land, sun or storage runs short.",
+     "kids": "Yes, do it! Panels on your roof are great, and much cheaper. Our panels are for later, when we need power in the dark, all day and every day.",
+     "see": "Business",
+     "status": "Agreed",
+     "source": null
+    },
+    {
+     "q": "But the Earth is flat. How can this work?",
+     "short": "The Earth is round, and you can check it yourself.",
+     "adult": "In a lunar eclipse, Earth’s shadow on the Moon is always a round edge. People in Romania and Australia see different stars. Two sticks of the same height, in towns far apart, cast shadows of different lengths at noon. That is how Eratosthenes measured the Earth over 2,200 years ago.",
+     "kids": "Great question to test! Call a friend far away in the south. Ask which stars they see tonight. Theirs are different, because you are standing on different sides of a big ball. Good scientists do not just believe. They check.",
+     "see": "",
+     "status": "Settled science",
+     "source": null
+    },
+    {
+     "q": "Are these pictures real?",
+     "short": "No. They are computer graphics, built from real measurements.",
+     "adult": "Sizes and distances follow published measurements. Colours, speed and brightness are sometimes changed so that you can see something, and the page says where. Nothing here has been built.",
+     "kids": "No. They are careful drawings. Most sizes are right in the 3D pictures, but not in these cartoons. Nobody has built it yet. Maybe you will.",
+     "see": "",
+     "status": "Honest answer",
+     "source": null
+    },
+    {
+     "q": "Isn’t this just science fiction?",
+     "short": "The full sphere is. The first small steps are not.",
+     "adult": "Solar panels, ion engines and laser links already work in space. Doing it a hundred thousand times, with robots and at low cost, does not exist. The idea has been discussed by scientists since 1960.",
+     "kids": "Flying was a fairy tale once. So was talking to someone across the ocean. We do not know if this one will come true. That is why we test it.",
+     "see": "History",
+     "status": "Partly",
+     "source": null
+    }
+   ]
+  },
+  {
+   "name": "And then what?",
+   "items": [
+    {
+     "q": "How do we repair it?",
+     "short": "A robot swaps the parts in the middle. Nobody mends the film.",
+     "adult": "Only plug-in units in the middle are exchanged: engines, power boxes and computers. One visit is planned at 21 days, because every step waits for checks and approval from Earth. The film is left to fade, and a square that fails is switched off. No robot has yet done this work so far from Earth.",
+     "kids": "A robot plugs in new parts, like changing the batteries in a toy. It does not mend the little holes in the big sheet, because there is so much sheet left.",
+     "see": "Maintenance",
+     "status": "Calculated, not tested",
+     "source": null
+    },
+    {
+     "q": "How much does a repair cost?",
+     "short": "Nobody knows yet. The first whole collector could cost US$250 million to 1.4 billion.",
+     "adult": "The first collector of 245 m could cost about US$250 million to 1.4 billion with its rocket, by our sum with assumed prices. Design work is not in it. We have no tested price for one robot visit, because no such service exists. That is why the plan swaps small units and replaces a collector only at the end of its life.",
+     "kids": "Nobody knows the exact price yet. A whole new collector must be built and carried up by a rocket. So it is much cheaper if a robot changes one small part.",
+     "see": "Maintenance",
+     "status": "Estimate with a wide range",
+     "source": null
+    },
+    {
+     "q": "How do we protect it from asteroids?",
+     "short": "Look ahead, step aside, and make small holes harmless.",
+     "adult": "In a swarm of 110,000 large collectors, as in our first plan, a rock of 10 m or more would hit one of them about once in 90,000 years. With early warning, a small change of orbit is enough. Most rocks near 100 m have not been found yet, so some hits must be accepted. Small cells, ribs that stop tears and double power lines keep each hole local. Nothing is shot at or pushed away.",
+     "kids": "Telescopes look far ahead. If a big rock comes, the collector moves a little to the side. We cannot see the tiny stones, so the sheet is made of billions of little patches.",
+     "see": "Impacts and recovery",
+     "status": "Calculated, not tested",
+     "source": null
+    },
+    {
+     "q": "Can a piece fall on Earth?",
+     "short": "Hardly from its working place. On the way up, yes.",
+     "adult": "A collector at work is 1.5 million km from Earth. Without engines it slowly drifts away. We let 600 dead ones drift in a simple computer model for 20 years, and none hit the Earth. The bigger risk is the launch and the first hours. Up to 2,000 km the film is still folded. At 350 km, before the last burn, everything can still be brought down over the empty sea.",
+     "kids": "Not when it is in its place. That is four times as far away as the Moon. If it breaks there, it drifts away, and we must watch where it goes. But on the way up, close to Earth, something could fall. That is when we must be most careful.",
+     "see": "Safety",
+     "status": "Calculated, not tested",
+     "source": null
+    },
+    {
+     "q": "What happens if a piece does fall?",
+     "short": "Most would burn up. Heavy parts could reach the ground.",
+     "adult": "In our first plan a dead collector weighed 73.5 t, and a random fall carried about eight times the risk that the usual rule allows. That rule is one injured person in 10,000 falls. The new collector weighs 12.3 t, and its full risk is not worked out yet. Random falls are not allowed in this plan either way. A tug or the collector itself must steer to an empty ocean. How much really burns up has not been tested.",
+     "kids": "The thin sheet should burn up high in the sky, like a shooting star. Some heavy parts from the middle could reach the ground. So a tug must bring a broken one down over the empty sea.",
+     "see": "Safety",
+     "status": "Calculated, not tested",
+     "source": null
+    },
+    {
+     "q": "Where do old collectors go?",
+     "short": "They leave towards the Sun and circle it. Recycling must come later.",
+     "adult": "At the end a collector uses its last argon for a gentle push towards the Sun, 5 to 20 m/s. Then it circles the Sun on its own path. In 900 runs of a simple model over 40 years, none came back closer than 1 million km. The argon for this push is not in our weight table yet. Recycling in space must follow, and nobody knows yet how.",
+     "kids": "Old ones give themselves a last small push. Then they circle the Sun, far away from us. But that is only parking, not tidying up. One day somebody must collect them and use them again. We do not know how yet.",
+     "see": "Impacts and recovery",
+     "status": "Not solved yet",
+     "source": null
+    },
+    {
+     "q": "What if the robot breaks?",
+     "short": "Its twin takes over.",
+     "adult": "Collectors keep working without a robot until one of their parts fails, so nothing is urgent. If a robot loses power, springs open its grip. With spares ready, both robots of a pair are out of service about 0.2% of the time, faults they share included. Two different programs stop one software error from halting all robots.",
+     "kids": "Robots work in pairs. If one falls asleep, its twin takes over. And the broken robot lets go by itself, so it never blocks the door.",
+     "see": "Maintenance",
+     "status": "Calculated, not tested",
+     "source": null
+    },
+    {
+     "q": "Can birds and planes cross the beam?",
+     "short": "Planes stay out. Birds that fly through get a little warm.",
+     "adult": "By calculation, a bird that flies straight through warms by less than 1 °C. Birds that circle or nest in the centre are the worry, above all on hot days. The field is about 1.5 times the average level aircraft are certified for, so the airspace would be closed. Nobody has tested this with real birds at this scale.",
+     "kids": "A bird that flies through gets a little warm, like in sunshine. But it should not build a nest there. So guards watch the sky and dim the beam. Planes fly around it.",
+     "see": "Safety",
+     "status": "Calculated, not tested",
+     "source": null
+    },
+    {
+     "q": "How does it get from the rocket to its place?",
+     "short": "By rocket, then with a small stage, then on a slow spiral of about four months.",
+     "adult": "The rocket leaves the package at 350 km. A bought kick stage lifts it to 2,000 km in about one hour. The engine pods swing out, and a small sail of 49 m opens while the collector is still held. Then it is let go. Its 88 small electric engines push with 15 N together for about 80 days. The path is a spiral of about 276 turns, out past the Moon. Then the engines stop, and the Earth slows the collector like a ball thrown up. It arrives on about day 119, almost at rest, 1.5 million km from Earth on the side of the Sun. Only there the whole film opens. This sum leaves out the pull of the Sun and the Moon, and the time in the Earth’s shadow.",
+     "kids": "First the big rocket lifts it above the air, and the lid opens. A small engine stage carries the package up to 2,000 kilometres. There four engine arms swing out, and a small sail opens. Then the hooks let go, and the collector flies alone. Little engines push it round the Earth in bigger and bigger circles, out past the Moon. After about four months it is 1.5 million kilometres away, between us and the Sun. Now the whole sheet opens, and the work can begin.",
+     "see": "Why so close to Earth?",
+     "status": "Calculated, not tested",
+     "source": null
+    }
+   ]
+  }
+ ],
+ "note": "Status labels show how far each problem is solved. Several are not."
+}

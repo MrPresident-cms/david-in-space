@@ -1,0 +1,27 @@
+name: I tried something
+description: A test or a sum, also when it failed
+body:
+  - type: input
+    id: f0
+    attributes:
+      label: "Which problem, finding or fail?"
+    validations:
+      required: true
+  - type: textarea
+    id: f1
+    attributes:
+      label: "What did you do?"
+    validations:
+      required: true
+  - type: textarea
+    id: f2
+    attributes:
+      label: "What came out?"
+    validations:
+      required: true
+  - type: textarea
+    id: f3
+    attributes:
+      label: "What can others skip because of it?"
+    validations:
+      required: false

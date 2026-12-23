@@ -1,0 +1,1614 @@
+{
+ "note": "Concept plan. Year 1 is taken as 2027 (assumption). Figures derive from model.js unless marked. Funding is assumed not to be a constraint.",
+ "startYear": 2027,
+ "decisions": [
+  "No crew flies on any vehicle. People work on Earth and supervise robotic systems remotely.",
+  "Named suppliers are candidates only; none has been contacted."
+ ],
+ "summary": {
+  "collectors": 110088,
+  "flights": 125100,
+  "peakFlightsPerYear": 40000,
+  "peakCollectorsPerYear": 35200,
+  "onStationEndYear10": 74888,
+  "gridTWEndYear10": 0.3848004196560906,
+  "gridTWAllOnStation": 0.5656701821266384,
+  "shareOfWorldElectricity": 0.1561784194180193,
+  "rectennas": 1250,
+  "stewards": 1210
+ },
+ "sections": [
+  {
+   "id": "pmo",
+   "unit": "hq-programme",
+   "name": "Programme management",
+   "lead": "Programme manager",
+   "owns": "Integrated master schedule, budget, interface control and configuration management.",
+   "team": "tens of thousands",
+   "teamBasis": "order of magnitude; see workforce.json",
+   "deliverables": [
+    "Integrated master schedule",
+    "Controlled technical baseline",
+    "Responsibility matrix"
+   ],
+   "gate": "System requirements review: all sections accept one technical baseline (year 1, Q2)."
+  },
+  {
+   "id": "science",
+   "unit": "d-science",
+   "name": "Science and astrodynamics",
+   "lead": "Chief scientist",
+   "owns": "Heliophysics, astrodynamics, solar radiation pressure and space-weather forecasting.",
+   "team": "thousands",
+   "teamBasis": "order of magnitude; see workforce.json",
+   "deliverables": [
+    "Orbit, phasing and station-keeping model",
+    "Space-weather forecast service",
+    "Verification of physical claims"
+   ],
+   "gate": "Orbit model predicts demonstration collector positions within agreed error bounds (year 3)."
+  },
+  {
+   "id": "materials",
+   "unit": "d-materials",
+   "name": "Materials and supply chain",
+   "lead": "Head of materials and supply chain",
+   "owns": "Material selection, qualification, recycling, supplier audits and strategic stock.",
+   "team": "hundreds of thousands",
+   "teamBasis": "order of magnitude; see workforce.json",
+   "deliverables": [
+    "Bill of materials",
+    "Material qualification records",
+    "Substitution plan for scarce elements"
+   ],
+   "gate": "Membrane laminate passes radiation, ultraviolet and thermal-cycling qualification (year 2, Q2)."
+  },
+  {
+   "id": "procurement",
+   "unit": "d-materials",
+   "name": "Procurement",
+   "lead": "Head of procurement",
+   "owns": "Sourcing, long-lead orders, factory qualification, export licensing and labour standards.",
+   "team": "tens of thousands",
+   "teamBasis": "order of magnitude; see workforce.json",
+   "deliverables": [
+    "Supplier list with second sources",
+    "Long-lead order schedule",
+    "Factory and labour audits"
+   ],
+   "gate": "Two qualified sources for each critical item, or a waiver with a dated recovery plan (year 2, Q4)."
+  },
+  {
+   "id": "factory",
+   "unit": "d-manufacturing",
+   "name": "Manufacturing",
+   "lead": "Head of production",
+   "owns": "Plant construction, production engineering and acceptance testing.",
+   "team": "millions",
+   "teamBasis": "order of magnitude; see workforce.json",
+   "deliverables": [
+    "Demonstration production line",
+    "Twelve collector integration plants",
+    "Acceptance test record for every collector"
+   ],
+   "gate": "Production readiness review: ten consecutive collectors pass acceptance (year 3, Q3)."
+  },
+  {
+   "id": "leaf",
+   "unit": "d-spacecraft",
+   "name": "Collector spacecraft",
+   "lead": "Chief spacecraft engineer",
+   "owns": "The 700 m collector spacecraft (Leaf): membrane, booms, bus, electric propulsion and deployment.",
+   "team": "tens of thousands",
+   "teamBasis": "order of magnitude; see workforce.json",
+   "deliverables": [
+    "Qualified flight design",
+    "Subscale deployment tests in orbit",
+    "Reversible boom deployment"
+   ],
+   "gate": "Full-scale deployment in orbit without a propagating tear (year 3, Q3)."
+  },
+  {
+   "id": "launch",
+   "unit": "d-launch",
+   "name": "Launch systems and spaceports",
+   "lead": "Chief launch vehicle engineer",
+   "owns": "Launch vehicles, pads, propellant production, launch cadence and recovery.",
+   "team": "hundreds of thousands",
+   "teamBasis": "order of magnitude; see workforce.json",
+   "deliverables": [
+    "Reusable heavy-lift launch vehicle",
+    "About 120 coastal and offshore pads",
+    "Methane and oxygen liquefaction plants"
+   ],
+   "gate": "A 107.8 t collector reaches the 350 km polar release orbit, with both stages recovered and reused (year 3, Q2)."
+  },
+  {
+   "id": "power",
+   "unit": "d-power",
+   "name": "Power conversion and transmission",
+   "lead": "Chief power systems engineer",
+   "owns": "Photovoltaics, optical power links, orbital power relay stations and microwave transmitters.",
+   "team": "hundreds of thousands",
+   "teamBasis": "order of magnitude; see workforce.json",
+   "deliverables": [
+    "Collector transmitter tiles",
+    "Orbital power relay stations",
+    "Beam control and safety interlock"
+   ],
+   "gate": "Optical power link holds lock at representative range and meets its efficiency requirement (year 3, Q4)."
+  },
+  {
+   "id": "ground",
+   "unit": "d-ground",
+   "name": "Rectennas and grid integration",
+   "lead": "Head of ground energy systems",
+   "owns": "Rectenna sites, grid interconnection, storage and exclusion zones.",
+   "team": "hundreds of thousands",
+   "teamBasis": "order of magnitude; see workforce.json",
+   "deliverables": [
+    "About 1,250 rectennas",
+    "Grid interconnection and storage",
+    "Perimeter, airspace and exposure monitoring"
+   ],
+   "gate": "First rectenna delivers metered power with the main lobe inside its perimeter (year 3, Q4)."
+  },
+  {
+   "id": "robotics",
+   "unit": "d-robotics",
+   "name": "Robotics and autonomy",
+   "lead": "Head of robotics",
+   "owns": "Servicing vehicles (Steward), relay assembly robots and onboard autonomy.",
+   "team": "tens of thousands",
+   "teamBasis": "order of magnitude; see workforce.json",
+   "deliverables": [
+    "About 1,210 Stewards, working in pairs",
+    "Relay assembly robots",
+    "Verified autonomy software with safe modes"
+   ],
+   "gate": "A Steward exchanges a bus module in low Earth orbit with an artificial three-minute delay (year 4, Q2)."
+  },
+  {
+   "id": "traffic",
+   "unit": "d-operations",
+   "name": "Mission operations and traffic management",
+   "lead": "Flight operations director",
+   "owns": "Earth control rooms, orbital slots, conjunction assessment and remote supervision.",
+   "team": "thousands",
+   "teamBasis": "order of magnitude; see workforce.json",
+   "deliverables": [
+    "Two independent control centres",
+    "Automated collision avoidance",
+    "Three approval tiers for robotic work"
+   ],
+   "gate": "Collision avoidance is verified before cadence exceeds 600 flights a year (year 4, Q4)."
+  },
+  {
+   "id": "safety",
+   "unit": "hq-safety",
+   "name": "Safety and environment",
+   "lead": "Chief safety engineer",
+   "owns": "Hazard register, stop authority, environmental monitoring and end-of-life disposal.",
+   "team": "hundreds of thousands",
+   "teamBasis": "order of magnitude; see workforce.json",
+   "deliverables": [
+    "Hazard register",
+    "Independent flight and beam approval",
+    "Atmospheric and sky-brightness monitoring"
+   ],
+   "gate": "Standing authority to halt any launch or beam without programme manager approval."
+  },
+  {
+   "id": "security",
+   "unit": "hq-governance",
+   "name": "Security, law and governance",
+   "lead": "General counsel and head of security",
+   "owns": "Cybersecurity, spectrum, treaties, liability and multilateral control.",
+   "team": "tens of thousands",
+   "teamBasis": "order of magnitude; see workforce.json",
+   "deliverables": [
+    "Multilateral control agreement",
+    "Spectrum and airspace authorisations",
+    "Independently tested command security"
+   ],
+   "gate": "No beam exceeds test power until several states hold independent shutdown authority (year 3, Q3)."
+  }
+ ],
+ "raci": [
+  {
+   "id": "membrane",
+   "package": "Photovoltaic membrane",
+   "accountable": "Head of materials and supply chain",
+   "builds": "Membrane coating plants",
+   "supplies": "Film, absorber and electrode suppliers",
+   "inspects": "Quality inspectors and independent laboratory",
+   "gate": "Material qualification, year 2 Q2",
+   "supplierIds": [
+    "pv-membrane",
+    "pet-film",
+    "pi-film",
+    "aramid"
+   ]
+  },
+  {
+   "id": "booms",
+   "package": "Deployable lattice booms",
+   "accountable": "Chief spacecraft engineer",
+   "builds": "Boom plants",
+   "supplies": "Carbon-fibre and resin producers",
+   "inspects": "Structural test laboratory",
+   "gate": "Subscale deployment, year 2 Q1",
+   "supplierIds": [
+    "booms",
+    "carbon-fibre"
+   ]
+  },
+  {
+   "id": "laser",
+   "package": "Laser transmitter tiles and power converters",
+   "accountable": "Chief power systems engineer",
+   "builds": "Photonics plants",
+   "supplies": "Pump diode, fibre amplifier, converter and gallium suppliers",
+   "inspects": "Optical test laboratory and beam safety officer",
+   "gate": "Optical power link decision, year 3 Q4",
+   "supplierIds": [
+    "pump-diodes",
+    "laser-tiles",
+    "gallium",
+    "power-processing"
+   ]
+  },
+  {
+   "id": "propulsion",
+   "package": "Electric propulsion subsystem",
+   "accountable": "Chief spacecraft engineer",
+   "builds": "Thruster plants",
+   "supplies": "Magnet, boron nitride and semiconductor suppliers",
+   "inspects": "Vacuum test facility",
+   "gate": "Life test report before full-scale deployment, year 3 Q3",
+   "supplierIds": [
+    "hall-thrusters",
+    "argon-tanks"
+   ]
+  },
+  {
+   "id": "bus",
+   "package": "Spacecraft bus and control electronics",
+   "accountable": "Chief spacecraft engineer",
+   "builds": "Bus integration plants",
+   "supplies": "Structure, radiator and electronics suppliers",
+   "inspects": "Quality inspectors and cybersecurity team",
+   "gate": "Production readiness review, year 3 Q3",
+   "supplierIds": [
+    "hub",
+    "radiators",
+    "control-electronics"
+   ]
+  },
+  {
+   "id": "integration",
+   "package": "Collector integration and acceptance",
+   "accountable": "Head of production",
+   "builds": "Twelve collector integration plants",
+   "supplies": "All collector packages above",
+   "inspects": "Independent acceptance test team",
+   "gate": "Ten consecutive acceptances, year 3 Q3",
+   "supplierIds": []
+  },
+  {
+   "id": "vehicle",
+   "package": "Launch vehicle stages and engines",
+   "accountable": "Chief launch vehicle engineer",
+   "builds": "Separate production chains in different states",
+   "supplies": "Stainless steel, engine and thermal protection suppliers",
+   "inspects": "Launch safety authority",
+   "gate": "Launch vehicle decision, year 3 Q2",
+   "supplierIds": [
+    "upper-stage",
+    "first-stage",
+    "engines",
+    "stainless",
+    "heat-shield"
+   ]
+  },
+  {
+   "id": "pads",
+   "package": "Launch and recovery pads",
+   "accountable": "Chief launch vehicle engineer",
+   "builds": "Marine and civil contractors",
+   "supplies": "Steel, concrete and cryogenic equipment suppliers",
+   "inspects": "Range safety and environmental inspectors",
+   "gate": "Pad activation review for each site",
+   "supplierIds": [
+    "launch-pads"
+   ]
+  },
+  {
+   "id": "propellant",
+   "package": "Propellant and argon supply",
+   "accountable": "Chief launch vehicle engineer",
+   "builds": "Industrial gas companies",
+   "supplies": "Natural gas and electricity suppliers",
+   "inspects": "Process safety inspectors",
+   "gate": "Plant acceptance before each cadence step",
+   "supplierIds": [
+    "methane",
+    "oxygen",
+    "argon"
+   ]
+  },
+  {
+   "id": "relay",
+   "package": "Orbital power relay stations",
+   "accountable": "Chief power systems engineer",
+   "builds": "Relay module plants and assembly robots",
+   "supplies": "Laser converter, microwave tube and magnet suppliers",
+   "inspects": "Power systems laboratory",
+   "gate": "First relay in service, year 5 Q1",
+   "supplierIds": [
+    "relay-stations",
+    "laser-converters",
+    "microwave-tubes",
+    "magnets"
+   ]
+  },
+  {
+   "id": "steward",
+   "package": "Servicing vehicles (Steward) and relay assembly robots",
+   "accountable": "Head of robotics",
+   "builds": "Space robotics manufacturers",
+   "supplies": "Arm, sensor and thruster suppliers",
+   "inspects": "Independent autonomy assessor",
+   "gate": "Servicing demonstration, year 4 Q2",
+   "supplierIds": [
+    "servicing-vehicle",
+    "assembly-robots"
+   ]
+  },
+  {
+   "id": "rectenna",
+   "package": "Rectennas",
+   "accountable": "Head of ground energy systems",
+   "builds": "Regional civil and electrical contractors",
+   "supplies": "Steel, aluminium and rectifier suppliers",
+   "inspects": "Exposure and construction safety inspectors",
+   "gate": "First metered power, year 3 Q4",
+   "supplierIds": [
+    "rectenna-steel",
+    "rectenna-aluminium",
+    "rectifier-diodes"
+   ]
+  },
+  {
+   "id": "grid",
+   "package": "Grid connection and storage",
+   "accountable": "Head of ground energy systems",
+   "builds": "Transmission system operators",
+   "supplies": "Inverter and transformer suppliers",
+   "inspects": "National grid regulators",
+   "gate": "Grid code compliance test for each site",
+   "supplierIds": [
+    "grid-inverters"
+   ]
+  },
+  {
+   "id": "plants",
+   "package": "Production plants and industrial robots",
+   "accountable": "Head of production",
+   "builds": "Industrial construction contractors",
+   "supplies": "Robot and process equipment suppliers",
+   "inspects": "Building, fire and labour inspectors",
+   "gate": "Factory qualification round, year 2 Q3",
+   "supplierIds": [
+    "industrial-robots"
+   ]
+  },
+  {
+   "id": "control",
+   "package": "Control centres and flight software",
+   "accountable": "Flight operations director",
+   "builds": "In-house software teams",
+   "supplies": "Computing, antenna and network suppliers",
+   "inspects": "Independent software assessor and security team",
+   "gate": "Traffic management decision, year 4 Q4",
+   "supplierIds": []
+  },
+  {
+   "id": "sourcing",
+   "package": "Sourcing, licences and labour audits",
+   "accountable": "Head of procurement",
+   "builds": "Regional procurement offices",
+   "supplies": "Candidate suppliers in every package",
+   "inspects": "Independent labour and export compliance auditors",
+   "gate": "Second-source decision, year 2 Q4",
+   "supplierIds": []
+  }
+ ],
+ "timeline": [
+  {
+   "id": "start",
+   "year": 1,
+   "quarter": 1,
+   "date": "Q1 2027",
+   "title": "Programme authorisation",
+   "text": "Assumed start in January 2027. Funding, legal entity and section leads are in place.",
+   "section": "pmo",
+   "critical": true,
+   "dependsOn": []
+  },
+  {
+   "id": "licences",
+   "year": 1,
+   "quarter": 1,
+   "date": "Q1 2027",
+   "title": "Export licence applications",
+   "text": "Applications open in all partner states. China's suspension of its gallium export ban on the United States ends on 27 January 2027.",
+   "section": "procurement",
+   "critical": true,
+   "dependsOn": [
+    "start"
+   ]
+  },
+  {
+   "id": "longlead1",
+   "year": 1,
+   "quarter": 1,
+   "date": "Q1 2027",
+   "title": "First long-lead orders, at risk",
+   "text": "Pump diodes, fibre amplifiers, liquefaction plants, relay structures, thrusters and servicing vehicles need 42 to 48 months. Orders precede the design freeze.",
+   "section": "procurement",
+   "critical": true,
+   "dependsOn": [
+    "start"
+   ]
+  },
+  {
+   "id": "srr",
+   "year": 1,
+   "quarter": 2,
+   "date": "Q2 2027",
+   "title": "System requirements review",
+   "text": "Masses, orbits and efficiencies enter configuration control. Later changes require a documented justification.",
+   "section": "pmo",
+   "critical": true,
+   "dependsOn": [
+    "start"
+   ]
+  },
+  {
+   "id": "treaty",
+   "year": 1,
+   "quarter": 2,
+   "date": "Q2 2027",
+   "title": "Treaty and spectrum negotiations",
+   "text": "Negotiation opens on multilateral control, 5.8 GHz coordination and restricted airspace. States determine the pace.",
+   "section": "security",
+   "critical": true,
+   "dependsOn": [
+    "start"
+   ]
+  },
+  {
+   "id": "groundbreak",
+   "year": 1,
+   "quarter": 3,
+   "date": "Q3 2027",
+   "title": "Construction starts",
+   "text": "Work begins on the demonstration line, first pads, propellant plants and carbon-fibre lines.",
+   "section": "factory",
+   "critical": true,
+   "dependsOn": [
+    "srr",
+    "longlead1"
+   ]
+  },
+  {
+   "id": "longlead2",
+   "year": 1,
+   "quarter": 3,
+   "date": "Q3 2027",
+   "title": "Second long-lead orders",
+   "text": "Membrane coating lines, booms, launch vehicle stages, engines and pads need about 36 months to volume output.",
+   "section": "procurement",
+   "critical": true,
+   "dependsOn": [
+    "srr"
+   ]
+  },
+  {
+   "id": "pilotlots",
+   "year": 1,
+   "quarter": 4,
+   "date": "Q4 2027",
+   "title": "Demonstration lots ordered",
+   "text": "Small lots for 88 collectors are bought separately, because volume lines cannot deliver in time.",
+   "section": "procurement",
+   "critical": true,
+   "dependsOn": [
+    "srr",
+    "licences"
+   ]
+  },
+  {
+   "id": "subscale",
+   "year": 2,
+   "quarter": 1,
+   "date": "Q1 2028",
+   "title": "Subscale deployment flights",
+   "text": "Quarter-scale booms and membrane deploy in low Earth orbit. These flights are additional to the planned flight count.",
+   "section": "leaf",
+   "critical": true,
+   "dependsOn": [
+    "srr"
+   ]
+  },
+  {
+   "id": "coupons",
+   "year": 1,
+   "quarter": 4,
+   "date": "Q4 2027",
+   "title": "Membrane ageing tests in space",
+   "text": "Membrane samples begin exposure on existing satellites. The production decision needs at least two years of data showing ageing of 1.5% a year or less.",
+   "section": "materials",
+   "critical": true,
+   "dependsOn": [
+    "srr"
+   ]
+  },
+  {
+   "id": "groundbeam",
+   "year": 2,
+   "quarter": 2,
+   "date": "Q2 2028",
+   "title": "Ground transmission tests",
+   "text": "Laser and microwave links are tested on Earth at the longest practical range.",
+   "section": "power",
+   "critical": true,
+   "dependsOn": [
+    "srr"
+   ]
+  },
+  {
+   "id": "matqual",
+   "year": 2,
+   "quarter": 2,
+   "date": "Q2 2028",
+   "title": "Material qualification",
+   "text": "The membrane laminate completes radiation, ultraviolet and thermal-cycling tests.",
+   "section": "materials",
+   "critical": true,
+   "dependsOn": [
+    "srr"
+   ]
+  },
+  {
+   "id": "auditround",
+   "year": 2,
+   "quarter": 3,
+   "date": "Q3 2028",
+   "title": "Factory qualification round",
+   "text": "Candidate plants undergo process, quality and labour audits. No volume contract starts without a pass.",
+   "section": "procurement",
+   "critical": true,
+   "dependsOn": [
+    "longlead2"
+   ]
+  },
+  {
+   "id": "secondsource",
+   "year": 2,
+   "quarter": 4,
+   "date": "Q4 2028",
+   "title": "Second-source key decision point",
+   "text": "Thrusters, membrane, booms, gallium and other items are unlikely to have two sources by this date. Waivers require recovery dates.",
+   "section": "procurement",
+   "critical": true,
+   "dependsOn": [
+    "auditround",
+    "licences"
+   ]
+  },
+  {
+   "id": "launcherkdp",
+   "year": 3,
+   "quarter": 2,
+   "date": "Q2 2029",
+   "title": "Launch vehicle key decision point",
+   "text": "Both stages are recovered and reused after delivering 107.8 t to a polar orbit. Every later milestone depends on this result.",
+   "section": "launch",
+   "critical": true,
+   "dependsOn": [
+    "groundbreak"
+   ]
+  },
+  {
+   "id": "firstleaf",
+   "year": 3,
+   "quarter": 3,
+   "date": "Q3 2029",
+   "title": "First full-scale deployment",
+   "text": "One test collector deploys fully in high Earth orbit under ground supervision. Production units later deploy only on station.",
+   "section": "leaf",
+   "critical": true,
+   "dependsOn": [
+    "launcherkdp",
+    "subscale",
+    "matqual",
+    "pilotlots"
+   ]
+  },
+  {
+   "id": "prr",
+   "year": 3,
+   "quarter": 3,
+   "date": "Q3 2029",
+   "title": "Production readiness review",
+   "text": "Ten consecutive collectors pass acceptance testing. Volume integration plants await the optical power link decision.",
+   "section": "factory",
+   "critical": true,
+   "dependsOn": [
+    "pilotlots",
+    "matqual",
+    "secondsource"
+   ]
+  },
+  {
+   "id": "shutdown",
+   "year": 3,
+   "quarter": 3,
+   "date": "Q3 2029",
+   "title": "Multilateral shutdown authority",
+   "text": "Partner states each obtain an independent means of terminating transmission.",
+   "section": "security",
+   "critical": true,
+   "dependsOn": [
+    "treaty"
+   ]
+  },
+  {
+   "id": "firstpower",
+   "year": 3,
+   "quarter": 4,
+   "date": "Q4 2029",
+   "title": "First power to a rectenna",
+   "text": "Up to 88 demonstration collectors in Earth orbit transmit microwaves directly to the ground, for about a third of each day.",
+   "section": "ground",
+   "critical": true,
+   "dependsOn": [
+    "firstleaf",
+    "shutdown"
+   ]
+  },
+  {
+   "id": "linkkdp",
+   "year": 3,
+   "quarter": 4,
+   "date": "Q4 2029",
+   "title": "Optical power link key decision point",
+   "text": "The link must hold lock at representative range. On failure, all collectors remain in Earth orbit with a microwave rear face, developed in parallel.",
+   "section": "power",
+   "critical": true,
+   "dependsOn": [
+    "groundbeam",
+    "firstleaf"
+   ]
+  },
+  {
+   "id": "departures",
+   "year": 4,
+   "quarter": 1,
+   "date": "Q1 2030",
+   "title": "First departures to Arc One",
+   "text": "Collectors climb for about 60 days, then drift along Earth's orbit for 10 to 12 months.",
+   "section": "leaf",
+   "critical": true,
+   "dependsOn": [
+    "linkkdp",
+    "prr"
+   ]
+  },
+  {
+   "id": "steward",
+   "year": 4,
+   "quarter": 2,
+   "date": "Q2 2030",
+   "title": "Steward servicing demonstration",
+   "text": "An uncrewed servicing vehicle from a demonstration lot exchanges a bus module in orbit with an artificial three-minute delay.",
+   "section": "robotics",
+   "critical": false,
+   "dependsOn": [
+    "longlead1",
+    "firstleaf"
+   ]
+  },
+  {
+   "id": "traffickdp",
+   "year": 4,
+   "quarter": 4,
+   "date": "Q4 2030",
+   "title": "Traffic management key decision point",
+   "text": "Automated collision avoidance is verified before cadence rises fourfold. Plan: 616 collectors launched.",
+   "section": "traffic",
+   "critical": true,
+   "dependsOn": [
+    "departures"
+   ]
+  },
+  {
+   "id": "relay1",
+   "year": 5,
+   "quarter": 1,
+   "date": "Q1 2031",
+   "title": "First orbital power relay station",
+   "text": "Robots complete the first relay in geosynchronous orbit, and it receives power from the first collectors on station.",
+   "section": "power",
+   "critical": true,
+   "dependsOn": [
+    "linkkdp",
+    "departures",
+    "longlead1"
+   ]
+  },
+  {
+   "id": "ageing",
+   "year": 4,
+   "quarter": 1,
+   "date": "Q1 2030",
+   "title": "Membrane ageing key decision point",
+   "text": "Two years of exposure data confirm or reject the ageing requirement before volume membrane production.",
+   "section": "materials",
+   "critical": true,
+   "dependsOn": [
+    "coupons"
+   ]
+  },
+  {
+   "id": "volume",
+   "year": 5,
+   "quarter": 2,
+   "date": "Q2 2031",
+   "title": "Volume lines enter service",
+   "text": "Items ordered in year 1 reach volume output. The 48-month items arrive only now, at the earliest.",
+   "section": "procurement",
+   "critical": true,
+   "dependsOn": [
+    "longlead1",
+    "longlead2",
+    "prr",
+    "ageing"
+   ]
+  },
+  {
+   "id": "y5",
+   "year": 5,
+   "quarter": 4,
+   "date": "Q4 2031",
+   "title": "Volume production established",
+   "text": "Plan: 2,400 flights in the year and 2,728 collectors launched in total.",
+   "section": "factory",
+   "critical": true,
+   "dependsOn": [
+    "volume",
+    "traffickdp"
+   ]
+  },
+  {
+   "id": "stewreview",
+   "year": 5,
+   "quarter": 4,
+   "date": "Q4 2031",
+   "title": "Servicing ratio review",
+   "text": "Measured fault rates decide if the swarm can go from one Steward for 50 collectors to one for 100.",
+   "section": "robotics",
+   "critical": false,
+   "dependsOn": [
+    "steward"
+   ]
+  },
+  {
+   "id": "review6",
+   "year": 6,
+   "quarter": 4,
+   "date": "Q4 2032",
+   "title": "Independent continuation review",
+   "text": "Plan: 8,888 collectors launched. Cost, debris, ozone and sky-brightness results are published before cadence doubles.",
+   "section": "safety",
+   "critical": true,
+   "dependsOn": [
+    "y5",
+    "relay1"
+   ]
+  },
+  {
+   "id": "sourcing7",
+   "year": 7,
+   "quarter": 2,
+   "date": "Q2 2033",
+   "title": "Second-source review for full cadence",
+   "text": "Each peak-rate package demonstrates two qualified producers, or the flight plan is reduced.",
+   "section": "procurement",
+   "critical": true,
+   "dependsOn": [
+    "volume",
+    "secondsource"
+   ]
+  },
+  {
+   "id": "y7",
+   "year": 7,
+   "quarter": 4,
+   "date": "Q4 2033",
+   "title": "Cadence of 15,000 flights a year",
+   "text": "Plan: 22,088 collectors launched. Pads, propellant supply and airspace are the constraints.",
+   "section": "launch",
+   "critical": true,
+   "dependsOn": [
+    "review6",
+    "sourcing7"
+   ]
+  },
+  {
+   "id": "y8",
+   "year": 8,
+   "quarter": 4,
+   "date": "Q4 2034",
+   "title": "Cadence of 25,000 flights a year",
+   "text": "Plan: 44,088 collectors launched. Rectenna and storage construction must match the added capacity.",
+   "section": "launch",
+   "critical": true,
+   "dependsOn": [
+    "y7"
+   ]
+  },
+  {
+   "id": "y9",
+   "year": 9,
+   "quarter": 4,
+   "date": "Q4 2035",
+   "title": "Cadence of 35,000 flights a year",
+   "text": "Plan: 74,888 collectors launched. These are the last expected on station by the end of year 10.",
+   "section": "launch",
+   "critical": true,
+   "dependsOn": [
+    "y8"
+   ]
+  },
+  {
+   "id": "y10",
+   "year": 10,
+   "quarter": 4,
+   "date": "Q4 2036",
+   "title": "End of the ten-year plan",
+   "text": "110,088 collectors launched by 125,100 flights. 74,888 are on station and supply 0.38 TW.",
+   "section": "pmo",
+   "critical": true,
+   "dependsOn": [
+    "y9"
+   ]
+  },
+  {
+   "id": "y11",
+   "year": 11,
+   "quarter": 4,
+   "date": "Q4 2037",
+   "title": "Full output of the initial segment",
+   "text": "The year-10 collectors reach station. Output reaches 0.57 TW, about 16% of mean world electric power, before ageing and relay losses.",
+   "section": "traffic",
+   "critical": true,
+   "dependsOn": [
+    "y10"
+   ]
+  }
+ ],
+ "assembly": [
+  {
+   "n": 1,
+   "title": "Membrane fabrication",
+   "text": "Photovoltaic membrane is coated, cut into four quadrants and optically inspected for defects.",
+   "where": "Membrane plant",
+   "who": "robots",
+   "days": 20,
+   "basis": "assumption"
+  },
+  {
+   "n": 2,
+   "title": "Boom and bus integration",
+   "text": "Four carbon-fibre-reinforced lattice booms, 40 Hall thrusters and the spacecraft bus are assembled and integrated.",
+   "where": "Collector plant",
+   "who": "robots",
+   "days": 15,
+   "basis": "assumption"
+  },
+  {
+   "n": 3,
+   "title": "Stowage and acceptance testing",
+   "text": "The collector is stowed, then passes vibration, thermal-vacuum and electrical tests under technician supervision.",
+   "where": "Collector plant",
+   "who": "ground",
+   "days": 10,
+   "basis": "assumption"
+  },
+  {
+   "n": 4,
+   "title": "Transport to the spaceport",
+   "text": "The stowed collector travels by sea in an environmentally controlled container.",
+   "where": "Sea transport",
+   "who": "ground",
+   "days": 7,
+   "basis": "assumption"
+  },
+  {
+   "n": 5,
+   "title": "Encapsulation and propellant loading",
+   "text": "Technicians encapsulate the payload and evacuate the pad. Propellant loading is fully remote.",
+   "where": "Spaceport",
+   "who": "ground",
+   "days": 1,
+   "basis": "assumption"
+  },
+  {
+   "n": 6,
+   "title": "Launch",
+   "text": "A two-stage vehicle delivers the 107.8 t collector to a dawn-dusk Sun-synchronous orbit at 350 km. Both stages return.",
+   "where": "Spaceport to low Earth orbit",
+   "who": "robots",
+   "days": 1,
+   "basis": "assumption"
+  },
+  {
+   "n": 7,
+   "title": "Separation and commissioning",
+   "text": "The collector separates, acquires Sun-pointing attitude and completes subsystem checks.",
+   "where": "Low Earth orbit",
+   "who": "robots",
+   "days": 1,
+   "basis": "assumption"
+  },
+  {
+   "n": 8,
+   "title": "Partial deployment",
+   "text": "The booms go out a part of the way, to 136 m. They pull open two of the four film parts, 18,400 m² in all. That gives power for the engines. The rest stays packed.",
+   "where": "Low Earth orbit",
+   "who": "robots",
+   "days": 1,
+   "basis": "calculated by the transport review board"
+  },
+  {
+   "n": 9,
+   "title": "Orbit raising through the debris environment",
+   "text": "Electric propulsion raises the orbit above 2,000 km. The dawn-dusk orbit avoids most eclipses.",
+   "where": "350 to 2,000 km altitude",
+   "who": "robots",
+   "days": 8,
+   "basis": "calculated"
+  },
+  {
+   "n": 10,
+   "title": "Low-thrust spiral to escape",
+   "text": "A gentle push for about 60 days in all raises the orbit until the collector escapes the gravity of the Earth.",
+   "where": "High Earth orbit to escape",
+   "who": "robots",
+   "days": 52,
+   "basis": "calculated: 60 days to escape in all, 8 of them in step 9"
+  },
+  {
+   "n": 11,
+   "title": "Drift to its place",
+   "text": "The collector drifts to its place at 8 degrees from Earth. Places at 10 degrees need about 365 days.",
+   "where": "Earth's orbit around the Sun",
+   "who": "robots",
+   "days": 292,
+   "basis": "calculated"
+  },
+  {
+   "n": 12,
+   "title": "Stop at its place",
+   "text": "The engines stop the drift. The collector then tilts 45 degrees off the Sun line to face the relays.",
+   "where": "Arc One",
+   "who": "robots",
+   "days": 3,
+   "basis": "assumption"
+  },
+  {
+   "n": 13,
+   "title": "Full deployment",
+   "text": "The booms go out to their full length and pull the whole film flat. Each step can be stopped. The film can go back a little until the last pull. After that it stays open for good.",
+   "where": "Arc One",
+   "who": "robots",
+   "days": 3,
+   "basis": "assumption"
+  },
+  {
+   "n": 14,
+   "title": "Inspection",
+   "text": "Boom cameras and passing neighbours image both faces. Minor perforations are tolerated and electrical faults are isolated by command.",
+   "where": "Arc One",
+   "who": "robots",
+   "days": 2,
+   "basis": "assumption"
+  },
+  {
+   "n": 15,
+   "title": "Remote review",
+   "text": "Controllers on Earth review imagery and telemetry, with a round-trip delay of 2.3 to 2.9 minutes.",
+   "where": "Earth control room",
+   "who": "ground",
+   "days": 1,
+   "basis": "assumption"
+  },
+  {
+   "n": 16,
+   "title": "Find the relay",
+   "text": "The transmitter follows the guide signal of the relay at low power. Full power needs a clear yes.",
+   "where": "Arc One to geosynchronous orbit",
+   "who": "robots",
+   "days": 3,
+   "basis": "assumption"
+  },
+  {
+   "n": 17,
+   "title": "Entry into service",
+   "text": "Controllers approve each power increase and transfer the collector to routine operations.",
+   "where": "Earth control room",
+   "who": "ground",
+   "days": 2,
+   "basis": "assumption"
+  }
+ ],
+ "hazards": [
+  {
+   "id": "launch-failure",
+   "name": "Launch vehicle failure",
+   "cause": "Propulsion, structural or guidance failure, possibly aggravated by schedule pressure.",
+   "effect": "Loss of vehicle and pad; debris along the ground track.",
+   "control": "Offshore or remote pads, uncrewed flights and an autonomous flight termination system.",
+   "detect": "Vehicle health monitoring and range tracking.",
+   "respond": "Ground the vehicle type, clear the hazard area and complete an investigation before return to flight.",
+   "owner": "Chief launch vehicle engineer",
+   "severity": 5,
+   "likelihood": 5,
+   "residual": "All steps up to the first 24 collectors need about 14 flights, and the relay about 5 more, and even a good rocket can fail. In our first plan, with 40,000 flights a year and one failure in 1,000, about 40 rockets would be lost each year."
+  },
+  {
+   "id": "propellant",
+   "name": "Propellant fire, explosion or cryogenic exposure",
+   "cause": "Methane leak, oxygen-enriched combustion or valve failure.",
+   "effect": "Blast, burns, cryogenic injury or asphyxiation of ground personnel.",
+   "control": "Remote loading, quantity-distance separation and evacuated hazard zones.",
+   "detect": "Gas, flame and oxygen-deficiency sensors with thermal imaging.",
+   "respond": "Automatic isolation, controlled detanking, evacuation and on-site emergency medicine.",
+   "owner": "Chief launch vehicle engineer",
+   "severity": 5,
+   "likelihood": 3,
+   "residual": "Separation distance is meant to protect personnel. Maintenance staff must still work near these systems."
+  },
+  {
+   "id": "solar-storm",
+   "name": "Solar particle event",
+   "cause": "A flare or coronal mass ejection accelerates energetic protons.",
+   "effect": "Correlated electronics failures and accelerated ageing across the swarm.",
+   "control": "Radiation-tolerant electronics with autonomous recovery and staggered hardware revisions.",
+   "detect": "Heliophysics satellites and onboard particle detectors.",
+   "respond": "Electrical systems enter a protected state at constant attitude; ground grids activate reserves.",
+   "owner": "Chief scientist",
+   "severity": 5,
+   "likelihood": 3,
+   "residual": "Warning time may be short. An extreme event could disable a large fraction of the swarm."
+  },
+  {
+   "id": "debris",
+   "name": "Collision in low Earth orbit",
+   "cause": "The rocket and the collector cross heights that are full of satellites and old scrap.",
+   "effect": "Loss of a collector, damage to other spacecraft and further fragmentation debris.",
+   "control": "The collector crosses the zone below 2,000 km folded, in about an hour. Only a small sail of 49 m opens near Earth. It steps aside for known objects.",
+   "detect": "Conjunction assessment using shared radar and optical tracking.",
+   "respond": "Manoeuvre early. Suspend launches after any collision.",
+   "owner": "Flight operations director",
+   "severity": 5,
+   "likelihood": 4,
+   "residual": "Calculated, simple model: about 1 chance in 20,000 for each trip of hitting something larger than 10 cm. Pieces of 1 to 10 cm are about 20 times more common and nobody can see them coming. Our first plan had 73 to 134 hits a year before avoidance."
+  },
+  {
+   "id": "swarm-collision",
+   "name": "Collision between collectors",
+   "cause": "A failed collector drifts through neighbouring slots.",
+   "effect": "Loss of several collectors and loose debris around the balance point, or later in the arc.",
+   "control": "Wide spaces, each collector in its own place, and independent engine pods. The spacing at the balance point is not worked out yet. (First plan, in the arc: 95 km on average.)",
+   "detect": "Navigation beacons and inter-satellite ranging.",
+   "respond": "Neighbouring collectors manoeuvre. A Steward robot could tow the failed unit. That is not worked out for the balance point.",
+   "owner": "Flight operations director",
+   "severity": 4,
+   "likelihood": 3,
+   "residual": "Uncontrolled dispersion could begin a collisional cascade. Removal at this scale has not been demonstrated."
+  },
+  {
+   "id": "link-loss",
+   "name": "Loss of communication with the swarm",
+   "cause": "Ground station failure, antenna fault or interference.",
+   "effect": "Controllers lose supervision of collectors and servicing vehicles.",
+   "control": "Two control centres, diverse relay paths and a tested command-loss timer.",
+   "detect": "Missed telemetry and link-margin trends.",
+   "respond": "Vehicles hold position. On timer expiry, collectors stop transmission and enter safe mode.",
+   "owner": "Flight operations director",
+   "severity": 4,
+   "likelihood": 3,
+   "residual": "An order takes about 5 seconds to travel 1.5 million km, and 70 to 87 seconds to a collector in the arc later. Fast failures must be handled on board."
+  },
+  {
+   "id": "autonomy",
+   "name": "Autonomy fault",
+   "cause": "Software defect, faulty sensor data or a situation outside the verified envelope.",
+   "effect": "Incorrect manoeuvre, false shutdown or damage to a collector.",
+   "control": "Two independently developed software sets, an onboard safety monitor and staged releases.",
+   "detect": "Comparison of planned and measured behaviour.",
+   "respond": "Enter safe mode, freeze software releases and restore the last verified version.",
+   "owner": "Head of robotics",
+   "severity": 5,
+   "likelihood": 4,
+   "residual": "Unforeseen cases may end in loss of the unit. A fault common to all vehicles could stop servicing everywhere."
+  },
+  {
+   "id": "servicing",
+   "name": "Robotic servicing error",
+   "cause": "Misjudged contact, tool failure or a tumbling target.",
+   "effect": "Torn membrane, damaged bus or loss of the servicing vehicle.",
+   "control": "Collector transmitter off within 300 m, force limits, approach corridors and approval at hold points.",
+   "detect": "Force sensing, stereo cameras and lidar.",
+   "respond": "Release, retreat to a safe distance and await ground analysis.",
+   "owner": "Head of robotics",
+   "severity": 3,
+   "likelihood": 4,
+   "residual": "Some failures cannot be repaired by robots. Such units are retired and replaced."
+  },
+  {
+   "id": "beam-ground",
+   "name": "Microwave exposure at ground level",
+   "cause": "Entry into a rectenna site, side lobes or displacement of the beam.",
+   "effect": "Tissue heating. Peak power flux density of 230 W/m² is unsuitable for exposure of people.",
+   "control": "Perimeter fencing, buffer land, tapered antenna pattern and retrodirective control.",
+   "detect": "Power-flux sensors within and beyond the perimeter.",
+   "respond": "Terminate transmission, then medically assess anyone exposed.",
+   "owner": "Chief safety engineer",
+   "severity": 4,
+   "likelihood": 2,
+   "residual": "The untapered pattern gives 10.9 W/m² outside the site, above the 10 W/m² public level. Chronic exposure requires independent study."
+  },
+  {
+   "id": "beam-aircraft",
+   "name": "Beam exposure of aircraft, satellites and birds",
+   "cause": "Flight, orbital or migratory paths crossing the microwave beam.",
+   "effect": "Interference with avionics and satellites; heating of birds.",
+   "control": "Restricted airspace, coordinated beam schedules and siting away from migration routes.",
+   "detect": "Primary radar, avian radar and orbit prediction.",
+   "respond": "Reduce or terminate transmission until the path is clear.",
+   "owner": "Head of ground energy systems",
+   "severity": 3,
+   "likelihood": 4,
+   "residual": "Birds cannot be excluded reliably. Some wildlife harm is likely and must be measured and published."
+  },
+  {
+   "id": "laser-stray",
+   "name": "Laser light that misses the relay",
+   "cause": "Between a fifth and a third of the light misses the relay. Seen from the balance point, the Earth is always close to the line of the beam.",
+   "effect": "Damage to spacecraft sensors, potential ocular injury and near-infrared light reaching Earth.",
+   "control": "Every laser switches off by a fixed timetable whenever Earth is near its line. It runs at full power only while the relay keeps answering. A separate switch can cut the power.",
+   "detect": "Continuous monitoring of the relay pilot signal and crossing predictions.",
+   "respond": "The laser goes dark when the relay stops answering. Dark is the normal state.",
+   "owner": "Chief power systems engineer",
+   "severity": 5,
+   "likelihood": 3,
+   "residual": "Light that is already on its way cannot be called back. That is about 5 seconds of light from 1.5 million km, and 70 to 87 seconds from the arc later. Nobody has tested the switch-off yet."
+  },
+  {
+   "id": "pointing",
+   "name": "Loss of attitude control",
+   "cause": "Software fault, thruster failure or loss of the pilot signal.",
+   "effect": "Loss of power and displacement of the beam.",
+   "control": "Triple-redundant attitude sensing and phase control that loses coherence without a pilot signal.",
+   "detect": "Onboard fault detection and relay power measurement.",
+   "respond": "Terminate the link first, then recover attitude in safe mode.",
+   "owner": "Chief spacecraft engineer",
+   "severity": 4,
+   "likelihood": 3,
+   "residual": "Control of a flexible film 245 m wide to the required accuracy has not been demonstrated."
+  },
+  {
+   "id": "thermal",
+   "name": "Thermal control failure",
+   "cause": "Radiator fault, solar heating, off-nominal attitude or interrupted power export.",
+   "effect": "Electronics failure, membrane degradation or reduced relay efficiency.",
+   "control": "Two-sided emission and radiators sized for operation without power export.",
+   "detect": "Distributed temperature sensors.",
+   "respond": "Shed electrical load and turn to at most 75 degrees incidence. A fully edge-on membrane would cool to -120 °C within minutes.",
+   "owner": "Chief spacecraft engineer",
+   "severity": 4,
+   "likelihood": 4,
+   "residual": "Relays are calculated at 93 °C with coatings whose performance is assumed, and at 140 °C after an attitude fault."
+  },
+  {
+   "id": "sail",
+   "name": "Membrane and boom structural dynamics",
+   "cause": "Solar radiation pressure and thruster transients excite a very light film 245 m wide.",
+   "effect": "Low-frequency oscillation, boom buckling or a propagating tear.",
+   "control": "Rip-stop seams, thrust ramp limits, boom damping and releasable membrane quadrants.",
+   "detect": "Photogrammetry and boom strain gauges.",
+   "respond": "Stop thrusting, allow oscillation to decay, then inspect.",
+   "owner": "Chief spacecraft engineer",
+   "severity": 4,
+   "likelihood": 4,
+   "residual": "No structure of this size has flown. Gravity and air prevent full-scale ground verification."
+  },
+  {
+   "id": "night-sky",
+   "name": "Sky brightness and astronomy",
+   "cause": "Large shiny craft near Earth: small sails on the way up, and relays that stay.",
+   "effect": "Spoiled pictures for astronomers and a changed night sky. Calculated: in its first weeks one small sail is about as bright as the brightest stars. After about day 56 no eye can see it. The relays stay. With a pale coating each would shine at about magnitude -1.6, close to the brightest star. Our first plan had 1,250 of them.",
+   "control": "Dark coatings, only a small sail open near Earth, and its flat side turned a few degrees away from the Earth.",
+   "detect": "Photometry by independent observatories.",
+   "respond": "Change attitude or coating. Suspend launches if agreed limits are exceeded.",
+   "owner": "Chief scientist",
+   "severity": 3,
+   "likelihood": 5,
+   "residual": "One relay and a few sails can still be seen. For thousands of collectors and many relays, harm to astronomy is close to certain."
+  },
+  {
+   "id": "atmosphere",
+   "name": "Stratospheric ozone and upper atmosphere",
+   "cause": "Exhaust water vapour, black carbon and nitric oxide from re-entry of stages.",
+   "effect": "Ozone depletion and altered upper-atmosphere chemistry at global scale.",
+   "control": "Methane propellant, no solid rocket motors and cadence tied to atmospheric measurements.",
+   "detect": "Balloon, aircraft and satellite sampling.",
+   "respond": "Hold or reduce cadence when agreed thresholds are reached.",
+   "owner": "Chief safety engineer",
+   "severity": 5,
+   "likelihood": 4,
+   "residual": "The cap is about 235 flights a year until rocket soot has been measured. No study was found of the 40,000 flights a year in our first plan. This hazard alone can limit the size of the swarm."
+  },
+  {
+   "id": "labour",
+   "name": "Labour abuse in the supply chain",
+   "cause": "Rapid demand growth for polysilicon, metals and minerals.",
+   "effect": "Forced or child labour, occupational injury and local pollution.",
+   "control": "Contractual audit rights and batch-level traceability.",
+   "detect": "Independent inspections and confidential worker reporting.",
+   "respond": "Remedy harm to workers first, then terminate suppliers that refuse correction.",
+   "owner": "Head of procurement",
+   "severity": 4,
+   "likelihood": 4,
+   "residual": "Audits do not detect every abuse. Procurement at this scale increases pressure on weak labour protections."
+  },
+  {
+   "id": "supply",
+   "name": "Supply interruption",
+   "cause": "Export controls, trade conflict or a single-source failure.",
+   "effect": "Production stops for lack of gallium, thrusters, membrane or laser components.",
+   "control": "Separate production chains, strategic stock and early second-source development.",
+   "detect": "Monthly supplier capacity and licence review.",
+   "respond": "Release stock, reduce cadence and transfer orders to the second source.",
+   "owner": "Head of procurement",
+   "severity": 4,
+   "likelihood": 5,
+   "residual": "China produced 99% of primary gallium in 2025. No second source exists today for several essential items."
+  },
+  {
+   "id": "cyber",
+   "name": "Cyberattack or loss of command integrity",
+   "cause": "Compromised keys, a malicious software update or an insider.",
+   "effect": "Swarm shutdown, collisions or misdirected beams.",
+   "control": "Signed commands, two-person authorisation, separate keys for each group and beams that require a relay beacon.",
+   "detect": "Independent security monitoring centre.",
+   "respond": "Collectors reject new commands and enter safe mode.",
+   "owner": "Head of security",
+   "severity": 5,
+   "likelihood": 4,
+   "residual": "Attempts are certain. Hardware limits are meant to hold if software defences fail."
+  },
+  {
+   "id": "geopolitics",
+   "name": "Concentration of control and misuse",
+   "cause": "One company or state controls a large share of world electricity or redirects the lasers.",
+   "effect": "Coercion, armed conflict or use of the swarm as a weapon.",
+   "control": "Distributed shutdown authority, open inspection and optics that form a beam only towards a relay beacon.",
+   "detect": "International inspectors and public transmission records.",
+   "respond": "An independent body can terminate transmission and transfer control.",
+   "owner": "General counsel",
+   "severity": 5,
+   "likelihood": 4,
+   "residual": "Combined beams could be harmful in principle. Agreements can fail, and engineering controls cannot close this risk."
+  },
+  {
+   "id": "grid-loss",
+   "name": "Abrupt loss of supply",
+   "cause": "Solar particle event, attack or relay failure interrupts many beams at once.",
+   "effect": "Widespread blackouts in dependent grids.",
+   "control": "A ceiling on each grid's dependence, dispersed relays, storage and retained reserve generation.",
+   "detect": "Grid frequency and relay telemetry.",
+   "respond": "Storage responds first, followed by reserve plants and planned load shedding.",
+   "owner": "Head of ground energy systems",
+   "severity": 5,
+   "likelihood": 3,
+   "residual": "Full reserve capacity becomes harder to maintain as the swarm's share of supply grows."
+  },
+  {
+   "id": "end-of-life",
+   "name": "End-of-life disposal",
+   "cause": "Collectors degrade, fail or are abandoned.",
+   "effect": "Old collectors that nobody steers, near the balance point and on paths round the Sun.",
+   "control": "Fuel kept back for a last gentle push towards the Sun, and a design that can be taken apart in space one day.",
+   "detect": "A yearly health check of each collector.",
+   "respond": "At the end the beam goes dark and the collector pushes itself towards the Sun, at 5 to 20 m/s. Then it circles the Sun.",
+   "owner": "Chief safety engineer",
+   "severity": 4,
+   "likelihood": 4,
+   "residual": "Calculated, simple model: after such a push none of 900 runs came back closer than 1 million km in 40 years. A harder push is not better: at 50 m/s, 2 of 300 runs hit the Earth. This is parking, not cleaning. The argon for the push is not in our weight table yet, and recycling in space does not exist."
+  },
+  {
+   "id": "dead-balance",
+   "name": "Dead collector at the balance point",
+   "cause": "A collector fails 1.5 million km from Earth. The place is like the top of a hill: nothing holds a craft there.",
+   "effect": "It drifts away. Its distance from the point doubles about every 16 days. Most likely it goes towards the Sun, but it may first swing back near the Earth.",
+   "control": "Everything that moves gets two motors and a sensor. The engines can push the collector away while it still answers.",
+   "detect": "Radio tracking every day, and its own health report.",
+   "respond": "Push it gently towards the Sun while it still answers. If it is silent, warn everybody and track it.",
+   "owner": "Flight operations director",
+   "severity": 4,
+   "likelihood": 4,
+   "residual": "Calculated, simple model: 600 dead collectors, followed for 20 years. None hit the Earth. All 300 that tumbled went towards the Sun and stayed more than 1 million km away. Of 300 that kept facing the Sun, about half came closer than 1 million km. The model is flat and leaves out the Moon and the other planets, so a full one must check it."
+  },
+  {
+   "id": "dead-climb",
+   "name": "Dead collector on the way up",
+   "cause": "A collector fails after its release at 2,000 km, or in the 80 days of the climb.",
+   "effect": "It is too high for the air to pull it down. It stays up for thousands of years and other craft must avoid it.",
+   "control": "The big health check happens at 350 km, where the rocket stage can still bring everything down. At 2,000 km the collector is let go only when the small sail is open and every engine pod has pushed.",
+   "detect": "Radio contact, power and argon pressure, checked before each step.",
+   "respond": "Roll in the small sail. That makes it much harder to hit. Then wait for a tug.",
+   "owner": "Flight operations director",
+   "severity": 4,
+   "likelihood": 3,
+   "residual": "No tug exists today. Calculated, simple model: with the small sail open, a dead collector at 2,000 km has a chance of about 1.7% each year of being hit. Rolled in, about 0.04%."
+  },
+  {
+   "id": "arrival",
+   "name": "It arrives too fast, or the film does not open",
+   "cause": "The engines stop at the wrong moment, or a boom or the rolled film sticks.",
+   "effect": "It flies past its place, or it stays there without enough power. It is 1.5 million km away, so nobody can repair it by hand.",
+   "control": "The Earth slows it down on the last part of the trip, and argon is kept back for corrections. The booms stop at 25, 50, 75 and 100% and can go back.",
+   "detect": "Radio tracking of its speed, cameras, and the pull on each boom.",
+   "respond": "Correct the path early. If a boom sticks, turn back 2 m, wait for warmth and try again.",
+   "owner": "Chief spacecraft engineer",
+   "severity": 4,
+   "likelihood": 4,
+   "residual": "The path is calculated with the pull of the Earth only. The pull of the Sun and the Moon and the time in shadow are left out. No film of this size has ever opened in space."
+  }
+ ],
+ "precedents": [
+  {
+   "name": "Apollo programme cost",
+   "figure": "$25.8 billion, 1960 to 1973",
+   "text": "Equivalent to about $309 billion in 2025 dollars.",
+   "source": "The Planetary Society",
+   "url": "https://www.planetary.org/space-policy/cost-of-apollo",
+   "kind": "sourced"
+  },
+  {
+   "name": "Apollo workforce",
+   "figure": "Over 400,000 people at peak",
+   "text": "Employees and contractors across more than 20,000 firms and universities. The first landing followed Kennedy's 1961 proposal by about eight years.",
+   "source": "Wikipedia, Apollo program",
+   "url": "https://en.wikipedia.org/wiki/Apollo_program",
+   "kind": "sourced"
+  },
+  {
+   "name": "International Space Station",
+   "figure": "Assembled November 1998 to May 2011",
+   "text": "Assembly took over twelve years for almost one million pounds (about 450 t). Annual operating cost to NASA is about $3 billion.",
+   "source": "NASA Office of Inspector General, IG-22-005",
+   "url": "https://oig.nasa.gov/docs/IG-22-005.pdf",
+   "kind": "sourced"
+  },
+  {
+   "name": "Three Gorges Dam",
+   "figure": "22,500 MW for about $31.8 billion",
+   "text": "Construction began in 1994 and the last main generator entered service in 2012. Over 1.1 million people were relocated.",
+   "source": "Wikipedia, Three Gorges Dam",
+   "url": "https://en.wikipedia.org/wiki/Three_Gorges_Dam",
+   "kind": "sourced"
+  },
+  {
+   "name": "Liberty ships",
+   "figure": "244 days for the first ship, a median of 39 by 1943",
+   "text": "Eighteen US yards completed 2,710 ships, reaching three a day in 1943. Twelve wartime ships broke in two through brittle fracture.",
+   "source": "Wikipedia, Liberty ship",
+   "url": "https://en.wikipedia.org/wiki/Liberty_ship",
+   "kind": "sourced"
+  },
+  {
+   "name": "US military aircraft",
+   "figure": "18,466 in 1941; 96,270 in 1944",
+   "text": "Annual output rose about fivefold in three years.",
+   "source": "Wikipedia, US aircraft production during World War II",
+   "url": "https://en.wikipedia.org/wiki/United_States_aircraft_production_during_World_War_II",
+   "kind": "sourced"
+  },
+  {
+   "name": "Starlink production",
+   "figure": "About 70 satellites a week",
+   "text": "Average at the Redmond plant from December 2025 to April 2026. This programme requires about 96 far larger spacecraft a day at peak.",
+   "source": "GeekWire, on the SpaceX IPO filing",
+   "url": "https://www.geekwire.com/2026/spacex-is-churning-out-70-starlink-satellites-a-week-in-redmond-and-other-tidbits-from-its-ipo-filing/",
+   "kind": "sourced"
+  },
+  {
+   "name": "NASA career radiation limit",
+   "figure": "600 mSv effective dose",
+   "text": "NASA cites 1.5 mSv a day as an example for Mars transit, reaching the limit in 400 days. This supports the decision to fly no crew.",
+   "source": "NASA radiation protection technical brief",
+   "url": "https://www.nasa.gov/wp-content/uploads/2023/03/radiation-protection-technical-brief-ochmo.pdf",
+   "kind": "sourced"
+  }
+ ],
+ "verdict": {
+  "chance": "Below 1 in 100 for the full ten-year plan",
+  "chanceBasis": "Expert judgement by the programme manager and safety engineer; not calculated.",
+  "text": "An orbital demonstration that delivers power is credible. A cadence of 40,000 heavy-lift flights a year by year 10 has no precedent, even if funding is not a constraint.",
+  "pilotChance": "About 1 in 5 for a demonstration delivering power by the end of year 4 (judgement)",
+  "slipsFirst": [
+   "Long-lead production lines, which need 36 to 48 months",
+   "Launch vehicle payload, reuse and cadence",
+   "Laser diode output and the optical power link",
+   "Treaty, spectrum, airspace and export authorisation",
+   "Evidence that the upper atmosphere tolerates the exhaust"
+  ]
+ },
+ "afterYear10": [
+  {
+   "title": "Coverage of our first plan",
+   "text": "The 110,088 collectors of our first plan would cover about 4 parts in 100 trillion of a full sphere. A cloud of 5,000 new ones covers far less still. Both are only the first piece of a Dyson swarm."
+  },
+  {
+   "title": "Location of a full sphere",
+   "text": "Peters (2025) places a complete sphere at 2.13 au, outside Earth's orbit, where its waste heat leaves Earth habitable."
+  },
+  {
+   "title": "Material strength of a solid shell",
+   "text": "A static steel shell at 2.13 au has a calculated compressive stress of about 1,630 GPa. High-strength steel yields near 1 GPa, and buckling would occur first."
+  },
+  {
+   "title": "Absence of a restoring force",
+   "text": "By Newton's shell theorem, a uniform rigid shell experiences no net gravitational force from the Sun. It drifts unless its position is actively controlled."
+  },
+  {
+   "title": "Dyson's own position",
+   "text": "Dyson stated in 1960 that a solid shell is mechanically impossible. He described a loose swarm of objects in independent orbits."
+  },
+  {
+   "title": "Expansion into orbital bands",
+   "text": "Further bands occupy different radii and inclinations. Assigned slots, empty separation bands and disposal of failed units are required to prevent collisional cascades (Lacki, 2025)."
+  },
+  {
+   "title": "Limits of supply from Earth",
+   "text": "At the fastest pace of our first plan, one complete layer would take about 74 trillion years. Material and factories must move off the Earth."
+  },
+  {
+   "title": "Mercury as a source of material",
+   "text": "One layer at 2.13 au needs about 58% of Mercury's mass. This is a lower bound, because independent orbits overlap in projection."
+  },
+  {
+   "title": "Self-replicating manufacturing",
+   "text": "From a cloud of 5,000 collectors to one full layer the number must double about 52 times. If it doubles every year, that takes 52 years. If it doubles every five years, it takes about 260."
+  },
+  {
+   "title": "Published estimate",
+   "text": "Armstrong and Sandberg (2013) calculated 31 years to disassemble Mercury, starting from 1 km² of panels. The required autonomous industry does not exist."
+  }
+ ],
+ "full": {
+  "radiusAu": 2.13,
+  "area_m2": 1.2759095703101196e+24,
+  "mass_kg": 1.9138643554651792e+23,
+  "leaves": 2603897082265550300,
+  "mercuryMassShare": 0.5797656403820481,
+  "moonMassShare": 2.605314940736699,
+  "steelShellStressGPa": 1634.7309295649761,
+  "fractionAtYear10": 4.227816865335426e-14,
+  "doublings": 44.42708044299732,
+  "yearsAtDoubling": {
+   "1": 44,
+   "2": 89,
+   "5": 222
+  },
+  "yearsAtFinalRate": 73974348927998.6,
+  "at1Au": {
+   "area_m2": 2.812293791598051e+23,
+   "mass_kg": 4.218440687397077e+22,
+   "leaves": 573937508489398140,
+   "mercuryMassShare": 0.12778893966850674,
+   "moonMassShare": 0.5742500255100839,
+   "steelShellStressGPa": 3481.976879973399
+  },
+  "atMercuryOrbit": {
+   "area_m2": 4.2142179625092325e+22,
+   "mass_kg": 6.321326943763849e+21,
+   "leaves": 86004448214474130,
+   "mercuryMassShare": 0.01914915314217639,
+   "moonMassShare": 0.08605127884241558,
+   "steelShellStressGPa": 8994.928804535486
+  },
+  "basis": "calculated from model.js; one geometric layer at 0.15 kg/m², a lower bound",
+  "libraryIds": [
+   "peters2025",
+   "wright2020",
+   "wright2023",
+   "armstrong2013",
+   "lacki2025",
+   "mcinnes2025"
+  ],
+  "literature": [
+   {
+    "ref": "Dyson 1960, Science 131, 1667, and reply, Science 132, 250",
+    "point": "Proposed the concept, then stated that a monolithic shell is mechanically impossible.",
+    "checkedVia": "https://arxiv.org/pdf/2006.16734"
+   },
+   {
+    "ref": "Papagiannis 1985, IAU Symposium 112, pp. 543-546",
+    "point": "Showed quantitatively that a rigid sphere supported by material strength is doubtful.",
+    "checkedVia": "https://arxiv.org/pdf/2006.16734"
+   },
+   {
+    "ref": "Wright 2020, Dyson Spheres (review)",
+    "point": "Finds that rigid shells buckle, and that shells are at best neutrally stable.",
+    "checkedVia": "https://arxiv.org/pdf/2006.16734"
+   },
+   {
+    "ref": "Armstrong and Sandberg 2013, Eternity in six hours",
+    "point": "Assumes 1/3 captor efficiency, 1/10 of energy lifting mass and five-year construction cycles. Result: 31 years.",
+    "checkedVia": "https://www.fhi.ox.ac.uk/wp-content/uploads/intergalactic-spreading.pdf"
+   },
+   {
+    "ref": "McInnes 2025, MNRAS 537, 1249-1267",
+    "point": "A shell around a single star has no passive stability. Certain configurations in two-body systems can be stable.",
+    "checkedVia": "https://www.arxiv.org/abs/2502.12806"
+   }
+  ]
+ },
+ "corrections": [
+  {
+   "topic": "Output over the service life",
+   "baseline": "Initial output of 5.14 MW per collector",
+   "finding": "Average output over ten years is estimated at 79% of the initial value, if membrane ageing stays at 1.5% a year.",
+   "kind": "calculated by the radiation specialist; ageing rate is a requirement"
+  },
+  {
+   "topic": "Lead times against the first deployment",
+   "baseline": "First full-scale collector in year 3",
+   "finding": "Volume lines need 36 to 48 months. Years 3 and 4 depend on demonstration lots, and long-lead orders precede the requirements review.",
+   "kind": "lead times are assumptions of the procurement lead"
+  },
+  {
+   "topic": "Thruster plume",
+   "baseline": "Four pods behind the membrane",
+   "finding": "The present layout fires partly into the membrane. A single thrust frame is planned for the next design issue.",
+   "kind": "calculated by the transport review board; open"
+  },
+  {
+   "topic": "Development flights",
+   "baseline": "No flights in years 1 and 2",
+   "finding": "Subscale and launch vehicle qualification flights are required before year 3 and are absent from the flight count.",
+   "kind": "judgement"
+  },
+  {
+   "topic": "Replacement of failed collectors",
+   "baseline": "No attrition in the model",
+   "finding": "With a 10-year hardware life, about 12,500 flights a year are needed only to maintain the swarm.",
+   "kind": "calculated by the literature lead from a NASA assumption"
+  }
+ ],
+ "criticalPath": "Long-lead orders, launch vehicle decision, first full-scale deployment, optical power link decision, traffic management decision, volume production, then launch cadence.",
+ "unchecked": [
+  "Apollo share of the US federal budget: absent from the sources read",
+  "ISS total cost: the report read states operating cost only",
+  "High-strength steel yield stress: general engineering value, not sourced",
+  "Date of the gallium suspension: supplied by the procurement lead, not rechecked here"
+ ]
+}

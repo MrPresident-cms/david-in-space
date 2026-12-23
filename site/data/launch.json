@@ -1,0 +1,773 @@
+{
+ "facts": [
+  {
+   "id": "launches2025",
+   "label": "Orbital launches worldwide, 2025",
+   "value": 325,
+   "unit": "launches",
+   "kind": "sourced",
+   "source": "BryceTech, Orbital Launches 2025",
+   "url": "https://www.brycetech.com/reports/report-documents/global-orbital-activity-2025/BryceTech_Orbital_Launches_2025.pdf",
+   "date": "2026",
+   "note": ""
+  },
+  {
+   "id": "mass2025",
+   "label": "Spacecraft upmass worldwide, 2025",
+   "value": 2712,
+   "unit": "t",
+   "kind": "sourced",
+   "source": "BryceTech, Orbital Launches 2025",
+   "url": "https://www.brycetech.com/reports/report-documents/global-orbital-activity-2025/BryceTech_Orbital_Launches_2025.pdf",
+   "date": "2026",
+   "note": "Spacecraft mass only. Includes estimates where the operator does not disclose mass."
+  },
+  {
+   "id": "launches2024",
+   "label": "Orbital launches worldwide, 2024",
+   "value": 260,
+   "unit": "launches",
+   "kind": "calculated",
+   "source": "2025 total divided by the 25% yearly rise reported by Aviation Week",
+   "url": "https://aviationweek.com/space/launch-vehicles-propulsion/brycetech-annual-launch-rates-increased-25-2025",
+   "date": "2026",
+   "note": "Rounded. The 25% growth rate is taken from the article headline; the article body was not accessed. No 2024 upmass figure was found in an accessed source."
+  },
+  {
+   "id": "launchesQ2_2026",
+   "label": "Orbital launches worldwide, Q2 2026",
+   "value": 81,
+   "unit": "launches",
+   "kind": "sourced",
+   "source": "BryceTech, Q2 2026 briefing",
+   "url": "https://brycetech.com/reports/report-documents/bryce-briefing-2026-Q2/Bryce_Briefing_2026_Q2.pdf",
+   "date": "2026",
+   "note": "Latest quarter confirmed. A full-year 2026 total was not found."
+  },
+  {
+   "id": "massQ2_2026",
+   "label": "Spacecraft upmass worldwide, Q2 2026",
+   "value": 733,
+   "unit": "t",
+   "kind": "sourced",
+   "source": "BryceTech, Q2 2026 briefing",
+   "url": "https://brycetech.com/reports/report-documents/bryce-briefing-2026-Q2/Bryce_Briefing_2026_Q2.pdf",
+   "date": "2026",
+   "note": "2% below Q2 2025."
+  },
+  {
+   "id": "massRateNow",
+   "label": "Annualised world upmass, 2026",
+   "value": 2930,
+   "unit": "t/year",
+   "kind": "calculated",
+   "source": "Q2 2026 multiplied by four",
+   "url": "https://brycetech.com/reports/report-documents/bryce-briefing-2026-Q2/Bryce_Briefing_2026_Q2.pdf",
+   "date": "2026",
+   "note": "Q2 2026 extrapolated to a full year. Equivalent to about 29 launches of 100 t."
+  },
+  {
+   "id": "starshipOrbital",
+   "label": "Orbital flights of the current Starship version (V3)",
+   "value": 2,
+   "unit": "flights",
+   "kind": "sourced",
+   "source": "TechSpot on Flight 14; New Space Economy on Flight 15",
+   "url": "https://newspaceeconomy.ca/2026/11/14/starship-flight-15-historic-spacecraft-catch-successful-satellite-deployment-and-a-lost-booster/?amp=1",
+   "date": "2026-11-14",
+   "note": "28 September and 13 November 2026, both to an altitude of about 275 km."
+  },
+  {
+   "id": "starshipFlown",
+   "label": "Payload mass delivered to orbit on Flight 14",
+   "value": 52,
+   "unit": "t",
+   "kind": "calculated",
+   "source": "26 satellites at about 2 t each, TechSpot",
+   "url": "https://www.techspot.com/news/114024-spacex-starship-finally-reaches-orbit-puts-26-starlink.html",
+   "date": "2026-09-29",
+   "note": "Not a demonstrated maximum: the vehicle was not flown at full payload capacity, and no demonstrated maximum has been published."
+  },
+  {
+   "id": "starshipClaim",
+   "label": "Claimed payload to low Earth orbit, both stages reused",
+   "value": 100,
+   "unit": "t",
+   "kind": "sourced",
+   "source": "New Space Economy review, reporting the company claim",
+   "url": "https://newspaceeconomy.ca/2026/04/16/detailed-review-of-starship-v3.md",
+   "date": "2026-04-16",
+   "note": "Stated as more than 100 t. A manufacturer claim, not a demonstrated value."
+  },
+  {
+   "id": "starshipV2",
+   "label": "Payload carried by the previous version (V2)",
+   "value": 35,
+   "unit": "t",
+   "kind": "sourced",
+   "source": "New Space Economy review",
+   "url": "https://newspaceeconomy.ca/2026/04/16/detailed-review-of-starship-v3.md",
+   "date": "2026-04-16",
+   "note": "Demonstrated on suborbital trajectories only."
+  },
+  {
+   "id": "shipCatch",
+   "label": "Second stages (ships) recovered by tower catch after orbital flight",
+   "value": 1,
+   "unit": "stages",
+   "kind": "sourced",
+   "source": "New Space Economy on Flight 15",
+   "url": "https://newspaceeconomy.ca/2026/11/14/starship-flight-15-historic-spacecraft-catch-successful-satellite-deployment-and-a-lost-booster/?amp=1",
+   "date": "2026-11-14",
+   "note": "The first stage (booster) on that flight was lost. No reflight of a V3 stage was found in the accessed sources."
+  },
+  {
+   "id": "raptor3",
+   "label": "Raptor 3 sea-level thrust",
+   "value": 280,
+   "unit": "tf",
+   "kind": "sourced",
+   "source": "New Space Economy review",
+   "url": "https://newspaceeconomy.ca/2026/04/16/detailed-review-of-starship-v3.md",
+   "date": "2026-04-16",
+   "note": "33 engines on the first stage, 6 on the second stage."
+  },
+  {
+   "id": "raptorTrouble",
+   "label": "Engine anomalies on Flight 14",
+   "value": 3,
+   "unit": "engines",
+   "kind": "sourced",
+   "source": "TechSpot",
+   "url": "https://www.techspot.com/news/114024-spacex-starship-finally-reaches-orbit-puts-26-starlink.html",
+   "date": "2026-09-29",
+   "note": "One second-stage engine shut down early and two first-stage engines appeared to fail. The vehicle still reached orbit."
+  },
+  {
+   "id": "boosterProp",
+   "label": "First-stage propellant load",
+   "value": 3400,
+   "unit": "t",
+   "kind": "sourced",
+   "source": "New Space Economy review",
+   "url": "https://newspaceeconomy.ca/2026/04/16/detailed-review-of-starship-v3.md",
+   "date": "2026-04-16",
+   "note": "Secondary source. The same source puts the second-stage load above 1,500 t."
+  },
+  {
+   "id": "propFlight",
+   "label": "Propellant load per launch, planning value",
+   "value": 5250,
+   "unit": "t",
+   "kind": "assumption",
+   "source": "Plan value",
+   "url": null,
+   "date": null,
+   "note": "The accessed source supports at least 4,900 t."
+  },
+  {
+   "id": "ch4_crash",
+   "label": "Liquid methane demand at 40,000 launches a year",
+   "value": 45.7,
+   "unit": "million tonnes (Mt) a year",
+   "kind": "calculated",
+   "source": "Calculation, test/launch/checks.py",
+   "url": null,
+   "date": "2026-12-22",
+   "note": "About 67 billion m³ of gas, or roughly 1.6% of world natural gas production of about 4,100 billion m³ (cited from memory, unverified)."
+  },
+  {
+   "id": "lox_crash",
+   "label": "Liquid oxygen demand at 40,000 launches a year",
+   "value": 164,
+   "unit": "million tonnes (Mt) a year",
+   "kind": "calculated",
+   "source": "Calculation, test/launch/checks.py",
+   "url": null,
+   "date": "2026-12-22",
+   "note": "Oxidiser-to-fuel mass ratio 3.6. Cryogenic air separation and liquefaction require about 82 TWh a year at an assumed 500 kWh/t."
+  },
+  {
+   "id": "argon_crash",
+   "label": "Argon propellant demand at 40,000 launches a year",
+   "value": 1.11,
+   "unit": "million tonnes (Mt) a year",
+   "kind": "calculated",
+   "source": "Calculation, test/launch/checks_v3.py",
+   "url": null,
+   "date": "2026-12-23",
+   "note": "At 31.4 t for each collector. The air processed for this oxygen contains about 9 Mt of argon, so recovery of about 12% meets the demand."
+  },
+  {
+   "id": "ch4_base",
+   "label": "Liquid methane demand at 75,000 launches a year",
+   "value": 85.6,
+   "unit": "million tonnes (Mt) a year",
+   "kind": "calculated",
+   "source": "Calculation, test/launch/checks.py",
+   "url": null,
+   "date": "2026-12-22",
+   "note": "About 126 billion m³ of gas, or roughly 3% of world natural gas production of about 4,100 billion m³ (cited from memory, unverified)."
+  },
+  {
+   "id": "lox_base",
+   "label": "Liquid oxygen demand at 75,000 launches a year",
+   "value": 308,
+   "unit": "million tonnes (Mt) a year",
+   "kind": "calculated",
+   "source": "Calculation, test/launch/checks.py",
+   "url": null,
+   "date": "2026-12-22",
+   "note": "Oxidiser-to-fuel mass ratio 3.6. Cryogenic air separation and liquefaction require about 154 TWh a year at an assumed 500 kWh/t."
+  },
+  {
+   "id": "argon_base",
+   "label": "Argon propellant demand at 75,000 launches a year",
+   "value": 2.07,
+   "unit": "million tonnes (Mt) a year",
+   "kind": "calculated",
+   "source": "Calculation, test/launch/checks_v3.py",
+   "url": null,
+   "date": "2026-12-23",
+   "note": "At 31.4 t for each collector. The air processed for this oxygen contains about 17 Mt of argon, so recovery of about 12% meets the demand."
+  },
+  {
+   "id": "h9kr",
+   "label": "Highest-power krypton operating point, H9 MUSCLE Hall thruster",
+   "value": 45,
+   "unit": "kW",
+   "kind": "sourced",
+   "source": "University of Michigan, SciTech 2023",
+   "url": "https://pepl.engin.umich.edu/pdf/SciTech_2023_UM.pdf",
+   "date": "2023",
+   "note": "Thrust 1.84 N, specific impulse 2,567 s, total efficiency 51%. Krypton, not argon; total run time 10 minutes."
+  },
+  {
+   "id": "hallArgon100",
+   "label": "Hall thrusters demonstrated on argon at 100 kW, 3,000 s and 60% total efficiency",
+   "value": 0,
+   "unit": "units identified",
+   "kind": "assumption",
+   "source": "None found in this research",
+   "url": null,
+   "date": "2026-12-22",
+   "note": "The initial design assumed this performance. The current design assumes 2,500 s and 50%, which was also not found demonstrated on argon at 100 kW. The search was not exhaustive."
+  },
+  {
+   "id": "x3",
+   "label": "X3 nested-channel Hall thruster, thrust at about 100 kW on xenon",
+   "value": 5.4,
+   "unit": "N",
+   "kind": "assumption",
+   "source": "University of Michigan and NASA, IEPC-2017-228",
+   "url": "https://pepl.engin.umich.edu/pdf/IEPC-2017-228.pdf",
+   "date": "2017",
+   "note": "Unverified: cited from memory, source not accessed in this study. Verify before publication. Single laboratory unit, mass about 230 kg."
+  },
+  {
+   "id": "aeps",
+   "label": "Advanced Electric Propulsion System (AEPS) Hall thruster, input power",
+   "value": 12,
+   "unit": "kW",
+   "kind": "assumption",
+   "source": "NASA",
+   "url": null,
+   "date": null,
+   "note": "Unverified: cited from memory, source not accessed in this study. Verify before publication. Derived from the HERMeS development thruster. Xenon propellant; flight units ordered in single figures."
+  },
+  {
+   "id": "starlinkThruster",
+   "label": "Argon Hall thruster on second-generation Starlink satellites, input power",
+   "value": 4.2,
+   "unit": "kW",
+   "kind": "assumption",
+   "source": "SpaceX",
+   "url": null,
+   "date": "2023",
+   "note": "Unverified: cited from memory, source not accessed in this study. Verify before publication. Thrust about 0.17 N, specific impulse 2,500 s, efficiency 50%. The cumulative number produced was not found."
+  },
+  {
+   "id": "thrusters_crash",
+   "label": "100 kW Hall thrusters required at 40,000 launches a year",
+   "value": 1.06,
+   "unit": "million/year",
+   "kind": "calculated",
+   "source": "Calculation, test/launch/checks_v3.py",
+   "url": null,
+   "date": "2026-12-23",
+   "note": "30 thrusters per collector, equivalent to 106 GW of installed thruster input power a year. The deferred option of 150 units of 20 kW would require 5.28 million a year."
+  },
+  {
+   "id": "dvEscape",
+   "label": "Delta-v, low-thrust spiral from 350 km to escape (C3 = 0)",
+   "value": 6984,
+   "unit": "m/s",
+   "kind": "calculated",
+   "source": "Calculation, test/launch/checks_v3.py",
+   "url": null,
+   "date": "2026-12-23",
+   "note": "About 60 days of continuous tangential thrust at 122 N, consuming 26 t of argon at a specific impulse of 2,500 s. Eclipse seasons add time."
+  },
+  {
+   "id": "dvPhase",
+   "label": "Delta-v, heliocentric phasing to 8 to 10 degrees from Earth over 365 days",
+   "value": [
+    443,
+    554
+   ],
+   "unit": "m/s",
+   "kind": "calculated",
+   "source": "Calculation, test/launch/checks_v3.py",
+   "url": null,
+   "date": "2026-12-23",
+   "note": "910 to 1,140 m/s for a 180-day transfer."
+  },
+  {
+   "id": "dvTotal",
+   "label": "Mission delta-v at the 8-degree station, including 15 years of station-keeping with the optical power link off",
+   "value": 8534,
+   "unit": "m/s",
+   "kind": "calculated",
+   "source": "Calculation, test/launch/checks_v3.py; station-keeping from research/science.json",
+   "url": null,
+   "date": "2026-12-23",
+   "note": "Spiral 6,984 m/s, phasing 444 m/s and station-keeping 1,106 m/s. The allocation is 8,720 m/s, which leaves a margin of about 190 m/s, or 2%. The 10-degree station requires 8,487 m/s."
+  },
+  {
+   "id": "hold2",
+   "label": "Station-keeping delta-v at 2 degrees from Earth, gravitational perturbation only",
+   "value": 461,
+   "unit": "m/s per year",
+   "kind": "calculated",
+   "source": "Calculation, test/launch/checks.py",
+   "url": null,
+   "date": "2026-12-22",
+   "note": "Uncontrolled, the separation grows from 2 to 9 degrees in one year. This position is outside the selected arc."
+  },
+  {
+   "id": "hold5",
+   "label": "Station-keeping delta-v at 5 degrees from Earth, gravitational perturbation only",
+   "value": 74,
+   "unit": "m/s per year",
+   "kind": "calculated",
+   "source": "Calculation, test/launch/checks.py",
+   "url": null,
+   "date": "2026-12-22",
+   "note": "29 m/s a year at 8 degrees and 18 m/s a year at 10 degrees. Solar radiation pressure adds to these values."
+  },
+  {
+   "id": "hold8",
+   "label": "Worst-case station-keeping delta-v in the selected arc, at 8 degrees",
+   "value": 74,
+   "unit": "m/s per year",
+   "kind": "calculated",
+   "source": "15-year integration, research/science.json",
+   "url": null,
+   "date": "2026-12-23",
+   "note": "Includes Earth’s gravitational perturbation and solar radiation pressure at a tilt of 45 degrees, with the optical power link off. With the link on, the requirement is 11 m/s a year."
+  },
+  {
+   "id": "ggTorque",
+   "label": "Gravity-gradient torque near Earth, 18,400 m² of membrane open",
+   "value": 38,
+   "unit": "N m",
+   "kind": "calculated",
+   "source": "Transport board, research/board-transport.json",
+   "url": null,
+   "date": "2026-12-23",
+   "note": "The board calculates 253 N m of available control torque and a passively stable attitude. Full deployment at 500 km would give 4,300 to 5,500 N m, beyond the control authority of the thrusters."
+  },
+  {
+   "id": "dragFlat",
+   "label": "Aerodynamic drag at 350 km, open membrane normal to the velocity vector",
+   "value": 11,
+   "unit": "N",
+   "kind": "calculated",
+   "source": "Calculation, test/launch/checks_v3.py",
+   "url": null,
+   "date": "2026-12-23",
+   "note": "For 18,400 m². Range 4 to 30 N, for assumed atmospheric densities. Without thrust, the orbit would decay by 50 km in roughly 1 to 10 days, so thrust must begin within one day of release."
+  },
+  {
+   "id": "dragEdge",
+   "label": "Aerodynamic drag at 350 km, open membrane parallel to the velocity vector",
+   "value": 0.8,
+   "unit": "N",
+   "kind": "calculated",
+   "source": "Calculation, test/launch/checks_v3.py",
+   "url": null,
+   "date": "2026-12-23",
+   "note": "Range 0.2 to 2 N, against 122 N of thrust. This is the attitude used during the spiral."
+  },
+  {
+   "id": "polarCost",
+   "label": "Payload penalty for the 350 km dawn–dusk Sun-synchronous release orbit",
+   "value": 34,
+   "unit": "t",
+   "kind": "calculated",
+   "source": "Calculation, test/launch/checks_v3.py",
+   "url": null,
+   "date": "2026-12-23",
+   "note": "Relative to a 275 km orbit at minimum launch inclination. Assumes 250 t injected mass and a specific impulse of 370 s."
+  },
+  {
+   "id": "releaseOrbit",
+   "label": "Release altitude, dawn–dusk Sun-synchronous orbit",
+   "value": 350,
+   "unit": "km",
+   "kind": "calculated",
+   "source": "Transport board, research/board-transport.json",
+   "url": null,
+   "date": "2026-12-23",
+   "note": "Inclination 96.85 degrees; requires a coastal launch site with polar azimuths. The board calculates that a stowed collector that fails re-enters within about 0.6 to 4 years."
+  },
+  {
+   "id": "spiralArea",
+   "label": "Membrane area open during the spiral",
+   "value": 18400,
+   "unit": "m²",
+   "kind": "calculated",
+   "source": "Transport board, research/board-transport.json",
+   "url": null,
+   "date": "2026-12-23",
+   "note": "3.8% of the membrane, in two opposed quadrants. It supplies the 3 MW of propulsion power. Full deployment takes place on station."
+  },
+  {
+   "id": "belts",
+   "label": "Transit time between 1,000 and 20,000 km, within the Van Allen radiation belts",
+   "value": 32,
+   "unit": "days",
+   "kind": "calculated",
+   "source": "Calculation, test/launch/checks_v3.py",
+   "url": null,
+   "date": "2026-12-23",
+   "note": "Displacement damage degrades photovoltaics during this transit. Only the open 3.8% of the membrane is directly exposed; its area includes an assumed 25% allowance for power loss."
+  },
+  {
+   "id": "debris",
+   "label": "Expected collisions with objects larger than 10 cm during ascent at 40,000 launches a year, before avoidance",
+   "value": 61,
+   "unit": "collisions/year",
+   "kind": "calculated",
+   "source": "Transport board, research/board-transport.json; recalculated at 65 in test/launch/checks_v3.py",
+   "url": null,
+   "date": "2026-12-23",
+   "note": "For 18,400 m² of open membrane. Assumes 36,000 objects (cited from memory) distributed uniformly between 300 and 2,000 km; true density near 800 to 1,000 km is higher. Full deployment in low orbit would give about 1,600."
+  },
+  {
+   "id": "no_crash",
+   "label": "Nitric oxide produced by second-stage re-entry at 40,000 launches a year",
+   "value": 1.0,
+   "unit": "Mt/year",
+   "kind": "calculated",
+   "source": "Calculation, test/launch/checks.py",
+   "url": null,
+   "date": "2026-12-22",
+   "note": "Assumes a re-entry mass of 150 t and a nitric oxide yield of 17.5% of that mass, a Space Shuttle rule of thumb cited from memory. 2.0 Mt at 75,000 launches."
+  },
+  {
+   "id": "h2o_base",
+   "label": "Water vapour deposited in the stratosphere at 75,000 launches a year",
+   "value": 68,
+   "unit": "Mt/year",
+   "kind": "calculated",
+   "source": "Calculation, test/launch/checks.py",
+   "url": null,
+   "date": "2026-12-22",
+   "note": "Order-of-magnitude estimate: 2,000 t of propellant burned within the stratosphere per launch."
+  },
+  {
+   "id": "larson",
+   "label": "Modelled global column ozone loss at 100,000 reusable launches a year",
+   "value": 0.5,
+   "unit": "% of global column ozone",
+   "kind": "assumption",
+   "source": "Larson and others, Earth’s Future, 2017",
+   "url": "https://doi.org/10.1002/2016EF000399",
+   "date": "2017",
+   "note": "Unverified: cited from memory, source not accessed in this study. Verify before publication. Hydrogen-fuelled vehicles deploying space-based solar power. Recalled results: more than 2% loss at polar latitudes and about 10% more stratospheric water vapour."
+  },
+  {
+   "id": "revell",
+   "label": "Modelled global column ozone loss at about 2,000 launches a year, current propellant mix",
+   "value": 0.3,
+   "unit": "% of global column ozone",
+   "kind": "assumption",
+   "source": "Revell and others, npj Climate and Atmospheric Science, 2025",
+   "url": null,
+   "date": "2025",
+   "note": "Unverified: cited from memory, source not accessed in this study. Verify before publication. Driven mainly by solid-motor chlorine and black carbon, so it does not scale to methane–oxygen vehicles."
+  },
+  {
+   "id": "sootLimit",
+   "label": "Maximum black carbon emission index for 10,000 t a year above 15 km",
+   "value": 0.07,
+   "unit": "g/kg",
+   "kind": "calculated",
+   "source": "Calculation, test/launch/checks.py",
+   "url": null,
+   "date": "2026-12-22",
+   "note": "At 40,000 launches a year; 0.04 g/kg at 75,000. The 10,000 t threshold is a modelled climate case cited from memory. High-altitude black carbon emission from methane–oxygen engines is poorly characterised."
+  },
+  {
+   "id": "burnup",
+   "label": "Mass ablated in the atmosphere if 1% of collectors re-enter from low Earth orbit",
+   "value": 37,
+   "unit": "kt/year",
+   "kind": "calculated",
+   "source": "Calculation, test/launch/checks_v3.py",
+   "url": null,
+   "date": "2026-12-23",
+   "note": "At 40,000 launches a year. The membrane and booms contain little aluminium, but photovoltaic metals would also be deposited in the upper atmosphere."
+  }
+ ],
+ "scenarios": [
+  {
+   "id": "baseline",
+   "name": "Initial baseline (not recommended)",
+   "flights": [
+    0,
+    0,
+    200,
+    2000,
+    8000,
+    20000,
+    40000,
+    60000,
+    75000,
+    75000
+   ],
+   "text": "280,200 launches. The profile requires tenfold growth in year 4 and fourfold growth in year 5, from a launch vehicle with two orbital flights by December 2026. It violates no physical constraint, but no industrial precedent was found. It is retained for comparison only."
+  },
+  {
+   "id": "crash",
+   "name": "Crash programme",
+   "flights": [
+    0,
+    0,
+    100,
+    600,
+    2400,
+    7000,
+    15000,
+    25000,
+    35000,
+    40000
+   ],
+   "text": "125,100 launches carry 110,088 collector spacecraft (Leaf). Calculated grid power is 566 GW once all are on station, about 16% of mean world electric power. At the end of year 10 it is 385 GW, because collectors count one year after launch. Outages and ageing are excluded, as are proposed relay slewing and Earth-crossing losses, which would reduce 566 GW to 496 GW. Years 1 and 2 are reserved for vehicle qualification flights without collectors. Year 10 requires about 120 launch pads, each supporting 333 launches a year. This cadence has not been demonstrated."
+  },
+  {
+   "id": "today",
+   "name": "2026 launch rate",
+   "flights": [
+    29,
+    29,
+    29,
+    29,
+    29,
+    29,
+    29,
+    29,
+    29,
+    29
+   ],
+   "text": "All world launch capacity is allocated to the programme for ten years at the annualised 2026 rate of about 2,900 t. This is equivalent to 290 launches of about 100 t and at most 260 collectors, or about 1.3 GW of grid power once all are on station."
+  },
+  {
+   "id": "steady",
+   "name": "Industrial growth",
+   "flights": [
+    0,
+    0,
+    20,
+    50,
+    110,
+    200,
+    320,
+    480,
+    700,
+    1000
+   ],
+   "text": "Reusable heavy-lift launch grows commercially, roughly doubling each year at first and later growing by about 50% a year. This delivers 2,880 launches and 2,535 collectors. Calculated grid power is about 13 GW once all are on station, near 0.4% of mean world electric power."
+  }
+ ],
+ "corrections": [
+  {
+   "id": "flights",
+   "field": "PLAN.flights",
+   "baseline": [
+    0,
+    0,
+    200,
+    2000,
+    8000,
+    20000,
+    40000,
+    60000,
+    75000,
+    75000
+   ],
+   "proposed": [
+    0,
+    0,
+    100,
+    600,
+    2400,
+    7000,
+    15000,
+    25000,
+    35000,
+    40000
+   ],
+   "text": "The initial profile grows too quickly. The proposed profile is derived from pad count multiplied by launches per pad per year: 5 × 20 in year 3, then 12 × 50, 24 × 100, 47 × 150, 75 × 200, 100 × 250, 117 × 300 and 120 × 333. Values are rounded.",
+   "status": "in model.js"
+  },
+  {
+   "id": "dv",
+   "field": "LEAF.dv",
+   "baseline": 7500,
+   "proposed": 8720,
+   "text": "The spiral from 350 km requires 6,984 m/s. Phasing to 8 degrees adds 444 m/s, and 15 years of station-keeping with the optical power link off adds 1,106 m/s. The total is 8,534 m/s, leaving a margin of about 190 m/s.",
+   "status": "approved; in model.js"
+  },
+  {
+   "id": "epPower",
+   "field": "LEAF.epPower",
+   "baseline": 4000000,
+   "proposed": 3000000,
+   "text": "Lower propulsion power reduces mass and waste heat. Thrust becomes 122 N, and the time to escape rises from about 43 to 60 days.",
+   "status": "approved; in model.js"
+  },
+  {
+   "id": "isp",
+   "field": "LEAF.isp and LEAF.epEff",
+   "baseline": [
+    3000,
+    0.6
+   ],
+   "proposed": [
+    2500,
+    0.5
+   ],
+   "text": "No argon Hall thruster was found that meets the initial performance assumption. The revised values have not been demonstrated at 100 kW on argon either.",
+   "status": "in model.js"
+  },
+  {
+   "id": "massLaunch",
+   "field": "LEAF.massLaunch",
+   "baseline": 100000,
+   "proposed": 107800,
+   "text": "The launch mass comprises 73.5 t of dry collector, 31.4 t of argon and 2.9 t for the payload adapter.",
+   "status": "approved; in model.js"
+  },
+  {
+   "id": "payload",
+   "field": "Launch vehicle payload capacity",
+   "baseline": 100,
+   "proposed": 107.8,
+   "text": "The approved release orbit requires 107.8 t delivered to 350 km on a polar azimuth, equivalent to about 142 t in a 275 km orbit at minimum launch inclination. The largest payload confirmed in orbit for the current version is about 52 t.",
+   "status": "open",
+   "unit": "t; baseline to low Earth orbit, proposed to 350 km polar"
+  },
+  {
+   "id": "arc",
+   "field": "PLAN.arc",
+   "baseline": [
+    2,
+    12
+   ],
+   "proposed": [
+    8,
+    10
+   ],
+   "text": "At 2 degrees, Earth’s gravitational perturbation alone requires 461 m/s a year of station-keeping, about 1.4 t of argon. The 15-year integration in the science section gives a worst case of 74 m/s a year at 8 degrees. It also shows little further saving beyond 10 degrees, while link range and beam diameter increase.",
+   "status": "approved; in model.js"
+  },
+  {
+   "id": "orbit",
+   "field": "Release orbit",
+   "baseline": "500 km, inclination not specified",
+   "proposed": "350 km, dawn–dusk Sun-synchronous, 96.85 degrees",
+   "text": "In this orbit the open membrane can face the Sun while remaining parallel to the velocity vector, which minimises drag. The lower altitude increases payload. A failed collector must be brought down under control or towed: a random fall would carry about eight times the casualty risk that US rules allow. A coastal launch site with polar azimuths is required.",
+   "status": "approved; not yet in model.js"
+  },
+  {
+   "id": "spiralArea",
+   "field": "Membrane deployment",
+   "baseline": "490,000 m² in low orbit",
+   "proposed": "18,400 m² during the spiral; 490,000 m² on station",
+   "text": "Partial deployment reduces drag, gravity-gradient torque, debris exposure and radiation damage while supplying full propulsion power.",
+   "status": "approved; not yet in model.js"
+  },
+  {
+   "id": "epMass",
+   "field": "LEAF.mass.ep",
+   "baseline": 9000,
+   "proposed": null,
+   "text": "30 thrusters at the mass of the X3 laboratory unit (about 230 kg, cited from memory) would total 6.9 t. This leaves 2.1 t of the 9 t allocation for power processing, tanks and structure.",
+   "status": "open"
+  },
+  {
+   "id": "thrusterUnits",
+   "field": "Main thruster unit",
+   "baseline": "30 units of 100 kW",
+   "proposed": "150 units of 20 kW on one thrust frame",
+   "text": "The board recommends smaller units because existing vacuum chambers can test them on argon. The single frame would also keep the plume off the membrane. Until it is adopted, the board calculates that 49% of the ion flux strikes the membrane.",
+   "status": "deferred"
+  },
+  {
+   "id": "rearUnits",
+   "field": "Station-keeping thrusters",
+   "baseline": "None separate",
+   "proposed": "16 rear units",
+   "text": "The argon load covers 15 years of station-keeping, but the thrusters to deliver it are not in the current design. A 15-year station-keeping capability is therefore not claimed.",
+   "status": "deferred"
+  },
+  {
+   "id": "lag",
+   "field": "programme() commissioning date",
+   "baseline": "Power credited in the launch year",
+   "proposed": "Power credited one year after launch",
+   "text": "The spiral takes about 60 days, and heliocentric phasing up to one further year, before a collector reaches its station.",
+   "status": "in model.js"
+  }
+ ],
+ "limits": [
+  {
+   "title": "Launch vehicle maturity",
+   "text": "The current Starship version reached orbit twice in 2026. The one flight with a known payload mass carried about 52 t. One second stage has been recovered by tower catch. The programme requires 107.8 t delivered to a polar orbit and about 110 launches a day in year 10, with both stages reused."
+  },
+  {
+   "title": "Launch into one orbital plane",
+   "text": "Each launch site passes beneath the dawn–dusk plane only twice a day. The transport board calculates that a plane error of 1 degree costs about 134 m/s, or about 9 t of payload. At 110 launches a day the programme needs many dispersed polar-capable coastal sites and probably several orbital planes. This remains open."
+  },
+  {
+   "title": "Electric propulsion production",
+   "text": "Each collector requires 3 MW of argon Hall thrusters. At 40,000 launches a year, demand is 1.06 million thrusters of 100 kW a year. The alternative of 5.28 million units of 20 kW is deferred. The highest-power test in the accessed literature reached 45 kW on krypton for ten minutes."
+  },
+  {
+   "title": "Open propulsion design items",
+   "text": "Two board recommendations are deferred: 150 thrusters of 20 kW on one frame, and 16 rear station-keeping units. With the present layout, the board calculates that 49% of the ion flux strikes the membrane. Long-term argon storage also requires active cooling, which is not yet decided."
+  },
+  {
+   "title": "Orbital debris exposure during ascent",
+   "text": "The ascent through 2,000 km takes about 7 to 8 days. At peak cadence about 750 collectors would be below that altitude at any time. With 18,400 m² of membrane open, about 73 to 134 collisions a year with objects larger than 10 cm are estimated before avoidance. The range covers the uncertain number of objects and how crowded they are. Each collision is a potential source of further debris."
+  },
+  {
+   "title": "Upper-atmosphere effects",
+   "text": "Re-entry produces nitric oxide, and exhaust deposits water vapour and black carbon at high altitude. Estimated nitric oxide production is about 1 Mt a year at 40,000 launches. No accessed study covers methane–oxygen vehicles at this rate. Launch cadence should therefore increase only while atmospheric monitoring remains within agreed limits."
+  },
+  {
+   "title": "Propellant supply",
+   "text": "At 40,000 launches a year, demand is about 46 Mt of methane and 164 Mt of oxygen. This is a very large industrial load but a small share of world natural gas production. The same air separation plants could supply all the argon."
+  },
+  {
+   "title": "Launch reliability and range safety",
+   "text": "At a failure probability of 1 in 1,000 launches, 40 vehicles a year would be lost at the peak rate. Launch sites must be offshore, with hazard areas clear of populated regions. Crews should fly on a separate, human-rated vehicle."
+  },
+  {
+   "title": "Heliocentric station-keeping",
+   "text": "Earth’s gravitational perturbation moves an uncontrolled collector from 2 to 9 degrees of separation in one year. In the selected arc, 8 to 10 degrees from Earth, worst-case station-keeping is 74 m/s a year with the optical power link off and 11 m/s a year with it on."
+  }
+ ]
+}

@@ -1,2 +1,80 @@
-# david-in-space
-An open project to plan and build the first piece of a real Dyson swarm. Pick a problem, solve it, and we build on.
+![David says hello: we are trying to build the first piece of a real Dyson swarm, and you can help](img/welcome.png)
+
+# David in Space
+
+**An open project to plan and build the first piece of a real Dyson swarm:** machines that catch sunlight in space and send the power to where people need it. Everything is open: the plan, the code, the drawings, the mistakes.
+
+**[See it in 3D](https://davidinspace.com)** · **[Pick a problem](#pick-a-problem)** · **[Findings](#findings)** · **[Fails](#fails)** · **[Scoreboard](SCOREBOARD.md)**
+
+## Where we are
+It does not work yet. We flew the full mission 20,000 times on the computer, with random bad luck. As drawn, 75.4% of the flights were lost and none reached the plan. With our fixes, 33.8% came close. Nothing was tested in a lab, and no expert has reviewed it.
+
+## How it works
+1. **Pick a problem.** Each page says what is broken, what we tried, and the number you must reach.
+2. **Post your idea.** Strange ideas are welcome. One sentence is enough.
+3. **Test it.** Four problems have a robot judge. It checks your numbers against physics in a few seconds.
+4. **We try to break it together.** If it survives, it goes into Findings with your name. If it breaks, it goes into Fails with your name, and it still helps the next person.
+5. **The next version of the machine uses it.** Then we start again.
+
+## Pick a problem
+| | Problem | The goal | Judge |
+|---|---|---|---|
+| P-01 | [The collector is too heavy](problems/P-01-the-collector-is-too-heavy.md) | All parts together, plus 20% reserve, stay at 14.7 t or less, and the film stays 245 m wide. | robot |
+| P-02 | [The engines can only push one way](problems/P-02-the-engines-can-only-push-one-way.md) | From 2,000 km high to the balance point with at most 4.7 t of argon and at most 100 days of push. | robot |
+| P-03 | [The argon boils away](problems/P-03-the-argon-boils-away.md) | At least 100 kg of argon left on day 119, with at most 60 kg of extra parts. | robot |
+| P-04 | [The cooling is too heavy and too hot](problems/P-04-the-cooling-is-too-heavy-and-too-hot.md) | Lose 1.1 MW with a plate of 120 °C or less and with at most 3 t for everything: wings, pipes, liquid and pumps. | robot |
+| P-05 | [The film may stick after four months in its roll](problems/P-05-the-film-may-stick-after-four-months-in-its-roll.md) | A measured number: how many newtons does it take to pull one metre of width from the roll after four months at 40 to 60 °C? | people |
+| P-06 | [9,540 light threads must become one](problems/P-06-9-540-light-threads-must-become-one.md) | A way to bring the power from the film to the frame that loses less than 5% and stays below 1 g for each kW and metre. | people |
+| P-07 | [The mirror that corrects the light must work while it is hot](problems/P-07-the-mirror-that-corrects-the-light-must-work-while-it-is-hot.md) | Proof from a real test, or an older paper, that such a mirror corrects at its working heat. | people |
+| P-08 | [Is the far collector worth it at all?](problems/P-08-is-the-far-collector-worth-it-at-all.md) | A good reason, with numbers, to send light from 1.5 million km. Or a proof that we should not. | people |
+| P-09 | [A dead collector cannot come down](problems/P-09-a-dead-collector-cannot-come-down.md) | A way to clean up a dead collector that needs no working computer on board, with at most 100 kg. | people |
+| P-10 | [Who pays for the first step?](problems/P-10-who-pays-for-the-first-step.md) | One real organisation, one real programme, and the sentence that makes them say yes. | people |
+
+## Findings
+Small answers that can help others. “Maybe new” means that we searched for older work and found none. The searches are short. All of it is calculated, not tested.
+
+| | Finding | Label | You need |
+|---|---|---|---|
+| F-01 | [A power antenna can cool itself above a certain radio frequency](findings/F-01-a-power-antenna-can-cool-itself-above-a-certain-radio-freque.md) | Maybe new | A small lab |
+| F-02 | [One short formula for heat in thin power films](findings/F-02-one-short-formula-for-heat-in-thin-power-films.md) | New use of known science | A small lab |
+| F-03 | [The best size of a solar cell when small stones punch holes](findings/F-03-the-best-size-of-a-solar-cell-when-small-stones-punch-holes.md) | Maybe new | A lab that makes solar cells |
+| F-04 | [A shiny film cannot hold its place with its own beam](findings/F-04-a-shiny-film-cannot-hold-its-place-with-its-own-beam.md) | Maybe new | A university optics lab |
+| F-05 | [Leave heat on the big film, not in the small frame](findings/F-05-leave-heat-on-the-big-film-not-in-the-small-frame.md) | New use of known science | Only a laptop |
+| F-06 | [Argon engines need far more gas flow than the first test suggests](findings/F-06-argon-engines-need-far-more-gas-flow-than-the-first-test-sug.md) | New use of known science | A real space lab |
+| F-07 | [Two votes are not enough to switch off a power beam](findings/F-07-two-votes-are-not-enough-to-switch-off-a-power-beam.md) | New use of known science | Only a laptop |
+| F-08 | [Carry the film folded through the crowded part of space](findings/F-08-carry-the-film-folded-through-the-crowded-part-of-space.md) | New use of known science | Only a laptop |
+
+The same as a paper: [paper/arc-one-findings.pdf](paper/arc-one-findings.pdf)
+
+## Fails
+What did not work, so that you can skip it.
+
+| | What failed | What you can skip |
+|---|---|---|
+| X-01 | [The place that was too far](fails/X-01-the-place-that-was-too-far.md) | Before you plan a power beam, calculate the spot first. Distance decides everything. |
+| X-02 | [Two collectors of 700 m](fails/X-02-two-collectors-of-700-m.md) | A smaller craft that fits in one launch beats a large one that must be joined in space. |
+| X-03 | [The trip that never braked](fails/X-03-the-trip-that-never-braked.md) | Check the speed on arrival, not only the travel time. |
+| X-04 | [The engines can push only one way](fails/X-04-the-engines-can-push-only-one-way.md) | Draw how far each arm can turn before you calculate the trip. |
+| X-05 | [Still too heavy](fails/X-05-still-too-heavy.md) | Weigh the pipes and the cooling first. They grow the most. |
+| X-06 | [Cooling wings that were too hot](fails/X-06-cooling-wings-that-were-too-hot.md) | Count that a wing sees the warm film behind it, and that thin skin does not carry heat well. |
+| X-07 | [The converter rule was not new](fails/X-07-the-converter-rule-was-not-new.md) | Search twice, with other words, before you call something new. |
+| X-08 | [Four hooks](fails/X-08-four-hooks.md) | Use many small hooks and one ring that opens them together. |
+| X-09 | [The boom motor that was too strong](fails/X-09-the-boom-motor-that-was-too-strong.md) | The motor must slip before the boom bends. The limit must fall as the boom gets longer. |
+| X-10 | [Small lasers with too much space between them](fails/X-10-small-lasers-with-too-much-space-between-them.md) | Use formula F-02 before you choose the number. |
+| X-11 | [Argon that looked too good](fails/X-11-argon-that-looked-too-good.md) | Never take two numbers from two rows of a table. |
+| X-12 | [68% that was really 60%](fails/X-12-68-that-was-really-60.md) | A result without losses is not a result. |
+| X-13 | [1,000 full missions, and none reached the plan](fails/X-13-1-000-full-missions-and-none-reached-the-plan.md) | Test the whole chain, not only the parts. Every part passed alone. |
+
+## Run it yourself
+```
+cd code
+node fly.mjs 1000            # 1,000 full missions, as drawn
+node fly.mjs 1000 fixed      # with the fixes
+```
+The website on your own computer: `cd site && python3 -m http.server`, then open http://localhost:8000.
+
+## Who made this
+David Cismas asked the questions and made the choices. Most sums and most of the text were made with an AI (Claude, by Anthropic). So check before you use it, and tell us when something is wrong.
+
+## Licence
+Code: MIT. Text, drawings and data: CC BY 4.0. Pictures and data from others keep their own licence, see the sources on the website.

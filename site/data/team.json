@@ -1,0 +1,285 @@
+{
+ "note": "All members are AI specialists, identified by role. No real person is represented. This team is the design office; the workforce needed to build the programme is in workforce.json.",
+ "owner": {
+  "name": "David Cismas",
+  "role": "Owner",
+  "task": "Started Arc One, sets the aim and decides.",
+  "goal": "A plan that is honest and that people can follow.",
+  "handsOverTo": "Everybody who reads this file"
+ },
+ "manager": {
+  "id": "manager",
+  "name": "Programme manager",
+  "role": "Programme manager",
+  "task": "Coordinates the leads, reconciles their numbers and maintains the schedule",
+  "goal": "One consistent set of figures",
+  "handsOverTo": "Owner",
+  "status": "Active"
+ },
+ "workflow": [
+  "David sets the aim and decides. The programme manager turns it into questions for the leads.",
+  "The programme manager assigns questions and deadlines to the leads.",
+  "Leads deliver files with sources and open limits.",
+  "The programme manager resolves conflicts and proposes changes.",
+  "The review boards report directly to the owner.",
+  "The independent reviewer checks the finished work."
+ ],
+ "members": [
+  {
+   "id": "science",
+   "name": "Chief scientist",
+   "group": "Science",
+   "expertise": "Solar physics and scientific method",
+   "task": "Leads three scientists and checks every physical claim",
+   "goal": "Physics that withstands independent checking",
+   "handsOverTo": "Programme manager",
+   "gate": "Independent recalculation",
+   "status": "First issue delivered"
+  },
+  {
+   "id": "astrophysicist",
+   "name": "Astrophysicist",
+   "group": "Science",
+   "expertise": "Solar structure, fusion and radiation",
+   "task": "Describes how the Sun works, with sources",
+   "goal": "A correct solar model",
+   "handsOverTo": "Chief scientist",
+   "gate": "Figures match published solar data",
+   "status": "First issue delivered",
+   "partOf": "science"
+  },
+  {
+   "id": "orbital-dynamicist",
+   "name": "Orbital dynamicist",
+   "group": "Science",
+   "expertise": "Orbits, transfers and station-keeping",
+   "task": "Calculates the arc position and annual station-keeping",
+   "goal": "A stable arc with stated argon demand",
+   "handsOverTo": "Chief scientist",
+   "gate": "15-year orbit integration",
+   "status": "Arc of 8 to 10 degrees confirmed",
+   "partOf": "science"
+  },
+  {
+   "id": "space-environment",
+   "name": "Space-environment physicist",
+   "group": "Science",
+   "expertise": "Solar particles, micrometeoroids and radiation pressure",
+   "task": "Defines the environment that hardware must survive",
+   "goal": "Realistic design conditions",
+   "handsOverTo": "Chief scientist",
+   "gate": "Environment figures sourced or marked",
+   "status": "First issue delivered",
+   "partOf": "science"
+  },
+  {
+   "id": "radiation",
+   "name": "Radiation effects and durability specialist",
+   "group": "Science",
+   "expertise": "Radiation damage and material ageing",
+   "task": "Estimates how collectors degrade over their service life",
+   "goal": "A defensible service life",
+   "handsOverTo": "Chief scientist and materials lead",
+   "gate": "Degradation figures sourced or marked",
+   "status": "First issue delivered"
+  },
+  {
+   "id": "literature",
+   "name": "Literature lead",
+   "group": "Science",
+   "expertise": "Dyson-sphere theory and construction papers",
+   "task": "Builds the knowledge library from published research",
+   "goal": "Design choices traceable to papers",
+   "handsOverTo": "Programme manager",
+   "gate": "References opened and checked",
+   "status": "First issue delivered"
+  },
+  {
+   "id": "res-launch",
+   "name": "Launch and logistics lead",
+   "group": "Engineering",
+   "expertise": "Launch vehicles, propellant and cadence",
+   "task": "Sizes flights, pads, propellant and electric propulsion",
+   "goal": "A flight plan with stated limits",
+   "handsOverTo": "Programme manager",
+   "gate": "Flight plan reconciled with the model",
+   "status": "Aligned with approved changes"
+  },
+  {
+   "id": "res-power",
+   "name": "Power systems lead",
+   "group": "Engineering",
+   "expertise": "Photovoltaics, lasers, microwaves and rectennas",
+   "task": "Defines the energy chain, relays and receiving sites",
+   "goal": "An honest end-to-end efficiency",
+   "handsOverTo": "Programme manager",
+   "gate": "Every efficiency step justified",
+   "status": "Final for the current model"
+  },
+  {
+   "id": "res-materials",
+   "name": "Materials and supply lead",
+   "group": "Engineering",
+   "expertise": "Materials science and world production",
+   "task": "Compiles the bill of materials and compares it with world output",
+   "goal": "Quantities matched to real supply",
+   "handsOverTo": "Procurement lead",
+   "gate": "Quantities match the model",
+   "status": "Aligned; converter mass open"
+  },
+  {
+   "id": "procurement",
+   "name": "Procurement lead",
+   "group": "Engineering",
+   "expertise": "Sourcing, factories and export control",
+   "task": "Identifies candidate manufacturers, capacity and second sources",
+   "goal": "Mass production without a single point of failure",
+   "handsOverTo": "Programme manager",
+   "gate": "Every package has an accountable role",
+   "status": "Final; most company data unverified"
+  },
+  {
+   "id": "energy-logistics",
+   "name": "Energy logistics lead",
+   "group": "Engineering",
+   "expertise": "Relay siting, storage and transport",
+   "task": "Compares geosynchronous, lunar and other relay sites, and storage",
+   "goal": "A justified route from collector to grid",
+   "handsOverTo": "Power systems lead",
+   "gate": "Alternatives compared with numbers",
+   "status": "First issue delivered"
+  },
+  {
+   "id": "organisation",
+   "name": "Organisation lead",
+   "group": "Engineering",
+   "expertise": "Programme structures, trades and training",
+   "task": "Designs the organisation, control room and roles, informed by NASA",
+   "goal": "Clear authority and trained staff",
+   "handsOverTo": "Programme manager",
+   "gate": "Titles match the workforce plan",
+   "status": "First issue delivered"
+  },
+  {
+   "id": "policy",
+   "name": "Policy and business lead",
+   "group": "Engineering",
+   "expertise": "Space law, governance and finance",
+   "task": "Sets out treaties, stakeholders, revenue and financing",
+   "goal": "A frank political and business case",
+   "handsOverTo": "Programme manager",
+   "gate": "Contested issues shown without advocacy",
+   "status": "First issue delivered"
+  },
+  {
+   "id": "sun",
+   "name": "Solar visuals lead",
+   "group": "Build",
+   "expertise": "Shaders and solar imaging",
+   "task": "Builds the Sun at true scale",
+   "goal": "A Sun that matches observation",
+   "handsOverTo": "Owner",
+   "gate": "Compared with solar imagery",
+   "status": "In progress"
+  },
+  {
+   "id": "launch",
+   "name": "Launch and Earth visuals lead",
+   "group": "Build",
+   "expertise": "Flight simulation and Earth rendering",
+   "task": "Builds the launch sequence and Earth",
+   "goal": "A launch that follows calculated physics",
+   "handsOverTo": "Owner",
+   "gate": "Trajectory matches the launch data",
+   "status": "In progress; polar azimuth required"
+  },
+  {
+   "id": "craft",
+   "name": "Spacecraft visuals lead",
+   "group": "Build",
+   "expertise": "Three-dimensional spacecraft models",
+   "task": "Builds collectors, Stewards and relays at true scale",
+   "goal": "Hardware that matches the specification",
+   "handsOverTo": "Owner",
+   "gate": "Dimensions match the specification",
+   "status": "In progress"
+  },
+  {
+   "id": "cad",
+   "name": "Hardware CAD lead",
+   "group": "Build",
+   "expertise": "Solid modelling and assembly",
+   "task": "Produces the measured hardware model",
+   "goal": "Parts that fit the payload envelope",
+   "handsOverTo": "Owner",
+   "gate": "Packed diameter within 8 m",
+   "status": "In progress"
+  },
+  {
+   "id": "story",
+   "name": "Science communicator",
+   "group": "Build",
+   "expertise": "Explanation for general and young audiences",
+   "task": "Prepares the simple animation and introduction",
+   "goal": "A newcomer understands the idea",
+   "handsOverTo": "Owner",
+   "gate": "Simplifications labelled",
+   "status": "In progress"
+  },
+  {
+   "id": "terminology",
+   "name": "Terminology and standards editor",
+   "group": "Assurance",
+   "expertise": "Technical vocabulary and units",
+   "task": "Maintains the glossary and house style",
+   "goal": "One correct term for each concept",
+   "handsOverTo": "All leads",
+   "gate": "Public text follows the style guide",
+   "status": "First issue delivered"
+  },
+  {
+   "id": "safety",
+   "name": "Chief safety engineer",
+   "group": "Assurance",
+   "expertise": "System safety and hazard analysis",
+   "task": "Maintains the hazard register with the programme manager",
+   "goal": "Hazards stated with honest residual risk",
+   "handsOverTo": "Programme manager",
+   "gate": "Every hazard has an owner",
+   "status": "22 hazards registered"
+  },
+  {
+   "id": "independent-reviewer",
+   "name": "Independent reviewer",
+   "group": "Assurance",
+   "expertise": "Verification across disciplines",
+   "task": "Checks all numbers, sources and pages after the leads finish",
+   "goal": "No unsupported claim is published",
+   "handsOverTo": "Owner",
+   "gate": "Starts after all files are final",
+   "status": "Not started"
+  },
+  {
+   "id": "board-transport",
+   "name": "Transport review board",
+   "group": "Review board",
+   "expertise": "Propulsion, launch and astrodynamics",
+   "task": "Challenges how collectors leave Earth and reach the arc",
+   "goal": "Faults found before design release",
+   "handsOverTo": "Owner",
+   "gate": "Required changes resolved",
+   "status": "Review delivered; changes in progress"
+  },
+  {
+   "id": "board-systems",
+   "name": "Systems review board",
+   "group": "Review board",
+   "expertise": "Robotics, human spaceflight, systems, safety, economics and public interest",
+   "task": "Challenges the whole design, including the case for a crew",
+   "goal": "Weaknesses stated openly",
+   "handsOverTo": "Owner",
+   "gate": "Required changes resolved",
+   "status": "Review delivered; changes in progress"
+  }
+ ]
+}

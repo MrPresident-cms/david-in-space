@@ -1,0 +1,354 @@
+{
+ "intro": "The Dyson sphere began in fiction, not engineering. Olaf Stapledon imagined enclosed stars in 1937, and Freeman Dyson turned the idea into a testable astronomical prediction in 1960. He described a swarm of independent objects, not a solid shell. The name, later novels and television made the shell the familiar image. This study returns to the swarm and adds the engineering tradition of solar power satellites.",
+ "timeline": [
+  {
+   "year": 1895,
+   "title": "Settlement beyond planets",
+   "who": "Konstantin Tsiolkovsky",
+   "text": "Tsiolkovsky is an early advocate of living in space instead of on planets, as O'Neill later acknowledges. Accounts that credit an 1895 book with solar-powered habitats around the Sun were not confirmed for this study.",
+   "verified": false,
+   "source": "O'Neill (1974), for the general claim only",
+   "url": "https://nss.org/the-colonization-of-space-gerard-k-o-neill-physics-today-1974/",
+   "note": "The year, the book and the link to the Dyson sphere are unconfirmed. Do not present this entry as a direct precursor."
+  },
+  {
+   "year": 1929,
+   "title": "Spherical habitats in solar orbit",
+   "who": "J. D. Bernal",
+   "text": "The World, the Flesh and the Devil describes hollow globes about 16 km across, built largely from asteroid material and powered by sunlight. Bernal observes that nearly all solar output goes unused and expects stars to be managed as heat engines.",
+   "verified": false,
+   "source": "Bernal, chapter 2, online text",
+   "url": "https://www.marxists.org/archive/bernal/works/1920s/soul/ch02.htm",
+   "note": "Content confirmed in the online text. The page shows only the decade, so the exact year 1929 is unconfirmed."
+  },
+  {
+   "year": 1937,
+   "title": "Star Maker",
+   "who": "Olaf Stapledon",
+   "text": "This novel imagines civilisations that surround stars to use their light. Dyson credits it as the origin of the idea and later suggests that Stapledon's name would suit the concept better than his own.",
+   "verified": true,
+   "source": "Wright (2020); Wikipedia, Dyson sphere",
+   "url": "https://arxiv.org/abs/2006.16734"
+  },
+  {
+   "year": 1960,
+   "title": "The proposal in Science",
+   "who": "Freeman Dyson",
+   "text": "A two-page paper argues that growing energy demand could lead a civilisation to surround its star. The purpose is astronomical: waste heat near 10 micrometres would reveal such a system, so infrared searches are recommended.",
+   "verified": true,
+   "source": "Wright (2020), on Science 131, 1667",
+   "url": "https://arxiv.org/abs/2006.16734",
+   "note": "The original paper was not opened; its content is taken from Wright's review."
+  },
+  {
+   "year": 1960,
+   "title": "The clarification",
+   "who": "Freeman Dyson",
+   "text": "Replying to readers' letters in the same journal, Dyson rejects a rigid shell or ring as mechanically impossible. He means many separate objects on independent orbits. He adds that excess infrared light alone would not prove intelligence.",
+   "verified": true,
+   "source": "Wright (2020), on Science 132, 250",
+   "url": "https://arxiv.org/abs/2006.16734",
+   "note": "The original letter was not opened. The names of the correspondents were not confirmed."
+  },
+  {
+   "year": 1964,
+   "title": "An energy scale and a name",
+   "who": "Nikolai Kardashev",
+   "text": "Kardashev classifies civilisations by energy use. Type II commands the entire output of its star. His paper also appears to contain the first printed use of the term 'Dyson sphere'.",
+   "verified": true,
+   "source": "Wright (2020), on Soviet Astronomy 8, 217",
+   "url": "https://arxiv.org/abs/2006.16734"
+  },
+  {
+   "year": 1966,
+   "title": "First study of detectability",
+   "who": "Carl Sagan and Russell Walker",
+   "text": "A paper in The Astrophysical Journal examines whether infrared instruments could detect Dyson's objects. It establishes the search as technically feasible, before any suitable sky survey exists.",
+   "verified": true,
+   "source": "Wright (2020); Astrophysical Journal 144, 1216",
+   "url": "https://articles.adsabs.harvard.edu/pdf/1966ApJ...144.1216S",
+   "note": "The paper was located but not read; the finding is taken from Wright's review. The absence of a survey is inferred: the first survey searches cited there use IRAS data from the 1980s."
+  },
+  {
+   "year": 1966,
+   "title": "Large rigid structures reconsidered",
+   "who": "Freeman Dyson",
+   "text": "In an essay for a volume honouring Hans Bethe, Dyson argues that rigid space structures up to about a million kilometres are physically possible. He also considers dismantling planets for material. This later essay complicates the simple swarm account.",
+   "verified": true,
+   "source": "Wright (2020), on Perspectives in Modern Physics, 641-655",
+   "url": "https://arxiv.org/abs/2006.16734"
+  },
+  {
+   "year": 1968,
+   "title": "Solar power from orbit",
+   "who": "Peter Glaser",
+   "text": "Science publishes Glaser's paper on power from the Sun, generally cited as the first engineering proposal for an orbiting solar power station. It gives the subject a near-term application: electricity for Earth.",
+   "verified": true,
+   "source": "Glaser (1968), PubMed record",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/17769070/",
+   "note": "Record confirmed by the literature lead in library.json. The article was not read."
+  },
+  {
+   "year": 1970,
+   "title": "Ringworld and its instability",
+   "who": "Larry Niven",
+   "text": "Niven's novel replaces the sphere with one spinning ring about as wide as Earth's orbit. Students from MIT reportedly protest at the 1971 World Science Fiction Convention that it is unstable. The sequel addresses the problem.",
+   "verified": true,
+   "source": "Wikipedia, Ringworld",
+   "url": "https://en.wikipedia.org/wiki/Ringworld",
+   "note": "The 1971 protest rests on one secondary source. That source dates the sequel both 1979 and 1980."
+  },
+  {
+   "year": 1974,
+   "title": "Habitats from lunar and asteroid material",
+   "who": "Gerard K. O'Neill",
+   "text": "Physics Today publishes O'Neill's design for paired rotating cylinders, supplied mainly from the Moon and asteroids and powered by sunlight. The calculations began in 1969 as an exercise for physics students. He thanks Dyson for encouragement.",
+   "verified": true,
+   "source": "O'Neill (1974), Physics Today 27(9), 32-40",
+   "url": "https://nss.org/the-colonization-of-space-gerard-k-o-neill-physics-today-1974/"
+  },
+  {
+   "year": 1975,
+   "title": "The solid shell in fiction",
+   "who": "Bob Shaw; Frederik Pohl and Jack Williamson",
+   "text": "Orbitsville presents a complete shell with a habitable inner surface. Farthest Star, from the same year, introduces an object that its sequel identifies as a Dyson sphere. Fiction favours the continuous shell because it is more dramatic.",
+   "verified": true,
+   "source": "The Encyclopedia of Science Fiction, Dyson sphere",
+   "url": "https://sf-encyclopedia.com/entry/dyson_sphere"
+  },
+  {
+   "year": 1985,
+   "title": "The rigid shell tested; first survey results",
+   "who": "Michael Papagiannis; V. I. Slysh",
+   "text": "Papagiannis calculates that a rigid sphere exceeds the strength of known materials. Slysh examines the first infrared survey from space and finds many bright sources, but natural and artificial ones are difficult to separate.",
+   "verified": true,
+   "source": "Wright (2020), on IAU Symposium 112",
+   "url": "https://arxiv.org/abs/2006.16734"
+  },
+  {
+   "year": 1992,
+   "title": "The shell on television",
+   "who": "Star Trek: The Next Generation",
+   "text": "The episode Relics shows a spacecraft entering a complete shell with an inhabited inner surface. Dyson later dismisses the science of the depiction, although the episode carries his name to a wide audience.",
+   "verified": true,
+   "source": "Wikipedia, Dyson sphere; Wright (2020)",
+   "url": "https://en.wikipedia.org/wiki/Dyson_sphere",
+   "note": "The size of the audience effect is a judgement, not a sourced figure."
+  },
+  {
+   "year": 2009,
+   "title": "Whole-sky infrared limits",
+   "who": "Richard Carrigan; earlier, Jugaku and Nishimura",
+   "text": "Jugaku and Nishimura report no good candidates among 384 nearby Sun-like stars in 2004. Carrigan then examines infrared spectra covering 96% of the sky. The few surviving candidates are ambiguous and probably natural.",
+   "verified": true,
+   "source": "Carrigan (2009); Wright (2020)",
+   "url": "https://arxiv.org/abs/0811.2376"
+  },
+  {
+   "year": 2013,
+   "title": "Construction modelled as a growth process",
+   "who": "Stuart Armstrong and Anders Sandberg",
+   "text": "The study models collectors that power the mining of Mercury, which supplies more collectors. Disassembly takes about 31 years under full automation. Later studies examine manufacture on Mars (Smith, 2021) and photovoltaic spheres (Peters, 2025).",
+   "verified": true,
+   "source": "Armstrong and Sandberg (2013), via library.json",
+   "url": "https://www.fhi.ox.ac.uk/wp-content/uploads/intergalactic-spreading.pdf",
+   "note": "Read by the literature lead, not reopened here."
+  },
+  {
+   "year": 2015,
+   "title": "Search of 100,000 galaxies",
+   "who": "Jason Wright, Roger Griffith and the G-HAT team",
+   "text": "The team uses the WISE infrared survey to look for galaxies with extensive energy use. None of about 100,000 shows more than 85% of its starlight converted to mid-infrared heat.",
+   "verified": true,
+   "source": "Griffith and others (2015), via library.json",
+   "url": "https://arxiv.org/abs/1504.03418"
+  },
+  {
+   "year": 2015,
+   "title": "Tabby's Star",
+   "who": "Tabetha Boyajian and the Planet Hunters volunteers",
+   "text": "Irregular dimming of KIC 8462852 attracts press speculation about an alien structure. Observations published in 2018 show deeper dips at shorter wavelengths, which indicates fine dust and argues against opaque objects.",
+   "verified": true,
+   "source": "Boyajian and others (2018); Wikipedia, Dyson sphere",
+   "url": "https://arxiv.org/abs/1801.00732"
+  },
+  {
+   "year": 2024,
+   "title": "Seven candidates, then a natural explanation",
+   "who": "Matias Suazo and Project Hephaistos; Tongtian Ren and others",
+   "text": "Project Hephaistos selects seven red dwarfs with unexplained infrared excess from about five million sources. Radio follow-up links three to background sources. In 2025, high-resolution imaging finds an active galaxy behind candidate G.",
+   "verified": true,
+   "source": "Suazo and others (2024); Ren and others (2024, 2025)",
+   "url": "https://arxiv.org/abs/2501.05152"
+  },
+  {
+   "year": 2024,
+   "title": "Power sent through space",
+   "who": "Alex Ayling, Ali Hajimiri and others",
+   "text": "A light, flexible antenna worked for eight months in low Earth orbit. It sent power through space and pointed its beam at the Earth, where a station on the ground picked it up.",
+   "verified": true,
+   "source": "Ayling and others (2024), abstract",
+   "url": "https://arxiv.org/abs/2401.15267"
+  },
+  {
+   "year": 2026,
+   "title": "A company tries laser power in orbit",
+   "who": "Star Catcher",
+   "text": "The company says that its test craft Protostar flew on 1 October 2026. It wants to send power as light between two free-flying spacecraft. We found no result yet.",
+   "verified": true,
+   "source": "Star Catcher, company page",
+   "url": "https://www.star-catcher.com/technology"
+  }
+ ],
+ "imagery": [
+  {
+   "title": "Why the shell dominates",
+   "text": "The word 'sphere' and Dyson's phrase about completely surrounding a star invite a literal reading. A shell is also simple to draw and film. The 1960 clarification is less widely known than the name.",
+   "basis": "Wording: Wright (2020). Reasons for its popularity: judgement"
+  },
+  {
+   "title": "Solid shell",
+   "text": "Right: the star is at the centre and all its light is intercepted. Wrong: no known material carries the load, and gravity provides no centring force. The inner surface also has no net gravity to hold people or air.",
+   "basis": "Wright (2020)"
+  },
+  {
+   "title": "Cage or lattice",
+   "text": "Right: gaps let starlight escape, as in an incomplete swarm. Wrong: connected beams make one rigid structure, so the shell's strength problem remains. The style resembles architecture and lets the viewer see the star.",
+   "basis": "Physical points: Wright (2020). Stylistic points: judgement"
+  },
+  {
+   "title": "Single ring",
+   "text": "Right: a band suits orbital motion, and separate collectors can share one orbit. Wrong: a rigid ring is unstable around a star. Built as many independent spacecraft, the ring becomes a valid first stage of a swarm.",
+   "basis": "Wright (2020); McInnes (2025)"
+  },
+  {
+   "title": "Swarm of collectors",
+   "text": "Right: this is Dyson's stated intention, and each unit follows its own orbit. Wrong in most pictures: collectors are too large, too close and randomly placed. Dense disordered orbits lead to destructive collisions.",
+   "basis": "Wright (2020); Lacki (2025). Criticism of pictures: judgement"
+  },
+  {
+   "title": "Hovering reflectors",
+   "text": "Right: very light mirrors can balance gravity with radiation pressure and remain without orbiting. Wrong for power collectors: the balance needs about 1 g/m², whereas this study's collector has about 150 g/m².",
+   "basis": "Dyson Sphere FAQ, 0.78 g/m²; Badescu and Cathcart (2006), 1.5 g/m²; library.json"
+  },
+  {
+   "title": "Nested spheres",
+   "text": "Right: an inner layer's waste heat can in principle supply an outer layer. Wrong: extra layers add little useful work and multiply the material required. The image comes from the Cageworld novels and the Matrioshka brain concept.",
+   "basis": "Wright (2023); Encyclopedia of Science Fiction; library.json"
+  },
+  {
+   "title": "Dark sphere with glowing seams",
+   "text": "Right: a complete swarm blocks most visible light. Wrong: the outside is not cold. At 1 au it is near 390 K and radiates in the infrared, so a true view needs a labelled infrared image.",
+   "basis": "Wright (2020); temperature calculated in library.json"
+  },
+  {
+   "title": "What an accurate view shows",
+   "text": "The Sun is at the centre with collectors around it. At true scale each collector is invisible against the orbit. Enlarged collectors, drawn beams and shortened distances therefore need the label 'Not to scale'.",
+   "basis": "Judgement, consistent with style.json"
+  }
+ ],
+ "inspiration": [
+  {
+   "from": "Freeman Dyson, 1960 clarification",
+   "whatWeTook": "Independent collectors, each on its own orbit around the Sun. The study excludes a rigid shell."
+  },
+  {
+   "from": "Olaf Stapledon and J. D. Bernal",
+   "whatWeTook": "The premise that almost all sunlight passes unused, and that collecting a small share is a meaningful start."
+  },
+  {
+   "from": "Nikolai Kardashev",
+   "whatWeTook": "A scale for stating progress honestly: even our first plan, the big arc, is a minute fraction of a Type II civilisation."
+  },
+  {
+   "from": "Peter Glaser",
+   "whatWeTook": "Solar power from space for the Earth. A small pair in Earth orbit is tested first, before anything flies to the balance point."
+  },
+  {
+   "from": "Ringworld and its critics",
+   "whatWeTook": "Active steering to stay in place from the start. The arc, a later step, would be two groups of separate spacecraft, not a joined ring."
+  },
+  {
+   "from": "Gerard K. O'Neill",
+   "whatWeTook": "The comparison case for growth beyond the first cloud: material from the Moon and asteroids instead of launch from Earth."
+  },
+  {
+   "from": "Armstrong and Sandberg, 2013",
+   "whatWeTook": "The growth law for a full sphere, in which collectors power the production of more collectors."
+  },
+  {
+   "from": "Lacki, 2025",
+   "whatWeTook": "Assigned positions, ordered orbits and empty separation bands to limit collisions."
+  },
+  {
+   "from": "Waste-heat searches, 1966 to 2025",
+   "whatWeTook": "Explicit accounting for waste heat, and infrared as the correct band for showing a complete sphere."
+  },
+  {
+   "from": "Shell, cage and ring artwork",
+   "whatWeTook": "Visual reference only: the central Sun and visible gaps are retained; joined structure is not."
+  }
+ ],
+ "people": [
+  {
+   "name": "Konstantin Tsiolkovsky",
+   "years": "1857-1935",
+   "role": "Russian space theorist",
+   "text": "Early advocate of settlement in space beyond planets. A direct link to the Dyson sphere is unconfirmed."
+  },
+  {
+   "name": "J. D. Bernal",
+   "years": "1901-1971",
+   "role": "Physicist and crystallographer",
+   "text": "Describes self-contained globes orbiting the Sun and notes how little solar energy is used. One enthusiast source also names him as an influence on Dyson."
+  },
+  {
+   "name": "Olaf Stapledon",
+   "years": "1886-1950",
+   "role": "Novelist and philosopher",
+   "text": "Author of Star Maker, which Dyson names as the source of the idea."
+  },
+  {
+   "name": "Freeman Dyson",
+   "years": "1923-2020",
+   "role": "Theoretical physicist",
+   "text": "Turns the fictional idea into an observable prediction in 1960. He later describes the paper as a small joke and regrets the name."
+  },
+  {
+   "name": "Nikolai Kardashev",
+   "years": "1932-2019",
+   "role": "Astrophysicist",
+   "text": "Defines the energy scale for civilisations and apparently first prints the term 'Dyson sphere'."
+  },
+  {
+   "name": "Peter Glaser",
+   "years": "1923-2014",
+   "role": "Aerospace engineer",
+   "text": "Author of the 1968 paper generally cited as the origin of the solar power satellite."
+  },
+  {
+   "name": "Larry Niven",
+   "years": "born 1938",
+   "role": "Novelist",
+   "text": "Author of Ringworld, which establishes the ring as the main alternative image."
+  },
+  {
+   "name": "Gerard K. O'Neill",
+   "years": "1927-1992",
+   "role": "Physicist",
+   "text": "Develops space habitats built from lunar and asteroid material and powered by sunlight."
+  },
+  {
+   "name": "Jason T. Wright",
+   "years": "",
+   "role": "Astronomer",
+   "text": "Lead author of the first G-HAT search paper and of the 2020 review, on which much of this account relies."
+  }
+ ],
+ "notes": [
+  "Checked online on 2026-12-23 with 14 web calls. 'verified: true' means that the main claim was found in the named source or, where noted, in this study's library; it does not mean that the original work was read.",
+  "Dyson's two 1960 texts were not opened. Their content comes from Wright (2020).",
+  "Birth and death years of the people listed were not checked online and need confirmation before publication.",
+  "The often-repeated 1960 figures of one Jupiter mass and a layer 2 to 3 m thick were not confirmed in the original and are omitted."
+ ]
+}

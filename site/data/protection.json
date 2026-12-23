@@ -1,0 +1,767 @@
+{
+ "date": "2026-12-23",
+ "about": "Impact protection and recovery study. Kinds: sourced, calculated, assumption, unverified (recalled, no reference opened). Script: test/protection/protection.py. Rates count impacts of the stated size or larger, before avoidance. Swarm: 110,088 collectors, 490,000 m² each. Protective measures only; no system attacks or deflects objects.",
+ "answers": [
+  {
+   "q": "What protects the collectors against asteroids?",
+   "a": "Mainly their small size compared with space. A body of 10 m or more would strike any collector about once in 90,000 years. Early observation and a small orbit change cover larger bodies. Damage tolerance covers everything too small to observe.",
+   "kind": "calculated"
+  },
+  {
+   "q": "What is the real impact hazard?",
+   "a": "Dust and gravel. Each collector receives about 415 perforations a year from particles of 1 mm or more, and the swarm about 5,300 impacts a year of 1 cm or more. These cannot be avoided, so the design must tolerate them.",
+   "kind": "calculated"
+  },
+  {
+   "q": "What about space debris?",
+   "a": "It matters only during the climb, mainly the first eight days. At peak launch rate, about 97 impacts a year with objects above 10 cm are estimated before avoidance. Collectors on station are 21 to 26 million km from Earth’s debris.",
+   "kind": "calculated"
+  },
+  {
+   "q": "Can everything be shielded?",
+   "a": "No. The hub can carry a multi-layer shield. A 25 µm membrane cannot, but most particles pass through it and leave only a hole. Small isolated cells, tear-stopping ribs and duplicated power lines keep each hole local.",
+   "kind": "calculated + assumption"
+  },
+  {
+   "q": "Are all asteroids known?",
+   "a": "No. About 90 to 95% of near-Earth asteroids of 1 km or more have been found, but only 26 to 34% near 100 m. Even after the Rubin survey, about 4% of those above 10 m would be catalogued.",
+   "kind": "sourced + calculated"
+  },
+  {
+   "q": "Can the deployment be reversed and a collector brought back to Earth?",
+   "a": "In principle, but not with the present design. The membrane and booms would need a new retraction system and the collector 26.6 t more argon. Reusing one through Earth costs about 1.4 flights; launching a new one costs one.",
+   "kind": "calculated"
+  },
+  {
+   "q": "How can hardware be inspected and improved, then?",
+   "a": "Test units deploy, retract and return from Earth orbit first. On station, servicing vehicles exchange modules. Small capsules bring back membrane samples and failed parts. Improvements enter the next production batch, not collectors already on station.",
+   "kind": "assumption"
+  },
+  {
+   "q": "Could the swarm warn Earth about asteroids?",
+   "a": "Yes, as a secondary benefit. From the arc, objects approaching Earth from the Sun’s direction appear 49 to 78 degrees from the Sun. Large telescopes could detect bodies of roughly 40 to 90 m. It would supplement dedicated surveys, not replace them.",
+   "kind": "calculated"
+  }
+ ],
+ "threats": [
+  {
+   "name": "Micrometeoroid dust",
+   "size": "25 µm or larger",
+   "ratePerCollectorYear": 25200000.0,
+   "rateSwarmYear": 2770000000000.0,
+   "effect": "Pinholes. Lost area is negligible; short circuits around the holes are the real loss.",
+   "protection": "Isolated 1 cm² cells, self-bypass strings, fusible links.",
+   "kind": "calculated",
+   "note": "Grün model, two-sided membrane surface. Same result as science.json."
+  },
+  {
+   "name": "Millimetre meteoroids",
+   "size": "1 mm or larger",
+   "ratePerCollectorYear": 415.0,
+   "rateSwarmYear": 45700000.0,
+   "effect": "Holes of a few millimetres. An unprotected tank or electronics box could be penetrated.",
+   "protection": "Hub shield; tear-stopping ribs in the membrane.",
+   "kind": "calculated",
+   "note": "Grün model, two-sided membrane surface. Hole size is an assumption."
+  },
+  {
+   "name": "Severed power line",
+   "size": "2 mm or larger, striking a bus line",
+   "ratePerCollectorYear": 0.04,
+   "rateSwarmYear": 4370.0,
+   "effect": "One line on the 10 m grid is cut. An arc could start at the break.",
+   "protection": "Meshed lines with two current paths; each tile disconnects itself.",
+   "kind": "calculated from assumed line width",
+   "note": "Assumes 5 mm lines at 10 m spacing on both axes."
+  },
+  {
+   "name": "Hub penetration",
+   "size": "5 mm or larger, striking tanks or electronics",
+   "ratePerCollectorYear": 8.5e-05,
+   "rateSwarmYear": 9.38,
+   "effect": "Loss of one argon tank or avionics unit; loss of the collector if a tank bursts.",
+   "protection": "Stuffed multi-layer shield, separated duplicate units, tanks that leak rather than burst.",
+   "kind": "calculated from assumed areas",
+   "note": "110 m² of sensitive surface. With a shield sized for 3 mm, about 71 penetrations a year."
+  },
+  {
+   "name": "Gravel",
+   "size": "1 cm or larger",
+   "ratePerCollectorYear": 0.0481,
+   "rateSwarmYear": 5290.0,
+   "effect": "Clean hole through the membrane. The body carries 100 kJ or more but deposits only a small part in the film.",
+   "protection": "Ribs stop the tear. The hole stays.",
+   "kind": "calculated",
+   "note": "Grün model, two-sided membrane surface. Rate from the Grün model."
+  },
+  {
+   "name": "Severed boom member",
+   "size": "2 cm or larger, striking a longeron",
+   "ratePerCollectorYear": 4.6e-06,
+   "rateSwarmYear": 0.503,
+   "effect": "One of three main boom tubes is cut; stiffness falls and membrane tension redistributes.",
+   "protection": "A boom with three rails folds if one is cut. We found that later. The new boom is one rolled tube. What a stone does to it is not tested.",
+   "kind": "calculated from assumed tube size",
+   "note": "Assumes 60 mm tubes, cut by a body one third of their diameter."
+  },
+  {
+   "name": "Stones",
+   "size": "10 cm or larger",
+   "ratePerCollectorYear": 2.45e-05,
+   "rateSwarmYear": 2.7,
+   "effect": "Hole of similar size, or a severed boom if one is struck.",
+   "protection": "Not observable in time. Damage tolerance and spares.",
+   "kind": "calculated from recalled fireball law",
+   "note": "Fireball power law, recalled, scaled from Earth to the collector area. Uncertain by about a factor of 3."
+  },
+  {
+   "name": "Boulders",
+   "size": "1 m or larger",
+   "ratePerCollectorYear": 4.91e-08,
+   "rateSwarmYear": 0.0054,
+   "effect": "Metre-size hole, cut lines, possible loss of a boom or the hub. About one impact in 185 years across the swarm.",
+   "protection": "Swarm telescopes, orbit change within hours, spare collectors.",
+   "kind": "calculated from recalled fireball law",
+   "note": "Fireball power law, recalled, scaled from Earth to the collector area. Uncertain by about a factor of 3."
+  },
+  {
+   "name": "Small asteroids",
+   "size": "10 m or larger",
+   "ratePerCollectorYear": 1.02e-10,
+   "rateSwarmYear": 1.12e-05,
+   "effect": "Hole of 10 m or more. About a 5% chance of striking a boom. About one impact in 90,000 years across the swarm.",
+   "protection": "Catalogue screening, one day or more of warning, small orbit change.",
+   "kind": "calculated from recalled fireball law",
+   "note": "Fireball power law, recalled, scaled from Earth to the collector area. Uncertain by about a factor of 3. Published Earth-impact intervals from 2 to 40 years give 16,000 to 260,000 years."
+  },
+  {
+   "name": "Asteroids",
+   "size": "140 m or larger",
+   "ratePerCollectorYear": 9.5e-14,
+   "rateSwarmYear": 1.05e-08,
+   "effect": "Loss of any collector struck. About one impact in 100 million years across the swarm.",
+   "protection": "Known orbits, screening years ahead, coordinated movement of an arc section.",
+   "kind": "calculated",
+   "note": "25,000 bodies (sourced); mean Earth-impact probability of 1.7 × 10⁻⁹ a year each (recalled)."
+  },
+  {
+   "name": "Large asteroids",
+   "size": "1 km or larger",
+   "ratePerCollectorYear": 1.95e-14,
+   "rateSwarmYear": 2.15e-09,
+   "effect": "Loss of any collector struck. About one impact in 460 million years across the swarm.",
+   "protection": "As above. Most are already catalogued.",
+   "kind": "calculated",
+   "note": "1,000 bodies (sourced); same impact probability."
+  },
+  {
+   "name": "Comets",
+   "size": "1 km class",
+   "ratePerCollectorYear": 2e-16,
+   "rateSwarmYear": 2e-11,
+   "effect": "Loss of any collector struck, with dust from the coma over a wide area. Speeds can exceed 50 km/s.",
+   "protection": "Months of warning; move collectors and avoid dense dust.",
+   "kind": "unverified",
+   "note": "Taken as about 1% of the hazard from large asteroids, a recalled estimate."
+  },
+  {
+   "name": "Annual meteor streams",
+   "size": "Mostly 0.1 mm to 1 cm",
+   "ratePerCollectorYear": null,
+   "rateSwarmYear": null,
+   "effect": "Higher particle rate from one known direction for hours to days. Perforations increase temporarily.",
+   "protection": "Forecast calendar; suspend servicing and deployment; turn the hub shield towards the stream.",
+   "kind": "unverified",
+   "note": "Enhancement along the arc has not been calculated. The European standard models streams separately."
+  },
+  {
+   "name": "Orbital debris during the climb",
+   "size": "10 cm or larger",
+   "ratePerCollectorYear": null,
+   "rateSwarmYear": 97.1,
+   "effect": "Penetration of the opened membrane, or loss of the collector if the hub is struck. New fragments.",
+   "protection": "Avoid catalogued objects; keep 96% stowed; agree corridors with other operators.",
+   "kind": "calculated",
+   "note": "0.28% per climb. 54,000 objects, uniform density from 300 to 2,000 km, 10 km/s. About 17% of objects are active satellites.",
+   "ratePerClimb": 0.00276
+  },
+  {
+   "name": "Small orbital debris during the climb",
+   "size": "1 cm or larger",
+   "ratePerCollectorYear": null,
+   "rateSwarmYear": 2130.0,
+   "effect": "Mostly holes in the opened membrane. About 13 hubs a year would be struck at peak, beyond shield capability.",
+   "protection": "Fast climb, small opened area, shielded and duplicated hub units.",
+   "kind": "calculated",
+   "note": "About 6% per climb. Same method; share in low orbit is assumed equal to that of larger objects.",
+   "ratePerClimb": 0.0604
+  },
+  {
+   "name": "Another collector",
+   "size": "Drifting failed unit",
+   "ratePerCollectorYear": 4.5e-05,
+   "rateSwarmYear": 5,
+   "effect": "Low-speed collision, entangled booms and a slow cloud of fragments.",
+   "protection": "Assigned slots, ranging, retreat by neighbours, towing.",
+   "kind": "calculated in science.json",
+   "note": "Five a year across the swarm without traffic management; with it, no estimate exists."
+  }
+ ],
+ "measures": [
+  {
+   "title": "Accept holes in the membrane",
+   "text": "The membrane has tear-stopping ribs at 1 m spacing or less, isolated 1 cm² cells and meshed power lines. Grains below 1 mm may disable at most 1 cm², and a 1 mm hit less than 6 m². If each hit switched off a whole tile, 57% of tiles would be lost in ten years.",
+   "kind": "assumption: design requirement"
+  },
+  {
+   "title": "Shield the hub",
+   "text": "A layered aluminium and fabric shield covers the tanks and electronics. An all-metal version that stops 5 mm at 20 km/s needs about 1.4 t. The expected penetration probability is 0.13% over 15 years.",
+   "kind": "calculated from a recalled shield equation"
+  },
+  {
+   "title": "Separate the vital units",
+   "text": "Tanks, computers and power units stand on opposite sides of the hub, each with a duplicate. Valves isolate a leaking tank. Tanks leak before they burst, and vents cancel each other’s thrust.",
+   "kind": "assumption: design requirement"
+  },
+  {
+   "title": "Strengthen the booms",
+   "text": "A boom with three rails folds if one is cut. We found that later. Four rails would hold. About one rail would be cut every two years in the whole swarm. The new boom is one rolled tube. What a stone does to it is not tested.",
+   "kind": "calculated from assumed tube size"
+  },
+  {
+   "title": "Observe with the swarm",
+   "text": "About one collector in 100 carries a telescope of the 0.5 m class. Shared images give distance by triangulation. Laser ranging is used for neighbours only, because its range is too short for asteroids.",
+   "kind": "assumption"
+  },
+  {
+   "title": "Move a little, early",
+   "text": "With 24 hours of warning, a 5.5 km displacement needs 0.064 m/s and 0.2 kg of argon. The main thrusters provide this in under a minute at rated thrust. Small engines at the back would need about half an hour, but the design does not have them.",
+   "kind": "calculated"
+  },
+  {
+   "title": "Turn edge-on only for particle clouds",
+   "text": "Turning cuts the exposed area by up to three quarters at 75 degrees. It helps against a predicted stream or fragment cloud. A 45-degree turn takes about 46 minutes, and power falls, so it is not routine.",
+   "kind": "calculated"
+  },
+  {
+   "title": "Climb quickly and compactly",
+   "text": "Only 3.8% of the membrane is open below 2,000 km, a passage of about 7.8 days. Catalogued objects are avoided by changing thrust. Full deployment there would multiply impacts by about 27.",
+   "kind": "calculated"
+  },
+  {
+   "title": "Contain fragments",
+   "text": "Every panel, bolt and patch is tethered or captive. Damaged quadrants are furled or held, not released. Tanks and batteries are emptied before disposal. A loose piece of bare membrane drifts out of the arc in about 20 days.",
+   "kind": "calculated + assumption"
+  },
+  {
+   "title": "Keep spares and plan losses",
+   "text": "The programme already assumes a 2% annual loss. Impacts on station account for roughly 0.01 to 0.07% a year, depending on the hub shield, provided that tear-stopping works as designed.",
+   "kind": "calculated"
+  },
+  {
+   "title": "Dispose of failed units",
+   "text": "Collectors ahead of Earth move inwards and those behind move outwards. Behind Earth, 50 m/s and 150 kg of argon are enough. Ahead of Earth, sunlight pushes a dead sheet against the burn, so 200 m/s and about 600 kg are reserved.",
+   "kind": "calculated; long-term stability not simulated"
+  },
+  {
+   "title": "Protective use only",
+   "text": "The optical power link is locked to its relay and cannot be aimed at other objects. The swarm observes, warns and moves aside. It carries no system intended to damage or deflect anything.",
+   "kind": "assumption: programme rule"
+  }
+ ],
+ "warning": {
+  "text": "Collectors share observations and decide locally, because Earth is up to 174 seconds away for a question and answer. Objects of 1 m or more are detected hours ahead. Smaller ones are not avoided; the design absorbs them. Catalogued asteroids are screened years ahead.",
+  "numbers": [
+   {
+    "label": "Detection of a 1 m body, 0.5 m-class telescope (limiting magnitude 21)",
+    "value": 3.5,
+    "unit": "hours ahead",
+    "kind": "calculated"
+   },
+   {
+    "label": "Detection of a 10 m body, same telescope",
+    "value": 35,
+    "unit": "hours ahead",
+    "kind": "calculated"
+   },
+   {
+    "label": "Detection of a 100 m body, same telescope",
+    "value": 14,
+    "unit": "days ahead",
+    "kind": "calculated"
+   },
+   {
+    "label": "Detection of a 10 cm body, same telescope",
+    "value": 21,
+    "unit": "minutes ahead",
+    "kind": "calculated"
+   },
+   {
+    "label": "Displacement used for avoidance: half a diagonal plus 5 km uncertainty",
+    "value": 5.5,
+    "unit": "km",
+    "kind": "assumption"
+   },
+   {
+    "label": "Time to move 5.5 km at 122 N, rated thrust",
+    "value": 44,
+    "unit": "minutes",
+    "kind": "calculated"
+   },
+   {
+    "label": "Same, if 49% of thrust is lost to the open membrane",
+    "value": 62,
+    "unit": "minutes",
+    "kind": "calculated"
+   },
+   {
+    "label": "Same, with 16 small engines at the back, 2.7 N. They are an idea. The design does not have them",
+    "value": 4.9,
+    "unit": "hours",
+    "kind": "calculated"
+   },
+   {
+    "label": "Velocity increment with 24 hours of warning",
+    "value": 0.064,
+    "unit": "m/s",
+    "kind": "calculated"
+   },
+   {
+    "label": "Argon for that manoeuvre",
+    "value": 0.2,
+    "unit": "kg",
+    "kind": "calculated"
+   },
+   {
+    "label": "Avoidance manoeuvres for bodies of 1 m or more, whole swarm",
+    "value": "about 2",
+    "unit": "per year",
+    "kind": "calculated"
+   },
+   {
+    "label": "Bodies of 10 m or more passing within 100 km of a collector",
+    "value": "about 1.4",
+    "unit": "per year, whole swarm",
+    "kind": "calculated"
+   },
+   {
+    "label": "Smallest body detectable 3 to 15 million km sunward of Earth, large telescopes (magnitude 24)",
+    "value": "36 to 87",
+    "unit": "m",
+    "kind": "calculated"
+   },
+   {
+    "label": "Same, 0.5 m-class telescopes (magnitude 21)",
+    "value": "140 to 350",
+    "unit": "m",
+    "kind": "calculated"
+   }
+  ]
+ },
+ "reversal": {
+  "verdict": "Do not bring complete collectors back. Return test units from Earth orbit, exchange modules on station, and return samples in capsules.",
+  "text": "Refolding a 25 µm membrane after years in space has no precedent at this scale. Return needs 7.6 km/s and 26.6 t of argon. Reuse through Earth takes about 1.4 flights and over two years without power; replacement takes one flight.",
+  "steps": [
+   {
+    "n": 1,
+    "title": "Safe the collector",
+    "text": "The optical link stops, tiles disconnect and the collector is inspected by a servicing vehicle. Tears and loose pieces are secured before anything moves.",
+    "kind": "assumption"
+   },
+   {
+    "n": 2,
+    "title": "Retract the membrane",
+    "text": "Motorised rollers draw in two or all four quadrants while the booms shorten in step. The present hardware cannot do this. Holes, embrittlement and creased film may jam the rollers.",
+    "kind": "assumption"
+   },
+   {
+    "n": 3,
+    "title": "Refill with argon",
+    "text": "A return to 350 km needs 26.6 t, while about 4 t remain on arrival at station. A supply flight must deliver the difference, taking about 0.4 launches with its own propellant and tank.",
+    "kind": "calculated"
+   },
+   {
+    "n": 4,
+    "title": "Leave the arc",
+    "text": "A small change in orbital period lets the collector drift back towards Earth. This takes up to one year and 554 m/s.",
+    "kind": "calculated"
+   },
+   {
+    "n": 5,
+    "title": "Spiral down",
+    "text": "About two months of thrust lower the orbit. The collector crosses the radiation belts and the debris region a second time, using cells that have already aged.",
+    "kind": "calculated"
+   },
+   {
+    "n": 6,
+    "title": "Land in a launch vehicle",
+    "text": "A returning second stage captures the folded collector in its 8 m payload bay. Landing 73.5 t from orbit has not been demonstrated.",
+    "kind": "assumption"
+   },
+   {
+    "n": 7,
+    "title": "Refurbish and relaunch",
+    "text": "The membrane is examined and probably replaced. The second journey takes another full launch, 60 days of thrust and up to a year of drift.",
+    "kind": "assumption"
+   }
+  ],
+  "options": [
+   {
+    "name": "Service on station by module exchange",
+    "returnedT": 0,
+    "deltaV": 0,
+    "argonT": 0,
+    "days": 0,
+    "verdict": "Recommended",
+    "note": "A 5 t replacement hub needs about 0.07 launches, 20 times less than reusing a complete collector through Earth.",
+    "kind": "calculated"
+   },
+   {
+    "name": "Sample capsule direct to Earth",
+    "returnedT": 0.5,
+    "deltaV": 604,
+    "argonT": null,
+    "days": 365,
+    "verdict": "Recommended",
+    "note": "A 2 t craft uses about 0.6 t of storable propellant and enters the atmosphere directly. Payload and craft mass are assumptions. Returns membrane, cells and failed parts.",
+    "kind": "calculated from assumed masses"
+   },
+   {
+    "name": "Test units deployed and retracted in Earth orbit",
+    "returnedT": null,
+    "deltaV": null,
+    "argonT": null,
+    "days": null,
+    "verdict": "Recommended first",
+    "note": "Reduced-size units fly in low orbit and return in the launch vehicle. Full-size units then deploy and retract in high Earth orbit. Masses remain to be defined.",
+    "kind": "assumption"
+   },
+   {
+    "name": "Module return, 5 t with a 200 kW electric tug",
+    "returnedT": 5,
+    "deltaV": 7713,
+    "argonT": 4.6,
+    "days": 526,
+    "verdict": "Limited use",
+    "note": "For selected failed units that a small capsule cannot hold. The tug mass is assumed at 7.5 t. Argon supply takes about 0.06 launches.",
+    "kind": "calculated from assumed masses"
+   },
+   {
+    "name": "Complete collector, still deployed, to 400,000 km from Earth",
+    "returnedT": 73.5,
+    "deltaV": 1272,
+    "argonT": 3.9,
+    "days": 773,
+    "verdict": "Marginal",
+    "note": "Needs no refolding, but uses almost the entire arrival reserve. The small rear engines, which the design does not have, would run about 9,800 hours. Possible for one or two early units with extra argon. Lunar perturbation is not included.",
+    "kind": "calculated"
+   },
+   {
+    "name": "Complete collector, refolded, to 350 km and landing",
+    "returnedT": 73.5,
+    "deltaV": 7570,
+    "argonT": 26.6,
+    "days": 427,
+    "verdict": "Rejected",
+    "note": "About 1.4 launches per reuse, against one for a new collector. Requires retraction, refuelling and an undemonstrated 73.5 t landing.",
+    "kind": "calculated"
+   },
+   {
+    "name": "Complete collector, destroyed by atmospheric re-entry",
+    "returnedT": 0,
+    "deltaV": 7570,
+    "argonT": 26.6,
+    "days": 427,
+    "verdict": "Rejected",
+    "note": "Dense parts could survive. A controlled entry needs about 2.7 kN, against 122 N installed. It also adds metal oxides to the upper atmosphere and recovers nothing.",
+    "kind": "calculated + assumption"
+   },
+   {
+    "name": "Recycle in space near the arc",
+    "returnedT": 0,
+    "deltaV": 50,
+    "argonT": 0.15,
+    "days": null,
+    "verdict": "Long-term goal",
+    "note": "Retirement after ten years would supply about 809,000 t of material a year. No plant for this exists. Until then, units wait in a disposal orbit.",
+    "kind": "calculated + assumption"
+   }
+  ]
+ },
+ "rules": [
+  {
+   "title": "Tolerate first, avoid second",
+   "text": "Design for every body below 1 m as an accepted impact. Reserve manoeuvres for larger bodies, catalogued debris and drifting collectors.",
+   "kind": "assumption: design rule"
+  },
+  {
+   "title": "Fly retractable test units first",
+   "text": "Retraction must succeed at least ten times on one test unit, after exposure to ultraviolet light and deliberate perforation, before it is used in any recovery plan.",
+   "kind": "assumption: design rule"
+  },
+  {
+   "title": "Reversible until the last step",
+   "text": "Each deployment stage can stop, retract and repeat until final tensioning. After that, serial collectors are treated as permanently deployed.",
+   "kind": "assumption: design rule"
+  },
+  {
+   "title": "Build in modules",
+   "text": "Computers, power units, thruster strings, tanks and laser tiles are replaceable by robot, with no cut or bonded joint between module and structure.",
+   "kind": "assumption: design rule"
+  },
+  {
+   "title": "Always keep a way to release",
+   "text": "Every retraction mechanism has a safe release and a capture point. The 2017 roll-out array trial needed exactly this when stowing failed.",
+   "kind": "assumption: design rule"
+  },
+  {
+   "title": "Improve the next batch",
+   "text": "Production changes in blocks, based on returned samples and test units. Collectors already on station receive module and software changes only.",
+   "kind": "assumption: design rule"
+  },
+  {
+   "title": "No loose parts",
+   "text": "Nothing is released on purpose on station or in Earth orbit. The quadrant jettison command requires a servicing vehicle to hold the released section.",
+   "kind": "assumption: design rule"
+  },
+  {
+   "title": "Pause after a fragmentation event",
+   "text": "Launches and servicing stop until fragments are mapped and neighbouring collectors have moved.",
+   "kind": "assumption: design rule"
+  },
+  {
+   "title": "Reserve disposal argon",
+   "text": "The last argon is only for leaving: 600 kg ahead of the Earth and 150 kg behind it. A collector stops work when it reaches that level.",
+   "kind": "assumption: design rule"
+  },
+  {
+   "title": "Share the observations",
+   "text": "All detections go to the public asteroid and debris catalogues. The power link is never used to track or illuminate objects.",
+   "kind": "assumption: design rule"
+  }
+ ],
+ "facts": [
+  {
+   "label": "Meteoroid flux model at 1 au",
+   "value": "three-term mass function",
+   "unit": "impacts per m² per year, one-sided plate",
+   "kind": "sourced",
+   "source": "ECSS-E-ST-10-04C, section 10.2.4",
+   "url": "https://spenvis.oma.be/ecss/e_st_10_04c/ecss_10_02_04.htm"
+  },
+  {
+   "label": "Near-Earth asteroids larger than about 10 m",
+   "value": "3.5 million",
+   "unit": "bodies",
+   "kind": "sourced",
+   "source": "Trilling et al., 2017",
+   "url": "https://arxiv.org/pdf/1707.04066"
+  },
+  {
+   "label": "Near-Earth asteroids larger than 140 m, estimated",
+   "value": "25,000",
+   "unit": "bodies, about 43% found",
+   "kind": "sourced",
+   "source": "The Planetary Society (secondary source)",
+   "url": "https://www.planetary.org/space-missions/neosm"
+  },
+  {
+   "label": "Near-Earth asteroids of 1 km class",
+   "value": "1,000",
+   "unit": "bodies",
+   "kind": "sourced",
+   "source": "Trilling et al., 2017, normalisation value",
+   "url": "https://arxiv.org/pdf/1707.04066"
+  },
+  {
+   "label": "Share discovered, 1 km or larger",
+   "value": "90 to 95",
+   "unit": "%",
+   "kind": "sourced",
+   "source": "A Near-Earth Object Model Calibrated to Earth Impactors, 2025",
+   "url": "https://arxiv.org/pdf/2512.17191"
+  },
+  {
+   "label": "Share discovered, about 100 m or larger",
+   "value": "26 to 34",
+   "unit": "%",
+   "kind": "sourced",
+   "source": "Same study",
+   "url": "https://arxiv.org/pdf/2512.17191"
+  },
+  {
+   "label": "Interval between Earth impacts of 10 m bodies",
+   "value": "2 to 40",
+   "unit": "years, published estimates",
+   "kind": "sourced",
+   "source": "Chow and Brown, 2025, as cited in the same study",
+   "url": "https://arxiv.org/pdf/2512.17191"
+  },
+  {
+   "label": "NEO Surveyor launch",
+   "value": "September 2027, no later than June 2028",
+   "unit": "",
+   "kind": "sourced",
+   "source": "The Planetary Society (secondary source)",
+   "url": "https://www.planetary.org/space-missions/neosm"
+  },
+  {
+   "label": "NEO Surveyor five-year aim",
+   "value": "two thirds",
+   "unit": "of potentially hazardous asteroids above 140 m",
+   "kind": "sourced",
+   "source": "The Planetary Society (secondary source)",
+   "url": "https://www.planetary.org/space-missions/neosm"
+  },
+  {
+   "label": "Near-Earth objects known after the Rubin ten-year survey, predicted",
+   "value": "127,000",
+   "unit": "objects",
+   "kind": "sourced",
+   "source": "Predictions of the LSST Solar System yield, 2025",
+   "url": "https://arxiv.org/abs/2506.02487"
+  },
+  {
+   "label": "Share of bodies above 10 m catalogued after Rubin",
+   "value": "about 4",
+   "unit": "%, upper bound",
+   "kind": "calculated",
+   "source": "127,000 of 3.5 million; test/protection/protection.py",
+   "url": null
+  },
+  {
+   "label": "Objects larger than 10 cm, all Earth orbits",
+   "value": "68,450",
+   "unit": "of which about 11,300 active payloads in ESA’s model; about 15,700 satellites were working in November 2026",
+   "kind": "sourced",
+   "source": "ESA Space Environment Statistics, 17 November 2026",
+   "url": "https://sdup.esoc.esa.int/discosweb/statistics/"
+  },
+  {
+   "label": "Objects 1 to 10 cm, all Earth orbits",
+   "value": "1.5 million",
+   "unit": "objects",
+   "kind": "sourced",
+   "source": "ESA Space Environment Statistics, 17 November 2026",
+   "url": "https://sdup.esoc.esa.int/discosweb/statistics/"
+  },
+  {
+   "label": "Objects 1 mm to 1 cm, all Earth orbits",
+   "value": "230 million",
+   "unit": "objects",
+   "kind": "sourced",
+   "source": "ESA Space Environment Statistics, 17 November 2026",
+   "url": "https://sdup.esoc.esa.int/discosweb/statistics/"
+  },
+  {
+   "label": "Objects larger than 10 cm in low Earth orbit",
+   "value": "54,000",
+   "unit": "objects",
+   "kind": "sourced",
+   "source": "ESA Space Environment Report 2026, from logistics.json; not reopened",
+   "url": "https://www.sdo.esoc.esa.int/publications/Space_Environment_Report_I10R0_20260501.pdf"
+  },
+  {
+   "label": "Space station P6 array wing, retraction in December 2006",
+   "value": "about 35 m",
+   "unit": "deployed for six years; guide wires snagged on eyelets",
+   "kind": "sourced",
+   "source": "Space.com, 2006",
+   "url": "https://www.space.com/3278-astronauts-successfully-furl-iss-solar-wing-extra-spacewalk.html"
+  },
+  {
+   "label": "Unplanned spacewalk to complete that retraction",
+   "value": "6 h 38 min",
+   "unit": "two astronauts",
+   "kind": "sourced",
+   "source": "Space.com, 2006",
+   "url": "https://www.space.com/3278-astronauts-successfully-furl-iss-solar-wing-extra-spacewalk.html"
+  },
+  {
+   "label": "Roll-out array trial (ROSA), June 2017",
+   "value": "could not be locked in its stowed state; released",
+   "unit": "over 4.5 m long, 1.6 m wide",
+   "kind": "sourced",
+   "source": "Spaceflight Now, 2017",
+   "url": "https://spaceflightnow.com/2017/06/30/prototype-solar-array-jettisoned-as-dragon-capsule-prepares-for-trip-home/"
+  },
+  {
+   "label": "Solar sail missions that refolded a membrane in space",
+   "value": "none known",
+   "unit": "",
+   "kind": "unverified",
+   "source": "Recalled; no reference opened",
+   "url": null
+  },
+  {
+   "label": "Swarm target compared with Earth",
+   "value": "1 : 6,900",
+   "unit": "both faces, with Earth’s gravitational focusing",
+   "kind": "calculated",
+   "source": "test/protection/protection.py",
+   "url": null
+  },
+  {
+   "label": "Velocity increment, arc to 350 km Earth orbit",
+   "value": "7,570",
+   "unit": "m/s",
+   "kind": "calculated",
+   "source": "test/protection/protection.py",
+   "url": null
+  },
+  {
+   "label": "Argon for that return",
+   "value": "26.6",
+   "unit": "t",
+   "kind": "calculated",
+   "source": "test/protection/protection.py",
+   "url": null
+  },
+  {
+   "label": "Time out of service for a return and relaunch",
+   "value": "2.3",
+   "unit": "years, without factory time",
+   "kind": "calculated",
+   "source": "test/protection/protection.py",
+   "url": null
+  },
+  {
+   "label": "Launch mass if the return argon were carried from the start",
+   "value": "146",
+   "unit": "t, against 107.8 t",
+   "kind": "calculated",
+   "source": "test/protection/protection.py",
+   "url": null
+  },
+  {
+   "label": "Replacement launches, ten-year life",
+   "value": "12,500",
+   "unit": "flights per year",
+   "kind": "calculated",
+   "source": "test/protection/protection.py",
+   "url": null
+  }
+ ],
+ "changesNeeded": [
+  "Avoidance thrust on station is not 122 N. With the full membrane open, board-transport.json restricts the main thrusters, leaving 2.7 N from 16 rear units. Approve short main-thruster burns (about 62 N net), check erosion, or size the rear units for avoidance.",
+  "science.json quotes 18 minutes for a 1 km avoidance manoeuvre. That assumes 122 N. With the rear units alone it takes about 126 minutes.",
+  "Debris estimate: launch.json, programme.json and board-transport.json now use 73 to 134 collisions a year, because the number of objects in low orbit is uncertain. Add about 2,100 impacts a year by objects above 1 cm.",
+  "HARDWARE.md: add a hub shield. An all-metal 5 mm design over 110 m² needs about 1.4 t, almost half of the 2.9 t adapter and margin allowance.",
+  "board-systems.json allows a torn quadrant to be jettisoned. Restrict this to cases where a servicing vehicle holds the released section; otherwise the swarm creates its own debris.",
+  "board-systems.json calls boom deployment reversible at every stage. Limit this to stages before final tensioning, unless retraction hardware and its mass are added.",
+  "programme.json states that no disposal orbit is defined. Proposal: 500,000 km inside Earth’s orbital distance for the leading arc, outside for the trailing arc, 200 m/s (600 kg of argon) ahead of Earth and 50 m/s (150 kg) behind it.",
+  "Simulator: a reverse-deployment animation is suitable for the test-unit sequence in Earth orbit. On serial collectors it must carry the label “not possible with the present design”.",
+  "Add ribs, meshed power lines and a one-longeron-out load case to the hardware specification."
+ ],
+ "limits": [
+  "The Grün model covers small particles. It meets the recalled fireball law near 3 cm; values from 1 cm to 10 m are uncertain by a factor of about 3, and more near 10 m.",
+  "The fireball law, gravitational focusing, asteroid impact probability and the shield equation are recalled and were not checked against references. A NASA shielding handbook could not be retrieved.",
+  "Hole size, power line width, boom tube size and sensitive hub area are assumptions. The rate of severed parts scales directly with them.",
+  "Tear growth in a perforated, tensioned 25 µm membrane has not been analysed. If ribs fail to stop tears, the loss estimates do not hold.",
+  "Orbital debris is spread evenly from 300 to 2,000 km. True density is higher near 800 to 1,000 km, so ascent risk is underestimated there.",
+  "Meteor streams, comet dust trails and dust concentrations near Earth’s orbit were not modelled along the arc.",
+  "Detection figures assume 20 km/s, a 60-degree phase angle, 14% albedo and complete sky coverage. Weak trailing, stray light and false alarms are ignored.",
+  "Return calculations assume 2,500 s specific impulse, full thruster health and the same cells after ageing. Lunar gravity and disposal-orbit stability over centuries were not simulated.",
+  "The absence of refolded solar sails is recalled knowledge, not the result of a literature search."
+ ]
+}

@@ -1,0 +1,21 @@
+name: This is wrong
+description: A number, a drawing or a text is wrong, or our program gives you another result
+body:
+  - type: input
+    id: f0
+    attributes:
+      label: "Where is it?"
+    validations:
+      required: true
+  - type: textarea
+    id: f1
+    attributes:
+      label: "What is wrong?"
+    validations:
+      required: true
+  - type: textarea
+    id: f2
+    attributes:
+      label: "What should it be, and how do you know?"
+    validations:
+      required: false

@@ -1,0 +1,21 @@
+name: I know older work
+description: Somebody did it before us
+body:
+  - type: input
+    id: f0
+    attributes:
+      label: "Which finding or problem?"
+    validations:
+      required: true
+  - type: input
+    id: f1
+    attributes:
+      label: "Link or title of the older work"
+    validations:
+      required: true
+  - type: textarea
+    id: f2
+    attributes:
+      label: "What is the same, and what is different?"
+    validations:
+      required: false

@@ -1,0 +1,494 @@
+{
+ "works": [
+  {
+   "id": "wright2020",
+   "authors": "Jason T. Wright",
+   "year": 2020,
+   "title": "Dyson Spheres",
+   "venue": "Serbian Astronomical Journal",
+   "doi": "10.2298/SAJ2000001W",
+   "arxiv": "2006.16734",
+   "url": "https://arxiv.org/abs/2006.16734",
+   "theme": "Origins",
+   "access": "full text",
+   "finding": "Reviews the concept from Stapledon through Dyson's 1960 paper and his follow-up letter, which specified independently orbiting objects. A rigid shell has only neutral gravitational stability and needs stiffness about nine orders of magnitude beyond carbyne.",
+   "limits": "Radiative model treats the swarm as one spherical layer; orbital dynamics of individual collectors are outside its scope.",
+   "usedHere": "Basis for modelling independent orbiting collectors, and for the statement that a rigid shell is excluded.",
+   "changesDesign": true
+  },
+  {
+   "id": "badescu2006",
+   "authors": "Viorel Badescu; Richard Brook Cathcart",
+   "year": 2006,
+   "title": "Stellar Engines and the Controlled Movement of the Sun",
+   "venue": "Macro-Engineering: A Challenge for the Future (Springer), chapter 12, pp. 251-279",
+   "url": "https://www.dynamical-systems.org/zwicky/stellarengines.pdf",
+   "theme": "Construction",
+   "access": "full text",
+   "finding": "Classifies stellar engines: class A yields thrust from radiation momentum, class B mechanical power from a heat engine between two shells, class C both. A fourth class expels stellar mass. A static mirror needs roughly 1.5 g/m2.",
+   "limits": "Ideal reflectors, blackbody surfaces and steady state; construction and structural control are not treated.",
+   "usedHere": "Classification only: this swarm exports power and is not designed to produce net thrust on the Sun.",
+   "changesDesign": false
+  },
+  {
+   "id": "armstrong2013",
+   "authors": "Stuart Armstrong; Anders Sandberg",
+   "year": 2013,
+   "title": "Eternity in six hours: intergalactic spreading of intelligent life and sharpening the Fermi paradox",
+   "venue": "Acta Astronautica (author preprint read, 12 March 2013)",
+   "url": "https://www.fhi.ox.ac.uk/wp-content/uploads/intergalactic-spreading.pdf",
+   "theme": "Construction",
+   "access": "full text",
+   "finding": "Models Mercury's disassembly as an energy feedback loop: 1 km2 of initial collectors powers mining, and new collectors power more mining. Disassembly takes about 31 years, most of the mass leaving in the last four.",
+   "limits": "Assumes full automation, one-third collector efficiency, five-year processing cycles and a tenth of energy for launch; none is demonstrated.",
+   "usedHere": "Defines the growth law for any full-sphere scenario: exponential use of Mercury's material, not Earth launch.",
+   "changesDesign": true
+  },
+  {
+   "id": "smith2022",
+   "authors": "Jack Smith",
+   "year": 2021,
+   "title": "Viability of a Dyson Swarm as a Form of Dyson Sphere",
+   "venue": "arXiv preprint; journal version in Physica Scripta (2022) as 'Review and viability of a Dyson Swarm as a form of Dyson Sphere'",
+   "doi": "10.1088/1402-4896/ac9e78",
+   "arxiv": "2109.11443",
+   "url": "https://arxiv.org/abs/2109.11443",
+   "theme": "Construction",
+   "access": "full text",
+   "finding": "Proposes about 5.5 billion mirror satellites of roughly 290 kg, made on Mars and launched by a 10 km electromagnetic mass driver. Launch cadence limits growth, and microwave transfer to Earth is very inefficient with small apertures.",
+   "limits": "The abstract claims completion within 50 years, but the growth model falls short of 2019 demand after 125 years.",
+   "usedHere": "Independent support for treating launch cadence and transmission aperture as the governing constraints.",
+   "changesDesign": false
+  },
+  {
+   "id": "peters2025",
+   "authors": "Ian Marius Peters",
+   "year": 2025,
+   "title": "The photovoltaic Dyson sphere",
+   "venue": "Solar Energy Materials and Solar Cells 286, 113589",
+   "doi": "10.1016/j.solmat.2025.113589",
+   "url": "https://cris.fau.de/publications/338714892",
+   "theme": "Construction",
+   "access": "abstract",
+   "finding": "Couples cell temperature to Earth's climate. Life on Earth is compatible only with a sphere outside Earth's orbit. A partial sphere at 2.13 AU with 1.3 x 10^23 kg of silicon yields 15.6 YW, 4% of solar output, warming Earth by under 3 K.",
+   "limits": "Material and thermal study; assembly, orbital control and power transmission are not addressed in the abstract.",
+   "usedHere": "Sets 2.13 AU, not 1 AU, as the reference radius for the full-sphere comparison.",
+   "changesDesign": true
+  },
+  {
+   "id": "wright2023",
+   "authors": "Jason T. Wright",
+   "year": 2023,
+   "title": "Application of the Thermodynamics of Radiation to Dyson Spheres as Work Extractors and Computational Engines, and their Observational Consequences",
+   "venue": "arXiv preprint",
+   "arxiv": "2309.06564",
+   "url": "https://arxiv.org/abs/2309.06564",
+   "theme": "Construction",
+   "access": "abstract",
+   "finding": "Derives Landsberg efficiency limits for spheres that compute, dissipate power or export work. Nested shells add little; for a given mass, small hot spheres perform best. Complete spheres probably have an optical depth of several.",
+   "limits": "Thermodynamic upper limits; real photovoltaic and transmission losses lie far below them.",
+   "usedHere": "Full coverage needs several times the collector area of one geometric layer. Matrioshka nesting is not pursued.",
+   "changesDesign": true
+  },
+  {
+   "id": "lacki2025",
+   "authors": "Brian C. Lacki",
+   "year": 2025,
+   "title": "Ground to Dust: Collisional Cascades and the Fate of Kardashev II Megaswarms",
+   "venue": "arXiv preprint",
+   "arxiv": "2504.21151",
+   "url": "https://arxiv.org/abs/2504.21151",
+   "theme": "Stability and dynamics",
+   "access": "full text",
+   "finding": "In a dense swarm with randomised orbits, collisions begin within about one orbital period and fragments destroy the remainder. Survival depends on ordered circular belts, phase-spaced elements sharing an orbit, gaps between belts and active station-keeping.",
+   "limits": "Single-zone cascade model with one impact strength; results concern very dense swarms, far beyond our ten-year build.",
+   "usedHere": "Supports assigned places, limits on relative speed, empty bands between groups and controlled disposal, and one ordered arc as a later step.",
+   "changesDesign": true
+  },
+  {
+   "id": "mcinnes2025",
+   "authors": "Colin R. McInnes",
+   "year": 2025,
+   "title": "Ringworlds and Dyson spheres can be stable",
+   "venue": "Monthly Notices of the Royal Astronomical Society 537, 1249-1267",
+   "doi": "10.1093/mnras/staf028",
+   "arxiv": "2502.12806",
+   "url": "https://arxiv.org/abs/2502.12806",
+   "theme": "Stability and dynamics",
+   "access": "abstract",
+   "finding": "Extends the classical instability results to the restricted three-body problem. A uniform ring or shell can be passively stable when it encloses the smaller of two primary masses, under certain conditions.",
+   "limits": "Idealised rigid bodies; does not provide passive stability around a single star such as the Sun.",
+   "usedHere": "Limits our instability statement to a shell enclosing a single star; it gives no option for the Sun.",
+   "changesDesign": true
+  },
+  {
+   "id": "mcinnes2026",
+   "authors": "Colin R. McInnes",
+   "year": 2026,
+   "title": "Stellar engines and Dyson bubbles can be stable",
+   "venue": "Monthly Notices of the Royal Astronomical Society 546(4), stag100",
+   "arxiv": "2603.00203",
+   "url": "https://arxiv.org/abs/2603.00203",
+   "theme": "Stability and dynamics",
+   "access": "full text",
+   "finding": "A uniform reflecting disc held static by radiation pressure is always unstable. A cloud of reflectors dense enough to attenuate sunlight can be passively stable, although scattered light can remove that stability.",
+   "limits": "Ideal rigid reflectors and simplified light transport; requires far lower areal density than photovoltaic collectors.",
+   "usedHere": "Static statites are excluded: the 150 g/m2 collector of our first plan exceeds the levitation limit about 100 to 200 times.",
+   "changesDesign": false
+  },
+  {
+   "id": "wright2014",
+   "authors": "J. T. Wright; B. Mullan; S. Sigurdsson; M. S. Povich",
+   "year": 2014,
+   "title": "The G-HAT Infrared Search for Extraterrestrial Civilizations with Large Energy Supplies. I. Background and Justification",
+   "venue": "The Astrophysical Journal (accepted June 2014)",
+   "arxiv": "1408.1133",
+   "url": "https://arxiv.org/abs/1408.1133",
+   "theme": "Observational searches",
+   "access": "full text",
+   "finding": "Argues that any large energy supply must end as mid-infrared waste heat. A complete shell at 1 AU would radiate the solar luminosity near 255 K, and a swarm that beams power elsewhere is an accepted form.",
+   "limits": "Motivational framework; assumes captured energy is not stored or emitted mainly in other forms.",
+   "usedHere": "Supports explicit waste-heat accounting for collectors, relays and Earth.",
+   "changesDesign": false
+  },
+  {
+   "id": "carrigan2009",
+   "authors": "Richard A. Carrigan Jr",
+   "year": 2009,
+   "title": "IRAS-based whole-sky upper limit on Dyson Spheres",
+   "venue": "The Astrophysical Journal 698, 2075-2086",
+   "doi": "10.1088/0004-637X/698/2/2075",
+   "arxiv": "0811.2376",
+   "url": "https://arxiv.org/abs/0811.2376",
+   "theme": "Observational searches",
+   "access": "abstract",
+   "finding": "Compared IRAS low-resolution spectra with blackbodies from 100 to 600 K across 96% of the sky. Few candidates survived and all were ambiguous. A solar-luminosity sphere was detectable to 300 pc, a volume of about a million Sun-like stars.",
+   "limits": "Dusty stars resemble the target signature, so spectra alone cannot confirm a candidate.",
+   "usedHere": "Context only",
+   "changesDesign": false
+  },
+  {
+   "id": "griffith2015",
+   "authors": "Roger L. Griffith; Jason T. Wright; Jessica Maldonado; Matthew S. Povich; Steinn Sigurdsson; Brendan Mullan",
+   "year": 2015,
+   "title": "The G-HAT Infrared Search for Extraterrestrial Civilizations with Large Energy Supplies. III. The Reddest Extended Sources in WISE",
+   "venue": "The Astrophysical Journal Supplement Series 217, 25",
+   "doi": "10.1088/0067-0049/217/2/25",
+   "arxiv": "1504.03418",
+   "url": "https://arxiv.org/abs/1504.03418",
+   "theme": "Observational searches",
+   "access": "abstract",
+   "finding": "Surveyed about 100,000 galaxies with WISE. None showed more than 85% of its starlight reprocessed to the mid-infrared, and only 50 were consistent with more than 50%.",
+   "limits": "Sensitive only to galaxy-wide energy use; dust-rich star formation produces similar emission.",
+   "usedHere": "Context only",
+   "changesDesign": false
+  },
+  {
+   "id": "boyajian2018",
+   "authors": "Tabetha S. Boyajian and more than 200 co-authors",
+   "year": 2018,
+   "title": "The First Post-Kepler Brightness Dips of KIC 8462852",
+   "venue": "The Astrophysical Journal Letters",
+   "doi": "10.3847/2041-8213/aaa405",
+   "arxiv": "1801.00732",
+   "url": "https://arxiv.org/abs/1801.00732",
+   "theme": "Observational searches",
+   "access": "abstract",
+   "finding": "Four dips of 1 to 2.5% in Tabby's Star during 2017 were deeper at shorter wavelengths. This favours dust much finer than one micrometre and argues against opaque structures.",
+   "limits": "Covers the 2017 dips; the colour of the slow, long-term dimming remained unconstrained.",
+   "usedHere": "Context only",
+   "changesDesign": false
+  },
+  {
+   "id": "suazo2022",
+   "authors": "Matias Suazo; Erik Zackrisson; Jason T. Wright; Andreas Korn; Macy Huston",
+   "year": 2022,
+   "title": "Project Hephaistos I. Upper limits on partial Dyson spheres in the Milky Way",
+   "venue": "Monthly Notices of the Royal Astronomical Society",
+   "doi": "10.1093/mnras/stac280",
+   "arxiv": "2201.11123",
+   "url": "https://arxiv.org/abs/2201.11123",
+   "theme": "Observational searches",
+   "access": "abstract",
+   "finding": "Combined Gaia and WISE photometry. Within 100 pc, fewer than about 1 star in 50,000 could host a 300 K sphere at 90% completion. Limits weaken for lower coverage and greater distance.",
+   "limits": "Low-coverage swarms are hard to separate from natural mid-infrared sources.",
+   "usedHere": "Context only",
+   "changesDesign": false
+  },
+  {
+   "id": "suazo2024",
+   "authors": "Matias Suazo; Erik Zackrisson; Priyatam K. Mahto; Fabian Lundell; Carl Nettelblad; Andreas J. Korn; Jason T. Wright; Suman Majumdar",
+   "year": 2024,
+   "title": "Project Hephaistos - II. Dyson sphere candidates from Gaia DR3, 2MASS, and WISE",
+   "venue": "Monthly Notices of the Royal Astronomical Society",
+   "doi": "10.1093/mnras/stae1186",
+   "arxiv": "2405.02927",
+   "url": "https://arxiv.org/abs/2405.02927",
+   "theme": "Observational searches",
+   "access": "abstract",
+   "finding": "Screened about five million sources and retained seven M dwarfs with unexplained mid-infrared excess as candidates for follow-up. The authors do not present them as detections.",
+   "limits": "Relies on broadband photometry; WISE's coarse resolution allows blending with background sources.",
+   "usedHere": "Context only",
+   "changesDesign": false
+  },
+  {
+   "id": "ren2024",
+   "authors": "Tongtian Ren; Michael A. Garrett; Andrew P. V. Siemion",
+   "year": 2024,
+   "title": "Background Contamination of the Project Hephaistos Dyson Spheres Candidates",
+   "venue": "arXiv preprint",
+   "arxiv": "2405.14921",
+   "url": "https://arxiv.org/abs/2405.14921",
+   "theme": "Observational searches",
+   "access": "abstract",
+   "finding": "Three of the seven Hephaistos candidates lie within about 5 arcseconds of radio sources. Dust-obscured background galaxies can account for their infrared excess, and may explain all seven.",
+   "limits": "Direct radio matches exist for three candidates; the extension to all seven is statistical.",
+   "usedHere": "Context only",
+   "changesDesign": false
+  },
+  {
+   "id": "glaser1968",
+   "authors": "Peter E. Glaser",
+   "year": 1968,
+   "title": "Power from the Sun: Its Future",
+   "venue": "Science 162(3856), 857-861",
+   "doi": "10.1126/science.162.3856.857",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/17769070/",
+   "theme": "Enabling technology",
+   "access": "record only",
+   "finding": "Generally cited as the first engineering proposal for an orbiting solar power station. Bibliographic record confirmed; no abstract is published and the article itself was not read.",
+   "limits": "Not read for this review, so no technical figure is taken from it.",
+   "usedHere": "Context only",
+   "changesDesign": false
+  },
+  {
+   "id": "rodgers2024",
+   "authors": "Erica Rodgers; Ellen Gertsen; Jordan Sotudeh; Carie Mullins; Amanda Hernandez; Hanh Nguyen Le; Phil Smith; Nikolai Joseph",
+   "year": 2024,
+   "title": "Space-Based Solar Power",
+   "venue": "NASA Office of Technology, Policy, and Strategy, Report 20230018600",
+   "url": "https://www.nasa.gov/wp-content/uploads/2024/01/otps-sbsp-report-final-tagged-approved-1-8-24-tagged-v2.pdf",
+   "theme": "Enabling technology",
+   "access": "full text",
+   "finding": "Evaluates two 2 GW geostationary designs. Baselines need 2,321 and 3,960 launches and cost $0.61 and $1.59 per kWh, with launch at 71 to 77% of cost. Hardware is replaced after 10 years.",
+   "limits": "First-order study with 2050 operations; not a NASA endorsement. Combined favourable assumptions reduce cost to several cents per kWh.",
+   "usedHere": "Comparison for collector mass and service life. Our collector is lighter for each m2, which is a risk.",
+   "changesDesign": true
+  },
+  {
+   "id": "ayling2024",
+   "authors": "Alex Ayling; Austin Fikes; Oren S. Mizrahi; Ailec Wu; Raha Riazati; Jesse Brunet; Behrooz Abiri; Florian Bohn; Matan Gal-Katziri; Mohammed Reza M. Hashemi; Sharmila Padmanabhan; Damon Russell; Ali Hajimiri",
+   "year": 2024,
+   "title": "Wireless Power Transfer in Space using Flexible, Lightweight, Coherent Arrays",
+   "venue": "arXiv preprint",
+   "arxiv": "2401.15267",
+   "url": "https://arxiv.org/abs/2401.15267",
+   "theme": "Enabling technology",
+   "access": "abstract",
+   "finding": "Caltech's flexible phased array operated for eight months in low Earth orbit, demonstrated wireless power transfer and steered a beam to Earth that a ground station detected.",
+   "limits": "Demonstrates beam control, not useful delivered power; scale is many orders of magnitude below one Leaf.",
+   "usedHere": "Closest flight heritage for the microwave tiles; supports testing in Earth orbit before anything flies far away.",
+   "changesDesign": false
+  },
+  {
+   "id": "metzger2013",
+   "authors": "Philip T. Metzger; Anthony Muscatello; Robert P. Mueller; James Mantovani",
+   "year": 2013,
+   "title": "Affordable, Rapid Bootstrapping of the Space Industry and Solar System Civilization",
+   "venue": "Journal of Aerospace Engineering 26(2), 18-29",
+   "doi": "10.1061/(ASCE)AS.1943-5525.0000236",
+   "arxiv": "1612.03238",
+   "url": "https://arxiv.org/abs/1612.03238",
+   "theme": "Enabling technology",
+   "access": "abstract",
+   "finding": "Models lunar industry growing from about 12 t of landed equipment over roughly 20 years, first teleoperated, then autonomous. Faster manufacturing gives 40,000 t of assets from 41 t landed.",
+   "limits": "Model result; the authors call for further analysis, and no off-Earth production chain has been demonstrated.",
+   "usedHere": "Making parts in space belongs to the later steps, the arc and beyond.",
+   "changesDesign": true
+  },
+  {
+   "id": "freitas1982",
+   "authors": "Robert A. Freitas Jr.; William P. Gilbreath (editors)",
+   "year": 1982,
+   "title": "Advanced Automation for Space Missions",
+   "venue": "NASA Conference Publication 2255",
+   "url": "https://ntrs.nasa.gov/citations/19830007077",
+   "theme": "Enabling technology",
+   "access": "abstract",
+   "finding": "NASA study of machine intelligence and robotics for space missions. Its companion record covers a self-replicating lunar factory and a proposed demonstration.",
+   "limits": "Conceptual study; only the NTRS record was consulted here, which gives no performance figures.",
+   "usedHere": "Origin of the self-replicating factory concept needed for growth beyond Earth launch.",
+   "changesDesign": false
+  },
+  {
+   "id": "freitas2004",
+   "authors": "Robert A. Freitas Jr.; Ralph C. Merkle",
+   "year": 2004,
+   "title": "Kinematic Self-Replicating Machines",
+   "venue": "Landes Bioscience, Georgetown, Texas",
+   "url": "https://www.molecularassembler.com/KSRM.htm",
+   "theme": "Enabling technology",
+   "access": "contents page",
+   "finding": "Surveys theory and experiment on physical self-replicating systems, including macroscale replicators and NASA's self-replicating lunar factory studies.",
+   "limits": "A survey of concepts and small demonstrations; the contents pages, not every chapter, were consulted.",
+   "usedHere": "Shows that a full sphere depends on replication technology that does not yet exist at industrial scale.",
+   "changesDesign": false
+  }
+ ],
+ "synthesis": [
+  {
+   "title": "What the literature agrees on",
+   "text": "A Dyson sphere is a swarm of independent collectors, not a solid shell. Rigid shells fail on strength and have no restoring force about a single star. All captured energy finally leaves as heat. Complete coverage requires planetary mass, extracted and processed off Earth by largely autonomous industry."
+  },
+  {
+   "title": "What remains disputed",
+   "text": "Build times range from about three decades for Mercury disassembly to more than a century for a Mars-based swarm. The choice of source body differs: Mercury, Mars or the Moon first. Recent stability work also shows that some shells and reflector clouds can be passively stable under restricted conditions, revising the older blanket statement."
+  },
+  {
+   "title": "Where this design follows the literature",
+   "text": "It uses separate collectors, active steering to stay in place, clear heat limits, and a test with a small pair in Earth orbit before anything flies far away. These choices match the meaning of a swarm, published advice on avoiding collisions, and the step by step way of space solar power studies. The ordered arc on Earth\u2019s orbit is a later step."
+  },
+  {
+   "title": "Where this design departs from it",
+   "text": "It launches every collector from Earth, whereas large-scale studies rely on off-Earth material. It adds an laser link over 1.5 million km that no work in this library has demonstrated; at its assumed efficiencies the link passes one fifth of the power. Its collector weighs about 0.20 kg for each m2, dry. That is about 2.6 times lighter than NASA's flat reference design."
+  },
+  {
+   "title": "What nobody has solved",
+   "text": "No published work demonstrates self-replicating industry, off-Earth manufacture of photovoltaic film at scale, power transfer over millions of kilometres, or traffic control for hundreds of thousands of large, light structures. No study in this library integrates all four into one validated programme."
+  },
+  {
+   "title": "What the sky surveys show",
+   "text": "Four decades of infrared data contain no confirmed Dyson sphere. Surveys exclude nearly complete spheres around most nearby stars, but constrain sparse swarms weakly. The seven 2024 candidates are probably affected by background galaxies, and the 2017 dimming of Tabby's Star is best explained by fine dust."
+  }
+ ],
+ "corrections": [
+  {
+   "item": "sphere() default radius",
+   "baseline": "1 AU",
+   "should": "Present the full sphere at 2.13 AU: 1.91e23 kg at 0.15 kg/m2, 0.58 Mercury masses, against 0.13 at 1 AU",
+   "why": "A complete sphere is compatible with life on Earth only beyond Earth's orbit.",
+   "basis": "sourced radius; calculated mass",
+   "source": "peters2025"
+  },
+  {
+   "item": "sphere() area",
+   "baseline": "One geometric layer of collectors gives full coverage",
+   "should": "Label the mass as a lower bound; multiply by an optical depth of several for a complete swarm",
+   "why": "Independent orbits overlap in projection and cannot tile a sphere once.",
+   "basis": "sourced",
+   "source": "wright2023"
+  },
+  {
+   "item": "tPlate() applied to a complete sphere",
+   "baseline": "sides = 2",
+   "should": "sides = 1 for a complete sphere: about 394 K at 1 AU, not 331 K; about 270 K at 2.13 AU. Keep sides = 2 for the ten-year swarm",
+   "why": "In a complete sphere the inner faces receive each other's thermal radiation, so net heat leaves only outward.",
+   "basis": "calculated; consistent with the 390 K dissipative case",
+   "source": "wright2020"
+  },
+  {
+   "item": "programme() attrition",
+   "baseline": "No failure, degradation or replacement",
+   "should": "Add service life. At 10 years, the crash-programme swarm of 110,088 Leaves needs about 11,000 replacements, or 12,500 flights, a year",
+   "why": "NASA's reference study uses a 10-year hardware life.",
+   "basis": "sourced life; calculated rate",
+   "source": "rodgers2024"
+  },
+  {
+   "item": "Leaf areal mass",
+   "baseline": "0.15 kg/m2",
+   "should": "Mark as optimistic and show a sensitivity case near 0.5 kg/m2",
+   "why": "NASA's planar design is about 0.53 kg/m2 (10,000 t over 19 km2). Do not compare launches per megawatt directly: NASA's counts appear to include refuelling flights and replacement hardware.",
+   "basis": "calculated from sourced figures",
+   "source": "rodgers2024"
+  },
+  {
+   "item": "CHAIN on-orbit power conditioning",
+   "baseline": "No separate step",
+   "should": "Add a 0.90 DC-to-DC step, or state that it is included in the 0.20 photovoltaic value",
+   "why": "NASA's efficiency chain carries 0.90 for on-orbit DC-to-DC conversion.",
+   "basis": "sourced",
+   "source": "rodgers2024"
+  },
+  {
+   "item": "Arc One orbit and radiation pressure",
+   "baseline": "Leaves placed exactly on Earth's orbit",
+   "should": "Mean radius about 180,000 km inside Earth's, or drift is about 0.65 degrees a year. The 45 degree tilt also adds about 100 m/s a year along-track that must be controlled",
+   "why": "Radiation pressure offsets 0.36% of solar gravity. Assumes 15% specular reflection.",
+   "basis": "calculated here, not taken from a paper; the governing principle is standard solar sail dynamics",
+   "source": null
+  },
+  {
+   "item": "Collision control",
+   "baseline": "No collision model or disposal rule in model.js",
+   "should": "Assign slots, a relative-velocity limit, empty separation bands and disposal of failed Leaves. Mean spacing is about 470 km if all 110,088 Leaves share a single file",
+   "why": "Uncontrolled dispersion of orbits is the route to a collisional cascade.",
+   "basis": "sourced principle; calculated spacing",
+   "source": "lacki2025"
+  },
+  {
+   "item": "Wording on rigid shells",
+   "baseline": "Risk of stating that every rigid shell is unstable",
+   "should": "State that a rigid shell around a single star has no restoring force and drifts; strength excludes it independently",
+   "why": "Shells enclosing the smaller body of a two-body system can be stable.",
+   "basis": "sourced",
+   "source": "mcinnes2025"
+  },
+  {
+   "item": "Growth beyond year 10",
+   "baseline": "Extrapolating Earth launch to a full sphere",
+   "should": "Use exponential off-Earth manufacture for the full-sphere scenario",
+   "why": "Published full-scale builds depend on feedback growth from planetary material.",
+   "basis": "sourced",
+   "source": "armstrong2013"
+  }
+ ],
+ "citedThroughReview": {
+  "note": "Historical sources described in Wright (2020). The originals were not opened for this review and are not counted among the works.",
+  "via": "wright2020",
+  "items": [
+   {
+    "authors": "Freeman J. Dyson",
+    "year": 1960,
+    "venue": "Science 131, 1667",
+    "role": "Original proposal: a growing energy demand could lead to an artificial biosphere around a star, observable near 10 micrometres."
+   },
+   {
+    "authors": "Freeman J. Dyson",
+    "year": 1960,
+    "venue": "Science 132, 250",
+    "role": "Reply to letters: rejects a monolithic shell and specifies a swarm of bodies on independent orbits."
+   },
+   {
+    "authors": "Olaf Stapledon",
+    "year": 1937,
+    "venue": "Star Maker (Methuen)",
+    "role": "Novel that Dyson credited with the original idea."
+   },
+   {
+    "authors": "N. S. Kardashev",
+    "year": 1964,
+    "venue": "Soviet Astronomy 8, 217",
+    "role": "Energy-use scale; a Type II civilisation commands the full output of its star."
+   },
+   {
+    "authors": "M. D. Papagiannis",
+    "year": 1985,
+    "venue": "IAU Symposium 112, 543-546",
+    "role": "Quantitative case against a rigid sphere on gravitational grounds."
+   },
+   {
+    "authors": "Robert J. Bradbury",
+    "year": "undated",
+    "venue": "Matrioshka Brains (web document)",
+    "role": "Nested spheres intended to maximise computation from a star's luminosity."
+   }
+  ]
+ },
+ "notes": [
+  "Corrections were checked against model.js as modified 2026-12-23 00:00 UTC.",
+  "access values beyond 'full text' and 'abstract': 'record only' (Glaser 1968) and 'contents page' (Freitas and Merkle 2004).",
+  "NASA OTPS mass: the text extraction also returned 1,000 t for the planar design; 10,000 t (executive summary) was used because it is the value consistent with the reported 3,960 launches.",
+  "'Full text' means the open paper was consulted through an extraction tool, in part for the longest documents, not read line by line."
+ ]
+}

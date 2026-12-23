@@ -1,0 +1,50 @@
+/* The research file on phones and tablets. A computer with a mouse and a wide window sees none of this. */
+.cell{display:contents}.onpage,#planTop{display:none}
+#sheet h3:focus{outline:none}
+
+/* touch: one finger on a picture moves the page, one finger on a slider moves only the slider */
+#plan canvas,.hlv canvas{touch-action:manipulation;cursor:auto}#plan .qv canvas{cursor:pointer}.hlc input[type=range]{touch-action:none}
+#sheet{overscroll-behavior:contain;-webkit-overflow-scrolling:touch}#groups,#tabs,.scroll{overscroll-behavior-x:contain}
+
+@media(max-width:760px),(pointer:coarse){
+ #plan{-webkit-text-size-adjust:100%;text-size-adjust:100%;bottom:auto;height:100vh;height:100dvh;touch-action:pan-x pan-y}
+ #sheet small,#sheet .tag,.crit,.risk,.srcs,#sheet .big span,#sheet .strip span,.scroll.tight table,.bk summary small{font-size:14px}
+ #sheet table{font-size:15px}#sheet .srcs{line-height:1.9}
+ .hlc label{font-size:16px;margin:4px 0}.hlc input[type=range]{height:44px}.hlc dt{font-size:14px}
+ .rk .go{min-height:44px!important}#sheet summary{min-height:44px}
+ .onpage{display:block;border:1px solid var(--rule)!important;border-radius:4px;margin:6px 0 16px}
+ #sheet .onpage summary{padding:0 14px;min-height:48px;display:flex;align-items:center;justify-content:space-between;font-size:16px}.onpage summary::-webkit-details-marker{display:none}.onpage summary::after{content:"+";font-size:22px;color:#a3230f}.onpage[open] summary::after{content:"\2212"}
+ .onpage ul{list-style:none;margin:0;padding:0 14px 8px}.onpage button{width:100%;min-height:44px;padding:8px 0;text-align:left;line-height:1.3;color:#a3230f;border-top:1px solid var(--rule)}
+ #planTop:not([hidden]){display:block;position:absolute;z-index:3;right:calc(14px + env(safe-area-inset-right));bottom:calc(14px + env(safe-area-inset-bottom));padding:0 16px;border-radius:4px;background:var(--ink);color:#fff;font-weight:600;font-size:15px;box-shadow:0 2px 12px #11151f40}
+ #sheet{padding-bottom:calc(84px + env(safe-area-inset-bottom))}
+}
+
+@media(max-width:760px){
+ #plan .top{gap:8px;padding:calc(8px + env(safe-area-inset-top)) 12px 6px 16px}#plan .top h2{font-size:23px;white-space:nowrap}
+ #plan #allPdf{margin:0 0 0 auto;max-width:98px;padding:0 9px;white-space:normal;line-height:1.15;text-align:center;justify-content:center}#closePlan{flex:none}
+ #groups{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;padding:2px 12px 4px}#groups::-webkit-scrollbar,#tabs::-webkit-scrollbar{display:none}
+ #groups button{flex:none;font-size:15px;padding:0 13px}#plan .dbgroups{flex:none}
+ #sheet{padding-top:18px}
+ #sheet .stack{font-size:16px}.stack td{grid-template-columns:5.8em 1fr;gap:0 10px}.stack td::before{font-size:14px;line-height:1.35;padding-top:2px;overflow-wrap:break-word;hyphens:auto}.stack .cell{display:block;overflow-wrap:break-word}
+ .stack tr{padding:12px 0}.stack tr[hidden]{display:none}
+ .filter select{flex:1 1 140px}#sheet table:not(.stack) td,#sheet table:not(.stack) th{padding-right:8px}#sheet table:not(.stack) :is(td,th):last-child{padding-right:0}
+ #sheet .big{grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:16px 14px}#sheet .big b{font-size:28px}
+ .risk{grid-template-columns:auto repeat(5,minmax(0,1fr))}.risk .lk{display:none}.risk>.x:first-child::before{content:"Likelihood"}.risk .x{padding:0 6px 0 0;justify-content:flex-start}.risk .x:has(.lk){justify-content:center;padding:0}
+ .scroll>svg{min-width:1120px!important}
+ #sheet .scroll{margin-bottom:14px}
+ .tl .tag{max-width:none}
+ .year{grid-template-columns:1fr}.sheets{grid-template-columns:1fr}
+ .org{grid-template-columns:1fr}
+ .asks summary{grid-template-columns:1fr}.asks summary .tag{grid-column:1;grid-row:auto;justify-self:start;white-space:normal}
+}
+/* the picture of a small simulator stays in view while the sliders below it are used */
+@media(max-width:760px) and (min-height:700px){#sheet :is([data-lab=beam],[data-lab=air],[data-sim]) .hlv{position:sticky;top:-19px;z-index:1;background:var(--paper);padding:6px 0 4px;box-shadow:0 8px 8px -8px #11151f30}#sheet :is([data-lab=beam],[data-lab=air],[data-sim]) .hls{min-height:0;margin:6px 0 4px!important;font-size:15px;line-height:1.35}}
+
+/* a phone on its side: one line for the topics and the buttons, more room for the text */
+@media(max-height:500px) and (min-width:561px) and (max-width:1000px){
+ #plan{display:grid;grid-template-columns:minmax(0,1fr) auto;grid-template-rows:auto auto minmax(0,1fr)}#plan .top{grid-area:1/2;padding:calc(4px + env(safe-area-inset-top)) calc(12px + env(safe-area-inset-right)) 2px 6px;gap:8px}
+ #plan .top h2{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}#plan #allPdf{margin:0;font-size:14px;padding:0 10px}
+ #plan .dbgroups{grid-area:1/1;align-self:end}#groups{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;padding:0 6px 2px calc(12px + env(safe-area-inset-left))}#groups::-webkit-scrollbar{display:none}#groups button{flex:none;font-size:15px;padding:0 12px}
+ #plan .dbtabs{grid-area:2/1/3/3}#tabs{padding-left:calc(8px + env(safe-area-inset-left))}
+ #sheet{grid-area:3/1/4/3;padding:14px calc(20px + env(safe-area-inset-right)) calc(72px + env(safe-area-inset-bottom)) calc(20px + env(safe-area-inset-left))}
+}

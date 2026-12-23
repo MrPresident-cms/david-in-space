@@ -1,0 +1,17 @@
+{
+  "name": "Arc One team",
+  "idea": "The design as it is today, with honest weights",
+  "where_do_the_numbers_come_from": "Design book, page 14.6, and research/solve2/weight.py",
+  "film_width_m": 245,
+  "parts_kg": {
+    "film": 4100,
+    "booms": 1500,
+    "body": 1500,
+    "engines": 1500,
+    "tanks": 600,
+    "laser_frame": 1100,
+    "cooling": 4400,
+    "power": 700,
+    "control": 500
+  }
+}

@@ -1,0 +1,599 @@
+{
+ "date": "2026-12-23",
+ "basis": "Our first plan (700 m): model at the time of writing: 110,088 collectors, 125,100 flights, 566 GW with all on station, 16% of mean world electric power.",
+ "statusKey": {
+  "adopted": "already in model.js or the named file",
+  "approved": "approved by the owner, to be applied",
+  "open": "needs an owner decision or a lead's work",
+  "deferred": "moved to the next design issue"
+ },
+ "modelChanges": [
+  {
+   "path": "PLAN.scenarios[0].flights",
+   "label": "Flight profile",
+   "from": [
+    0,
+    0,
+    200,
+    2000,
+    8000,
+    20000,
+    40000,
+    60000,
+    75000,
+    75000
+   ],
+   "to": [
+    0,
+    0,
+    100,
+    600,
+    2400,
+    7000,
+    15000,
+    25000,
+    35000,
+    40000
+   ],
+   "why": "The first profile had no industrial precedent. The new one follows pad count and launches per pad.",
+   "source": "launch.json",
+   "status": "adopted"
+  },
+  {
+   "path": "LEAF.isp",
+   "label": "Thruster specific impulse",
+   "from": 3000,
+   "to": 2500,
+   "why": "No argon Hall thruster was found that meets the first value.",
+   "source": "launch.json",
+   "status": "adopted"
+  },
+  {
+   "path": "LEAF.epEff",
+   "label": "Thruster efficiency",
+   "from": 0.6,
+   "to": 0.5,
+   "why": "Consistent with 2,500 s on argon.",
+   "source": "launch.json",
+   "status": "adopted"
+  },
+  {
+   "path": "LEAF.tilt",
+   "label": "Collector attitude",
+   "from": 0,
+   "to": 45,
+   "why": "The rear face must see the relays near Earth. This keeps 71% of the sunlight.",
+   "source": "power.json, science.json",
+   "status": "adopted"
+  },
+  {
+   "path": "PLAN.arc",
+   "label": "Position of the arc",
+   "from": [
+    2,
+    12
+   ],
+   "to": [
+    8,
+    10
+   ],
+   "why": "Beam recoil balances most of Earth's gravity and the reflection force. Station-keeping is at most 74 m/s a year.",
+   "source": "science.json",
+   "status": "adopted"
+  },
+  {
+   "path": "CHAIN.dcdc.eff",
+   "label": "On-orbit DC-to-DC conversion",
+   "from": null,
+   "to": 0.9,
+   "why": "The laser efficiency excludes this step.",
+   "source": "power.json; NASA factor via library.json, original not checked",
+   "status": "adopted"
+  },
+  {
+   "path": "CHAIN.link.eff",
+   "label": "Optical beam collection",
+   "from": 0.85,
+   "to": 0.7,
+   "why": "Ideal optics with 50 m apertures collect 73 to 80% at 8 to 10 degrees, before pointing errors.",
+   "source": "power.json, engineering judgement",
+   "status": "adopted"
+  },
+  {
+   "path": "CHAIN.rf.eff",
+   "label": "DC-to-RF conversion",
+   "from": 0.75,
+   "to": 0.6,
+   "why": "The best amplifier value found at 5.8 GHz is 60.3%.",
+   "source": "power.json",
+   "status": "adopted"
+  },
+  {
+   "path": "CHAIN.path.eff",
+   "label": "Microwave beam collection",
+   "from": 0.85,
+   "to": 0.82,
+   "why": "The main lobe holds about 84% of the power before atmospheric loss.",
+   "source": "power.json",
+   "status": "adopted"
+  },
+  {
+   "path": "CHAIN.rect.eff",
+   "label": "Rectenna and grid conversion",
+   "from": 0.82,
+   "to": 0.74,
+   "why": "The first value excluded conversion to alternating current.",
+   "source": "power.json",
+   "status": "adopted"
+  },
+  {
+   "path": "PLAN.worldElecTWh",
+   "label": "World electricity reference",
+   "from": 30850,
+   "to": 31750,
+   "why": "Updated to 2025 generation.",
+   "source": "power.json, derived from Ember data",
+   "status": "adopted"
+  },
+  {
+   "path": "programme() onStation",
+   "label": "Commissioning lag",
+   "from": "launch year",
+   "to": "one year after launch",
+   "why": "Spiral ascent and phasing take 11 to 14 months.",
+   "source": "launch.json",
+   "status": "adopted"
+  },
+  {
+   "path": "FULL_R",
+   "label": "Full-sphere radius",
+   "from": "1 au",
+   "to": "2.13 au",
+   "why": "A complete sphere is compatible with life on Earth only beyond Earth's orbit.",
+   "source": "library.json, Peters 2025",
+   "status": "adopted"
+  },
+  {
+   "path": "LEAF.epPower",
+   "label": "Propulsion power",
+   "from": 4000000,
+   "to": 3000000,
+   "why": "Approved from the transport board. Lower power reduces mass and waste heat; thrust becomes 122 N.",
+   "source": "board-transport.json",
+   "status": "adopted"
+  },
+  {
+   "path": "LEAF.dv",
+   "label": "Transfer and station-keeping delta-v",
+   "from": 8000,
+   "to": 8720,
+   "why": "Follows from 31.4 t of argon at 2,500 s and the current dry mass. Recalculate if dry mass changes.",
+   "source": "calculated from the approved argon load",
+   "status": "adopted"
+  },
+  {
+   "path": "LEAF.massLaunch",
+   "label": "Launch mass",
+   "from": 107000,
+   "to": 107800,
+   "why": "Includes argon for 15 years of station-keeping with the power link off.",
+   "source": "board-transport.json",
+   "status": "adopted"
+  },
+  {
+   "path": "PLAN.releaseAltKm (new)",
+   "label": "Release orbit",
+   "from": "500 km",
+   "to": "350 km, dawn-dusk Sun-synchronous",
+   "why": "Payload rises by 5.6 t, and failed units decay within 0.6 to 4 years. Thrust must begin within one day.",
+   "source": "board-transport.json",
+   "status": "approved"
+  },
+  {
+   "path": "LEAF.spiralArea (new)",
+   "label": "Membrane open during ascent",
+   "from": "full membrane",
+   "to": 18400,
+   "why": "Two opposed quadrants are partly open. Full deployment takes place on station.",
+   "source": "board-transport.json",
+   "status": "approved"
+  },
+  {
+   "path": "CHAIN.slew (new)",
+   "label": "Relay slewing loss",
+   "from": null,
+   "to": 0.9,
+   "why": "A two-faced relay cannot face the arc and a rotating Earth together. Output falls from 566 to 509 GW. Recommended.",
+   "source": "power.json",
+   "status": "open"
+  },
+  {
+   "path": "CHAIN.crossing (new)",
+   "label": "Beam inhibit during Earth crossings",
+   "from": null,
+   "to": 0.975,
+   "why": "Transmission stops when Earth blocks or lies behind the relay. The logistics lead calculates 1.5 to 1.9%; 2.5% is the board's upper bound. With slewing, output becomes 496 GW. Recommended.",
+   "source": "board-systems.json",
+   "status": "open"
+  },
+  {
+   "path": "leafGrid label (new)",
+   "label": "Average output over ten years",
+   "from": 1,
+   "to": 0.79,
+   "why": "5.14 MW is initial output. With slewing, crossings and ageing, the ten-year average is about 392 GW. Recommended for energy and cost figures.",
+   "source": "radiation.json",
+   "status": "open"
+  },
+  {
+   "path": "PLAN.relayOrbit (new)",
+   "label": "Relay orbit",
+   "from": "geostationary",
+   "to": "geosynchronous, inclined 20 degrees, two rings of 625",
+   "why": "The geostationary ring lacks control positions for 1,250 relays. Recommended as working assumption until a closed-loop orbit study confirms it.",
+   "source": "logistics.json",
+   "status": "open"
+  },
+  {
+   "path": "programme() attrition",
+   "label": "Replacement of collectors",
+   "from": "none",
+   "to": "2% annual loss and 10-year life",
+   "why": "About 11,000 replacements a year are needed after completion. Recommended as a separate line, not a change to the ten-year count.",
+   "source": "board-systems.json, library.json",
+   "status": "open"
+  },
+  {
+   "path": "tPlate() for the full sphere",
+   "label": "Full-sphere temperature",
+   "from": "two-sided",
+   "to": "one-sided",
+   "why": "Heat leaves a complete sphere only outward: about 270 K at 2.13 au. Recommended where the full sphere is shown.",
+   "source": "library.json, Wright 2020",
+   "status": "open"
+  }
+ ],
+ "disagreements": [
+  {
+   "topic": "Arc angles",
+   "sides": [
+    "Launch lead: 5 to 15 degrees",
+    "Chief scientist: 8 to 10 degrees"
+   ],
+   "ruling": "8 to 10 degrees",
+   "why": "Only the second value includes tilt, beam recoil and the reflection force."
+  },
+  {
+   "topic": "Number of rectennas and relays",
+   "sides": [
+    "Power lead: 6,660, for 3.47 TW",
+    "Materials lead: 1,600, for 0.72 TW"
+   ],
+   "ruling": "About 1,250 of each",
+   "why": "Both were correct for their model version. The current model gives 566 GW at 454 MW per site."
+  },
+  {
+   "topic": "Relay cooling",
+   "sides": [
+    "Systems board: at least 40% more area, or sunshades",
+    "Power lead: slewing attitude with solar-selective coatings"
+   ],
+   "ruling": "Slewing and coatings in this issue; area and sunshades stay open",
+   "why": "Two leads calculate about 93 °C with coatings. The 140 °C case needs a face square to the Sun. Coating performance is assumed."
+  },
+  {
+   "topic": "Relay mass",
+   "sides": [
+    "Power lead: about 197,000 t",
+    "Materials lead: about 1.1 million t with tugs"
+   ],
+   "ruling": "Publish the materials figure as the allocation",
+   "why": "The lower value covers membrane at 150 g/m² only. It omits structure, microwave equipment and tugs."
+  },
+  {
+   "topic": "Collisions during ascent",
+   "sides": [
+    "Programme manager: 24,000 tracked objects",
+    "Launch lead: 36,000 objects over 10 cm"
+   ],
+   "ruling": "Use the launch and transport board values",
+   "why": "The higher count is more cautious. Both counts remain unverified."
+  },
+  {
+   "topic": "Service life",
+   "sides": [
+    "Chief scientist: argon for 15 years",
+    "Literature lead: hardware life of 10 years"
+   ],
+   "ruling": "Plan for 10-year hardware life; carry argon for 15",
+   "why": "Argon then covers late replacement. The replacement rate must follow the shorter life."
+  },
+  {
+   "topic": "Thrusters to procure",
+   "sides": [
+    "Procurement and materials leads: 30 running",
+    "Hardware specification: 40 installed"
+   ],
+   "ruling": "40 per collector, 1.41 million in the peak year",
+   "why": "Supply must cover installed units, including the ten in reserve."
+  },
+  {
+   "topic": "Energy storage",
+   "sides": [
+    "Client question: batteries in orbit or on the Moon",
+    "Logistics lead: batteries at the rectennas"
+   ],
+   "ruling": "Store on Earth: 654 GWh, about 523 MWh per site",
+   "why": "This covers blocking periods of about 70 minutes. Orbital storage would need about 7,200 t of batteries on each relay."
+  },
+  {
+   "topic": "Delta-v margin",
+   "sides": [
+    "Transport board: 250 m/s",
+    "Launch lead: 190 m/s; chief scientist: 222 m/s"
+   ],
+   "ruling": "Publish 190 m/s",
+   "why": "The lowest independent value is used. It excludes steering losses, avoidance manoeuvres and disposal."
+  },
+  {
+   "topic": "Workforce",
+   "sides": [
+    "Materials lead: 3.8 million, direct jobs",
+    "Programme manager: 5.4 million, all trades"
+   ],
+   "ruling": "5.4 million",
+   "why": "The first figure left out several support trades and has been withdrawn."
+  },
+  {
+   "topic": "Start of volume production",
+   "sides": [
+    "Systems board: none before the year 3 link decision",
+    "Procurement lead: 48-month items ordered in year 1"
+   ],
+   "ruling": "Order in year 1 only what both designs use. Order laser and relay lines in funded stages.",
+   "why": "Waiting for the decision would move the first laser volume to the end of year 7. The staged order carries financial risk."
+  },
+  {
+   "topic": "Accountability for power converters",
+   "sides": [
+    "Programme manager: propulsion",
+    "Procurement lead: power systems"
+   ],
+   "ruling": "Chief power systems engineer",
+   "why": "About 90 of 94 MW per collector feeds the lasers."
+  }
+ ],
+ "boardChanges": [
+  {
+   "board": "transport",
+   "item": "Plume strikes the collector's own membrane",
+   "recommendation": "Accept",
+   "status": "partly approved",
+   "note": "Partial opening is approved. The single thrust frame waits for the next design issue, so impingement is not yet resolved."
+  },
+  {
+   "board": "transport",
+   "item": "Full deployment on station",
+   "recommendation": "Accept",
+   "status": "approved",
+   "note": "Demonstrate first on test articles in high Earth orbit."
+  },
+  {
+   "board": "transport",
+   "item": "Release at 350 km",
+   "recommendation": "Accept",
+   "status": "approved",
+   "note": "A polar-capable coastal site is required."
+  },
+  {
+   "board": "transport",
+   "item": "3 MW propulsion and 31.4 t of argon",
+   "recommendation": "Accept",
+   "status": "approved",
+   "note": "Thrust is 122 N."
+  },
+  {
+   "board": "transport",
+   "item": "150 thrusters of 20 kW with direct drive",
+   "recommendation": "Accept in principle",
+   "status": "deferred",
+   "note": "Peak demand becomes 5.3 million a year without spares, or about 7 million with one third spare. Procurement supports it if acceptance uses sampling."
+  },
+  {
+   "board": "transport",
+   "item": "16 rear station-keeping units",
+   "recommendation": "Accept",
+   "status": "deferred",
+   "note": "Until fitted, 15-year station-keeping cannot be claimed."
+  },
+  {
+   "board": "transport",
+   "item": "Active cooling of two argon tanks",
+   "recommendation": "Accept",
+   "status": "open",
+   "note": "Without it, the board calculates loss of the reserve within about three years."
+  },
+  {
+   "board": "transport",
+   "item": "Launch simulation uses the wrong azimuth",
+   "recommendation": "Accept",
+   "status": "open",
+   "note": "Use a polar azimuth, 350 km and 108 t payload."
+  },
+  {
+   "board": "systems",
+   "item": "Stewards in pairs with 10% spares",
+   "recommendation": "Accept",
+   "status": "approved",
+   "note": "About 1,210 vehicles."
+  },
+  {
+   "board": "systems",
+   "item": "Three approval tiers for robotic work",
+   "recommendation": "Accept",
+   "status": "adopted in programme.json",
+   "note": "Automatic, one operator, or two operators with a safety officer."
+  },
+  {
+   "board": "systems",
+   "item": "Command-loss timer",
+   "recommendation": "Accept",
+   "status": "adopted in programme.json",
+   "note": "The proposed 14 days is an assumption to be tested."
+  },
+  {
+   "board": "systems",
+   "item": "All documents describe one programme",
+   "recommendation": "Accept",
+   "status": "adopted",
+   "note": "programme.json is generated from model.js."
+  },
+  {
+   "board": "systems",
+   "item": "Renewal cost after ten years",
+   "recommendation": "Accept",
+   "status": "open",
+   "note": "Add to materials, business and launch totals."
+  },
+  {
+   "board": "systems",
+   "item": "Earth-orbit-only programme as an alternative",
+   "recommendation": "Accept",
+   "status": "open",
+   "note": "It delivers about 2.7 times more per collector on average. It should be shown beside Arc One."
+  },
+  {
+   "board": "systems",
+   "item": "Beam forms only towards a relay beacon",
+   "recommendation": "Accept",
+   "status": "approved",
+   "note": "Includes international inspection of the hardware."
+  },
+  {
+   "board": "systems",
+   "item": "Inhibit during Earth crossings",
+   "recommendation": "Accept",
+   "status": "approved",
+   "note": "The output loss is not yet in the model."
+  },
+  {
+   "board": "systems",
+   "item": "Disposal reserve and disposal orbit",
+   "recommendation": "Accept",
+   "status": "open",
+   "note": "The 150 kg reserve fits the argon load. The orbit is not defined."
+  },
+  {
+   "board": "systems",
+   "item": "Command keys for groups of 1,000 collectors",
+   "recommendation": "Accept",
+   "status": "adopted in programme.json",
+   "note": "Software updates reach 1% of units a day in the first week."
+  },
+  {
+   "board": "systems",
+   "item": "Tapered microwave pattern",
+   "recommendation": "Accept",
+   "status": "open",
+   "note": "The present side lobe of 10.9 W/m² exceeds the public level of 10 W/m²."
+  },
+  {
+   "board": "systems",
+   "item": "Sky brightness",
+   "recommendation": "Accept",
+   "status": "partly approved",
+   "note": "Full deployment on station removes the brightest phase. A brightness limit is still needed."
+  },
+  {
+   "board": "systems",
+   "item": "More relay area or sunshades",
+   "recommendation": "Defer",
+   "status": "deferred",
+   "note": "See the relay cooling ruling."
+  },
+  {
+   "board": "systems",
+   "item": "Microwave rear face developed in parallel",
+   "recommendation": "Accept",
+   "status": "adopted in programme.json",
+   "note": "It is the only fallback if the optical link fails."
+  }
+ ],
+ "openRisks": [
+  {
+   "title": "Membrane ageing",
+   "text": "Output figures need ageing of 1.5% a year. At an assumed 10% a year for present perovskites, about 27% of power remains after ten years.",
+   "owner": "Head of materials and supply chain"
+  },
+  {
+   "title": "Station-keeping margin",
+   "text": "Only about 190 m/s remains after 15 years. If film reflection is mirror-like, argon lasts about 11 years with the link off.",
+   "owner": "Chief spacecraft engineer"
+  },
+  {
+   "title": "Relay propulsion",
+   "text": "Each relay needs about 34 t of transfer argon and 3 to 4 t a year. Neither is in the relay mass or cost.",
+   "owner": "Chief power systems engineer"
+  },
+  {
+   "title": "Ground storage cost",
+   "text": "About US$58 billion of batteries is absent from the cost total.",
+   "owner": "Head of ground energy systems"
+  },
+  {
+   "title": "Power converter mass",
+   "text": "Converting 89.6 MW per collector could weigh about 18 t at 5 kW/kg, against 2 t allocated. Voltage matching could avoid this but is unvalidated.",
+   "owner": "Chief power systems engineer"
+  },
+  {
+   "title": "Plume impingement",
+   "text": "The present thruster layout fires partly into the membrane. The board calculates 49% impingement until the frame is redesigned.",
+   "owner": "Chief spacecraft engineer"
+  },
+  {
+   "title": "Laser diode production",
+   "text": "Peak demand is about 330 times an unverified estimate of present world output.",
+   "owner": "Head of procurement"
+  },
+  {
+   "title": "Areal density",
+   "text": "The collector is assumed at 0.15 kg/m². A NASA reference design is about 0.53 kg/m².",
+   "owner": "Chief spacecraft engineer"
+  },
+  {
+   "title": "Launch vehicle payload",
+   "text": "The collector needs 107.8 t delivered to a polar orbit. About 52 t is the largest payload confirmed for this vehicle class.",
+   "owner": "Chief launch vehicle engineer"
+  },
+  {
+   "title": "Lead times",
+   "text": "Volume lines need 36 to 48 months, but the first full-scale collector is due in year 3. Demonstration lots must bridge the gap.",
+   "owner": "Head of procurement"
+  },
+  {
+   "title": "Missing suppliers",
+   "text": "No supplier was found at specification for membrane, booms, 100 kW thrusters, microwave tubes, relays or servicing vehicles.",
+   "owner": "Head of procurement"
+  },
+  {
+   "title": "Optical power link",
+   "text": "No link of comparable range or power has been demonstrated. Collectors at the arc have no other means of returning power.",
+   "owner": "Chief power systems engineer"
+  },
+  {
+   "title": "Case for the arc",
+   "text": "Direct microwave transmission from Earth orbit gives more energy per collector, and ground solar costs less. The arc is justified as preparation for a larger swarm.",
+   "owner": "Programme manager"
+  },
+  {
+   "title": "Atmosphere",
+   "text": "No study of 40,000 heavy-lift launches a year was found. Results could cap the flight rate.",
+   "owner": "Chief safety engineer"
+  },
+  {
+   "title": "Unverified figures",
+   "text": "Several lead files contain recalled values, marked unverified. They support no decision on their own.",
+   "owner": "All leads"
+  }
+ ]
+}

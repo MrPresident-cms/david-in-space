@@ -1,0 +1,64 @@
+{
+ "about": "Numbers for the public page 'Why so close to Earth?'. The rows and the chain are copied from data/laserlink.json, which stays private. test/pack.py stops if they differ.",
+ "steps": [
+  [
+   "A plain frame, 3.3 m wide",
+   "First L1 design: 3.3 m, even light",
+   0.0,
+   54,
+   60,
+   67
+  ],
+  [
+   "A bigger frame, 5.5 m wide",
+   "Bigger mirror only: 5.5 m",
+   11.0,
+   55,
+   63,
+   72
+  ],
+  [
+   "The frame we chose: 4 m, 19 lasers, a dimmer edge and a correcting mirror",
+   "New design: 4 m, 19 lasers, dimmer edge, corrected",
+   100.0,
+   73,
+   78,
+   83
+  ],
+  [
+   "The same, but only as smooth as the mirror of the Webb telescope",
+   "The same, but only as smooth as the Webb telescope",
+   32.3,
+   60,
+   67,
+   75
+  ]
+ ],
+ "chain": {
+  "active_area": 0.95,
+  "solar_cells": 0.2,
+  "power_electronics": 0.9,
+  "pump_diodes": 0.6,
+  "fibre": 0.97,
+  "laser": 0.85,
+  "lands_on_relay": 0.7,
+  "relay_cells": 0.5,
+  "microwave_maker": 0.6,
+  "down_to_earth": 0.82,
+  "ground_station": 0.74
+ },
+ "sources": [
+  [
+   "Student project at Georgia Tech, 2011: collectors at the same balance point",
+   "https://propagation.ece.gatech.edu/ECE6390/project/Fall2011/group7/DeathRaytheorp/Website/Orbit.html"
+  ],
+  [
+   "US patent from 1981: solar power with a relay satellite",
+   "https://patents.google.com/patent/US4305555A/en"
+  ],
+  [
+   "Webb telescope: performance in flight",
+   "https://arxiv.org/pdf/2207.05632"
+  ]
+ ]
+}

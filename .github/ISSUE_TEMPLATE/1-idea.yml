@@ -1,0 +1,21 @@
+name: I have an idea
+description: One sentence is enough. Strange ideas are welcome.
+body:
+  - type: input
+    id: f0
+    attributes:
+      label: "Which problem? For example P-04"
+    validations:
+      required: true
+  - type: textarea
+    id: f1
+    attributes:
+      label: "Your idea"
+    validations:
+      required: true
+  - type: textarea
+    id: f2
+    attributes:
+      label: "What could go wrong with it?"
+    validations:
+      required: false

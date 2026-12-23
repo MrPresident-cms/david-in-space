@@ -1,0 +1,1310 @@
+{
+ "note": "Concept organisation. No named position is filled and no body has been contacted. Our own staffing figures are calculated from assumptions or assumed.",
+ "lessons": [
+  {
+   "title": "Four mission directorates",
+   "text": "NASA groups its work into research and technology, human spaceflight, science and mission support. The programme uses nine directorates because it also manufactures and supplies power."
+  },
+  {
+   "title": "Independent technical authority",
+   "text": "NASA keeps separate offices for engineering, safety and health. The programme keeps engineering and safety authorities outside the delivery line, so schedule pressure cannot overrule them."
+  },
+  {
+   "title": "One deliberate difference",
+   "text": "NASA's Associate Administrator is now also Chief Engineer. The programme keeps these posts separate, because one person would hold both schedule and technical judgement."
+  },
+  {
+   "title": "One speciality per centre",
+   "text": "NASA gives each centre a focus, such as space launch at Kennedy. The programme assigns each centre one product and one accountable director."
+  },
+  {
+   "title": "Contractors in large numbers",
+   "text": "NASA cites more than 40,000 contractors. The programme also contracts most manufacturing, but employs its own inspectors, flight controllers and interface engineers."
+  },
+  {
+   "title": "Keep essential skills in house",
+   "text": "NASA is converting some long-term contractor posts to staff posts. The programme employs launch, operations and essential engineering staff directly from the start."
+  },
+  {
+   "title": "Retain experienced staff",
+   "text": "About a fifth of NASA's civil servants applied to leave in 2025. The programme pairs every specialist post with a trained deputy."
+  },
+  {
+   "title": "Front room and back room",
+   "text": "NASA controllers certify in a support room before the main control room. The programme uses the same two steps, and tests candidates with simulated failures at each."
+  },
+  {
+   "title": "No astronauts",
+   "text": "NASA's control room includes a crew communicator, life support and spacewalk officers. The programme replaces them with autonomy, servicing robot and power beam positions."
+  },
+  {
+   "title": "Launch as a production line",
+   "text": "NASA prepares each Moon launch as a single campaign. A peak near 110 flights a day requires airline-style shifts, turnaround crews and standard work."
+  },
+  {
+   "title": "Mechanics are named early",
+   "text": "NASA contracts list mechanics, machinists, riggers, welders and millwrights as distinct trades. The programme plans training places for each trade before factories open."
+  }
+ ],
+ "structure": [
+  {
+   "id": "hq-programme",
+   "level": "Headquarters",
+   "name": "Programme office",
+   "modelledOn": "NASA Office of the Administrator",
+   "mission": "Holds the budget, master schedule and technical baseline, and decides at each key decision point.",
+   "headRole": "Programme manager",
+   "unitsUnder": [
+    "Integrated master schedule",
+    "Configuration and interface control",
+    "Cost and earned value",
+    "Risk management"
+   ]
+  },
+  {
+   "id": "hq-engineering",
+   "level": "Headquarters",
+   "name": "Engineering technical authority",
+   "modelledOn": "NASA Office of the Chief Engineer",
+   "mission": "Approves technical standards and deviations independently of the delivery directorates.",
+   "headRole": "Chief engineer",
+   "unitsUnder": [
+    "Standards and deviations",
+    "Independent design review",
+    "Engineering investigation team"
+   ]
+  },
+  {
+   "id": "hq-safety",
+   "level": "Headquarters",
+   "name": "Safety and mission assurance authority",
+   "modelledOn": "NASA Office of Safety and Mission Assurance",
+   "mission": "Independently accepts or refuses risk, and may stop any launch, production line or power beam.",
+   "headRole": "Chief safety engineer",
+   "unitsUnder": [
+    "System safety",
+    "Quality assurance policy",
+    "Mishap investigation",
+    "Beam and environmental safety"
+   ]
+  },
+  {
+   "id": "hq-health",
+   "level": "Headquarters",
+   "name": "Occupational health authority",
+   "modelledOn": "NASA Office of the Chief Health and Medical Officer",
+   "mission": "Protects ground staff and the public from chemical, noise, laser and microwave exposure. No crew medicine is required.",
+   "headRole": "Chief occupational physician",
+   "unitsUnder": [
+    "Industrial hygiene",
+    "Exposure monitoring",
+    "Fatigue and shift health"
+   ]
+  },
+  {
+   "id": "hq-governance",
+   "level": "Headquarters",
+   "name": "Governance and international relations",
+   "modelledOn": "NASA general counsel and international relations functions",
+   "mission": "Manages treaties, spectrum, export control, liability and shared international shutdown authority.",
+   "headRole": "General counsel",
+   "unitsUnder": [
+    "Treaties and liability",
+    "Spectrum coordination",
+    "Export control",
+    "Command security policy"
+   ]
+  },
+  {
+   "id": "d-science",
+   "level": "Directorate",
+   "name": "Science and astrodynamics directorate",
+   "modelledOn": "NASA Science Mission Directorate",
+   "mission": "Provides orbit models, solar data and space-weather forecasts, and checks physical claims.",
+   "headRole": "Chief scientist",
+   "unitsUnder": [
+    "Astrodynamics",
+    "Heliophysics",
+    "Space weather",
+    "Atmospheric effects"
+   ]
+  },
+  {
+   "id": "d-spacecraft",
+   "level": "Directorate",
+   "name": "Collector spacecraft directorate",
+   "modelledOn": "JPL flight project organisation",
+   "mission": "Designs and qualifies the 700 m collector spacecraft (Leaf).",
+   "headRole": "Chief spacecraft engineer",
+   "unitsUnder": [
+    "Membrane and booms",
+    "Spacecraft bus",
+    "Electric propulsion",
+    "Guidance, navigation and control"
+   ]
+  },
+  {
+   "id": "d-materials",
+   "level": "Directorate",
+   "name": "Materials and supply chain directorate",
+   "modelledOn": "NASA Office of Procurement",
+   "mission": "Qualifies suppliers and secures materials, parts and strategic stock.",
+   "headRole": "Head of materials and supply chain",
+   "unitsUnder": [
+    "Supplier quality",
+    "Bulk procurement",
+    "Logistics",
+    "Labour standards audit"
+   ]
+  },
+  {
+   "id": "d-manufacturing",
+   "level": "Directorate",
+   "name": "Manufacturing directorate",
+   "modelledOn": "Michoud Assembly Facility operations",
+   "mission": "Builds plants and turns approved designs into accepted collectors at rate.",
+   "headRole": "Head of production",
+   "unitsUnder": [
+    "Industrial engineering",
+    "Tooling and automation",
+    "Assembly and integration",
+    "Trade training school"
+   ]
+  },
+  {
+   "id": "d-launch",
+   "level": "Directorate",
+   "name": "Launch systems and spaceports directorate",
+   "modelledOn": "NASA Kennedy ground systems programme",
+   "mission": "Prepares, launches, recovers and turns around launch vehicles.",
+   "headRole": "Chief launch vehicle engineer",
+   "unitsUnder": [
+    "Vehicle processing",
+    "Pads and propellants",
+    "Launch control",
+    "Recovery and refurbishment"
+   ]
+  },
+  {
+   "id": "d-power",
+   "level": "Directorate",
+   "name": "Power conversion and transmission directorate",
+   "modelledOn": "NASA Research and Technology Mission Directorate",
+   "mission": "Develops the optical power link, relay stations in geostationary orbit and microwave transmitters.",
+   "headRole": "Chief power systems engineer",
+   "unitsUnder": [
+    "Photovoltaics",
+    "Laser systems",
+    "Relay stations",
+    "Microwave transmitters"
+   ]
+  },
+  {
+   "id": "d-ground",
+   "level": "Directorate",
+   "name": "Rectennas and grid integration directorate",
+   "modelledOn": "No NASA equivalent; electricity grid operators",
+   "mission": "Builds ground receiving sites (rectennas) and connects them to national grids.",
+   "headRole": "Head of ground energy systems",
+   "unitsUnder": [
+    "Rectenna construction",
+    "Grid interconnection",
+    "Storage",
+    "Exclusion zones"
+   ]
+  },
+  {
+   "id": "d-robotics",
+   "level": "Directorate",
+   "name": "Robotics and autonomy directorate",
+   "modelledOn": "JPL robotics section",
+   "mission": "Develops the uncrewed servicing vehicle (Steward), its manipulators and onboard autonomy.",
+   "headRole": "Head of robotics",
+   "unitsUnder": [
+    "Servicing vehicles",
+    "Manipulators and tools",
+    "Autonomy software",
+    "Simulation and test yard"
+   ]
+  },
+  {
+   "id": "d-operations",
+   "level": "Directorate",
+   "name": "Mission operations directorate",
+   "modelledOn": "NASA Johnson flight operations",
+   "mission": "Controls the collector fleet, relay stations and servicing vehicles from two Earth control rooms.",
+   "headRole": "Flight operations director",
+   "unitsUnder": [
+    "Flight directors",
+    "Flight dynamics and traffic",
+    "Robot operations",
+    "Controller training"
+   ]
+  },
+  {
+   "id": "c-design",
+   "level": "Centre",
+   "name": "Spacecraft design and test centre",
+   "modelledOn": "JPL and Goddard Space Flight Center",
+   "mission": "Integrates and tests first collectors, including vacuum, vibration and deployment tests.",
+   "headRole": "Centre director",
+   "unitsUnder": [
+    "Integration hall",
+    "Thermal vacuum chambers",
+    "Vibration laboratory"
+   ]
+  },
+  {
+   "id": "c-control",
+   "level": "Centre",
+   "name": "Primary mission control centre",
+   "modelledOn": "Johnson Space Center mission control",
+   "mission": "Controls the fleet at all hours and trains and certifies flight controllers.",
+   "headRole": "Centre director",
+   "unitsUnder": [
+    "Main control room",
+    "Support rooms",
+    "Simulators"
+   ]
+  },
+  {
+   "id": "c-backup",
+   "level": "Centre",
+   "name": "Independent backup control centre",
+   "modelledOn": "NASA backup control capability",
+   "mission": "Takes over the fleet after a failure, attack or evacuation of the primary centre.",
+   "headRole": "Centre director",
+   "unitsUnder": [
+    "Backup control room",
+    "Separate network",
+    "Independent command keys"
+   ]
+  },
+  {
+   "id": "c-spaceport",
+   "level": "Centre",
+   "name": "Launch and recovery centre",
+   "modelledOn": "Kennedy Space Center",
+   "mission": "Assembles, fuels, launches and recovers launch vehicles.",
+   "headRole": "Spaceport director",
+   "unitsUnder": [
+    "Processing halls",
+    "Launch pads",
+    "Propellant plants",
+    "Recovery sites"
+   ]
+  },
+  {
+   "id": "c-propulsion",
+   "level": "Centre",
+   "name": "Propulsion test centre",
+   "modelledOn": "Stennis Space Center and Glenn Research Center",
+   "mission": "Fires rocket engines and runs Hall thrusters for long periods before acceptance.",
+   "headRole": "Centre director",
+   "unitsUnder": [
+    "Engine test stands",
+    "Electric propulsion chambers"
+   ]
+  },
+  {
+   "id": "c-factory",
+   "level": "Centre",
+   "name": "Collector production centre",
+   "modelledOn": "Michoud Assembly Facility",
+   "mission": "Runs the first production line and passes proven methods to partner plants.",
+   "headRole": "Plant director",
+   "unitsUnder": [
+    "Pilot production line",
+    "Tool and die shop",
+    "Materials laboratory",
+    "Trade school"
+   ]
+  },
+  {
+   "id": "c-power",
+   "level": "Centre",
+   "name": "Power transmission test centre",
+   "modelledOn": "Glenn Research Center power facilities",
+   "mission": "Measures laser, microwave and rectenna performance on Earth before flight.",
+   "headRole": "Centre director",
+   "unitsUnder": [
+    "Laser range",
+    "Antenna range",
+    "Rectenna test site"
+   ]
+  },
+  {
+   "id": "c-verification",
+   "level": "Centre",
+   "name": "Independent verification centre",
+   "modelledOn": "Katherine Johnson IV&V Facility",
+   "mission": "Checks flight and beam-control software separately from the teams that write it.",
+   "headRole": "Verification director",
+   "unitsUnder": [
+    "Software analysis",
+    "Fault injection",
+    "Command security testing"
+   ]
+  },
+  {
+   "id": "x-launch",
+   "level": "Contractors",
+   "name": "Launch vehicle contractors",
+   "modelledOn": "Artemis launch vehicle contractors",
+   "mission": "Build stages and engines to an agreed interface. The programme retains launch approval.",
+   "headRole": "Contractor programme director",
+   "unitsUnder": [
+    "Stages",
+    "Engines",
+    "Ground support equipment"
+   ]
+  },
+  {
+   "id": "x-collector-east",
+   "level": "Contractors",
+   "name": "Eastern collector production chain",
+   "modelledOn": "No NASA equivalent; separate chain under export rules",
+   "mission": "Builds and launches its own collectors to the shared interface. China is the leading candidate.",
+   "headRole": "Production chain director",
+   "unitsUnder": [
+    "Membrane plants",
+    "Boom plants",
+    "Final assembly"
+   ]
+  },
+  {
+   "id": "x-collector-west",
+   "level": "Contractors",
+   "name": "Western collector production chain",
+   "modelledOn": "NASA prime contractor model",
+   "mission": "Builds the same interface in the United States, Europe, Japan and South Korea.",
+   "headRole": "Production chain director",
+   "unitsUnder": [
+    "Membrane plants",
+    "Hall thruster plants",
+    "Final assembly"
+   ]
+  },
+  {
+   "id": "x-power",
+   "level": "Contractors",
+   "name": "Laser and microwave contractors",
+   "modelledOn": "NASA instrument and payload contractors",
+   "mission": "Supply laser diodes, amplifiers, power converters and microwave transmitters.",
+   "headRole": "Contractor programme director",
+   "unitsUnder": [
+    "Laser modules",
+    "Power converters",
+    "Microwave tiles"
+   ]
+  },
+  {
+   "id": "x-construction",
+   "level": "Contractors",
+   "name": "Construction and grid contractors",
+   "modelledOn": "NASA construction of facilities contractors",
+   "mission": "Build pads, plants, rectennas and transmission lines.",
+   "headRole": "Construction director",
+   "unitsUnder": [
+    "Civil works",
+    "Steel erection",
+    "High-voltage works"
+   ]
+  },
+  {
+   "id": "x-support",
+   "level": "Contractors",
+   "name": "Site and technical services contractors",
+   "modelledOn": "NASA centre services contractors",
+   "mission": "Provide maintenance, transport, calibration, security and fire services at every centre.",
+   "headRole": "Services contract manager",
+   "unitsUnder": [
+    "Facilities maintenance",
+    "Calibration laboratory",
+    "Fire and rescue"
+   ]
+  }
+ ],
+ "controlRoom": [
+  {
+   "callSign": "FLIGHT",
+   "position": "Flight director",
+   "watches": "The whole fleet, the plan and every controller's status.",
+   "decides": "Final go or no-go for operations during the shift.",
+   "modelledOn": "Flight Director, NASA Johnson"
+  },
+  {
+   "callSign": "AUTONOMY",
+   "position": "Autonomy supervisor",
+   "watches": "Onboard decisions, software health and disagreements between plan and action.",
+   "decides": "Whether spacecraft may act alone or must wait for approval.",
+   "modelledOn": "New; takes the place of CAPCOM"
+  },
+  {
+   "callSign": "ROBO",
+   "position": "Manipulator operations officer",
+   "watches": "Servicing vehicle arms, grip forces, tools and camera views.",
+   "decides": "Which repair procedure the robot runs, and when it stops.",
+   "modelledOn": "ROBO, Robotics Officer"
+  },
+  {
+   "callSign": "STEWARD",
+   "position": "Servicing fleet officer",
+   "watches": "Position, spares, propellant and faults of about 1,210 servicing vehicles.",
+   "decides": "Which vehicle visits which collector, and docking approval.",
+   "modelledOn": "VVO, Visiting Vehicle Officer"
+  },
+  {
+   "callSign": "FDO",
+   "position": "Flight dynamics officer",
+   "watches": "Orbits, transfers from low Earth orbit and station acquisition in Arc One.",
+   "decides": "Manoeuvre size, time and direction.",
+   "modelledOn": "FDO, Flight Dynamics Officer"
+  },
+  {
+   "callSign": "TRAFFIC",
+   "position": "Conjunction assessment officer",
+   "watches": "Close approaches with satellites, debris and other collectors.",
+   "decides": "Which object moves, and when avoidance starts.",
+   "modelledOn": "TOPO, Trajectory Operations Officer"
+  },
+  {
+   "callSign": "AOCS",
+   "position": "Attitude and orbit control officer",
+   "watches": "Pointing, membrane oscillation, wheel loads and solar radiation pressure.",
+   "decides": "Attitude mode and safe orientation after a fault.",
+   "modelledOn": "ADCO, Attitude Determination and Control Officer"
+  },
+  {
+   "callSign": "PROP",
+   "position": "Electric propulsion officer",
+   "watches": "Hall thruster wear, argon reserves and thrust balance.",
+   "decides": "Thruster selection, throttle level and shutdown of a faulty pod.",
+   "modelledOn": "PROP, Propulsion Officer"
+  },
+  {
+   "callSign": "POWER",
+   "position": "Collector power officer",
+   "watches": "Membrane output, harness faults and power conversion.",
+   "decides": "Which membrane sections are isolated or returned to service.",
+   "modelledOn": "SPARTAN, station power and thermal officer"
+  },
+  {
+   "callSign": "THERMAL",
+   "position": "Thermal control officer",
+   "watches": "Radiators, tile temperatures and argon tank boil-off.",
+   "decides": "Power reduction or attitude change to prevent overheating.",
+   "modelledOn": "ETHOS and SPARTAN thermal duties"
+  },
+  {
+   "callSign": "OPTICAL",
+   "position": "Optical power link officer",
+   "watches": "Laser pointing, pilot signal and beam spill at relay stations.",
+   "decides": "Laser start, hold and stop for each link.",
+   "modelledOn": "New; Pointing position is the nearest equivalent"
+  },
+  {
+   "callSign": "RELAY",
+   "position": "Relay station officer",
+   "watches": "Orbital power relay stations in geostationary orbit and their microwave transmitters.",
+   "decides": "Which rectenna each relay serves, within the approved power limit.",
+   "modelledOn": "New; no NASA equivalent"
+  },
+  {
+   "callSign": "GRID",
+   "position": "Rectenna and grid officer",
+   "watches": "Rectenna output, grid frequency, demand and storage.",
+   "decides": "Power delivered to each grid, agreed with its operator.",
+   "modelledOn": "New; electricity grid control room"
+  },
+  {
+   "callSign": "DATA",
+   "position": "Command and data officer",
+   "watches": "Onboard computers, networks, commands and alarm systems.",
+   "decides": "Software uploads and computer restarts.",
+   "modelledOn": "CRONUS, communications and computer officer"
+  },
+  {
+   "callSign": "GC",
+   "position": "Ground systems controller",
+   "watches": "Antennas, optical ground terminals, networks and control room equipment.",
+   "decides": "Switch to a backup antenna, network or control centre.",
+   "modelledOn": "GC, Ground Controller"
+  },
+  {
+   "callSign": "WEATHER",
+   "position": "Space weather officer",
+   "watches": "Solar flares, particle events and geomagnetic storms.",
+   "decides": "Alert level, and advice to place collectors in protected mode.",
+   "modelledOn": "Space weather support to NASA Johnson"
+  },
+  {
+   "callSign": "PLAN",
+   "position": "Operations planner",
+   "watches": "The approved timeline, signal delay and conflicts between tasks.",
+   "decides": "Order of tasks uploaded for the next shift.",
+   "modelledOn": "Ops Plan, Operations Planner"
+  },
+  {
+   "callSign": "SAFETY",
+   "position": "Independent safety officer",
+   "watches": "Power flux density on the ground, aircraft zones, collision risk and command security.",
+   "decides": "May stop any beam or manoeuvre without asking the flight director.",
+   "modelledOn": "Range safety officer; reports outside operations"
+  }
+ ],
+ "launchTeam": [
+  {
+   "position": "Launch director",
+   "does": "Leads the countdown and gives the final launch decision.",
+   "modelledOn": "Launch Director, NASA Kennedy"
+  },
+  {
+   "position": "Test director",
+   "does": "Runs the countdown procedure and keeps every station in sequence.",
+   "modelledOn": "NASA Test Director"
+  },
+  {
+   "position": "Launch project engineer",
+   "does": "Collects technical problems during the countdown and recommends a solution or a hold.",
+   "modelledOn": "Launch project engineer, NASA Kennedy"
+  },
+  {
+   "position": "Range safety officer",
+   "does": "Protects the public from the ascending vehicle and may end the flight.",
+   "modelledOn": "Eastern Range flight safety"
+  },
+  {
+   "position": "Launch weather officer",
+   "does": "Reports wind, lightning and cloud limits, and advises go or no-go.",
+   "modelledOn": "Space Launch Delta 45 weather team"
+  },
+  {
+   "position": "Vehicle processing lead",
+   "does": "Schedules inspection, repair and stacking between flights.",
+   "modelledOn": "Vehicle Assembly Building operations"
+  },
+  {
+   "position": "Heavy lift crane operator",
+   "does": "Lifts stages and packed collectors to millimetre-level clearances under a lift director.",
+   "modelledOn": "Vehicle Assembly Building crane team"
+  },
+  {
+   "position": "Transporter driver and engineer",
+   "does": "Move the vehicle to the pad and monitor tilt, speed and load.",
+   "modelledOn": "Crawler-transporter team"
+  },
+  {
+   "position": "Pad mechanic",
+   "does": "Connects, inspects and replaces hold-downs, umbilicals and access equipment.",
+   "modelledOn": "Kennedy pad technicians"
+  },
+  {
+   "position": "Quick-release umbilical technician",
+   "does": "Tests fluid and power couplings that separate at lift-off, and refurbishes them after each flight.",
+   "modelledOn": "Kennedy umbilical and swing arm team"
+  },
+  {
+   "position": "Cryogenic propellant operator",
+   "does": "Loads liquid methane and liquid oxygen, and monitors leaks, pressure and temperature.",
+   "modelledOn": "Kennedy cryogenics team"
+  },
+  {
+   "position": "High-pressure gas technician",
+   "does": "Maintains nitrogen, helium and argon systems, valves and regulators.",
+   "modelledOn": "Kennedy fluids and pneumatics team"
+  },
+  {
+   "position": "Ordnance technician",
+   "does": "Installs and arms flight termination and separation devices inside a controlled area.",
+   "modelledOn": "Kennedy ordnance team"
+  },
+  {
+   "position": "Payload integration technician",
+   "does": "Installs the packed collector and checks its clearances, connectors and argon tanks.",
+   "modelledOn": "Kennedy payload processing team"
+  },
+  {
+   "position": "Quality inspector",
+   "does": "Verifies each essential step and signs the record before work continues.",
+   "modelledOn": "Kennedy quality assurance"
+  },
+  {
+   "position": "Payload closeout crew",
+   "does": "Removes covers, takes final photographs and seals the payload bay. No astronauts board.",
+   "modelledOn": "Artemis closeout crew"
+  },
+  {
+   "position": "Pad rescue and fire crew",
+   "does": "Stands by for fire, gas release or injured staff during hazardous work.",
+   "modelledOn": "Kennedy fire and rescue"
+  },
+  {
+   "position": "Recovery and turnaround crew",
+   "does": "Makes the landed stage safe, then inspects engines and heat protection for reuse.",
+   "modelledOn": "Commercial reusable launch operations"
+  }
+ ],
+ "roles": [
+  {
+   "group": "Mechanics and technicians",
+   "role": "Aerospace mechanic",
+   "does": "Assembles, removes and refits structures, engines and mechanisms on launch vehicles and collectors.",
+   "qualification": "Aircraft mechanic licence or aerospace apprenticeship",
+   "tools": "Torque wrenches, borescope, lifting fixtures",
+   "modelledOn": "NASA contract aircraft mechanic grades"
+  },
+  {
+   "group": "Mechanics and technicians",
+   "role": "Engine mechanic",
+   "does": "Inspects, repairs and replaces methane rocket engines between flights.",
+   "qualification": "Aircraft engine licence and engine type training",
+   "tools": "Borescope, torque tools, leak detector",
+   "modelledOn": "Stennis and Kennedy engine technicians"
+  },
+  {
+   "group": "Mechanics and technicians",
+   "role": "CNC machinist",
+   "does": "Cuts thruster, valve and boom parts to drawing tolerances.",
+   "qualification": "Machinist apprenticeship and five-axis programming",
+   "tools": "Five-axis mill, lathe, micrometers",
+   "modelledOn": "NASA contract machinist"
+  },
+  {
+   "group": "Mechanics and technicians",
+   "role": "Tool and die maker",
+   "does": "Makes and repairs the moulds, jigs and fixtures that keep every collector identical.",
+   "qualification": "Tool and die apprenticeship",
+   "tools": "Wire erosion machine, grinder, gauges",
+   "modelledOn": "NASA contract tool and die maker"
+  },
+  {
+   "group": "Mechanics and technicians",
+   "role": "Aerospace welder",
+   "does": "Welds stainless steel tanks and propellant pipes, including friction stir and orbital welds.",
+   "qualification": "Coded welder approval for each process",
+   "tools": "Orbital welder, friction stir machine",
+   "modelledOn": "NASA contract aerospace structural welder"
+  },
+  {
+   "group": "Mechanics and technicians",
+   "role": "Composite technician",
+   "does": "Lays up, winds and cures carbon-fibre boom sections.",
+   "qualification": "Composite trade certificate",
+   "tools": "Filament winder, autoclave, vacuum bags",
+   "modelledOn": "Marshall and Langley composite shops"
+  },
+  {
+   "group": "Mechanics and technicians",
+   "role": "Membrane technician",
+   "does": "Laminates, joins and folds photovoltaic membrane without creases or contamination.",
+   "qualification": "Clean-room and film handling certificate",
+   "tools": "Roll-to-roll line, laser cutter, folding frame",
+   "modelledOn": "Goddard and JPL blanket technicians"
+  },
+  {
+   "group": "Mechanics and technicians",
+   "role": "Avionics technician",
+   "does": "Installs and tests flight computers, sensors and radio units.",
+   "qualification": "Electronics technician diploma and soldering certificate",
+   "tools": "Oscilloscope, test set, anti-static bench",
+   "modelledOn": "NASA contract electronics technician"
+  },
+  {
+   "group": "Mechanics and technicians",
+   "role": "Harness technician",
+   "does": "Builds and routes cables, crimps connectors and checks every circuit.",
+   "qualification": "Cable and harness workmanship certificate",
+   "tools": "Crimp tools, continuity tester, harness board",
+   "modelledOn": "NASA workmanship-certified technicians"
+  },
+  {
+   "group": "Mechanics and technicians",
+   "role": "Mechatronics technician",
+   "does": "Assembles robot joints, boom deployers and gimbals, and measures their friction and play.",
+   "qualification": "Mechatronics diploma",
+   "tools": "Torque sensors, alignment stage, grease dispensers",
+   "modelledOn": "JPL robotics laboratory technicians"
+  },
+  {
+   "group": "Mechanics and technicians",
+   "role": "Rigger",
+   "does": "Plans and guides heavy lifts of stages, hubs and factory equipment.",
+   "qualification": "Rigging and signalling certificate",
+   "tools": "Slings, load cells, spreader beams",
+   "modelledOn": "NASA contract rigger"
+  },
+  {
+   "group": "Mechanics and technicians",
+   "role": "Crane operator",
+   "does": "Lifts large loads under the direction of a lift director.",
+   "qualification": "Crane licence for the machine class",
+   "tools": "Overhead crane, mobile crane, load monitor",
+   "modelledOn": "Kennedy crane operators"
+  },
+  {
+   "group": "Mechanics and technicians",
+   "role": "Millwright",
+   "does": "Installs, levels and aligns production machines and conveyors.",
+   "qualification": "Millwright apprenticeship",
+   "tools": "Laser tracker, precision level, jacks",
+   "modelledOn": "NASA contract millwright"
+  },
+  {
+   "group": "Mechanics and technicians",
+   "role": "Pipefitter",
+   "does": "Builds and pressure-tests propellant, gas and cooling lines.",
+   "qualification": "Pipefitting apprenticeship and pressure systems certificate",
+   "tools": "Tube bender, orbital welder, pressure test set",
+   "modelledOn": "NASA contract pipefitter"
+  },
+  {
+   "group": "Mechanics and technicians",
+   "role": "Hydraulic and pneumatic mechanic",
+   "does": "Maintains actuators, valves and pressure systems on pads and factory lines.",
+   "qualification": "Hydraulics and pneumatics certificate",
+   "tools": "Pressure gauges, valve bench, seal kits",
+   "modelledOn": "NASA contract pneudraulic systems mechanic"
+  },
+  {
+   "group": "Mechanics and technicians",
+   "role": "Cryogenic technician",
+   "does": "Operates and repairs liquid oxygen, liquid methane and argon equipment.",
+   "qualification": "Cryogenic and oxygen safety certificate",
+   "tools": "Vacuum pump, gas detector, leak detector",
+   "modelledOn": "Kennedy cryogenics technicians"
+  },
+  {
+   "group": "Mechanics and technicians",
+   "role": "High-voltage electrician",
+   "does": "Installs switchgear, converters and lines in factories, pads and rectennas.",
+   "qualification": "Electrician licence with high-voltage authorisation",
+   "tools": "Insulation tester, live-line tools, relays",
+   "modelledOn": "NASA contract maintenance electrician"
+  },
+  {
+   "group": "Mechanics and technicians",
+   "role": "Ground support equipment mechanic",
+   "does": "Maintains transporters, test carts, access platforms and generators.",
+   "qualification": "Heavy equipment or vehicle mechanic certificate",
+   "tools": "Diagnostic computer, jacks, hydraulic tools",
+   "modelledOn": "NASA contract ground support equipment mechanic"
+  },
+  {
+   "group": "Mechanics and technicians",
+   "role": "Metrology technician",
+   "does": "Calibrates gauges, sensors and tools so that parts from different plants fit.",
+   "qualification": "Metrology diploma",
+   "tools": "Coordinate measuring machine, reference standards",
+   "modelledOn": "NASA contract metrology technician"
+  },
+  {
+   "group": "Mechanics and technicians",
+   "role": "Rectenna field technician",
+   "does": "Installs receiving panels, tests diodes and replaces failed sections.",
+   "qualification": "Electrical trade certificate and microwave safety training",
+   "tools": "Power meter, microwave survey meter, lift platform",
+   "modelledOn": "Deep Space Network antenna technicians"
+  },
+  {
+   "group": "Engineers",
+   "role": "Systems engineer",
+   "does": "Allocates requirements, budgets of mass and power, and interfaces between directorates.",
+   "qualification": "Engineering degree and project experience",
+   "tools": "Requirements database, system model",
+   "modelledOn": "NASA systems engineering"
+  },
+  {
+   "group": "Engineers",
+   "role": "Structural engineer",
+   "does": "Calculates boom, membrane and hub loads, stability and vibration.",
+   "qualification": "Structural or aerospace engineering degree",
+   "tools": "Finite element software, vibration table",
+   "modelledOn": "NASA structures discipline"
+  },
+  {
+   "group": "Engineers",
+   "role": "Mechanisms engineer",
+   "does": "Designs deployers, hinges, gimbals and docking parts that work after long storage.",
+   "qualification": "Mechanical engineering degree",
+   "tools": "CAD software, friction test rig",
+   "modelledOn": "NASA mechanical systems discipline"
+  },
+  {
+   "group": "Engineers",
+   "role": "Launch propulsion engineer",
+   "does": "Improves methane engine life, reliability and turnaround time.",
+   "qualification": "Propulsion or mechanical engineering degree",
+   "tools": "Engine test stand, combustion models",
+   "modelledOn": "Marshall propulsion engineers"
+  },
+  {
+   "group": "Engineers",
+   "role": "Electric propulsion engineer",
+   "does": "Extends Hall thruster life and matches thrusters to argon and power supply.",
+   "qualification": "Aerospace or plasma engineering degree",
+   "tools": "Vacuum chamber, thrust stand",
+   "modelledOn": "Glenn electric propulsion engineers"
+  },
+  {
+   "group": "Engineers",
+   "role": "Guidance, navigation and control engineer",
+   "does": "Designs pointing, orbit control and membrane damping.",
+   "qualification": "Control engineering degree",
+   "tools": "Control simulation, star tracker test bench",
+   "modelledOn": "NASA guidance and control discipline"
+  },
+  {
+   "group": "Engineers",
+   "role": "Thermal engineer",
+   "does": "Predicts temperatures and sizes radiators and insulation.",
+   "qualification": "Mechanical or thermal engineering degree",
+   "tools": "Thermal model, vacuum chamber",
+   "modelledOn": "NASA thermal discipline"
+  },
+  {
+   "group": "Engineers",
+   "role": "Power electronics engineer",
+   "does": "Designs lightweight converters, switches and fault protection.",
+   "qualification": "Electrical engineering degree",
+   "tools": "Circuit simulation, power analyser",
+   "modelledOn": "Glenn power engineers"
+  },
+  {
+   "group": "Engineers",
+   "role": "Laser systems engineer",
+   "does": "Develops the near-infrared laser, beam combining and pointing.",
+   "qualification": "Photonics or optical engineering degree",
+   "tools": "Beam profiler, optical bench",
+   "modelledOn": "Goddard and JPL laser engineers"
+  },
+  {
+   "group": "Engineers",
+   "role": "Microwave and antenna engineer",
+   "does": "Designs 5.8 GHz transmitters, phase control and rectenna elements.",
+   "qualification": "Radio-frequency engineering degree",
+   "tools": "Network analyser, anechoic chamber",
+   "modelledOn": "JPL antenna engineers"
+  },
+  {
+   "group": "Engineers",
+   "role": "Robotics engineer",
+   "does": "Designs servicing arms, tools and grapples for work without human hands.",
+   "qualification": "Robotics or mechanical engineering degree",
+   "tools": "Robot test yard, motion capture",
+   "modelledOn": "JPL and Johnson robotics engineers"
+  },
+  {
+   "group": "Engineers",
+   "role": "Autonomy software engineer",
+   "does": "Writes software for inspection, repair planning and fault recovery during signal delay.",
+   "qualification": "Computer science or robotics degree",
+   "tools": "Simulator, test robots, code analysis",
+   "modelledOn": "JPL and Ames autonomy groups"
+  },
+  {
+   "group": "Engineers",
+   "role": "Manufacturing engineer",
+   "does": "Defines each production step, cycle time and automation cell.",
+   "qualification": "Industrial or manufacturing engineering degree",
+   "tools": "Line simulation, statistical process control",
+   "modelledOn": "Michoud and Marshall manufacturing engineers"
+  },
+  {
+   "group": "Engineers",
+   "role": "Integration and test engineer",
+   "does": "Plans assembly, vibration, vacuum and deployment tests, and resolves failures.",
+   "qualification": "Aerospace engineering degree",
+   "tools": "Vibration table, thermal vacuum chamber",
+   "modelledOn": "JPL and Goddard integration teams"
+  },
+  {
+   "group": "Scientists",
+   "role": "Astrodynamicist",
+   "does": "Calculates collector orbits, transfers and long-term drift.",
+   "qualification": "Doctorate or master's degree in astrodynamics",
+   "tools": "Orbit propagator, tracking data",
+   "modelledOn": "JPL navigation and Goddard flight dynamics"
+  },
+  {
+   "group": "Scientists",
+   "role": "Heliophysicist",
+   "does": "Models solar output, flares and particle events that affect the collectors.",
+   "qualification": "Doctorate in solar or space physics",
+   "tools": "Solar observatory data, plasma models",
+   "modelledOn": "Goddard heliophysics division"
+  },
+  {
+   "group": "Scientists",
+   "role": "Materials scientist",
+   "does": "Measures how membrane, coatings and carbon fibre age under radiation and heat.",
+   "qualification": "Doctorate or master's degree in materials science",
+   "tools": "Electron microscope, ultraviolet and radiation chamber",
+   "modelledOn": "Marshall and Glenn materials laboratories"
+  },
+  {
+   "group": "Scientists",
+   "role": "Atmospheric scientist",
+   "does": "Measures launch emissions, re-entry particles and beam effects on air.",
+   "qualification": "Doctorate in atmospheric science",
+   "tools": "Aircraft sampling, climate models",
+   "modelledOn": "NASA Earth science"
+  },
+  {
+   "group": "Scientists",
+   "role": "Bioeffects scientist",
+   "does": "Studies microwave exposure of people, birds and insects near rectennas.",
+   "qualification": "Doctorate in biophysics or ecology",
+   "tools": "Exposure chamber, field surveys",
+   "modelledOn": "NASA health and medical research"
+  },
+  {
+   "group": "Operations",
+   "role": "Flight controller",
+   "does": "Monitors one system, detects faults and recommends commands.",
+   "qualification": "Engineering or science degree and controller certification",
+   "tools": "Console displays, procedures, simulator",
+   "modelledOn": "NASA Johnson flight controllers"
+  },
+  {
+   "group": "Operations",
+   "role": "Servicing robot operator",
+   "does": "Approves repair plans, monitors delayed video and handles cases that autonomy cannot solve.",
+   "qualification": "Engineering diploma and robot operator certification",
+   "tools": "Robot simulator, digital model, camera views",
+   "modelledOn": "ROBO officers and JPL rover planners"
+  },
+  {
+   "group": "Operations",
+   "role": "Autonomy supervisor",
+   "does": "Reviews onboard decisions and changes the limits within which robots act.",
+   "qualification": "Robotics or software degree and controller certification",
+   "tools": "Decision logs, replay simulator",
+   "modelledOn": "JPL rover operations"
+  },
+  {
+   "group": "Operations",
+   "role": "Simulation instructor",
+   "does": "Creates realistic failures and assesses whether controllers are ready.",
+   "qualification": "Former certified controller",
+   "tools": "Integrated simulator, assessment records",
+   "modelledOn": "NASA Johnson simulation supervisors"
+  },
+  {
+   "group": "Operations",
+   "role": "Launch controller",
+   "does": "Monitors one launch vehicle system during loading and countdown.",
+   "qualification": "Engineering diploma and countdown certification",
+   "tools": "Firing room console, countdown procedure",
+   "modelledOn": "Kennedy firing room engineers"
+  },
+  {
+   "group": "Operations",
+   "role": "Rectenna and grid operator",
+   "does": "Balances received power with demand, storage and grid limits.",
+   "qualification": "Grid operator licence",
+   "tools": "Grid control system, weather data",
+   "modelledOn": "Electricity grid operators"
+  },
+  {
+   "group": "Quality and safety",
+   "role": "Quality inspector",
+   "does": "Checks parts and workmanship, and stops work that does not match the approved drawing.",
+   "qualification": "Inspection certificate for the trade inspected",
+   "tools": "Gauges, camera, digital work record",
+   "modelledOn": "NASA quality assurance specialists"
+  },
+  {
+   "group": "Quality and safety",
+   "role": "Non-destructive testing technician",
+   "does": "Finds hidden cracks, voids and poor bonds without damaging the part.",
+   "qualification": "Non-destructive testing certificate, level 2 or 3",
+   "tools": "Ultrasonic, X-ray and eddy-current equipment",
+   "modelledOn": "NASA non-destructive evaluation"
+  },
+  {
+   "group": "Quality and safety",
+   "role": "System safety engineer",
+   "does": "Finds hazards, estimates risk and verifies controls before each key decision point.",
+   "qualification": "Engineering degree and system safety training",
+   "tools": "Hazard register, fault trees",
+   "modelledOn": "NASA safety and mission assurance"
+  },
+  {
+   "group": "Quality and safety",
+   "role": "Reliability engineer",
+   "does": "Predicts failure rates and sets spares, redundancy and test hours.",
+   "qualification": "Engineering degree with statistics",
+   "tools": "Failure database, life-test data",
+   "modelledOn": "NASA reliability and maintainability"
+  },
+  {
+   "group": "Quality and safety",
+   "role": "Laser and microwave safety officer",
+   "does": "Sets exposure limits, checks interlocks and authorises entry to beam areas.",
+   "qualification": "Laser safety and radio-frequency safety certificates",
+   "tools": "Survey meter, interlock tester",
+   "modelledOn": "NASA centre radiation safety officers"
+  },
+  {
+   "group": "Quality and safety",
+   "role": "Software assurance engineer",
+   "does": "Independently tests flight, robot and beam-control software.",
+   "qualification": "Software engineering degree",
+   "tools": "Static analysis, fault injection",
+   "modelledOn": "Katherine Johnson IV&V Facility"
+  },
+  {
+   "group": "Management and support",
+   "role": "Project manager",
+   "does": "Delivers one product within its agreed scope, schedule and cost.",
+   "qualification": "Engineering degree and project management certificate",
+   "tools": "Master schedule, earned value reports",
+   "modelledOn": "NASA project managers"
+  },
+  {
+   "group": "Management and support",
+   "role": "Procurement manager",
+   "does": "Places bulk orders, qualifies second suppliers and follows deliveries.",
+   "qualification": "Supply chain degree or purchasing certificate",
+   "tools": "Supplier register, delivery dashboard",
+   "modelledOn": "NASA Office of Procurement"
+  },
+  {
+   "group": "Management and support",
+   "role": "Configuration manager",
+   "does": "Controls drawings and changes, so every plant uses the same version.",
+   "qualification": "Technical diploma and configuration management training",
+   "tools": "Product data system, change board",
+   "modelledOn": "NASA configuration management"
+  },
+  {
+   "group": "Management and support",
+   "role": "Trade training manager",
+   "does": "Recruits apprentices and certifies technicians before each plant opens.",
+   "qualification": "Trade background and instructor certificate",
+   "tools": "Training workshop, certification records",
+   "modelledOn": "NASA technical training"
+  }
+ ],
+ "numbers": [
+  {
+   "label": "NASA mission directorates",
+   "value": 4,
+   "unit": "directorates",
+   "source": "NASA Organization page",
+   "url": "https://www.nasa.gov/organization/",
+   "date": "2026-11",
+   "kind": "sourced"
+  },
+  {
+   "label": "NASA field centres, excluding the Jet Propulsion Laboratory",
+   "value": 9,
+   "unit": "centres",
+   "source": "NASA policy directive NPD 1000.3F",
+   "url": "https://nodis3.gsfc.nasa.gov/displayDir.cfm?Internal_ID=N_PD_1000_003F_&page_name=Chapter1",
+   "date": "2025-01",
+   "kind": "sourced",
+   "note": "The laboratory is managed for NASA by a university."
+  },
+  {
+   "label": "NASA civil servants before the 2025 departures",
+   "value": 18000,
+   "unit": "people, approximate",
+   "source": "CBS News, reporting NASA figures",
+   "url": "https://www.cbsnews.com/news/nasa-workforce-employees-leave-agency",
+   "date": "2025-07",
+   "kind": "sourced"
+  },
+  {
+   "label": "NASA civil servants expected after the 2025 departures",
+   "value": 14000,
+   "unit": "people, approximate",
+   "source": "CBS News, reporting NASA figures",
+   "url": "https://www.cbsnews.com/news/nasa-workforce-employees-leave-agency",
+   "date": "2025-07",
+   "kind": "sourced",
+   "note": "Projection made in July 2025. No later official headcount was read."
+  },
+  {
+   "label": "Applications to leave under the 2025 deferred resignation programme",
+   "value": 3870,
+   "unit": "people, approximate",
+   "source": "CBS News, reporting NASA figures",
+   "url": "https://www.cbsnews.com/news/nasa-workforce-employees-leave-agency",
+   "date": "2025-07",
+   "kind": "sourced"
+  },
+  {
+   "label": "Contractor staff cited by NASA, minimum",
+   "value": 40000,
+   "unit": "people",
+   "source": "NASA Administrator message to staff",
+   "url": "https://www.nasa.gov/blogs/workforce-updates/2026/05/22/a-message-from-administrator-jared-isaacman/",
+   "date": "2026-05",
+   "kind": "sourced",
+   "note": "Stated as more than 40,000."
+  },
+  {
+   "label": "NASA contractors per civil servant, minimum",
+   "value": 2.9,
+   "unit": "ratio",
+   "source": "40,000 divided by 14,000; the two figures have different dates",
+   "url": "https://www.nasa.gov/blogs/workforce-updates/2026/05/22/a-message-from-administrator-jared-isaacman/",
+   "date": "2026-12",
+   "kind": "calculated"
+  },
+  {
+   "label": "NASA mission support cost, financial year 2024",
+   "value": 3.6,
+   "unit": "billion US dollars",
+   "source": "NASA Office of Inspector General, IG-26-002",
+   "url": "https://oig.nasa.gov/wp-content/uploads/2026/01/final-report-ig-26-002-nasas-mission-support-future-architecture-program.pdf",
+   "date": "2026-01",
+   "kind": "sourced"
+  },
+  {
+   "label": "Mission support share of the NASA budget, financial year 2024",
+   "value": 14,
+   "unit": "%",
+   "source": "NASA Office of Inspector General, IG-26-002",
+   "url": "https://oig.nasa.gov/wp-content/uploads/2026/01/final-report-ig-26-002-nasas-mission-support-future-architecture-program.pdf",
+   "date": "2026-01",
+   "kind": "sourced"
+  },
+  {
+   "label": "Typical time to a first flight controller certification",
+   "value": 18,
+   "unit": "months, approximate",
+   "source": "NASA flight operations presentation",
+   "url": "https://ntrs.nasa.gov/api/citations/20160012370/downloads/20160012370.pdf",
+   "date": "2016",
+   "kind": "sourced",
+   "note": "Older source; describes International Space Station positions."
+  },
+  {
+   "label": "Productive hours per shift worker per year",
+   "value": 1700,
+   "unit": "hours",
+   "source": "Planning value",
+   "url": null,
+   "date": "2026-12",
+   "kind": "assumption"
+  },
+  {
+   "label": "Certified people per control room position, continuous cover",
+   "value": 5.2,
+   "unit": "people",
+   "source": "8,760 hours divided by 1,700",
+   "url": null,
+   "date": "2026-12",
+   "kind": "calculated",
+   "note": "Excludes training and shift handover."
+  },
+  {
+   "label": "Certified controllers for 18 positions in one control room",
+   "value": 93,
+   "unit": "people",
+   "source": "18 positions multiplied by 8,760 / 1,700",
+   "url": null,
+   "date": "2026-12",
+   "kind": "calculated"
+  },
+  {
+   "label": "Certified controllers for two control rooms, both staffed",
+   "value": 186,
+   "unit": "people",
+   "source": "Twice the single-room value",
+   "url": null,
+   "date": "2026-12",
+   "kind": "calculated"
+  },
+  {
+   "label": "Servicing vehicles at the end of year 10",
+   "value": 1210,
+   "unit": "vehicles",
+   "source": "One per 100 collectors plus 10% spares, first plan; 110,088 collectors in model.js",
+   "url": null,
+   "date": "2026-12",
+   "kind": "assumption"
+  },
+  {
+   "label": "Servicing vehicles supervised by one operator",
+   "value": 25,
+   "unit": "vehicles",
+   "source": "Planning value; not demonstrated for in-space repair",
+   "url": null,
+   "date": "2026-12",
+   "kind": "assumption"
+  },
+  {
+   "label": "Certified servicing robot operators at year 10",
+   "value": 250,
+   "unit": "people",
+   "source": "1,210 / 25 desks multiplied by 8,760 / 1,700",
+   "url": null,
+   "date": "2026-12",
+   "kind": "calculated"
+  },
+  {
+   "label": "Peak launch rate, year 10",
+   "value": 110,
+   "unit": "flights a day",
+   "source": "40,000 flights a year in model.js divided by 365",
+   "url": null,
+   "date": "2026-12",
+   "kind": "calculated"
+  },
+  {
+   "label": "Round-trip signal delay to Arc One",
+   "value": "2.3 to 2.9",
+   "unit": "minutes",
+   "source": "Straight-line distance at 8 to 10 degrees from Earth, model.js",
+   "url": null,
+   "date": "2026-12",
+   "kind": "calculated"
+  }
+ ],
+ "sources": [
+  {
+   "title": "NASA Organization",
+   "url": "https://www.nasa.gov/organization/"
+  },
+  {
+   "title": "NPD 1000.3F, The NASA Organization, chapter 1",
+   "url": "https://nodis3.gsfc.nasa.gov/displayDir.cfm?Internal_ID=N_PD_1000_003F_&page_name=Chapter1"
+  },
+  {
+   "title": "NASA workforce update, 22 May 2026",
+   "url": "https://www.nasa.gov/blogs/workforce-updates/2026/05/22/a-message-from-administrator-jared-isaacman/"
+  },
+  {
+   "title": "NASA Office of Inspector General, IG-26-002, Mission Support Future Architecture Program",
+   "url": "https://oig.nasa.gov/wp-content/uploads/2026/01/final-report-ig-26-002-nasas-mission-support-future-architecture-program.pdf"
+  },
+  {
+   "title": "NASA, Flight Operations: Zero Knowledge to Mission Complete",
+   "url": "https://ntrs.nasa.gov/api/citations/20160012370/downloads/20160012370.pdf"
+  },
+  {
+   "title": "NASA, Kennedy's Artemis I team readies for launch",
+   "url": "https://www.nasa.gov/centers-and-facilities/kennedy/kennedys-artemis-i-team-readies-for-nasas-historic-launch/"
+  },
+  {
+   "title": "NASA contract NNJ13HA01C, wage determination listing trades",
+   "url": "https://www.nasa.gov/wp-content/uploads/2016/04/j-12_-_wage_determination_mod74-full_release.pdf"
+  },
+  {
+   "title": "CBS News, More than 20% of NASA's workforce requests to leave agency",
+   "url": "https://www.cbsnews.com/news/nasa-workforce-employees-leave-agency"
+  }
+ ],
+ "unchecked": [
+  "Console names FDO, PROP, GC, CAPCOM and Flight Director come from general knowledge, as do range safety and space-weather support. Other console names were read.",
+  "Kennedy roles other than launch director, test director and launch project engineer come from general knowledge, not a page read for this study.",
+  "JPL rover team roles come from general knowledge; the JPL paper on Mars 2020 robotic operations could not be opened.",
+  "Qualifications and tools are typical industry requirements. Licences differ by country and were not checked.",
+  "The trade list was read in an older Johnson Space Center contract document. Cleaner trade titles are used here.",
+  "No ESA page was read. The division of Artemis, space station and Webb telescope work between named contractors was not checked."
+ ]
+}

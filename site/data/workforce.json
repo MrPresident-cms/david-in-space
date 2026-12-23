@@ -1,0 +1,905 @@
+{
+ "peak": 5400000,
+ "peakYear": 10,
+ "byYear": [
+  130000,
+  560000,
+  1000000,
+  1700000,
+  2600000,
+  3500000,
+  4300000,
+  4900000,
+  5200000,
+  5400000
+ ],
+ "peakText": "About 5.4 million people in year 10, all on Earth. No one works in space.",
+ "method": "Bottom-up: yearly quantities from materials.json and suppliers.json multiplied by labour rates, then distributed over trades. Only the IEA photovoltaic rate is sourced; the remaining rates are assumptions.",
+ "methodYears": "Production staffing follows flights to the power 0.6, reflecting lower early productivity. Hiring precedes output by half a year. Plant construction adds up to 1.1 million people in years 5 and 6.",
+ "shiftBasis": "1,700 productive hours per person a year, or 5.2 people per continuous post (assumption, as in organisation.json).",
+ "segments": [
+  {
+   "name": "Photovoltaic membrane plants",
+   "people": 1100000,
+   "basis": "16,400 km² a year at a terrestrial rating of 200 W/m² is 3,280 GW. IEA: 1,300 manufacturing jobs per GW. One quarter is assumed, because membrane needs no polysilicon, wafers or framing.",
+   "kind": "calculated"
+  },
+  {
+   "name": "Collector structure, electronics and integration",
+   "people": 830000,
+   "basis": "2.07 Mt a year at 0.4 person-years per tonne (assumption).",
+   "kind": "assumption"
+  },
+  {
+   "name": "Fibre, laser and semiconductor plants",
+   "people": 700000,
+   "basis": "Lump-sum assumption for the constrained supply chains.",
+   "kind": "assumption"
+  },
+  {
+   "name": "Launch vehicle manufacturing",
+   "people": 150000,
+   "basis": "487 second stages and 162 first stages a year at 300 person-years per set (assumption).",
+   "kind": "assumption"
+  },
+  {
+   "name": "Launch operations and refurbishment",
+   "people": 360000,
+   "basis": "120 pads at 3,000 people each, in shifts (assumption).",
+   "kind": "assumption"
+  },
+  {
+   "name": "Propellant and industrial gas plants",
+   "people": 150000,
+   "basis": "Lump-sum assumption.",
+   "kind": "assumption"
+  },
+  {
+   "name": "Relay stations and space robots",
+   "people": 210000,
+   "basis": "0.35 Mt a year at 0.6 person-years per tonne (assumption).",
+   "kind": "assumption"
+  },
+  {
+   "name": "Rectenna construction",
+   "people": 520000,
+   "basis": "About 5,200 km² a year at 100 people per km², with mechanised installation (assumption).",
+   "kind": "assumption"
+  },
+  {
+   "name": "Grid connection",
+   "people": 200000,
+   "basis": "About 181 GW a year at 1,100 people per GW (assumption).",
+   "kind": "assumption"
+  },
+  {
+   "name": "Dedicated mining and metals",
+   "people": 200000,
+   "basis": "Steel, aluminium, copper and gallium for the peak year; lump-sum assumption.",
+   "kind": "assumption"
+  },
+  {
+   "name": "Plant and pad construction in the peak year",
+   "people": 150000,
+   "basis": "Six million person-years over ten years, concentrated in years 2 to 8 (assumption).",
+   "kind": "assumption"
+  }
+ ],
+ "segmentsNote": "Segments cover direct production. Engineering, safety, management and support staff account for the difference from the peak.",
+ "trades": [
+  {
+   "id": "heliophysicist",
+   "group": "Science",
+   "trade": "Heliophysicists and space-weather forecasters",
+   "people": 1500,
+   "startYear": 1,
+   "trainingYears": 8,
+   "does": "Forecast solar particle events and orbital radiation conditions.",
+   "basis": "Continuous forecast desks in several centres.",
+   "kind": "assumption",
+   "tools": "Solar observation data, forecast models and computing time"
+  },
+  {
+   "id": "astrodynamicist",
+   "group": "Science",
+   "trade": "Astrodynamicists",
+   "people": 2500,
+   "startYear": 1,
+   "trainingYears": 7,
+   "does": "Design transfers, orbital slots and station-keeping.",
+   "basis": "Trajectory teams for 35,200 departures a year.",
+   "kind": "assumption",
+   "tools": "Trajectory software and tracking data"
+  },
+  {
+   "id": "atmospheric",
+   "group": "Science",
+   "trade": "Atmospheric and bioeffects scientists",
+   "people": 5000,
+   "startYear": 1,
+   "trainingYears": 7,
+   "does": "Measure ozone, launch emissions and microwave exposure, and advise on limits.",
+   "basis": "Global monitoring network.",
+   "kind": "assumption",
+   "tools": "Sampling aircraft, balloons, exposure meters and laboratory instruments"
+  },
+  {
+   "id": "materials-scientist",
+   "group": "Science",
+   "trade": "Materials scientists and process chemists",
+   "people": 41000,
+   "startYear": 1,
+   "trainingYears": 7,
+   "does": "Develop and qualify membrane, fibre, resin and coating processes.",
+   "basis": "About 1.5% of plant employment.",
+   "kind": "assumption",
+   "tools": "Analytical laboratories and accelerated-ageing chambers"
+  },
+  {
+   "id": "structures",
+   "group": "Engineering",
+   "trade": "Structural and mechanisms engineers",
+   "people": 60000,
+   "startYear": 1,
+   "trainingYears": 5,
+   "does": "Design booms, bus, stages, relays and rectenna supports.",
+   "basis": "Design and production support.",
+   "kind": "assumption",
+   "tools": "Finite-element software and structural test rigs"
+  },
+  {
+   "id": "propulsion",
+   "group": "Engineering",
+   "trade": "Launch and electric propulsion engineers",
+   "people": 30000,
+   "startYear": 1,
+   "trainingYears": 6,
+   "does": "Develop methane engines and argon Hall thrusters.",
+   "basis": "Engine, thruster and test-stand teams.",
+   "kind": "assumption",
+   "tools": "Engine test stands and large vacuum chambers"
+  },
+  {
+   "id": "power-electronics",
+   "group": "Engineering",
+   "trade": "Power electronics engineers",
+   "people": 50000,
+   "startYear": 1,
+   "trainingYears": 6,
+   "does": "Design converters, inverters and power processing units.",
+   "basis": "3,290 GW of converter rating in the peak year, mostly for the lasers.",
+   "kind": "assumption",
+   "tools": "High-voltage laboratories and circuit simulation"
+  },
+  {
+   "id": "optics-rf",
+   "group": "Engineering",
+   "trade": "Laser, microwave and antenna engineers",
+   "people": 60000,
+   "startYear": 1,
+   "trainingYears": 7,
+   "does": "Develop phased laser tiles, relays and transmitters.",
+   "basis": "Scale-up of laser and microwave production.",
+   "kind": "assumption",
+   "tools": "Optical benches and antenna test ranges"
+  },
+  {
+   "id": "systems-engineer",
+   "group": "Engineering",
+   "trade": "Systems, control and thermal engineers",
+   "people": 40000,
+   "startYear": 1,
+   "trainingYears": 8,
+   "does": "Control requirements, interfaces, attitude and temperature.",
+   "basis": "About 1% of the workforce.",
+   "kind": "assumption",
+   "tools": "Requirements database, control and thermal models"
+  },
+  {
+   "id": "autonomy",
+   "group": "Engineering",
+   "trade": "Autonomy software and robotics engineers",
+   "people": 50000,
+   "startYear": 1,
+   "trainingYears": 6,
+   "does": "Develop and verify onboard decision software and servicing robots.",
+   "basis": "Flight, factory and ground software teams.",
+   "kind": "assumption",
+   "tools": "Simulation clusters and hardware-in-the-loop laboratories"
+  },
+  {
+   "id": "process-engineer",
+   "group": "Factories",
+   "trade": "Manufacturing and thin-film process engineers",
+   "people": 110000,
+   "startYear": 1,
+   "trainingYears": 5,
+   "does": "Set up, tune and improve coating and assembly lines.",
+   "basis": "About 4% of plant employment.",
+   "kind": "assumption",
+   "tools": "Process control systems and inspection metrology"
+  },
+  {
+   "id": "coating-operator",
+   "group": "Factories",
+   "trade": "Membrane technicians and coating line operators",
+   "people": 690000,
+   "startYear": 2,
+   "trainingYears": 1,
+   "does": "Run roll-to-roll cleaning, coating, scribing and encapsulation lines.",
+   "basis": "Remainder of the membrane segment, derived from the IEA jobs figure.",
+   "kind": "calculated",
+   "tools": "Roll-to-roll lines, solvent recovery, gloves and respirators"
+  },
+  {
+   "id": "chemical-operator",
+   "group": "Factories",
+   "trade": "Chemical and fibre plant operators",
+   "people": 240000,
+   "startYear": 1,
+   "trainingYears": 2,
+   "does": "Operate precursor, carbonisation, resin and film lines.",
+   "basis": "391,000 t of carbon fibre and 305,000 t of film a year.",
+   "kind": "assumption",
+   "tools": "Distributed control systems, gas detectors and protective suits"
+  },
+  {
+   "id": "semiconductor",
+   "group": "Factories",
+   "trade": "Semiconductor and photonics technicians",
+   "people": 340000,
+   "startYear": 1,
+   "trainingYears": 2,
+   "does": "Fabricate laser diodes, converters, rectifiers and control chips.",
+   "basis": "1,670 GW of pump diodes a year.",
+   "kind": "assumption",
+   "tools": "Lithography, epitaxy reactors and cleanroom garments"
+  },
+  {
+   "id": "avionics",
+   "group": "Factories",
+   "trade": "Avionics and harness technicians",
+   "people": 410000,
+   "startYear": 2,
+   "trainingYears": 1,
+   "does": "Assemble transmitter tiles, power units and electrical harnesses.",
+   "basis": "240,000 t of electronics a year.",
+   "kind": "assumption",
+   "tools": "Automated placement lines, antistatic equipment and optical inspection"
+  },
+  {
+   "id": "composite",
+   "group": "Factories",
+   "trade": "Composite technicians",
+   "people": 210000,
+   "startYear": 2,
+   "trainingYears": 1,
+   "does": "Wind, cure and assemble booms, tanks and tendons.",
+   "basis": "141,000 booms and 282,000 tanks a year.",
+   "kind": "assumption",
+   "tools": "Winding machines, ovens and ultrasonic inspection"
+  },
+  {
+   "id": "machinist",
+   "group": "Factories",
+   "trade": "CNC machinists and tool and die makers",
+   "people": 150000,
+   "startYear": 1,
+   "trainingYears": 4,
+   "does": "Produce engine, thruster and mechanism parts.",
+   "basis": "8,280 engines and 1.41 million thrusters a year.",
+   "kind": "assumption",
+   "tools": "Five-axis machine tools and coordinate measuring machines"
+  },
+  {
+   "id": "welder",
+   "group": "Factories",
+   "trade": "Aerospace and structural welders",
+   "people": 130000,
+   "startYear": 1,
+   "trainingYears": 2,
+   "does": "Weld stainless steel stages, tanks, pipework and pad structures.",
+   "basis": "649 stages a year plus pads and plants.",
+   "kind": "assumption",
+   "tools": "Orbital and friction stir welders, extraction and eye protection"
+  },
+  {
+   "id": "mechatronics",
+   "group": "Factories",
+   "trade": "Mechatronics technicians and millwrights",
+   "people": 180000,
+   "startYear": 1,
+   "trainingYears": 3,
+   "does": "Install, align, program and maintain production robots and machines.",
+   "basis": "About one technician for seven of 1.3 million robots.",
+   "kind": "assumption",
+   "tools": "Programming terminals, alignment lasers and lock-out kits"
+  },
+  {
+   "id": "integration",
+   "group": "Factories",
+   "trade": "Aerospace mechanics, integration and test",
+   "people": 190000,
+   "startYear": 2,
+   "trainingYears": 2,
+   "does": "Fold, stow, test and release 96 collectors a day.",
+   "basis": "Twelve integration plants and component test centres.",
+   "kind": "assumption",
+   "tools": "Cleanrooms, shaker tables and thermal-vacuum chambers"
+  },
+  {
+   "id": "earthworks",
+   "group": "Construction",
+   "trade": "Earthworks and heavy equipment operators",
+   "people": 130000,
+   "startYear": 1,
+   "trainingYears": 1,
+   "does": "Prepare rectenna sites, plants, roads and ports.",
+   "basis": "About 5,200 km² of rectenna a year.",
+   "kind": "assumption",
+   "tools": "GPS-guided excavators, graders and hearing protection"
+  },
+  {
+   "id": "steel-erector",
+   "group": "Construction",
+   "trade": "Structural steel erectors and riggers",
+   "people": 180000,
+   "startYear": 1,
+   "trainingYears": 2,
+   "does": "Erect rectenna supports, plants, towers and pads.",
+   "basis": "More than 20 Mt of rectenna steel a year.",
+   "kind": "assumption",
+   "tools": "Mobile cranes, fall-arrest harnesses and powered access"
+  },
+  {
+   "id": "concrete",
+   "group": "Construction",
+   "trade": "Concrete and piling workers",
+   "people": 75000,
+   "startYear": 1,
+   "trainingYears": 1,
+   "does": "Place foundations and flame trenches.",
+   "basis": "About 50 Mt of concrete a year.",
+   "kind": "assumption",
+   "tools": "Batching plants, piling rigs and dust control"
+  },
+  {
+   "id": "installer",
+   "group": "Construction",
+   "trade": "Rectenna field technicians, construction",
+   "people": 130000,
+   "startYear": 2,
+   "trainingYears": 1,
+   "does": "Install mesh, dipoles and rectifier strings with installation machines.",
+   "basis": "Several thousand installation machines in shifts.",
+   "kind": "assumption",
+   "tools": "Automated installers and electrical test sets"
+  },
+  {
+   "id": "crane",
+   "group": "Construction",
+   "trade": "Tower and mobile crane operators",
+   "people": 35000,
+   "startYear": 1,
+   "trainingYears": 2,
+   "does": "Lift stages, steel and process equipment.",
+   "basis": "Plants, ports, 120 pads and rectenna sites.",
+   "kind": "assumption",
+   "tools": "Tower, crawler and mobile cranes with load monitoring"
+  },
+  {
+   "id": "pipefitter",
+   "group": "Construction",
+   "trade": "Pipefitters and hydraulic mechanics",
+   "people": 65000,
+   "startYear": 1,
+   "trainingYears": 3,
+   "does": "Install and maintain cryogenic, gas, hydraulic and cooling systems.",
+   "basis": "Propellant plants, pads and process plants.",
+   "kind": "assumption",
+   "tools": "Orbital welding, leak detectors and pressure test sets"
+  },
+  {
+   "id": "surveyor",
+   "group": "Construction",
+   "trade": "Civil engineers and surveyors",
+   "people": 35000,
+   "startYear": 1,
+   "trainingYears": 4,
+   "does": "Select, survey and supervise construction sites.",
+   "basis": "Hundreds of active sites.",
+   "kind": "assumption",
+   "tools": "Survey drones, satellite positioning and design software"
+  },
+  {
+   "id": "pad-technician",
+   "group": "Launch and flight",
+   "trade": "Launch pad and ground support mechanics",
+   "people": 140000,
+   "startYear": 2,
+   "trainingYears": 2,
+   "does": "Prepare pads, mate stages and encapsulate payloads.",
+   "basis": "120 pads in shifts.",
+   "kind": "assumption",
+   "tools": "Mobile launch equipment, gas monitors and evacuation shelters"
+  },
+  {
+   "id": "refurbishment",
+   "group": "Launch and flight",
+   "trade": "Engine and stage refurbishment mechanics",
+   "people": 120000,
+   "startYear": 2,
+   "trainingYears": 3,
+   "does": "Inspect, repair and recertify stages and engines.",
+   "basis": "About 110 flights a day with both stages reused.",
+   "kind": "assumption",
+   "tools": "Borescopes, inspection robots and heat-shield tools"
+  },
+  {
+   "id": "cryogenic",
+   "group": "Launch and flight",
+   "trade": "Cryogenic and propellant plant technicians",
+   "people": 170000,
+   "startYear": 1,
+   "trainingYears": 3,
+   "does": "Produce, store and load methane, oxygen and argon.",
+   "basis": "46 Mt of methane and 164 Mt of oxygen a year.",
+   "kind": "assumption",
+   "tools": "Cryogenic suits, oxygen monitors and remote valves"
+  },
+  {
+   "id": "marine",
+   "group": "Launch and flight",
+   "trade": "Marine crews and recovery divers",
+   "people": 45000,
+   "startYear": 2,
+   "trainingYears": 2,
+   "does": "Operate offshore pads, transport ships and recovery vessels.",
+   "basis": "Offshore launch sites and sea transport.",
+   "kind": "assumption",
+   "tools": "Heavy-lift ships, tugs and diving systems with decompression chambers"
+  },
+  {
+   "id": "launch-controller",
+   "group": "Launch and flight",
+   "trade": "Launch controllers and range safety officers",
+   "people": 28000,
+   "startYear": 2,
+   "trainingYears": 4,
+   "does": "Conduct countdowns, clear hazard areas and authorise termination.",
+   "basis": "120 pads, about 45 continuous posts each, 5.2 people per post.",
+   "kind": "assumption",
+   "tools": "Range radar, termination systems and consoles"
+  },
+  {
+   "id": "flight-controller",
+   "group": "Remote operations and robotics",
+   "trade": "Flight controllers and support-room teams",
+   "people": 6000,
+   "startYear": 2,
+   "trainingYears": 4,
+   "does": "Supervise collectors, relays and traffic from Earth.",
+   "basis": "About 1,150 continuous posts at 5.2 people each. The two main control rooms need 186 of these people.",
+   "kind": "assumption",
+   "tools": "Consoles, deep-space antennas and simulators"
+  },
+  {
+   "id": "robot-operator",
+   "group": "Remote operations and robotics",
+   "trade": "Servicing robot operators and autonomy supervisors",
+   "people": 4000,
+   "startYear": 2,
+   "trainingYears": 3,
+   "does": "Approve and supervise tasks of Stewards and relay assembly robots.",
+   "basis": "About 250 people for 1,210 Stewards at 25 per operator; the remainder supervise thousands of relay assembly robots.",
+   "kind": "assumption",
+   "tools": "Digital twins, task planners and delay simulators"
+  },
+  {
+   "id": "electrician",
+   "group": "Energy and ground fields",
+   "trade": "High-voltage and industrial electricians",
+   "people": 180000,
+   "startYear": 1,
+   "trainingYears": 4,
+   "does": "Install power systems in plants, pads and rectennas.",
+   "basis": "About 181 GW of new grid connection a year, plus plants.",
+   "kind": "assumption",
+   "tools": "Insulated tools, arc-flash protection and test instruments"
+  },
+  {
+   "id": "line-worker",
+   "group": "Energy and ground fields",
+   "trade": "Line workers and substation technicians",
+   "people": 65000,
+   "startYear": 1,
+   "trainingYears": 4,
+   "does": "Build and maintain transmission lines and substations.",
+   "basis": "About 181 GW a year.",
+   "kind": "assumption",
+   "tools": "Line trucks, live-working tools and earthing equipment"
+  },
+  {
+   "id": "rectenna-operator",
+   "group": "Energy and ground fields",
+   "trade": "Rectenna and grid operators",
+   "people": 25000,
+   "startYear": 3,
+   "trainingYears": 2,
+   "does": "Operate sites, enforce beam shutdown and repair rectifiers.",
+   "basis": "About 1,250 sites at 20 people each.",
+   "kind": "assumption",
+   "tools": "Exposure meters, interlocks and inspection drones"
+  },
+  {
+   "id": "miner",
+   "group": "Mining and materials",
+   "trade": "Miners and quarry workers",
+   "people": 75000,
+   "startYear": 1,
+   "trainingYears": 1,
+   "does": "Extract bauxite, ore, silica and aggregate.",
+   "basis": "Dedicated share only; other mining is indirect.",
+   "kind": "assumption",
+   "tools": "Autonomous haul trucks, ventilation and dust monitoring"
+  },
+  {
+   "id": "metalworker",
+   "group": "Mining and materials",
+   "trade": "Steel, aluminium and refinery workers",
+   "people": 115000,
+   "startYear": 1,
+   "trainingYears": 2,
+   "does": "Produce steel, aluminium, copper and high-purity gallium.",
+   "basis": "Dedicated share of bulk metal production.",
+   "kind": "assumption",
+   "tools": "Heat-protective clothing, furnace controls and fume extraction"
+  },
+  {
+   "id": "recycler",
+   "group": "Mining and materials",
+   "trade": "Recycling and waste technicians",
+   "people": 10000,
+   "startYear": 3,
+   "trainingYears": 1,
+   "does": "Recover iodine, lead, solvents and production scrap.",
+   "basis": "Hazardous process waste from membrane plants.",
+   "kind": "assumption",
+   "tools": "Closed recovery systems and blood-lead monitoring"
+  },
+  {
+   "id": "inspector",
+   "group": "Safety and health",
+   "trade": "Quality inspectors and non-destructive testing technicians",
+   "people": 130000,
+   "startYear": 1,
+   "trainingYears": 2,
+   "does": "Verify materials, welds, electronics and acceptance records.",
+   "basis": "About 5% of plant employment.",
+   "kind": "assumption",
+   "tools": "X-ray, ultrasonic and optical inspection systems"
+  },
+  {
+   "id": "safety-officer",
+   "group": "Safety and health",
+   "trade": "System, occupational and beam safety officers",
+   "people": 55000,
+   "startYear": 1,
+   "trainingYears": 3,
+   "does": "Control hazardous work and hold authority to stop it.",
+   "basis": "About one per 90 workers.",
+   "kind": "assumption",
+   "tools": "Gas meters, permit systems and incident database"
+  },
+  {
+   "id": "medical",
+   "group": "Safety and health",
+   "trade": "Doctors, nurses and paramedics",
+   "people": 35000,
+   "startYear": 1,
+   "trainingYears": 6,
+   "does": "Provide occupational and emergency medicine at every large site.",
+   "basis": "About one per 140 workers.",
+   "kind": "assumption",
+   "tools": "Site clinics, ambulances and burn units"
+  },
+  {
+   "id": "fire-rescue",
+   "group": "Safety and health",
+   "trade": "Firefighters and rescue teams",
+   "people": 25000,
+   "startYear": 1,
+   "trainingYears": 1,
+   "does": "Respond to propellant, chemical and industrial emergencies.",
+   "basis": "Pads, propellant plants and chemical sites.",
+   "kind": "assumption",
+   "tools": "Remote fire monitors, foam systems and breathing apparatus"
+  },
+  {
+   "id": "auditor",
+   "group": "Safety and health",
+   "trade": "Labour, export and supplier auditors",
+   "people": 6000,
+   "startYear": 1,
+   "trainingYears": 3,
+   "does": "Audit factories, material origin and working conditions.",
+   "basis": "35 procurement packages in several regions.",
+   "kind": "assumption",
+   "tools": "Traceability database and protected reporting channel"
+  },
+  {
+   "id": "cyber",
+   "group": "Safety and health",
+   "trade": "Cybersecurity and site security staff",
+   "people": 66000,
+   "startYear": 1,
+   "trainingYears": 2,
+   "does": "Protect command keys, plants, pads and rectennas.",
+   "basis": "Two monitoring centres and all major sites.",
+   "kind": "assumption",
+   "tools": "Security operations centre, hardware keys and access control"
+  },
+  {
+   "id": "manager",
+   "group": "Management and support",
+   "trade": "Project, cost and configuration managers",
+   "people": 60000,
+   "startYear": 1,
+   "trainingYears": 5,
+   "does": "Control schedule, interfaces, configuration and cost.",
+   "basis": "About 1% of the workforce.",
+   "kind": "assumption",
+   "tools": "Integrated master schedule and earned-value system"
+  },
+  {
+   "id": "buyer",
+   "group": "Management and support",
+   "trade": "Procurement managers and logistics specialists",
+   "people": 45000,
+   "startYear": 1,
+   "trainingYears": 3,
+   "does": "Place long-lead orders and manage second sources and transport.",
+   "basis": "35 packages with several thousand suppliers.",
+   "kind": "assumption",
+   "tools": "Supplier database and shipment tracking"
+  },
+  {
+   "id": "trainer",
+   "group": "Management and support",
+   "trade": "Trade training managers and instructors",
+   "people": 55000,
+   "startYear": 1,
+   "trainingYears": 2,
+   "does": "Train new staff before each expansion step.",
+   "basis": "One per 20 trainees, with about 1 million joining a year.",
+   "kind": "assumption",
+   "tools": "Training centres, simulators and multilingual material"
+  },
+  {
+   "id": "support",
+   "group": "Management and support",
+   "trade": "Housing, catering, transport and administration staff",
+   "people": 300000,
+   "startYear": 1,
+   "trainingYears": 1,
+   "does": "House, feed, transport and support workers at remote sites.",
+   "basis": "About 6% of the workforce.",
+   "kind": "assumption",
+   "tools": "Accommodation, kitchens, buses and payroll systems"
+  }
+ ],
+ "tradesNote": "Headcount in the peak year of the programme. Plant builders are most numerous in years 5 and 6 and transfer to rectenna construction.",
+ "crossCheck": {
+  "text": "Assuming 27% of total cost falls in year 10, spending is US$2.3 to 11 trillion. At SpaceX revenue per employee this supports 2.7 to 13 million people.",
+  "spendPerWorkerUSD": 850000,
+  "basis": "SpaceX: US$18.7 billion revenue in 2025 and about 22,000 employees",
+  "source": "GeekWire, on the SpaceX IPO filing",
+  "url": "https://www.geekwire.com/2026/spacex-is-churning-out-70-starlink-satellites-a-week-in-redmond-and-other-tidbits-from-its-ipo-filing/",
+  "kind": "calculated; the 27% share is an assumption"
+ },
+ "worldShare": {
+  "ofWorldEmployment": 0.0015,
+  "ofWorldIndustry": 0.0064,
+  "text": "0.15% of the 3.61 billion people employed worldwide in 2025, or 0.6% of employment in industry, which includes construction.",
+  "source": "ILO modelled estimates, November 2026 edition, via DataHub",
+  "url": "https://datahub.io/core/employment-by-sector",
+  "timesApollo": 14
+ },
+ "bottleneckTrades": [
+  {
+   "id": "optics-rf",
+   "why": "Laser output must grow several hundredfold, and training takes about seven years."
+  },
+  {
+   "id": "semiconductor",
+   "why": "Laser diode and rectifier plants compete with the existing chip industry for the same staff."
+  },
+  {
+   "id": "propulsion",
+   "why": "No production of 100 kW argon thrusters exists from which to recruit."
+  },
+  {
+   "id": "cryogenic",
+   "why": "Oxygen demand reaches about 40% of estimated present world output."
+  },
+  {
+   "id": "refurbishment",
+   "why": "No experienced workforce exists for daily reuse of both stages at 120 pads."
+  },
+  {
+   "id": "autonomy",
+   "why": "Without crew, safe operation depends on verified software."
+  },
+  {
+   "id": "line-worker",
+   "why": "Grid operators already recruit the same workers for national expansion."
+  }
+ ],
+ "robots": [
+  {
+   "type": "Industrial robots in factories",
+   "count": 1330000,
+   "does": "Handle, coat, weld and assemble in production plants.",
+   "basis": "One per two factory workers, with 2.65 million factory workers in the peak year (workforce.json). Reference: more than 600,000 industrial robots were installed worldwide in 2025 (International Federation of Robotics)."
+  },
+  {
+   "type": "Rectenna installation machines",
+   "count": 6910,
+   "does": "Survey, pile and install rectenna mesh and wiring.",
+   "basis": "One hectare per machine per day, in four specialised types: survey, piling, mesh and wiring."
+  },
+  {
+   "type": "On-orbit relay assembly robots",
+   "count": 12500,
+   "does": "Assemble relay stations in geosynchronous orbit.",
+   "basis": "Ten per relay station, with one station per rectenna."
+  },
+  {
+   "type": "Uncrewed servicing vehicles (Steward)",
+   "count": 1210,
+   "does": "Exchange modules, inspect and tow collectors, working in pairs.",
+   "basis": "Pairs covering 200 collectors, plus 10% spares (review board, assumption). With the newer rule, one robot for 50 collectors, it would be about 2,420."
+  },
+  {
+   "type": "Pad and tank inspection robots",
+   "count": 2400,
+   "does": "Inspect pads and tanks in place of people.",
+   "basis": "20 per launch pad."
+  }
+ ],
+ "equipment": [
+  {
+   "name": "Launch pads",
+   "count": 120,
+   "unit": "units",
+   "basis": "Launch lead: 120 pads at 333 flights a year each"
+  },
+  {
+   "name": "Second stages (ships)",
+   "count": 1800,
+   "unit": "units, total",
+   "basis": "suppliers.json"
+  },
+  {
+   "name": "First stages (boosters)",
+   "count": 600,
+   "unit": "units, total",
+   "basis": "suppliers.json"
+  },
+  {
+   "name": "Methane engines",
+   "count": 30600,
+   "unit": "units, total",
+   "basis": "suppliers.json"
+  },
+  {
+   "name": "Collector integration plants",
+   "count": 12,
+   "unit": "plants",
+   "basis": "Procurement lead: 10 at full output plus 2 in reserve"
+  },
+  {
+   "name": "Membrane coating plants",
+   "count": 25,
+   "unit": "plants",
+   "basis": "Procurement lead"
+  },
+  {
+   "name": "Carbon-fibre plants",
+   "count": 16,
+   "unit": "plants",
+   "basis": "Procurement lead"
+  },
+  {
+   "name": "Thruster plants",
+   "count": 15,
+   "unit": "plants",
+   "basis": "Procurement lead"
+  },
+  {
+   "name": "Rectenna sites",
+   "count": 1250,
+   "unit": "sites",
+   "basis": "Current model output at 454 MW each"
+  },
+  {
+   "name": "Orbital power relay stations",
+   "count": 1250,
+   "unit": "units",
+   "basis": "One per rectenna; the review board asks for 40% more relay area"
+  },
+  {
+   "name": "Large thermal-vacuum chambers",
+   "count": 100,
+   "unit": "units",
+   "basis": "Assumption: 96 collectors a day at about one day each"
+  },
+  {
+   "name": "Heavy cranes",
+   "count": 3000,
+   "unit": "units",
+   "basis": "Assumption: about 12 operators per crane, over all shifts"
+  },
+  {
+   "name": "Heavy cargo ships",
+   "count": 60,
+   "unit": "units",
+   "basis": "Assumption: 96 collectors a day, 20 per voyage, 12-day round trip"
+  },
+  {
+   "name": "Control centres",
+   "count": 2,
+   "unit": "centres",
+   "basis": "Independent sites with full takeover capability"
+  },
+  {
+   "name": "Worker accommodation",
+   "count": 500000,
+   "unit": "places",
+   "basis": "Assumption: one worker in ten at a remote site"
+  },
+  {
+   "name": "Personal protective equipment sets",
+   "count": 11000000,
+   "unit": "sets a year",
+   "basis": "Assumption: two sets per worker each year"
+  },
+  {
+   "name": "Site clinics",
+   "count": 400,
+   "unit": "units",
+   "basis": "Assumption: one for about 12,000 workers"
+  }
+ ],
+ "precedents": [
+  {
+   "name": "Apollo programme, peak",
+   "people": 400000,
+   "source": "Wikipedia, Apollo program",
+   "url": "https://en.wikipedia.org/wiki/Apollo_program"
+  },
+  {
+   "name": "SpaceX, 2026",
+   "people": 22000,
+   "source": "GeekWire, on the SpaceX IPO filing",
+   "url": "https://www.geekwire.com/2026/spacex-is-churning-out-70-starlink-satellites-a-week-in-redmond-and-other-tidbits-from-its-ipo-filing/"
+  },
+  {
+   "name": "Airbus group, 2025 (793 commercial aircraft delivered)",
+   "people": 165294,
+   "source": "Wikipedia, Airbus",
+   "url": "https://en.wikipedia.org/wiki/Airbus"
+  },
+  {
+   "name": "Photovoltaic manufacturing, per GW of annual capacity",
+   "people": 1300,
+   "source": "IEA, Solar PV Global Supply Chains",
+   "url": "https://www.iea.org/reports/solar-pv-global-supply-chains/executive-summary"
+  }
+ ],
+ "limits": [
+  "Indirect jobs at general suppliers are excluded.",
+  "Separate world totals for construction and for manufacturing were not found; the comparison uses all industry.",
+  "Labour rates other than the photovoltaic rate are assumptions and could be wrong by a factor of two."
+ ]
+}

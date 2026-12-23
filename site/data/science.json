@@ -1,0 +1,950 @@
+{
+ "about": "Science data file. sourced: value read in the cited reference during this work. calculated: derived by the project team (test/science/calc.py, leaf.c). assumption: not verified against a reference. sunStory.depth is heliocentric distance in solar radii. First use on a page: 'collector spacecraft (Leaf)'.",
+ "facts": [
+  {
+   "id": "sunRadius",
+   "label": "Nominal solar radius",
+   "value": 695700000.0,
+   "unit": "m",
+   "kind": "sourced",
+   "source": "IAU 2015 Resolution B3",
+   "url": "https://arxiv.org/pdf/1510.07674",
+   "date": "2015",
+   "note": "Model value matches."
+  },
+  {
+   "id": "sunLum",
+   "label": "Nominal solar luminosity",
+   "value": 3.828e+26,
+   "unit": "W",
+   "kind": "sourced",
+   "source": "IAU 2015 Resolution B3",
+   "url": "https://arxiv.org/pdf/1510.07674",
+   "date": "2015",
+   "note": "Model value matches."
+  },
+  {
+   "id": "sunTeff",
+   "label": "Effective temperature of the photosphere",
+   "value": 5772,
+   "unit": "K",
+   "kind": "sourced",
+   "source": "IAU 2015 Resolution B3",
+   "url": "https://arxiv.org/pdf/1510.07674",
+   "date": "2015",
+   "note": "Model value matches."
+  },
+  {
+   "id": "sunFlux",
+   "label": "Total solar irradiance at 1 au",
+   "value": 1361,
+   "unit": "W/m²",
+   "kind": "sourced",
+   "source": "IAU 2015 Resolution B3",
+   "url": "https://arxiv.org/pdf/1510.07674",
+   "date": "2015",
+   "note": "The model derives 1361.2 W/m² from luminosity and distance. The annual range is 1317 (aphelion) to 1408 (perihelion), calculated."
+  },
+  {
+   "id": "sunGM",
+   "label": "Solar standard gravitational parameter",
+   "value": 1.3271244e+20,
+   "unit": "m³/s²",
+   "kind": "sourced",
+   "source": "IAU 2015 Resolution B3",
+   "url": "https://arxiv.org/pdf/1510.07674",
+   "date": "2015",
+   "note": "Model value matches to every digit the IAU gives."
+  },
+  {
+   "id": "sunMass",
+   "label": "Solar mass",
+   "value": 1.98841e+30,
+   "unit": "kg",
+   "kind": "calculated",
+   "source": "Gravitational parameter divided by G",
+   "url": "",
+   "date": "2026",
+   "note": "NASA's fact sheet rounds it to 1.9884 × 10³⁰ kg."
+  },
+  {
+   "id": "sunG",
+   "label": "Gravitational acceleration at the photosphere",
+   "value": 274.0,
+   "unit": "m/s²",
+   "kind": "sourced",
+   "source": "NASA Sun fact sheet",
+   "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/sunfact.html",
+   "date": "",
+   "note": "About 28 times standard gravity."
+  },
+  {
+   "id": "sunEsc",
+   "label": "Escape velocity at the photosphere",
+   "value": 617.6,
+   "unit": "km/s",
+   "kind": "sourced",
+   "source": "NASA Sun fact sheet",
+   "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/sunfact.html",
+   "date": "",
+   "note": "Model gives 617.7."
+  },
+  {
+   "id": "sunTilt",
+   "label": "Solar obliquity to the ecliptic",
+   "value": 7.25,
+   "unit": "degrees",
+   "kind": "sourced",
+   "source": "NASA Sun fact sheet",
+   "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/sunfact.html",
+   "date": "",
+   "note": "Inclination of the solar equator to the ecliptic."
+  },
+  {
+   "id": "sunAge",
+   "label": "Solar age",
+   "value": 4570000000.0,
+   "unit": "years",
+   "kind": "sourced",
+   "source": "Christensen-Dalsgaard, Solar structure and evolution",
+   "url": "https://arxiv.org/pdf/2007.06488",
+   "date": "2020",
+   "note": "Radiometric dating of meteorites. The model value of 4.6 billion years is an acceptable rounding."
+  },
+  {
+   "id": "coreT",
+   "label": "Central temperature",
+   "value": 15710000.0,
+   "unit": "K",
+   "kind": "sourced",
+   "source": "NASA Sun fact sheet",
+   "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/sunfact.html",
+   "date": "",
+   "note": "Derived from a solar model, not measured directly."
+  },
+  {
+   "id": "coreRho",
+   "label": "Central density",
+   "value": 162200.0,
+   "unit": "kg/m³",
+   "kind": "sourced",
+   "source": "NASA Sun fact sheet",
+   "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/sunfact.html",
+   "date": "",
+   "note": "NASA's public overview rounds this to 150 g/cm³."
+  },
+  {
+   "id": "coreP",
+   "label": "Central pressure",
+   "value": 2.477e+16,
+   "unit": "Pa",
+   "kind": "sourced",
+   "source": "NASA Sun fact sheet",
+   "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/sunfact.html",
+   "date": "",
+   "note": "2.477 × 10¹¹ bar."
+  },
+  {
+   "id": "massLoss",
+   "label": "Mass-to-energy conversion rate",
+   "value": 4260000000.0,
+   "unit": "kg/s",
+   "kind": "sourced",
+   "source": "NASA Sun fact sheet",
+   "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/sunfact.html",
+   "date": "",
+   "note": "Luminosity divided by c squared gives the same value."
+  },
+  {
+   "id": "fused",
+   "label": "Hydrogen fusion rate",
+   "value": 610000000000.0,
+   "unit": "kg/s",
+   "kind": "calculated",
+   "source": "Luminosity and energy yield per helium-4 nucleus",
+   "url": "https://arxiv.org/pdf/2007.06488",
+   "date": "2020",
+   "note": "26.73 MeV per helium-4 nucleus. The range 5.98 to 6.10 × 10¹¹ kg/s reflects the treatment of neutrino losses."
+  },
+  {
+   "id": "corePower",
+   "label": "Mean volumetric power of the core",
+   "value": 17,
+   "unit": "W/m³",
+   "kind": "calculated",
+   "source": "Luminosity over core volume",
+   "url": "",
+   "date": "2026",
+   "note": "Assumes that all luminosity originates within 0.25 solar radii."
+  },
+  {
+   "id": "cno",
+   "label": "CNO-cycle share of solar luminosity",
+   "value": 1.3,
+   "unit": "%",
+   "kind": "sourced",
+   "source": "Christensen-Dalsgaard, Solar structure and evolution",
+   "url": "https://arxiv.org/pdf/2007.06488",
+   "date": "2020",
+   "note": "The proton-proton chain supplies the remainder."
+  },
+  {
+   "id": "convBase",
+   "label": "Base of the convection zone",
+   "value": 0.713,
+   "unit": "solar radii from the centre",
+   "kind": "sourced",
+   "source": "Christensen-Dalsgaard, Solar structure and evolution",
+   "url": "https://arxiv.org/pdf/2007.06488",
+   "date": "2020",
+   "note": "The convection zone spans the outer 0.287 of the radius. Model value matches."
+  },
+  {
+   "id": "escapeTime",
+   "label": "Photon diffusion time, core to photosphere",
+   "value": 170000,
+   "unit": "years",
+   "kind": "sourced",
+   "source": "Mitalas and Sills, Astrophysical Journal 401, 759",
+   "url": "https://ui.adsabs.harvard.edu/abs/1992ApJ...401..759M/abstract",
+   "date": "1992",
+   "note": "Based on a mean photon step length of 0.09 cm."
+  },
+  {
+   "id": "escapeTimeLow",
+   "label": "Photon diffusion time, earlier estimates",
+   "value": 15000,
+   "unit": "years",
+   "kind": "calculated",
+   "source": "Random-walk estimate, step length 0.5 to 1 cm",
+   "url": "https://ui.adsabs.harvard.edu/abs/1992ApJ...401..759M/abstract",
+   "date": "1992",
+   "note": "15,000 to 31,000 years for step lengths of 0.5 to 1 cm, which the 1992 authors consider too long."
+  },
+  {
+   "id": "heatTime",
+   "label": "Kelvin-Helmholtz timescale",
+   "value": 31000000.0,
+   "unit": "years",
+   "kind": "calculated",
+   "source": "GM squared over R and L",
+   "url": "",
+   "date": "2026",
+   "note": "Order-of-magnitude ratio of gravitational energy to luminosity."
+  },
+  {
+   "id": "photoThick",
+   "label": "Thickness of the photosphere",
+   "value": 500,
+   "unit": "km",
+   "kind": "sourced",
+   "source": "NASA Sun fact sheet",
+   "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/sunfact.html",
+   "date": "",
+   "note": "Temperature decreases from 6600 K at the base to 4400 K at the top."
+  },
+  {
+   "id": "granule",
+   "label": "Typical granule diameter",
+   "value": 1000,
+   "unit": "km",
+   "kind": "assumption",
+   "source": "Textbook value",
+   "url": "",
+   "date": "",
+   "note": "Textbook value; no reference opened for it."
+  },
+  {
+   "id": "spotSize",
+   "label": "Sunspot diameter",
+   "value": "1,600 to 160,900",
+   "unit": "km",
+   "kind": "sourced",
+   "source": "NASA Science, Sun facts",
+   "url": "https://science.nasa.gov/sun/facts/",
+   "date": "",
+   "note": "Lifetimes range from days to months."
+  },
+  {
+   "id": "spotField",
+   "label": "Sunspot magnetic flux density",
+   "value": 3000,
+   "unit": "gauss",
+   "kind": "sourced",
+   "source": "NASA Sun fact sheet",
+   "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/sunfact.html",
+   "date": "",
+   "note": "Polar fields are 1 to 2 gauss."
+  },
+  {
+   "id": "coronaT",
+   "label": "Coronal temperature",
+   "value": 2000000.0,
+   "unit": "°C, up to",
+   "kind": "sourced",
+   "source": "NASA Science, Sun facts",
+   "url": "https://science.nasa.gov/sun/facts/",
+   "date": "",
+   "note": "The heating mechanism remains unresolved."
+  },
+  {
+   "id": "cycle",
+   "label": "Solar activity cycle",
+   "value": 11.4,
+   "unit": "years",
+   "kind": "sourced",
+   "source": "NASA Sun fact sheet",
+   "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/sunfact.html",
+   "date": "",
+   "note": ""
+  },
+  {
+   "id": "windSpeed",
+   "label": "Representative solar wind speed",
+   "value": 400,
+   "unit": "km/s",
+   "kind": "assumption",
+   "source": "Textbook value",
+   "url": "",
+   "date": "",
+   "note": "Textbook value; no reference opened for it."
+  },
+  {
+   "id": "windTime",
+   "label": "Solar wind transit time to 1 au",
+   "value": 4.3,
+   "unit": "days",
+   "kind": "calculated",
+   "source": "1 au at 400 km/s",
+   "url": "",
+   "date": "2026",
+   "note": ""
+  },
+  {
+   "id": "parker",
+   "label": "Parker spiral angle at 1 au",
+   "value": 47,
+   "unit": "degrees",
+   "kind": "calculated",
+   "source": "Solar rotation and 400 km/s wind",
+   "url": "",
+   "date": "2026",
+   "note": "Angle between field line and radial direction, for a 25.4-day rotation period and 400 km/s."
+  },
+  {
+   "id": "lightPush",
+   "label": "Solar radiation pressure at 1 au",
+   "value": 4.54e-06,
+   "unit": "Pa",
+   "kind": "calculated",
+   "source": "Irradiance divided by c",
+   "url": "",
+   "date": "2026",
+   "note": "For a perfectly absorbing surface normal to the Sun line."
+  },
+  {
+   "id": "leafPush",
+   "label": "Solar radiation force per collector",
+   "value": 1.6,
+   "unit": "N",
+   "kind": "calculated",
+   "source": "85% absorbed, 15% diffusely reflected, active-area fraction 0.95, 45 degree tilt",
+   "url": "",
+   "date": "2026",
+   "note": "Component along the Sun line. A transverse component of 0.106 N acts towards Earth. Range of the radial value 1.49 to 1.64 N, depending on surface properties."
+  },
+  {
+   "id": "orbitShift",
+   "label": "Inward semi-major axis offset of a collector",
+   "value": 180000,
+   "unit": "km",
+   "kind": "calculated",
+   "source": "Radiation force on 75 t",
+   "url": "",
+   "date": "2026",
+   "note": "Restores Earth's orbital period at a lightness number of 0.0036. Range 168,000 to 184,000 km, depending on surface properties."
+  },
+  {
+   "id": "beamPush",
+   "label": "Optical power link recoil per collector",
+   "value": 0.134,
+   "unit": "N",
+   "kind": "calculated",
+   "source": "Beam power divided by c",
+   "url": "",
+   "date": "2026",
+   "note": "40.3 MW of optical power. Equivalent to 57 m/s per year at 75 t, directed away from Earth."
+  },
+  {
+   "id": "balance",
+   "label": "Equilibrium elongation along Earth's orbit",
+   "value": 12.5,
+   "unit": "degrees",
+   "kind": "calculated",
+   "source": "Numerical integration, test/science/tilt.c",
+   "url": "https://ssd.jpl.nasa.gov/planets/approx_pos.html",
+   "date": "2026",
+   "note": "Forces along the orbit cancel here with the link on. The angle is sensitive to surface reflection; mirror-like reflection removes the equilibrium."
+  },
+  {
+   "id": "dvInner",
+   "label": "Station-keeping Δv at 8 degrees, link off",
+   "value": 74,
+   "unit": "m/s per year",
+   "kind": "calculated",
+   "source": "Numerical integration, 15 years, test/science/tilt.c",
+   "url": "https://ssd.jpl.nasa.gov/planets/approx_pos.html",
+   "date": "2026",
+   "note": "Tilt retained. With the link on, 17 m/s per year. Initial planetary states follow JPL approximate elements; planetary masses are from memory."
+  },
+  {
+   "id": "ringTime",
+   "label": "Instability e-folding time, rigid ring",
+   "value": 82,
+   "unit": "days",
+   "kind": "calculated",
+   "source": "Linear stability analysis",
+   "url": "",
+   "date": "2026",
+   "note": "In-plane displacement of a uniform ring rotating at the circular rate."
+  },
+  {
+   "id": "grains",
+   "label": "Film perforations per collector per year",
+   "value": 25000000.0,
+   "unit": "hits",
+   "kind": "calculated",
+   "source": "Grün flux terms as used in ECSS-E-ST-10-04C",
+   "url": "https://spenvis.oma.be/ecss/e_st_10_04c/ecss_10_02_04.htm",
+   "date": "1985 model",
+   "note": "Particles above 25 micrometres, both faces, assumed density 2.5 g/cm³. The summation and annual scaling of the flux terms are from memory."
+  },
+  {
+   "id": "bigHits",
+   "label": "Annual impact probability, meteoroids of 1 g or more",
+   "value": 7,
+   "unit": "%",
+   "kind": "calculated",
+   "source": "Grün flux terms as used in ECSS-E-ST-10-04C",
+   "url": "https://spenvis.oma.be/ecss/e_st_10_04c/ecss_10_02_04.htm",
+   "date": "1985 model",
+   "note": "About 7,600 such impacts per year across 110,090 collectors."
+  }
+ ],
+ "sunStory": [
+  {
+   "depth": 215,
+   "title": "Solar wind at 1 au",
+   "text": "A supersonic plasma flow of about 400 km/s reaches Earth's orbit in roughly four days. Its dynamic pressure is over 3,000 times lower than solar radiation pressure.",
+   "kind": "assumption + calculated"
+  },
+  {
+   "depth": 100,
+   "title": "Parker spiral",
+   "text": "Solar rotation winds the outflowing magnetic field into an Archimedean spiral. At 1 au the field lies about 47 degrees from the radial direction.",
+   "kind": "calculated"
+  },
+  {
+   "depth": 3,
+   "title": "Corona",
+   "text": "Coronal plasma reaches about 2 million °C, far above the photospheric temperature. Wave dissipation and small-scale magnetic reconnection are leading candidates; the heating mechanism remains unresolved.",
+   "kind": "sourced; candidate mechanisms are textbook knowledge"
+  },
+  {
+   "depth": 1.3,
+   "title": "Flares and coronal mass ejections",
+   "text": "Magnetic reconnection releases stored energy. A flare is the resulting burst of radiation; a coronal mass ejection expels magnetised plasma at more than 1.6 million km/h.",
+   "kind": "sourced figures; mechanism is textbook knowledge"
+  },
+  {
+   "depth": 1.003,
+   "title": "Chromosphere",
+   "text": "A layer about 2,500 km thick above the photosphere. Temperature increases with height, reaching about 30,000 K at its upper boundary.",
+   "kind": "sourced"
+  },
+  {
+   "depth": 1.0,
+   "title": "Photosphere",
+   "text": "The visible layer, about 500 km thick, from which most sunlight escapes. Its effective temperature is 5,772 K. The Sun has no solid surface.",
+   "kind": "sourced"
+  },
+  {
+   "depth": 1.0,
+   "title": "Sunspots",
+   "text": "Magnetic flux densities near 0.3 T (3,000 gauss) suppress convective heat transport, so sunspots are cooler and darker than the surrounding photosphere. Diameters range from 1,600 to 160,900 km.",
+   "kind": "sourced figures; mechanism is textbook knowledge"
+  },
+  {
+   "depth": 0.999,
+   "title": "Granulation",
+   "text": "Convection cells rise at bright centres and sink along dark intergranular lanes. A typical granule is about 1,000 km across and persists for about ten minutes.",
+   "kind": "assumption"
+  },
+  {
+   "depth": 0.85,
+   "title": "Convection zone",
+   "text": "In the outer 29% of the solar radius, opacity is too high for radiation to carry the full energy flux. Convection therefore transports most of it.",
+   "kind": "sourced figures; mechanism is textbook knowledge"
+  },
+  {
+   "depth": 0.5,
+   "title": "Radiative zone",
+   "text": "Photons are repeatedly absorbed, re-emitted and scattered, with a mean step near 0.9 mm. Energy takes about 170,000 years to diffuse outwards; earlier estimates gave 15,000 to 31,000.",
+   "kind": "sourced + calculated"
+  },
+  {
+   "depth": 0.2,
+   "title": "Core",
+   "text": "Fusion processes about 610 million tonnes of hydrogen per second, mainly through the proton-proton chain. About 4.26 million tonnes per second are converted to energy.",
+   "kind": "calculated + sourced"
+  },
+  {
+   "depth": 0.1,
+   "title": "Core power density",
+   "text": "Mean volumetric power is only about 17 W/m³. The luminosity results from the large volume of the core, not from a high local reaction rate.",
+   "kind": "calculated"
+  },
+  {
+   "depth": 0,
+   "title": "Solar centre",
+   "text": "Models give 15.7 million K, 162 g/cm³ and 2.48 × 10¹⁶ Pa. Helioseismology and neutrino measurements constrain these values.",
+   "kind": "sourced figures; mechanism is textbook knowledge"
+  }
+ ],
+ "arc": {
+  "innerDeg": 8,
+  "outerDeg": 10,
+  "balanceDeg": 12.5,
+  "tiltDeg": 45,
+  "opticalPowerMW": 40.3,
+  "dvPerYear": [
+   {
+    "deg": 4,
+    "mps": 161,
+    "mpsBeamOn": 105
+   },
+   {
+    "deg": 5,
+    "mps": 119,
+    "mpsBeamOn": 63
+   },
+   {
+    "deg": 6,
+    "mps": 97,
+    "mpsBeamOn": 40
+   },
+   {
+    "deg": 7,
+    "mps": 83,
+    "mpsBeamOn": 26
+   },
+   {
+    "deg": 8,
+    "mps": 74,
+    "mpsBeamOn": 17
+   },
+   {
+    "deg": 9,
+    "mps": 68,
+    "mpsBeamOn": 11
+   },
+   {
+    "deg": 10,
+    "mps": 63,
+    "mpsBeamOn": 7
+   },
+   {
+    "deg": 12,
+    "mps": 57,
+    "mpsBeamOn": 2
+   },
+   {
+    "deg": 15,
+    "mps": 53,
+    "mpsBeamOn": 4
+   }
+  ],
+  "text": "Collectors occupy 8 to 10 degrees ahead of and behind Earth. Here the recoil of the optical power link offsets most of Earth's gravity and the transverse radiation force.",
+  "kind": "calculated",
+  "dvNote": "mps = link off, 45 degree tilt retained. mpsBeamOn = link on at 40.3 MW. Nominal surface: 15% diffuse reflection, equal emissivity on both faces. 15-year runs from 2030, 75 t; both arcs agree within 1 m/s per year.",
+  "thrustN": {
+   "linkOnMax": 0.04,
+   "linkOffMax": 0.18,
+   "installed": 122
+  },
+  "forcesN": {
+   "radialOutward": 1.6,
+   "transverseTowardEarth": 0.106,
+   "linkRecoilAwayFromEarth": 0.134
+  },
+  "forceSign": "The sunlit normal points sunward and away from Earth, so diffuse reflection pushes the collector outwards and towards Earth: retrograde on the Earth-leading arc, prograde on the Earth-trailing arc. It acts with the link on or off.",
+  "distanceGm": [
+   20.9,
+   26.1
+  ],
+  "lightDelayS": [
+   70,
+   87
+  ],
+  "spotM": [
+   1084,
+   1354
+  ],
+  "spotNote": "First-null diameter for one 50 m aperture at 1,064 nm. A phase-locked full rear face would give a smaller beam.",
+  "beamAngleOffRearNormalDeg": [
+   49,
+   50
+  ],
+  "spacingKm": 95,
+  "minimumSpacingKm": 50,
+  "spacingText": "With 110,090 collectors, the mean along-track spacing is 95 km. Staggering them over a 1,000 km square cross-section raises mean separation to about 456 km.",
+  "argon": {
+   "ispS": 2500,
+   "lifeYears": 15,
+   "perYearTonnes": 0.23,
+   "lifeTonnes": 3.4,
+   "linkOnPerYearTonnes": 0.05,
+   "linkOnLifeTonnes": 0.8,
+   "text": "After the transfer, 4.1 t of argon remain. The worst case, with the link off for 15 years, requires 3.4 t; continuous link operation requires 0.8 t.",
+   "kind": "calculated",
+   "note": "model.js provides 8,720 m/s, less 6,836 m/s of spiral and 552 m/s of phasing. Our spiral check gives 6,845 to 6,900 m/s, which reduces the margin by up to 64 m/s. Mirror-like reflection with the link off would exceed the reserve after 10.7 years.",
+   "loadTonnes": 31.4,
+   "onStationReserveMps": 1332,
+   "onStationReserveTonnes": 4.1,
+   "marginLinkOffMps": 222,
+   "marginLinkOffTonnes": 0.7,
+   "marginLinkOnMps": 1077,
+   "marginLinkOnTonnes": 3.3
+  },
+  "stationKeeping": {
+   "kind": "calculated",
+   "text": "Worst-case station-keeping is 74 m/s per year with the link off and 17 m/s per year with it on, both at 8 degrees.",
+   "worstLinkOffMps": 74,
+   "worstLinkOnMps": 17,
+   "runs": [
+    {
+     "deg": 4,
+     "linkOffLeading": 161.4,
+     "linkOffTrailing": 161.6,
+     "linkOnLeading": 104.8,
+     "linkOnTrailing": 105.0
+    },
+    {
+     "deg": 5,
+     "linkOffLeading": 119.3,
+     "linkOffTrailing": 119.4,
+     "linkOnLeading": 62.8,
+     "linkOnTrailing": 62.8
+    },
+    {
+     "deg": 6,
+     "linkOffLeading": 96.5,
+     "linkOffTrailing": 96.5,
+     "linkOnLeading": 39.9,
+     "linkOnTrailing": 40.0
+    },
+    {
+     "deg": 7,
+     "linkOffLeading": 82.7,
+     "linkOffTrailing": 82.7,
+     "linkOnLeading": 26.2,
+     "linkOnTrailing": 26.2
+    },
+    {
+     "deg": 8,
+     "linkOffLeading": 73.7,
+     "linkOffTrailing": 73.7,
+     "linkOnLeading": 17.2,
+     "linkOnTrailing": 17.2
+    },
+    {
+     "deg": 9,
+     "linkOffLeading": 67.6,
+     "linkOffTrailing": 67.6,
+     "linkOnLeading": 11.1,
+     "linkOnTrailing": 11.1
+    },
+    {
+     "deg": 10,
+     "linkOffLeading": 63.2,
+     "linkOffTrailing": 63.2,
+     "linkOnLeading": 6.7,
+     "linkOnTrailing": 6.8
+    }
+   ],
+   "sensitivityAt8Deg": [
+    {
+     "case": "front emissivity 0.10 higher",
+     "linkOff": 89,
+     "linkOn": 31
+    },
+    {
+     "case": "rear emissivity 0.10 higher",
+     "linkOff": 59,
+     "linkOn": 4
+    },
+    {
+     "case": "15% mirror-like reflection",
+     "linkOff": 124,
+     "linkOn": 67
+    }
+   ],
+   "linkOffOption": "During a long link outage, reversing the tilt turns the transverse force away from Earth and reduces the demand to 15 to 26 m/s per year. The link cannot operate in that attitude.",
+   "why": "A 6 to 8 degree arc requires up to 97 m/s per year (link off) or 40 (link on). Beyond 10 degrees savings are small, while beam diameter and light time increase."
+  }
+ },
+ "gravity": [
+  {
+   "title": "Uncontrolled drift",
+   "text": "With the optical power link off and no thrust, a collector at 8 degrees drifts to about 9.7 degrees in one year and 13.6 degrees in two years.",
+   "kind": "calculated"
+  },
+  {
+   "title": "Drift mechanism",
+   "text": "Earth's gravity and diffuse reflection both decelerate an Earth-leading collector. Its semi-major axis decreases, its mean motion increases, and it moves away from Earth. The Earth-trailing case is symmetric.",
+   "kind": "calculated"
+  },
+  {
+   "title": "Link-on motion",
+   "text": "With the link on, unthrusted collectors released at 8 to 10 degrees remained between 6.4 and 24.4 degrees throughout a 200-year integration. They leave the assigned arc, so propulsion remains necessary.",
+   "kind": "calculated"
+  },
+  {
+   "title": "Propulsion failure with the link on",
+   "text": "A collector released at 8 degrees drifts through the outer edge of the arc within three years and reaches about 21 degrees after 13 years. Neighbouring collectors must manoeuvre.",
+   "kind": "calculated"
+  },
+  {
+   "title": "Solar radiation pressure",
+   "text": "At 45 degrees of tilt the radial force is about 1.6 N. A semi-major axis 180,000 km smaller than Earth's restores the one-year period without propellant.",
+   "kind": "calculated"
+  },
+  {
+   "title": "Collector spacing",
+   "text": "Mean along-track spacing is 95 km. An uncorrected along-track velocity error of 1 mm/s accumulates to about 95 km per year, so periodic orbit determination and correction are required.",
+   "kind": "calculated"
+  },
+  {
+   "title": "Collision risk",
+   "text": "Without active traffic management, an order-of-magnitude estimate gives five low-speed collisions per year across the swarm. An avoidance displacement of 1 km requires about 18 minutes of thrust.",
+   "kind": "calculated; collectors spread over a 1,000 km square cross-section"
+  },
+  {
+   "title": "Failed collector",
+   "text": "A failed collector at 8 degrees, with its link off, drifts through one 95 km spacing in about three days. Neighbouring collectors must perform avoidance manoeuvres.",
+   "kind": "calculated"
+  },
+  {
+   "title": "Mutual shadowing",
+   "text": "The umbra of a tilted collector extends about 53 km. At a separation of 456 km, maximum obscuration of the solar disc is about 3%; the swarm-average loss is negligible.",
+   "kind": "calculated; collectors spread over a 1,000 km square cross-section"
+  },
+  {
+   "title": "Swarm stability",
+   "text": "Each collector follows an independent heliocentric orbit and mutual gravitation is negligible. At 95 km spacing, a complete ring satisfies Maxwell's stability criterion up to about 4.7 million t per collector.",
+   "kind": "calculated"
+  },
+  {
+   "title": "Rigid ring instability",
+   "text": "An in-plane displacement of a rigid ring grows exponentially, with an e-folding time of 82 days. A 1 km offset leads to solar contact in about three years.",
+   "kind": "calculated"
+  },
+  {
+   "title": "Rigid shell stability",
+   "text": "By the shell theorem, a uniform shell experiences no net solar gravity. Stability is neutral: a relative velocity of 1 m/s leads to contact after about 4,700 years.",
+   "kind": "calculated"
+  },
+  {
+   "title": "Rigid shell stress",
+   "text": "A static steel shell at 1 au would carry a compressive membrane stress of about 3,500 GPa, far above the compressive yield strength of any steel. Buckling would occur first.",
+   "kind": "calculated; steel strength is a textbook value"
+  }
+ ],
+ "environment": [
+  {
+   "title": "Solar wind loading",
+   "text": "Even in a severe coronal mass ejection, dynamic pressure is about 2% of solar radiation pressure. The principal hazards are radiation damage and charging, not orbital displacement.",
+   "kind": "calculated; plasma density 50/cm³ and 1,000 km/s assumed"
+  },
+  {
+   "title": "Solar particle event warning",
+   "text": "A coronal mass ejection at 1,000 km/s reaches 1 au in about 42 hours. Relativistic protons can arrive within an hour, so spacecraft must enter a protected mode without waiting for commands.",
+   "kind": "calculated + assumption"
+  },
+  {
+   "title": "Micrometeoroid perforation",
+   "text": "Each collector receives about 25 million film perforations per year. Cumulative area loss after 15 years is 2 to 190 parts per million, for holes of 1 to 10 particle diameters.",
+   "kind": "calculated; hole size assumed"
+  },
+  {
+   "title": "Electrical consequences of impact",
+   "text": "Perforations may cause short circuits or sever conductors. The photovoltaic film requires fine electrical segmentation so that each fault remains confined to one section.",
+   "kind": "assumption"
+  },
+  {
+   "title": "Large meteoroids",
+   "text": "The annual probability that one collector is struck by a meteoroid of 1 g or more is about 7%, equivalent to about 7,600 impacts per year across 110,090 collectors.",
+   "kind": "calculated"
+  },
+  {
+   "title": "Radiation effects on electronics",
+   "text": "Energetic particles cause bit errors, latch-up and gradual loss of performance. Radiation-tolerant components, redundant processors and automatic restart are required on collectors and servicing vehicles.",
+   "kind": "assumption"
+  },
+  {
+   "title": "Shielding performance",
+   "text": "An aluminium enclosure 3 mm thick stops protons up to about 25 MeV. The 25 micrometre film stops only those below about 1 MeV, so its cells must tolerate displacement damage.",
+   "kind": "calculated; approximate range-energy relation, film treated as water-equivalent"
+  },
+  {
+   "title": "Autonomous operation",
+   "text": "Round-trip light time between Earth and the arc is 139 to 174 seconds. Collision avoidance and fault protection must therefore operate on board, without waiting for ground commands.",
+   "kind": "calculated"
+  },
+  {
+   "title": "Spacecraft charging",
+   "text": "Photoemission charges the illuminated face positively while the shadowed face collects electrons. Both faces require grounded conductive coatings to prevent electrostatic discharge.",
+   "kind": "assumption"
+  },
+  {
+   "title": "Van Allen belts",
+   "text": "The low-thrust spiral requires about 60 days of thrust and crosses the radiation belts. Thin film without cover glass has minimal protection; degradation must be measured on the demonstration flights.",
+   "kind": "calculated + assumption"
+  },
+  {
+   "title": "Film degradation",
+   "text": "At 45 degrees of tilt, 15 years correspond to about 93,000 equivalent sun hours. An assumed annual power loss of 1 to 2% leaves 74 to 86% of initial output.",
+   "kind": "calculated; annual degradation assumed"
+  }
+ ],
+ "corrections": [
+  {
+   "item": "PLAN.arc",
+   "baseline": "5 to 15 degrees (earlier)",
+   "corrected": "8 to 10 degrees (adopted)",
+   "reason": "Worst-case station-keeping is 74 m/s per year, against 119 at 5 degrees. The shorter maximum range reduces beam diameter at the relay by one third compared with 15 degrees.",
+   "kind": "calculated"
+  },
+  {
+   "item": "Argon for station-keeping",
+   "baseline": "612 m/s left after the transfer (earlier)",
+   "corrected": "1,332 m/s left after the transfer (adopted)",
+   "reason": "The worst case requires 1,110 m/s over 15 years. The remaining margin is 222 m/s, or 0.7 t of argon.",
+   "kind": "calculated"
+  },
+  {
+   "item": "Transmitter attitude (HARDWARE.md)",
+   "baseline": "collector normal to the Sun line",
+   "corrected": "45 degree tilt, transmitter tiles on the rear face (adopted)",
+   "reason": "At 8 to 10 degrees the relay lies 49 to 50 degrees off the rear normal. The transmitter must steer its beam to that angle.",
+   "kind": "calculated"
+  },
+  {
+   "item": "Solar radiation force in base.mjs",
+   "baseline": "1.89 N",
+   "corrected": "1.60 N radial, 0.106 N towards Earth",
+   "reason": "Accounts for the 45 degree tilt, diffuse reflection and the 0.95 active-area fraction.",
+   "kind": "calculated"
+  },
+  {
+   "item": "Collector semi-major axis",
+   "baseline": "1 au exactly",
+   "corrected": "180,000 km smaller than Earth's",
+   "reason": "Solar radiation pressure offsets 0.36% of solar gravitational acceleration (lightness number 0.0036).",
+   "kind": "calculated"
+  },
+  {
+   "item": "First-null beam diameter at the relay",
+   "baseline": "678 to 2,028 m",
+   "corrected": "1,084 to 1,354 m",
+   "reason": "For one 50 m transmit aperture at 1,064 nm, at 8 to 10 degrees compared with 5 to 15 degrees.",
+   "kind": "calculated"
+  },
+  {
+   "item": "Beam recoil",
+   "baseline": "not included",
+   "corrected": "0.13 N per collector; about 10 kN shared by all orbital power relay stations",
+   "reason": "Relays should receive equal power from the Earth-leading and Earth-trailing arcs so that the recoil forces cancel.",
+   "kind": "calculated"
+  },
+  {
+   "item": "Release altitude",
+   "baseline": "low Earth orbit, altitude unspecified",
+   "corrected": "about 600 km or higher",
+   "reason": "Free-molecular drag at normal incidence is about 95 N at 400 km against 122 N of thrust, and about 3 N at 600 km. Density varies with solar activity.",
+   "kind": "calculated; air densities assumed"
+  },
+  {
+   "item": "sun.fusedPerS",
+   "baseline": "6.2e11",
+   "corrected": "6.1e11",
+   "reason": "Derived from the solar luminosity and 26.2 to 26.7 MeV per helium-4 nucleus.",
+   "kind": "calculated"
+  },
+  {
+   "item": "sun.pCore",
+   "baseline": "2.5e16",
+   "corrected": "2.477e16",
+   "reason": "NASA Sun fact sheet.",
+   "kind": "sourced"
+  },
+  {
+   "item": "sun.rhoCore",
+   "baseline": "1.6e5",
+   "corrected": "1.622e5",
+   "reason": "NASA Sun fact sheet.",
+   "kind": "sourced"
+  },
+  {
+   "item": "moon.M",
+   "baseline": "7.342e22",
+   "corrected": "7.346e22",
+   "reason": "Lunar gravitational parameter 4.9028 × 10¹² m³/s² divided by G. That parameter is quoted from memory.",
+   "kind": "calculated; input assumed"
+  },
+  {
+   "item": "sun.X, Y, Z",
+   "baseline": "0.7346, 0.2485, 0.0169",
+   "corrected": "retain, labelled as an older photospheric composition",
+   "reason": "The metal-to-hydrogen ratio of 0.0230 matches older photospheric abundances; recent determinations give 0.0181. The core is richer in helium.",
+   "kind": "sourced"
+  }
+ ],
+ "limits": [
+  {
+   "title": "Surface optical properties",
+   "text": "Station-keeping depends on film reflection. Mirror-like reflection of the 15% adds about 50 m/s per year. A 0.10 difference in emissivity between the faces adds or removes about 15.",
+   "kind": "calculated"
+  },
+  {
+   "title": "Dynamical model",
+   "text": "Earth and Moon are one point mass at their barycentre. Mercury, Mars, Saturn, film deformation and attitude error are excluded. Results support preliminary design only.",
+   "kind": "assumption"
+  },
+  {
+   "title": "Pointing",
+   "text": "One-way light time to the relay is 70 to 87 seconds. Transmission therefore requires open-loop point-ahead based on relay ephemerides, since pilot-beam information is already out of date on arrival.",
+   "kind": "calculated"
+  },
+  {
+   "title": "Meteoroid model",
+   "text": "Flux follows the 1985 Grün interplanetary model with a single particle density. Meteor streams can raise the rate for several days.",
+   "kind": "assumption"
+  },
+  {
+   "title": "Film lifetime",
+   "text": "No photovoltaic film of comparable thickness and area has completed 15 years in space, to our knowledge. The assumed annual degradation is the least certain input.",
+   "kind": "assumption"
+  },
+  {
+   "title": "Radiation dose to hardware",
+   "text": "Total ionising dose and displacement damage over 15 years have not been calculated. They require a particle-transport simulation of the film, power electronics and servicing vehicle.",
+   "kind": "assumption"
+  },
+  {
+   "title": "Solar interior",
+   "text": "Core conditions are model results. Helioseismology and neutrino measurements constrain them, but no direct sampling is possible.",
+   "kind": "sourced"
+  }
+ ]
+}

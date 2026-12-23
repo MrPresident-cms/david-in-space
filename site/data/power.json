@@ -1,0 +1,929 @@
+{
+ "facts": [
+  {
+   "id": "world_generation_2025",
+   "label": "World electricity generation, 2025",
+   "value": 31750,
+   "unit": "TWh",
+   "kind": "calculated",
+   "source": "Section calculation from sim/js/model.js",
+   "url": null,
+   "date": "2026-12-22",
+   "note": "Derived: the source page states coal and renewable generation with their percentage shares, not the total. Ember Global Electricity Review 2026 (https://ember-energy.org/latest-insights/global-electricity-review-2026/)."
+  },
+  {
+   "id": "world_average_power",
+   "label": "Mean world electric power, 2025",
+   "value": 3.62,
+   "unit": "TW",
+   "kind": "calculated",
+   "source": "Section calculation from sim/js/model.js",
+   "url": null,
+   "date": "2026-12-22",
+   "note": "31,750 TWh divided by 8,766 h."
+  },
+  {
+   "id": "world_demand_growth_2025",
+   "label": "Growth in world electricity demand, 2025",
+   "value": 849,
+   "unit": "TWh",
+   "kind": "sourced",
+   "source": "Ember, Global Electricity Review 2026",
+   "url": "https://ember-energy.org/latest-insights/global-electricity-review-2026/",
+   "date": "2026-04-21",
+   "note": ""
+  },
+  {
+   "id": "ground_solar_2025",
+   "label": "Terrestrial solar generation, 2025",
+   "value": 2778,
+   "unit": "TWh",
+   "kind": "sourced",
+   "source": "Ember, Global Electricity Review 2026",
+   "url": "https://ember-energy.org/latest-insights/global-electricity-review-2026/",
+   "date": "2026-04-21",
+   "note": "An increase of 636 TWh (30%) in one year."
+  },
+  {
+   "id": "grid_year10",
+   "label": "Grid-delivered power with all launched collectors on station, crash programme",
+   "value": 0.57,
+   "unit": "TW",
+   "kind": "calculated",
+   "source": "Section calculation from sim/js/model.js",
+   "url": null,
+   "date": "2026-12-23",
+   "note": "110,088 collectors at 5.14 MW each, reached during year 11. Excludes cell degradation, eclipse, outage and the relay attitude factor."
+  },
+  {
+   "id": "share_year10",
+   "label": "Share of 2025 mean world electric power, all collectors on station",
+   "value": 16,
+   "unit": "%",
+   "kind": "calculated",
+   "source": "Section calculation from sim/js/model.js",
+   "url": null,
+   "date": "2026-12-23",
+   "note": "At the end of year 10 the share is 10.6%."
+  },
+  {
+   "id": "caltech_areal",
+   "label": "Areal density of the Caltech photovoltaic and microwave tile design",
+   "value": 160,
+   "unit": "g/m²",
+   "kind": "sourced",
+   "source": "Abiri et al. (Caltech), A Lightweight Space-based Solar Power Generation and Transmission Satellite, arXiv 2206.08373",
+   "url": "https://arxiv.org/abs/2206.08373",
+   "date": "2022",
+   "note": "Design value, not flight hardware. The collector is specified at 150 g/m² dry, including booms, hub and electric propulsion."
+  },
+  {
+   "id": "caltech_eff",
+   "label": "Projected end-to-end efficiency of the Caltech design",
+   "value": "7 to 14",
+   "unit": "%",
+   "kind": "sourced",
+   "source": "Abiri et al. (Caltech), A Lightweight Space-based Solar Power Generation and Transmission Satellite, arXiv 2206.08373",
+   "url": "https://arxiv.org/abs/2206.08373",
+   "date": "2022",
+   "note": "Direct microwave power transmission from Earth orbit, without an optical power link."
+  },
+  {
+   "id": "sspd_cells",
+   "label": "Photovoltaic cell types flown on Caltech SSPD-1",
+   "value": 32,
+   "unit": "types",
+   "kind": "sourced",
+   "source": "Caltech news",
+   "url": "https://www.caltech.edu/about/news/space-solar-power-project-ends-first-in-space-mission-with-successes-and-lessons",
+   "date": "2024-01-16",
+   "note": "Over 240 days of on-orbit measurement. Perovskite cells showed wide variability; gallium arsenide cells performed consistently. No efficiency values are given."
+  },
+  {
+   "id": "sspd_dolce",
+   "label": "Dimensions of the DOLCE deployable structure on SSPD-1",
+   "value": 1.8,
+   "unit": "m square",
+   "kind": "sourced",
+   "source": "Caltech news",
+   "url": "https://www.caltech.edu/about/news/space-solar-power-project-ends-first-in-space-mission-with-successes-and-lessons",
+   "date": "2024-01-16",
+   "note": "Deployment was completed after a snagged wire and a mechanical jam. The collector is 700 m square."
+  },
+  {
+   "id": "maple_ground",
+   "label": "Received signal power on the ground from Caltech MAPLE, 2023",
+   "value": -45,
+   "unit": "dBm",
+   "kind": "sourced",
+   "source": "Wikipedia, Space-based solar power",
+   "url": "https://en.wikipedia.org/wiki/Space-based_solar_power",
+   "date": "2023-03-03",
+   "note": "Equivalent to about 3 × 10⁻⁵ mW. Secondary source."
+  },
+  {
+   "id": "phased_panel_mass",
+   "label": "Mass of a 5.8 GHz phased-array panel, Japan, 2015",
+   "value": 16.1,
+   "unit": "kg for 0.6 m × 0.6 m",
+   "kind": "sourced",
+   "source": "Rodenbeck et al., Microwave and Millimeter Wave Power Beaming, IEEE Journal of Microwaves",
+   "url": "https://alert5.com/wp-content/uploads/2021/04/09318744.pdf",
+   "date": "2021-01",
+   "note": "Equivalent to about 45 kg/m². The collector allocates 0.05 kg/m² to its transmitter tiles, lower by a factor of about 900."
+  },
+  {
+   "id": "perovskite_lab",
+   "label": "Record efficiency of ultrathin perovskite laboratory cells, AM1.5 spectrum",
+   "value": "about 20",
+   "unit": "%",
+   "kind": "assumption",
+   "source": null,
+   "url": null,
+   "date": "2026-12-22",
+   "note": "Recalled value; no source was consulted. Verify before publication. Cell area is of order 1 cm²; AM0 performance differs."
+  },
+  {
+   "id": "laser_diode",
+   "label": "Peak laser wall-plug efficiency, laser diode bars / fibre lasers",
+   "value": "60 to 75 / about 50",
+   "unit": "%",
+   "kind": "assumption",
+   "source": null,
+   "url": null,
+   "date": "2026-12-22",
+   "note": "Recalled value; no source was consulted. Verify before publication. Near-diffraction-limited output is harder to achieve than raw diode emission."
+  },
+  {
+   "id": "tile_kg_per_kw",
+   "label": "Laser transmitter specific mass",
+   "value": 0.61,
+   "unit": "kg/kW",
+   "kind": "calculated",
+   "source": "Section calculation from sim/js/model.js",
+   "url": null,
+   "date": "2026-12-23",
+   "note": "24.5 t for 40.3 MW of optical output. Existing high-power laser systems are at least ten times heavier per kilowatt (recalled, not sourced)."
+  },
+  {
+   "id": "leaf_light",
+   "label": "Optical output power per collector",
+   "value": 40.3,
+   "unit": "MW",
+   "kind": "calculated",
+   "source": "Section calculation from sim/js/model.js",
+   "url": null,
+   "date": "2026-12-23",
+   "note": "89.6 MW of photovoltaic output at 45° tilt, 80.6 MW after DC-to-DC conversion, then 50% laser wall-plug efficiency."
+  },
+  {
+   "id": "beam_exit_angle",
+   "label": "Sun-collector-relay angle",
+   "value": "85 to 86",
+   "unit": "degrees",
+   "kind": "calculated",
+   "source": "Section calculation from sim/js/model.js",
+   "url": null,
+   "date": "2026-12-23",
+   "note": "Equal to 90° minus half the heliocentric separation. At 45° tilt the optical beam leaves the rear face 49° to 50° off its normal."
+  },
+  {
+   "id": "tilt_loss",
+   "label": "Collected irradiance retained at 45° tilt",
+   "value": 71,
+   "unit": "%",
+   "kind": "calculated",
+   "source": "Section calculation from sim/js/model.js",
+   "url": null,
+   "date": "2026-12-22",
+   "note": "Tilt gives the rear face a line of sight to the relay. The alternative is a gimballed beam director, which is absent from the mass budget."
+  },
+  {
+   "id": "leaf_temp",
+   "label": "Collector equilibrium temperature at 45° tilt, transmitting / not transmitting",
+   "value": "22 / 30",
+   "unit": "°C",
+   "kind": "calculated",
+   "source": "Section calculation from sim/js/model.js",
+   "url": null,
+   "date": "2026-12-23",
+   "note": "Two-sided radiation; absorptivity and emissivity 0.85."
+  },
+  {
+   "id": "light_time",
+   "label": "One-way light time (OWLT), collector to relay",
+   "value": "70 to 87",
+   "unit": "s",
+   "kind": "calculated",
+   "source": "Section calculation from sim/js/model.js",
+   "url": null,
+   "date": "2026-12-23",
+   "note": "At heliocentric separations of 8° and 10°, ranges of 20.9 and 26.1 million km. Round-trip light time is 139 to 174 s."
+  },
+  {
+   "id": "spot_50m",
+   "label": "First-null beam diameter at the relay, 50 m aperture",
+   "value": "1,084 to 1,354",
+   "unit": "m",
+   "kind": "calculated",
+   "source": "Section calculation from sim/js/model.js",
+   "url": null,
+   "date": "2026-12-23",
+   "note": "Diffraction limit at 1,064 nm, aperture normal to the beam."
+  },
+  {
+   "id": "capture_50m",
+   "label": "Upper limit on optical beam collection, 50 m subapertures on the tilted rear face",
+   "value": "80 / 77 / 73",
+   "unit": "% at 8 / 9 / 10°",
+   "kind": "calculated",
+   "source": "Section calculation from sim/js/model.js",
+   "url": null,
+   "date": "2026-12-23",
+   "note": "1,026 m square receiver, ideal optics, zero pointing error. Foreshortening reduces the projected aperture to about 32 m in one axis."
+  },
+  {
+   "id": "pointing_need",
+   "label": "Pointing error corresponding to a 100 m beam displacement",
+   "value": "4.8 to 3.8",
+   "unit": "nanoradians",
+   "kind": "calculated",
+   "source": "Section calculation from sim/js/model.js",
+   "url": null,
+   "date": "2026-12-23",
+   "note": "At separations of 8° and 10°. An error of 1 microradian displaces the beam by 21 to 26 km."
+  },
+  {
+   "id": "lisa_pointing",
+   "label": "LISA pointing jitter requirement",
+   "value": "about 10",
+   "unit": "nanoradians per root hertz",
+   "kind": "assumption",
+   "source": null,
+   "url": null,
+   "date": "2026-12-22",
+   "note": "Recalled value; no source was consulted. Verify before publication. LISA uses 30 cm telescopes on drag-free spacecraft, not a flexible 700 m membrane."
+  },
+  {
+   "id": "dsoc_beam",
+   "label": "Diffraction half-angle of the NASA DSOC flight laser terminal",
+   "value": 8.6,
+   "unit": "microradians",
+   "kind": "calculated",
+   "source": "Section calculation from sim/js/model.js",
+   "url": null,
+   "date": "2026-12-22",
+   "note": "For a 22 cm aperture at 1,550 nm; both inputs are recalled. Wider than the beam from a 50 m aperture by a factor of about 330."
+  },
+  {
+   "id": "relay_heat",
+   "label": "Relay heat rejection requirement, all collectors on station",
+   "value": 2.18,
+   "unit": "TW",
+   "kind": "calculated",
+   "source": "Section calculation from sim/js/model.js",
+   "url": null,
+   "date": "2026-12-23",
+   "note": "3.11 TW of optical power received, 0.93 TW of microwave power transmitted."
+  },
+  {
+   "id": "relay_input",
+   "label": "Mean optical irradiance on a relay",
+   "value": 2370,
+   "unit": "W/m²",
+   "kind": "calculated",
+   "source": "Section calculation from sim/js/model.js",
+   "url": null,
+   "date": "2026-12-23",
+   "note": "1,310 km² of total receiver area, beam normal to the receiver. Waste heat is 1,660 W/m²."
+  },
+  {
+   "id": "pilot_leaf",
+   "label": "Grid-delivered power per collector in the Earth-orbit demonstration phase, during transmission",
+   "value": 42,
+   "unit": "MW",
+   "kind": "calculated",
+   "source": "Section calculation from sim/js/model.js",
+   "url": null,
+   "date": "2026-12-23",
+   "note": "Sun-pointing collector, no optical power link; end-to-end efficiency 6.2%, including on-orbit DC-to-DC conversion."
+  },
+  {
+   "id": "pilot_peak",
+   "label": "Peak power flux density at the rectenna from one demonstration collector",
+   "value": 9.8,
+   "unit": "W/m²",
+   "kind": "calculated",
+   "source": "Section calculation from sim/js/model.js",
+   "url": null,
+   "date": "2026-12-23",
+   "note": "700 m square aperture at 35,786 km altitude. About 23 collectors per rectenna are needed to reach 230 W/m²."
+  },
+  {
+   "id": "pilot_duty",
+   "label": "Transmission duty cycle of a Sun-pointing Leaf with a fixed rear array",
+   "value": 33,
+   "unit": "%",
+   "kind": "calculated",
+   "source": "Section calculation from sim/js/model.js",
+   "url": null,
+   "date": "2026-12-22",
+   "note": "Assumes electronic beam steering limited to 60° off boresight. Access is centred on local noon, coinciding with peak terrestrial solar output."
+  },
+  {
+   "id": "interlock_mw",
+   "label": "Microwave beam shutdown latency after loss of the pilot beam",
+   "value": 0.24,
+   "unit": "s",
+   "kind": "calculated",
+   "source": "Section calculation from sim/js/model.js",
+   "url": null,
+   "date": "2026-12-22",
+   "note": "Round-trip signal time at 35,786 km; electronics latency is additional."
+  },
+  {
+   "id": "icnirp_public",
+   "label": "ICNIRP general public reference level, whole body, 5.8 GHz",
+   "value": 10,
+   "unit": "W/m²",
+   "kind": "sourced",
+   "source": "ICNIRP RF guidelines 2020, Table 5",
+   "url": "https://www.icnirp.org/cms/upload/publications/ICNIRPrfgdl2020.pdf",
+   "date": "2020",
+   "note": "Averaged over 30 minutes."
+  },
+  {
+   "id": "icnirp_worker",
+   "label": "ICNIRP occupational reference level, whole body, 5.8 GHz",
+   "value": 50,
+   "unit": "W/m²",
+   "kind": "sourced",
+   "source": "ICNIRP RF guidelines 2020, Table 5",
+   "url": "https://www.icnirp.org/cms/upload/publications/ICNIRPrfgdl2020.pdf",
+   "date": "2020",
+   "note": "Averaged over 30 minutes."
+  },
+  {
+   "id": "icnirp_local",
+   "label": "ICNIRP local exposure reference level, 5.8 GHz, general public / occupational",
+   "value": "40 / 200",
+   "unit": "W/m²",
+   "kind": "sourced",
+   "source": "ICNIRP RF guidelines 2020, Table 6",
+   "url": "https://www.icnirp.org/cms/upload/publications/ICNIRPrfgdl2020.pdf",
+   "date": "2020",
+   "note": "Averaged over 6 minutes."
+  },
+  {
+   "id": "ieee_limit",
+   "label": "IEEE C95.1-2019 whole-body exposure limit, unrestricted / restricted environment",
+   "value": "10 / 50",
+   "unit": "W/m²",
+   "kind": "assumption",
+   "source": null,
+   "url": null,
+   "date": "2026-12-22",
+   "note": "Recalled value; no source was consulted. Verify before publication."
+  },
+  {
+   "id": "earth_heat",
+   "label": "Global mean heat load from delivered power",
+   "value": 0.002,
+   "unit": "W/m²",
+   "kind": "calculated",
+   "source": "Section calculation from sim/js/model.js",
+   "url": null,
+   "date": "2026-12-23",
+   "note": "About 0.9 TW over Earth's surface. The load is additional, because the collected sunlight would not otherwise have reached Earth."
+  },
+  {
+   "id": "darpa_2025",
+   "label": "DARPA laser power transmission test",
+   "value": "800 W over 8.6 km for 30 s",
+   "unit": "",
+   "kind": "sourced",
+   "source": "IEEE Spectrum",
+   "url": "https://spectrum.ieee.org/wireless-power-movin-airplane",
+   "date": "2025-07",
+   "note": "Terrestrial, single beam."
+  },
+  {
+   "id": "overview_2025",
+   "label": "Overview Energy near-infrared power transmission test from a moving aircraft",
+   "value": 5,
+   "unit": "km altitude",
+   "kind": "sourced",
+   "source": "IEEE Spectrum",
+   "url": "https://spectrum.ieee.org/wireless-power-movin-airplane",
+   "date": "2025-11",
+   "note": "The article does not state the received power."
+  },
+  {
+   "id": "ohisama",
+   "label": "Planned transmitted power of the Japanese OHISAMA satellite",
+   "value": "about 1",
+   "unit": "kW",
+   "kind": "sourced",
+   "source": "Hardware Busters",
+   "url": "https://hwbusters.com/news/space-based-solar-power-moves-from-science-fiction-to-serious-contender/",
+   "date": "2026-02-14",
+   "note": "Reported in February 2026 as scheduled for launch later that year. Launch has not been confirmed here."
+  },
+  {
+   "id": "solaris",
+   "label": "ESA SOLARIS programme",
+   "value": "proposed in 2022",
+   "unit": "",
+   "kind": "sourced",
+   "source": "Wikipedia, Space-based solar power",
+   "url": "https://en.wikipedia.org/wiki/Space-based_solar_power",
+   "date": "2022",
+   "note": "Studies only, to our knowledge. The sources consulted report no later programme decision."
+  },
+  {
+   "id": "star_catcher",
+   "label": "Star Catcher terrestrial optical power transmission test, 2025",
+   "value": "about 1.1",
+   "unit": "kW",
+   "kind": "assumption",
+   "source": null,
+   "url": null,
+   "date": "2026-12-22",
+   "note": "Recalled value; no source was consulted. Verify before publication."
+  },
+  {
+   "id": "ground_cost",
+   "label": "Levelised cost of electricity, solar with battery storage, Las Vegas",
+   "value": 104,
+   "unit": "US$/MWh",
+   "kind": "sourced",
+   "source": "Ember",
+   "url": "https://ember-energy.org/latest-insights/solar-electricity-every-hour-of-every-day-is-here-and-it-changes-everything/",
+   "date": "2025-06-21",
+   "note": "Meets 97% of a constant load."
+  },
+  {
+   "id": "ground_sizing",
+   "label": "Solar and storage capacity for 1 GW of constant supply, Muscat",
+   "value": "6 GW + 17 GWh",
+   "unit": "",
+   "kind": "sourced",
+   "source": "Ember",
+   "url": "https://ember-energy.org/latest-insights/solar-electricity-every-hour-of-every-day-is-here-and-it-changes-everything/",
+   "date": "2025-06-21",
+   "note": "Meets 99% of a constant load."
+  },
+  {
+   "id": "ground_bill",
+   "label": "Annual cost of equivalent energy from terrestrial solar with storage",
+   "value": 0.52,
+   "unit": "trillion US$",
+   "kind": "calculated",
+   "source": "Section calculation from sim/js/model.js",
+   "url": null,
+   "date": "2026-12-23",
+   "note": "4,960 TWh at 104 US$/MWh. Excludes intercontinental transmission."
+  },
+  {
+   "id": "ground_build",
+   "label": "Terrestrial solar and storage capacity equivalent to 0.57 TW of constant supply",
+   "value": "3.4 TW + 9.6 TWh",
+   "unit": "",
+   "kind": "calculated",
+   "source": "Section calculation from sim/js/model.js",
+   "url": null,
+   "date": "2026-12-23",
+   "note": "Muscat sizing scaled to the output with all collectors on station."
+  },
+  {
+   "id": "ground_growth",
+   "label": "Time for terrestrial solar to add equivalent annual generation",
+   "value": 3.9,
+   "unit": "years",
+   "kind": "calculated",
+   "source": "Section calculation from sim/js/model.js",
+   "url": null,
+   "date": "2026-12-23",
+   "note": "At a sustained growth rate of 30% a year from 2025. At the constant 2025 annual addition, 7.8 years."
+  },
+  {
+   "id": "film_yield",
+   "label": "Grid-delivered power per unit collector area, Arc One / Las Vegas",
+   "value": "10 / 40",
+   "unit": "W/m²",
+   "kind": "calculated",
+   "source": "Section calculation from sim/js/model.js",
+   "url": null,
+   "date": "2026-12-23",
+   "note": "Las Vegas: 5 kW of capacity per 1 kW of constant supply (Ember), at an assumed module rating of 200 W/m²."
+  },
+  {
+   "id": "laser_cell_record",
+   "label": "Record photovoltaic efficiency under monochromatic laser illumination",
+   "value": 68.9,
+   "unit": "%",
+   "kind": "sourced",
+   "source": "Fraunhofer ISE press release 12/2021",
+   "url": "https://www.ise.fraunhofer.de/en/press-media/press-releases/2021/record-efficiency-68-9-percent-for-gaas-thin-film-photovoltaic-cell.html",
+   "date": "2021",
+   "note": "Taken from the press release title only. The corresponding wavelength (about 860 nm) and small cell area are recalled; verify before publication."
+  },
+  {
+   "id": "caltech_lcoe",
+   "label": "Caltech levelised cost estimate, space segment",
+   "value": 2.05,
+   "unit": "US$/kWh",
+   "kind": "sourced",
+   "source": "Abiri et al. (Caltech), arXiv 2206.08373, Table 3",
+   "url": "https://arxiv.org/abs/2206.08373",
+   "date": "2022",
+   "note": "About 20 times the Ember value for solar with storage in Las Vegas. Refers to a different architecture with a 20-year orbital lifetime."
+  },
+  {
+   "id": "grid_end_year10",
+   "label": "Grid-delivered power at the end of year 10, crash programme",
+   "value": 0.385,
+   "unit": "TW",
+   "kind": "calculated",
+   "source": "Section calculation from sim/js/model.js",
+   "url": null,
+   "date": "2026-12-23",
+   "note": "Counts the 74,888 collectors launched by the end of year 9. Phasing to the arc takes up to one year."
+  },
+  {
+   "id": "capture_70m",
+   "label": "Upper limit on optical beam collection, 70 m subapertures on the tilted rear face",
+   "value": "86 / 84 / 82",
+   "unit": "% at 8 / 9 / 10°",
+   "kind": "calculated",
+   "source": "Section calculation from sim/js/model.js",
+   "url": null,
+   "date": "2026-12-23",
+   "note": "Same conditions. About 100 phase-locked subapertures per collector."
+  },
+  {
+   "id": "relay_dump_temp",
+   "label": "Relay equilibrium temperature with no electrical extraction, uncoated / with solar-selective coatings",
+   "value": "134 / 125",
+   "unit": "°C",
+   "kind": "calculated",
+   "source": "Section calculation from sim/js/model.js",
+   "url": null,
+   "date": "2026-12-23",
+   "note": "Peak values over the slewing range. Applies for example after loss of a rectenna pilot beam."
+  },
+  {
+   "id": "relay_obliquity",
+   "label": "Mean cosine factor of a slewing relay",
+   "value": 0.9,
+   "unit": "",
+   "kind": "calculated",
+   "source": "Section calculation from sim/js/model.js",
+   "url": null,
+   "date": "2026-12-23",
+   "note": "The receiving and transmitting faces are opposed, and the direction to Earth turns through 360° a day. The relay serves the leading and trailing arcs alternately and points halfway between beam and Earth. The minimum factor is 0.71. Not included in the efficiency chain."
+  },
+  {
+   "id": "relay_temp",
+   "label": "Relay equilibrium temperature in operation, uncoated / with solar-selective coatings",
+   "value": "89 to 108 / up to 93",
+   "unit": "°C",
+   "kind": "calculated",
+   "source": "Section calculation from sim/js/model.js",
+   "url": null,
+   "date": "2026-12-23",
+   "note": "Two-sided radiation, emissivity 0.85. Solar absorptivity 0.85 uncoated and 0.35 coated (assumption). Covers the full slewing range of 0° to 45°."
+  },
+  {
+   "id": "relay_full_sun",
+   "label": "Relay equilibrium temperature with one face normal to the Sun",
+   "value": 140,
+   "unit": "°C",
+   "kind": "calculated",
+   "source": "Section calculation from sim/js/model.js",
+   "url": null,
+   "date": "2026-12-23",
+   "note": "Uncoated, in operation. The slewing attitude keeps each face at least 45° from normal solar incidence, so this is an attitude fault case."
+  },
+  {
+   "id": "earth_transit",
+   "label": "Longest daily interval in which Earth lies behind a relay, as seen from the arc",
+   "value": 69,
+   "unit": "minutes",
+   "kind": "calculated",
+   "source": "Section calculation from sim/js/model.js",
+   "url": null,
+   "date": "2026-12-23",
+   "note": "Equatorial relay orbit, around 90 days a year (review board calculation; the duration was recomputed here). Uncollected light, about 1 GW per relay, would travel towards Earth."
+  }
+ ],
+ "chain": [
+  {
+   "id": "fill",
+   "name": "Active-area fraction",
+   "eff": 0.95,
+   "recommendedEff": 0.95,
+   "demonstrated": null,
+   "demoText": "Design allocation, not a measured value. The largest comparable deployable structure flown by Caltech measured 1.8 m square.",
+   "source": "Caltech news",
+   "url": "https://www.caltech.edu/about/news/space-solar-power-project-ends-first-in-space-mission-with-successes-and-lessons",
+   "readiness": 3
+  },
+  {
+   "id": "pv",
+   "name": "Photovoltaic conversion",
+   "eff": 0.2,
+   "recommendedEff": 0.2,
+   "demonstrated": null,
+   "demoText": "Plausible for thin-film cells, but unproven at this areal density and scale. Caltech operated ultralight cells in orbit for over 240 days, with wide variability among perovskite cells. The sources consulted give no thin-film AM0 efficiency.",
+   "source": "Caltech news",
+   "url": "https://www.caltech.edu/about/news/space-solar-power-project-ends-first-in-space-mission-with-successes-and-lessons",
+   "readiness": 4
+  },
+  {
+   "id": "dcdc",
+   "name": "On-orbit DC-to-DC conversion",
+   "eff": 0.9,
+   "recommendedEff": 0.9,
+   "demonstrated": null,
+   "demoText": "The value is the factor used in the NASA efficiency chain, as reported in the project literature review. It covers array regulation and conversion to the laser supply voltage. The original NASA table was not checked by this section.",
+   "source": "NASA efficiency chain, cited in research/library.json",
+   "url": null,
+   "readiness": 5
+  },
+  {
+   "id": "laser",
+   "name": "Laser wall-plug efficiency",
+   "eff": 0.5,
+   "recommendedEff": 0.5,
+   "demonstrated": null,
+   "demoText": "Laser diodes and fibre lasers reach approximately this efficiency (recalled, not verified). The value covers regulated electrical input to optical output, including laser drivers. It excludes array regulation and on-orbit DC-to-DC conversion. Coherent combination across subapertures of 50 m or more on a membrane has not been demonstrated.",
+   "source": null,
+   "url": null,
+   "readiness": 2
+  },
+  {
+   "id": "link",
+   "name": "Optical beam collection",
+   "eff": 0.7,
+   "recommendedEff": 0.7,
+   "demonstrated": null,
+   "demoText": "No optical power link has been demonstrated at a comparable range. The closest demonstration found delivered 800 W over 8.6 km. At 8° to 10° separation, ideal 70 m subapertures on the tilted rear face give 82% to 86%. The model value of 70% allows about 17% for pointing and wavefront errors.",
+   "source": "IEEE Spectrum",
+   "url": "https://spectrum.ieee.org/wireless-power-movin-airplane",
+   "readiness": 2
+  },
+  {
+   "id": "relay",
+   "name": "Laser power converters",
+   "eff": 0.5,
+   "recommendedEff": 0.5,
+   "demonstrated": 0.689,
+   "demoText": "A gallium arsenide laser power converter reached 68.9% in the laboratory. That cell was small and suited to wavelengths near 860 nm (recalled), not the baseline 1,064 nm. Efficiency falls with temperature, so 50% must be demonstrated at approximately 90 °C.",
+   "source": "Fraunhofer ISE",
+   "url": "https://www.ise.fraunhofer.de/en/press-media/press-releases/2021/record-efficiency-68-9-percent-for-gaas-thin-film-photovoltaic-cell.html",
+   "readiness": 4
+  },
+  {
+   "id": "rf",
+   "name": "DC-to-RF conversion",
+   "eff": 0.6,
+   "recommendedEff": 0.6,
+   "demonstrated": 0.351,
+   "demoText": "A 1.8 kW phased array at 5.8 GHz in Japan achieved 35.1% overall DC-to-RF efficiency, with a mean amplifier efficiency of 60.3%. The model value of 60% matches the amplifiers alone.",
+   "source": "Rodenbeck et al., Microwave and Millimeter Wave Power Beaming, IEEE Journal of Microwaves",
+   "url": "https://alert5.com/wp-content/uploads/2021/04/09318744.pdf",
+   "readiness": 4
+  },
+  {
+   "id": "path",
+   "name": "Beam collection and atmosphere",
+   "eff": 0.82,
+   "recommendedEff": 0.82,
+   "demonstrated": null,
+   "demoText": "Spillover dominates: a uniformly illuminated aperture places about 84% of its power in the main lobe (Caltech design). Clear-air attenuation is very low at this frequency (Rodenbeck review). Heavy rain adds attenuation.",
+   "source": "Abiri et al. (Caltech), A Lightweight Space-based Solar Power Generation and Transmission Satellite, arXiv 2206.08373",
+   "url": "https://arxiv.org/abs/2206.08373",
+   "readiness": 5
+  },
+  {
+   "id": "rect",
+   "name": "Rectenna and grid conversion",
+   "eff": 0.74,
+   "recommendedEff": 0.74,
+   "demonstrated": 0.82,
+   "demoText": "The highest reported 5.8 GHz RF-to-DC efficiency in the review is 82%. The model value of 74% includes DC-to-AC inversion at 90%. A 1975 test at Goldstone, California, delivered 30 kW DC over 1.54 km at 2.4 GHz.",
+   "source": "Rodenbeck et al., Microwave and Millimeter Wave Power Beaming, IEEE Journal of Microwaves",
+   "url": "https://alert5.com/wp-content/uploads/2021/04/09318744.pdf",
+   "readiness": 5
+  }
+ ],
+ "relay": {
+  "areaKm2": 1310,
+  "massT": 197000,
+  "count": 1250,
+  "sideM": 1026,
+  "thermal": {
+   "recommendation": "Slewing attitude with solar-selective coatings; no sunshades; no area added for heat rejection",
+   "designTempC": 93,
+   "noExtractionTempC": 125,
+   "attitudeFaultTempC": 140,
+   "uncoatedPeakC": 108,
+   "solarAbsorptivityAssumed": 0.35,
+   "emissivity": 0.85,
+   "options": [
+    {
+     "name": "Solar-selective coatings",
+     "verdict": "Recommended",
+     "text": "A narrow-band reflective filter covers the laser power converters and a high-emissivity, low-absorptivity finish covers the transmitting face. The operating peak falls from 108 °C to 93 °C with little added mass. The absorptivity of 0.35 is an assumption and must be measured."
+    },
+    {
+     "name": "Edge-on attitude at all times",
+     "verdict": "Not feasible",
+     "text": "The transmitting face must keep Earth within its beam steering range, and the direction to Earth turns through 360° a day."
+    },
+    {
+     "name": "Sunshades",
+     "verdict": "Not recommended",
+     "text": "A shade would have to counter-rotate as the station slews, and it would block the microwave beam when Earth lies on the sunward side."
+    },
+    {
+     "name": "Receiver lengthened by 41% along the slewing axis",
+     "verdict": "Optional",
+     "text": "It intercepts the full optical beam at 45° incidence, which would largely recover the attitude factor of 0.90. With coatings the operating peak falls to 81 °C. Mass rises by about 41%."
+    }
+   ]
+  },
+  "text": "With all collectors on station, the orbital power relay stations receive 3.11 TW of optical power and reject 2.18 TW as heat. About 1,250 square stations, 1.03 km on a side, give a total area of 1,310 km². Each slews continuously so that one face receives from the arc while the other transmits towards Earth, which also limits solar incidence on either face. The equilibrium temperature is 89 °C edge-on to the Sun and reaches 108 °C at the least favourable angle, or 93 °C with solar-selective coatings. At an assumed areal density of 150 g/m² the total mass is about 197,000 tonnes. Support flights, 12% of the total, can carry about 1.6 million tonnes, including servicing vehicles and spares. The stations operate in geosynchronous orbit at an altitude of 35,786 km."
+ },
+ "ground": {
+  "areaKm2": 21400,
+  "fields": 1250,
+  "normalAreaKm2": 16200,
+  "gridMWPerField": 454,
+  "text": "About 1,250 rectennas, one per relay station, each deliver 454 MW to the grid. With peak power flux density limited to 230 W/m², each measures 3.6 km on a side normal to the beam, and the total aperture is 16,200 km². Oblique incidence raises the ground area to about 21,400 km² at 35° latitude and 26,200 km² at 45°, excluding safety zones. Mean delivery is approximately 26 W per square metre of land at 35° latitude. A mesh rectenna transmits most sunlight, so agricultural use beneath it may be possible with shielding or during beam shutdown."
+ },
+ "corrections": [
+  {
+   "status": "open",
+   "item": "Relay thermal design",
+   "baseline": "89 °C, solar heating neglected",
+   "should": "Design for 93 °C with solar-selective coatings, qualify for 125 °C without electrical extraction and 140 °C in an attitude fault",
+   "why": "Solar incidence on each face stays at least 45° from normal in the slewing attitude, so the uncoated operating peak is 108 °C."
+  },
+  {
+   "status": "open",
+   "item": "Earth behind the relay",
+   "baseline": "Not represented",
+   "should": "Defocus or reassign the collectors while Earth lies behind their relay, or select an inclined relay orbit",
+   "why": "For up to 69 minutes a day, during about 90 days a year, uncollected light would otherwise travel towards Earth."
+  },
+  {
+   "status": "open",
+   "item": "Optical subaperture",
+   "baseline": "One 50 m aperture per collector",
+   "should": "About 100 phase-locked 70 m subapertures distributed across the rear face",
+   "why": "Distributed over the full face, the laser heat flux is 82 W/m². The beam must be steered 49° to 50° off the normal, which has not been demonstrated at this scale."
+  },
+  {
+   "status": "open",
+   "item": "Relay attitude",
+   "baseline": "Not represented",
+   "should": "Slew each relay continuously and alternate between the leading and trailing arcs, or articulate the receiver",
+   "why": "A rigid two-faced station cannot face a fixed arc and a rotating Earth at once. The mean cosine factor is 0.90, with a minimum of 0.71. Applied to the model it would reduce 0.57 TW to 0.51 TW."
+  },
+  {
+   "status": "open",
+   "item": "Earth-orbit demonstration phase",
+   "baseline": "Continuous transmission whenever the collector is illuminated",
+   "should": "A duty cycle of about one third: a mean of 1.2 GW from 88 collectors, against 3.7 GW during transmission",
+   "why": "The rear face of a Sun-pointing collector faces Earth only around local noon."
+  },
+  {
+   "status": "open",
+   "item": "Laser wavelength",
+   "baseline": "1,064 nm",
+   "should": "Evaluate a wavelength near 850 nm",
+   "why": "The 68.9% laser power converter record applies to gallium arsenide cells, and the first-null beam diameter would be 20% smaller.",
+   "url": "https://www.ise.fraunhofer.de/en/press-media/press-releases/2021/record-efficiency-68-9-percent-for-gaas-thin-film-photovoltaic-cell.html"
+  },
+  {
+   "status": "open",
+   "item": "Microwave aperture illumination",
+   "baseline": "Uniform illumination of a square aperture",
+   "should": "Apply an amplitude taper toward the aperture edges",
+   "why": "Uniform illumination of a square aperture produces first sidelobes near 10.9 W/m² outside the rectenna, above the 10 W/m² general public reference level."
+  },
+  {
+   "status": "adopted",
+   "item": "On-orbit DC-to-DC conversion",
+   "baseline": "Not represented",
+   "should": "Add a separate factor of 0.90 between the photovoltaic array and the laser",
+   "why": "The 0.50 laser value starts at regulated electrical input."
+  },
+  {
+   "status": "adopted",
+   "item": "CHAIN link at 8° to 10°",
+   "baseline": 0.8,
+   "should": 0.7,
+   "why": "0.80 requires 70 m subapertures and about 95% of ideal performance. With 50 m subapertures on the tilted face, the ideal limit is only 73% to 80%."
+  },
+  {
+   "status": "adopted",
+   "item": "Collector tilt",
+   "baseline": 0,
+   "should": 45,
+   "why": "The relay is nearly in the plane of a Sun-pointing collector, so the rear face has no line of sight to it."
+  },
+  {
+   "status": "adopted",
+   "item": "CHAIN rf",
+   "baseline": 0.75,
+   "should": 0.6,
+   "why": "Highest 5.8 GHz array values found: 60.3% mean amplifier efficiency and 35.1% overall DC-to-RF efficiency.",
+   "url": "https://alert5.com/wp-content/uploads/2021/04/09318744.pdf"
+  },
+  {
+   "status": "adopted",
+   "item": "CHAIN rect",
+   "baseline": 0.82,
+   "should": 0.74,
+   "why": "82% is an RF-to-DC value. DC-to-AC inversion at 90% must be included.",
+   "url": "https://arxiv.org/abs/2206.08373"
+  },
+  {
+   "status": "adopted",
+   "item": "CHAIN path",
+   "baseline": 0.85,
+   "should": 0.82,
+   "why": "The main lobe of a uniformly illuminated aperture contains about 84% of the power, before atmospheric attenuation.",
+   "url": "https://arxiv.org/abs/2206.08373"
+  },
+  {
+   "status": "adopted",
+   "item": "PLAN.worldElecTWh",
+   "baseline": 30850,
+   "should": 31750,
+   "why": "2025 generation, derived from Ember data.",
+   "url": "https://ember-energy.org/latest-insights/global-electricity-review-2026/"
+  }
+ ],
+ "limits": [
+  {
+   "title": "The optical power link dominates the losses",
+   "text": "The optical power link and its conversions pass 17.5% of the power. In Earth orbit, a collector transmitting microwaves directly would deliver about 42 MW during transmission, against 5.1 MW through the co-orbital arc (Arc One). Even at a duty cycle of one third, Earth orbit yields more energy per collector. Arc One is justified only when Earth orbit reaches capacity, or as a precursor to a larger swarm."
+  },
+  {
+   "title": "Terrestrial solar has a lower cost",
+   "text": "Solar with battery storage can provide near-constant supply in Las Vegas at about 104 US$/MWh. The same photovoltaic area on the ground would deliver about 40 W/m², against 10 W/m² through Arc One. The programme develops large-scale space construction capability; it does not reduce the cost of electricity."
+  },
+  {
+   "title": "Pointing requirements exceed flight experience",
+   "text": "At the far end of the arc, a pointing error of 3.8 nanoradians displaces the optical beam by 100 m. The collector is a flexible 700 m membrane, and the relay position must be predicted up to 174 s ahead. The optical power link is therefore subject to a key decision point in year 3."
+  },
+  {
+   "title": "Rectenna sites are exclusion zones during transmission",
+   "text": "Power flux density at the centre of a rectenna reaches 230 W/m², above the ICNIRP occupational whole-body reference level of 50 W/m². The site boundary is set where exposure falls below the general public level of 10 W/m². Maintenance requires beam shutdown, and the airspace above each site is restricted."
+  },
+  {
+   "title": "Microwave transmission requires a retrodirective pilot beam",
+   "text": "Each rectenna emits a pilot beam that provides the phase reference for retrodirective beam control. If the signal is lost, the array loses phase coherence and shuts down after about 0.24 s plus electronics latency. Transmission without a valid pilot beam is inhibited by design."
+  },
+  {
+   "title": "The optical power link cannot be shut down immediately",
+   "text": "A shutdown command takes 70 to 87 s to reach a collector, and light already in transit takes equally long to arrive. Relay stations must withstand up to 174 s at full irradiance with no electrical power extraction, for which the equilibrium temperature is up to 125 °C with solar-selective coatings. Collectors must defocus by default on loss of the relay beacon."
+  },
+  {
+   "title": "Spillover past the relays requires a controlled path",
+   "text": "About 30% of the optical power, 1.33 TW with all collectors on station, is not intercepted by the relay stations. No beam axis may intersect Earth, a crewed station or another satellite. Earth lies behind an equatorial relay for up to 69 minutes a day during about 90 days a year, and transmission to that relay must then stop or be reassigned. The efficiency chain does not account for the resulting losses."
+  },
+  {
+   "title": "The added heat load on Earth is small but non-zero",
+   "text": "Delivered power adds about 0.002 W/m² to the global mean heat load. Conversion losses within a rectenna average about 9 W/m² at 35° latitude, including DC-to-AC inversion if it is located on site. Thermal power stations of equal output, at an assumed 40% efficiency, would release more heat in total."
+  },
+  {
+   "title": "Spectrum regulation is unresolved",
+   "text": "More than one thousand beams near 5.8 GHz would share a band used by wireless networks and radar. Out-of-band emissions and harmonics could interfere with satellite services and radio astronomy. International frequency coordination is required before the first site operates."
+  },
+  {
+   "title": "Transmitter areal density is a target value",
+   "text": "A 5.8 GHz phased-array panel built in 2015 had an areal density of about 45 kg/m². The collector allocates 0.05 kg/m² to its transmitter tiles. At ten times this allocation, one launch could no longer carry a complete collector."
+  }
+ ],
+ "sizingBasis": {
+  "scenario": "crash",
+  "collectors": 110088,
+  "arcDeg": [
+   8,
+   10
+  ],
+  "gridMWPerCollector": 5.14,
+  "opticalMWPerCollector": 40.3,
+  "opticalSentTW": 4.44,
+  "opticalReceivedTW": 3.11,
+  "microwaveTW": 0.93,
+  "gridTW": 0.566,
+  "gridEndYear10TW": 0.385,
+  "note": "sim/js/model.js with the DC-to-DC stage at 0.90 and optical beam collection at 0.70. All collectors on station unless stated. The relay attitude factor of 0.90 is excluded."
+ }
+}

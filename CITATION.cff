@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: If you use this work, please cite it like this.
+title: "David in Space (Arc One): findings and fails from planning the first piece of a Dyson swarm"
+type: software
+authors:
+  - family-names: Cismas
+    given-names: David
+version: 1.0.0
+date-released: 2026-12-23
+url: https://davidinspace.com
+license: [MIT, CC-BY-4.0]
+keywords: [Dyson swarm, space-based solar power, open science, negative results]

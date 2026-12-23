@@ -1,0 +1,11 @@
+{
+  "name": "Arc One team",
+  "idea": "Turn the whole craft once in each round",
+  "where_do_the_numbers_come_from": "Independent check of the design book, point 2",
+  "dry_kg": 14700,
+  "argon_kg": 5400,
+  "push_days": 140,
+  "exhaust_speed_m_s": 21500,
+  "power_kW": 443,
+  "engine_efficiency": 0.5
+}

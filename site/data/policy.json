@@ -1,0 +1,390 @@
+{
+ "meta": {
+  "generatedBy": "test/policy/build.mjs",
+  "date": "2026-12-23",
+  "status": "General information, not legal advice. Contested issues are presented without a recommendation.",
+  "evidence": "\"text consulted\": the source was read through an extraction tool. \"partly recalled\": part of the entry rests on general knowledge. \"not checked\": no source was consulted. Years are entry into force or adoption."
+ },
+ "headline": {
+  "title": "Permission is as hard as engineering",
+  "text": "Space law does not forbid a solar power swarm, but no office can approve the whole thing. It needs a state that watches over it, a permit for radio waves, a shared duty to pay for damage, and a new agreement on who controls the beams. Nobody can promise when that agreement comes."
+ },
+ "treaties": [
+  {
+   "name": "Outer Space Treaty, Article II",
+   "year": 1967,
+   "requires": "No state may acquire outer space or a celestial body as national territory, whatever the method, including long-term use.",
+   "effectHere": "Nobody can own the balance point, the arc or a relay position. We may use them. Places must be shared by agreement, because a craft that never leaves could in practice keep others out.",
+   "source": "UN Office for Outer Space Affairs, International Space Law (ST/SPACE/11)",
+   "url": "https://www.unoosa.org/pdf/publications/STSPACE11E.pdf",
+   "evidence": "text consulted"
+  },
+  {
+   "name": "Outer Space Treaty, Article IV",
+   "year": 1967,
+   "requires": "Weapons of mass destruction may not be stationed in space. Celestial bodies are reserved for peaceful purposes.",
+   "effectHere": "Power beams are not named. Other states may still see weapon potential, so low flux limits and inspection need to be verifiable.",
+   "source": "UN Office for Outer Space Affairs, International Space Law (ST/SPACE/11)",
+   "url": "https://www.unoosa.org/pdf/publications/STSPACE11E.pdf",
+   "evidence": "text consulted"
+  },
+  {
+   "name": "Outer Space Treaty, Article VI",
+   "year": 1967,
+   "requires": "Governments answer for private space activity and must license and continuously supervise it.",
+   "effectHere": "Every operator needs a supervising state. A company cannot run the swarm outside government control.",
+   "source": "UN Office for Outer Space Affairs, International Space Law (ST/SPACE/11)",
+   "url": "https://www.unoosa.org/pdf/publications/STSPACE11E.pdf",
+   "evidence": "text consulted"
+  },
+  {
+   "name": "Outer Space Treaty, Article VII",
+   "year": 1967,
+   "requires": "Launching states bear international liability for damage caused by their space objects.",
+   "effectHere": "States that launch, procure a launch or provide the site can all be exposed, even when the operator is private.",
+   "source": "UN Office for Outer Space Affairs, International Space Law (ST/SPACE/11)",
+   "url": "https://www.unoosa.org/pdf/publications/STSPACE11E.pdf",
+   "evidence": "text consulted"
+  },
+  {
+   "name": "Outer Space Treaty, Article IX",
+   "year": 1967,
+   "requires": "States must take account of the interests of others, avoid harmful contamination and consult first when interference is likely.",
+   "effectHere": "Consultation is needed before large-scale launches, bright orbiting structures and beams that may disturb satellites, astronomy or the atmosphere.",
+   "source": "UN Office for Outer Space Affairs, International Space Law (ST/SPACE/11)",
+   "url": "https://www.unoosa.org/pdf/publications/STSPACE11E.pdf",
+   "evidence": "text consulted"
+  },
+  {
+   "name": "Liability Convention",
+   "year": 1972,
+   "requires": "Damage on the ground or to aircraft creates liability without proof of fault. Damage in space requires fault. Joint launching states share full liability.",
+   "effectHere": "The states that launch need an agreement on who pays which part of a claim, before the first flight. (In our first plan, with one failure in 1,000 launches, about 40 rockets would be lost in the busiest year.)",
+   "source": "UN Office for Outer Space Affairs, International Space Law (ST/SPACE/11)",
+   "url": "https://www.unoosa.org/pdf/publications/STSPACE11E.pdf",
+   "evidence": "text consulted"
+  },
+  {
+   "name": "Registration Convention",
+   "year": 1976,
+   "requires": "Each space object enters a national register, with orbital and functional details supplied to the United Nations.",
+   "effectHere": "Every collector, relay and kick stage needs its own entry. States must decide who registers craft that they launch together, because the register decides whose law applies.",
+   "source": "UN Office for Outer Space Affairs, International Space Law (ST/SPACE/11)",
+   "url": "https://www.unoosa.org/pdf/publications/STSPACE11E.pdf",
+   "evidence": "text consulted"
+  },
+  {
+   "name": "ITU Constitution and Radio Regulations",
+   "year": null,
+   "requires": "National administrations file satellite networks, coordinate to prevent harmful interference and record assignments in an international register. Newer constellations face deployment milestones.",
+   "effectHere": "The 5.8 GHz beam of the relay needs coordination and probably a new rule. The first 24 collectors need one relay. (Our first plan had about 1,250 relays, about 210 km apart.)",
+   "source": "International Telecommunication Union, satellite regulation backgrounder",
+   "url": "https://www.itu.int/en/mediacentre/backgrounders/Pages/Regulation-of-Satellite-Systems.aspx",
+   "evidence": "partly recalled; the need for a new regulatory basis is a judgement"
+  },
+  {
+   "name": "UN long-term sustainability guidelines",
+   "year": 2019,
+   "requires": "Twenty-one voluntary guidelines cover supervision, registration, collision screening, debris, re-entry, spectrum use and lasers crossing near-Earth space.",
+   "effectHere": "They are not binding, but provide a ready-made standard. The programme should adopt them as licence conditions, especially guideline B.10 on laser beams.",
+   "source": "UN Committee on the Peaceful Uses of Outer Space (COPUOS)",
+   "url": "https://www.unoosa.org/documents/pdf/PromotingSpaceSustainability/Publication_Final_English_June2021.pdf",
+   "evidence": "text consulted"
+  },
+  {
+   "name": "UN space debris mitigation guidelines",
+   "year": 2007,
+   "requires": "Seven voluntary guidelines. They ask states to limit loose parts, break-ups and collisions, and not to leave old craft for long in low orbit or in the ring of TV satellites.",
+   "effectHere": "Collectors and kick stages need fuel kept back for the end, proof of how they leave, and a launch stop after any collision.",
+   "source": "UN Committee on the Peaceful Uses of Outer Space (COPUOS)",
+   "url": "https://www.unoosa.org/documents/pdf/spacelaw/sd/COPUOS_space_debris_mitigation_guidelines.pdf",
+   "evidence": "text consulted"
+  },
+  {
+   "name": "Environmental Modification Convention (ENMOD)",
+   "year": 1978,
+   "requires": "Parties may not turn deliberate, large-scale manipulation of natural processes, including in space, against another party. A consultation procedure applies.",
+   "effectHere": "Peaceful power generation is not the target. Any use of beams or shading against a state could raise the convention, so capability limits need inspection.",
+   "source": "UN Office for Disarmament Affairs",
+   "url": "https://disarmament.unoda.org/enmod/",
+   "evidence": "partly recalled; the page consulted does not address peaceful use"
+  },
+  {
+   "name": "Artemis Accords",
+   "year": 2020,
+   "requires": "A US-led, non-binding set of principles on transparency, registration, interoperability, resources and avoidance of harmful interference. Seventy-nine states had signed by 13 December 2026.",
+   "effectHere": "It offers shared practice among many partners. China and Russia are outside it, so it cannot govern the swarm alone.",
+   "source": "NASA (signatory count)",
+   "url": "https://nasa.gov/news-release/kazakhstan-joins-artemis-accords-as-nasa-reaches-record-signing-year",
+   "evidence": "count consulted; content and non-signatories recalled"
+  },
+  {
+   "name": "International Lunar Research Station (ILRS)",
+   "year": 2021,
+   "requires": "A Moon station led by China and Russia. Other countries can join through five kinds of cooperation, from whole missions to work on the ground.",
+   "effectHere": "It forms a second diplomatic group. A power swarm serving both groups needs a neutral forum, most plausibly through the United Nations.",
+   "source": "ILRS Guide for Partnership, version 1.0, 2021",
+   "url": "https://www.unoosa.org/documents/pdf/copuos/2021/AM_3._China_ILRS_Guide_for_Partnership_V1.0Presented_by_Ms.Hui_JIANG.pdf",
+   "evidence": "text consulted; the effect here is our judgement"
+  },
+  {
+   "name": "US law: Wolf Amendment",
+   "year": 2011,
+   "requires": "NASA funds may not support bilateral activity with China or Chinese-owned companies without specific authorisation. Congress renews the rule in annual funding law.",
+   "effectHere": "A NASA–China partnership is excluded at present. Multilateral projects are not automatically exempt, so each arrangement needs legal review.",
+   "source": "NASA, Wolf Amendment guidance",
+   "url": "https://www.nasa.gov/researchsecurity/wolfamendment/",
+   "evidence": "consulted by the procurement section; first year recalled"
+  },
+  {
+   "name": "US arms export rules (ITAR)",
+   "year": null,
+   "requires": "US policy is to refuse licences for exporting defence articles and services to China, including technical proposals.",
+   "effectHere": "US launch vehicles and controlled spacecraft technology cannot be shared with China. The plan therefore uses two separate production chains.",
+   "source": "US eCFR, 22 CFR 126.1",
+   "url": "https://www.ecfr.gov/current/title-22/chapter-I/subchapter-M/part-126/section-126.1",
+   "evidence": "consulted by the procurement section"
+  },
+  {
+   "name": "US Laser Clearinghouse",
+   "year": null,
+   "requires": "A US military office works out when a laser may fire without hitting satellites. Lasers of the US defence department must register. Others may do so of their own free will.",
+   "effectHere": "A useful example, but made for single lasers. A beam that runs all day needs an international office that works automatically.",
+   "source": "Vandenberg Space Force Base, article on the Laser Clearinghouse",
+   "url": "https://www.vandenberg.spaceforce.mil/News/Features/Display/Article/920559/laser-tagged-how-the-jspoc-manages-laser-deconfliction/",
+   "evidence": "article consulted; it shows no date"
+  }
+ ],
+ "agreementsNeeded": [
+  {
+   "title": "Swarm control and shutdown agreement",
+   "parties": "All launching, funding and receiving states",
+   "text": "Defines who may command beams, flux limits, shared shutdown authority, inspection rights and voting. Without it, no beam should exceed test power.",
+   "when": "Before any beam above test power"
+  },
+  {
+   "title": "Liability-sharing agreement",
+   "parties": "Launching states and operators",
+   "text": "Divides claims among joint launching states, sets insurance and creates a compensation fund with a simple route for individual claimants.",
+   "when": "Before the first full-size launch"
+  },
+  {
+   "title": "Spectrum decision for power transmission",
+   "parties": "ITU member states",
+   "text": "Sets protection criteria and a regulatory basis for power beams near 5.8 GHz, including protection of wireless networks, radar and radio astronomy.",
+   "when": "Before the first microwave test from space; general rules before a cloud of thousands"
+  },
+  {
+   "title": "Orbital position plan for relays",
+   "parties": "ITU member states and satellite operators",
+   "text": "Reserves safe spacing and beam corridors in geosynchronous orbit while keeping equitable access for countries without satellites.",
+   "when": "Before the first relay"
+  },
+  {
+   "title": "Laser and beam safety coordination",
+   "parties": "Satellite operators, civil and military space agencies, aviation authorities",
+   "text": "Shares beam directions, keep-out volumes and spacecraft positions continuously. Includes restricted airspace above every rectenna.",
+   "when": "Before the first laser test in orbit"
+  },
+  {
+   "title": "Export control arrangement",
+   "parties": "United States, China, European Union, Japan and South Korea",
+   "text": "Permits a controlled exchange of interface data and safety information between separate production chains. Wider cooperation would require changes to US law.",
+   "when": "Before partners exchange designs"
+  },
+  {
+   "title": "Host-community and land agreements",
+   "parties": "Receiving states, landowners, local and indigenous communities",
+   "text": "Sets consent, compensation, health monitoring, shared income and removal obligations for each rectenna site.",
+   "when": "Before each site is selected"
+  },
+  {
+   "title": "Atmospheric limits agreement",
+   "parties": "Launching states and scientific bodies",
+   "text": "Fixes measured limits for ozone, soot, nitrogen oxides and water vapour. Launch rate falls automatically if a limit is reached.",
+   "when": "Before growth beyond about 235 flights a year, until soot from methane engines has been measured in flight"
+  },
+  {
+   "title": "Disposal and closure agreement",
+   "parties": "Registering states and operators",
+   "text": "Assigns responsibility and advance funding for retiring collectors, relays and rectennas, including after bankruptcy or withdrawal of a state.",
+   "when": "Before the first collector is launched"
+  }
+ ],
+ "stakeholders": [
+  {
+   "group": "Electricity consumers",
+   "interest": "Affordable and reliable power",
+   "concern": "Higher bills or taxes for an expensive source",
+   "answer": "Current estimates show higher cost than alternatives. Bills should not carry programme cost; public funding must be explicit and voted."
+  },
+  {
+   "group": "Communities near rectennas",
+   "interest": "Income, jobs and land use",
+   "concern": "Health, land loss and limited influence",
+   "answer": "Exposure outside the fence must stay below the public guideline. Sites need local consent, independent monitoring and a right to published data."
+  },
+  {
+   "group": "Developing countries",
+   "interest": "Access to energy and industrial work",
+   "concern": "Dependence on foreign controllers; orbital positions taken by others",
+   "answer": "Voting rights, reserved capacity and local ownership of rectennas can be offered. Whether these suffice is for those states to judge."
+  },
+  {
+   "group": "Governments with space programmes",
+   "interest": "Technology, prestige and security",
+   "concern": "Rival control and military use",
+   "answer": "Shared shutdown authority and inspection reduce the risk but cannot remove it. National production chains remain separate."
+  },
+  {
+   "group": "Satellite operators",
+   "interest": "Better launch services and in-space power",
+   "concern": "Interference, debris and laser exposure",
+   "answer": "Continuous sharing of positions, funded collision avoidance and binding compensation. Some additional risk remains."
+  },
+  {
+   "group": "Astronomers",
+   "interest": "Dark skies and radio silence",
+   "concern": "Bright structures and radio interference",
+   "answer": "Harm is close to certain. Brightness limits, dark coatings and independent measurement can reduce it but not eliminate it."
+  },
+  {
+   "group": "Environmental organisations",
+   "interest": "Low-carbon power",
+   "concern": "Launch emissions, re-entry pollution and wildlife",
+   "answer": "Atmospheric effects of many launches are insufficiently studied. Growth should depend on published measurements, with a halt if limits are exceeded."
+  },
+  {
+   "group": "Energy workers and companies",
+   "interest": "New contracts and skills",
+   "concern": "Displacement of existing plants and jobs",
+   "answer": "A dependence ceiling and long notice of new supply allow planning. Retraining needs a budget outside the present estimate."
+  },
+  {
+   "group": "Supply-chain workers",
+   "interest": "Employment and safe conditions",
+   "concern": "Forced labour, injury and pollution under schedule pressure",
+   "answer": "Batch traceability, unannounced independent inspection and confidential reporting. Audits do not detect every abuse."
+  },
+  {
+   "group": "Taxpayers and investors",
+   "interest": "Value for money",
+   "concern": "Cost growth and sunk investment",
+   "answer": "Funding is released stage by stage, with published costs and a real option to stop."
+  }
+ ],
+ "positions": [
+  {
+   "issue": "Should the United States and China build it together?",
+   "forView": "Supporters say shared ownership reduces rivalry, uses the largest manufacturing base and prevents one country from controlling the swarm. ITER shows that both can join one project.",
+   "againstView": "Opponents cite military use of space technology, intellectual property, human rights and dependence on a rival. China also restricts exports and may prefer an independent programme."
+  },
+  {
+   "issue": "International body or national programmes?",
+   "forView": "An international body could spread cost, broaden consent and make control more acceptable to non-spacefaring states.",
+   "againstView": "National or allied programmes may decide faster, protect technology and keep clear accountability. Large multinational projects have often been late and costly."
+  },
+  {
+   "issue": "Public money for space power or ground energy?",
+   "forView": "Supporters see a strategic investment in capabilities that markets underfund, with near-constant supply and possible uses beyond Earth.",
+   "againstView": "Critics argue that solar, storage, grids and other low-carbon sources reduce emissions sooner and at lower cost. Present figures support the cost argument."
+  },
+  {
+   "issue": "Could the beams be weapons?",
+   "forView": "Designers point to large, low-intensity microwave beams, a required ground signal and geometry that directs lasers only to relays.",
+   "againstView": "Security specialists may answer that software limits can be changed and that a large laser swarm will always worry others. Trust would require physical limits and inspection."
+  },
+  {
+   "issue": "Is the launch rate environmentally acceptable?",
+   "forView": "Supporters expect low-carbon electricity to offset launch emissions and note that methane avoids chlorine from solid rockets.",
+   "againstView": "Critics note that offsets do not repair ozone or high-altitude effects, that evidence is limited, and that lower-impact power sources exist."
+  },
+  {
+   "issue": "Who may use scarce orbits?",
+   "forView": "Existing practice favours those ready to use positions, which encourages investment and avoids leaving orbits empty.",
+   "againstView": "Many states without satellites seek reserved access, arguing that early users should not exhaust a shared resource."
+  },
+  {
+   "issue": "May material from Mercury or the Moon be used later?",
+   "forView": "Some states hold that extracted resources can be owned without claiming territory, and have adopted national laws on this basis.",
+   "againstView": "Others want an international regime and benefit sharing first, arguing that extraction on this scale resembles appropriation."
+  },
+  {
+   "issue": "How fast should the programme move?",
+   "forView": "Advocates of speed cite climate and energy demand, and the economies of continuous production.",
+   "againstView": "Advocates of caution prefer full pilot results first, because debris, atmospheric change and political dependence are difficult to reverse."
+  }
+ ],
+ "governance": [
+  {
+   "title": "Status of this proposal",
+   "text": "The arrangements below are options for discussion. No state, company or international body has endorsed them."
+  },
+  {
+   "title": "Ownership",
+   "text": "Partners own the hardware they supply and register. A body set up by treaty holds the operating licence, the beam rules and the disposal fund. Nobody owns the orbits or the balance point."
+  },
+  {
+   "title": "Authority to switch on",
+   "text": "Each beam needs three independent consents: the operator, the receiving state and the safety authority. Consent expires unless renewed, so inaction leaves the beam off."
+  },
+  {
+   "title": "Authority to switch off",
+   "text": "The receiving state can stop the beam to its own land at once. The safety authority, or any three partner states, can stop all beams. Nobody has to give a reason first; a review follows."
+  },
+  {
+   "title": "Technical limits",
+   "text": "Hardware caps power flux density at 230 W/m² and requires a ground pilot signal. Lasers may address relays only. Software alone is not accepted as a safeguard."
+  },
+  {
+   "title": "Independent inspection",
+   "text": "Inspectors appointed outside the operating organisation may visit factories, launch sites and control rooms, read command logs and test shutdown without notice. Reports are public."
+  },
+  {
+   "title": "Benefit sharing",
+   "text": "No profit is expected for a very long time, and perhaps never. So a fair share for poorer countries must be paid from public money, as free power for clinics, water and schools. If there is ever a surplus, 20% of it is shared equally for each person on Earth."
+  },
+  {
+   "title": "Voting",
+   "text": "Every member has one vote. To spend money you also need the members who together pay two thirds of it. No member counts for more than 20% there. Votes by payment alone would favour rich states, and votes by state alone would separate power from cost. This is our proposal, and nobody has agreed to it."
+  },
+  {
+   "title": "Dependence ceiling",
+   "text": "Each grid limits the share of demand supplied by the swarm and retains reserves for its sudden loss. National regulators set and publish the value."
+  },
+  {
+   "title": "Withdrawal and disputes",
+   "text": "States may leave after a notice period but remain responsible for registered hardware. Technical disputes go to an expert panel and legal disputes to arbitration."
+  }
+ ],
+ "publicConsent": [
+  {
+   "title": "Decision before design",
+   "text": "National parliaments and host communities should be able to reject or change the project before contracts are signed. Consultation after site selection is not consent."
+  },
+  {
+   "title": "Publish unfavourable results",
+   "text": "The cost gap, expected launch losses, effects on astronomy and unanswered atmospheric questions belong in every public presentation."
+  },
+  {
+   "title": "Environmental assessment",
+   "text": "A strategic assessment covers the whole programme, including cross-border and high-altitude effects. Separate assessments follow for factories, spaceports and rectennas. Splitting the project must not hide cumulative effects."
+  },
+  {
+   "title": "Health evidence",
+   "text": "Peak flux inside a rectenna exceeds both occupational and public guidelines, so access is prohibited during transmission. Independent institutes measure exposure outside the fence and publish the raw data."
+  },
+  {
+   "title": "Voluntary siting",
+   "text": "Communities volunteer, receive independent technical advice and may withdraw until construction begins. Indigenous land requires free, prior and informed consent."
+  },
+  {
+   "title": "Continuing consent",
+   "text": "The review before each new step is public and can stop the programme. Monitoring data, incidents and spending are published at least quarterly."
+  },
+  {
+   "title": "Global effects, unequal voice",
+   "text": "Launches, sky brightness and atmospheric change affect people whose governments are not partners. A public complaints body should accept evidence from any country."
+  }
+ ]
+}

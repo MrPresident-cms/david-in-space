@@ -1,0 +1,2095 @@
+{
+ "summary": [
+  {
+   "title": "Status of named companies",
+   "text": "Every named company is a candidate selected for its public activity or capacity in the relevant field. None has been contacted, contracted or audited. Capacities that were not checked are marked \"unverified\"."
+  },
+  {
+   "title": "Production rate",
+   "text": "The peak year requires 35,200 collector spacecraft (Leaf), about 96 a day. This corresponds to one every 14.9 minutes across all plants."
+  },
+  {
+   "title": "Proposed industrial structure",
+   "text": "Two separate production chains build to one controlled interface. The Chinese chain builds and launches its own collectors. The second chain covers the United States, Europe, Japan and South Korea. Ordinary commercial goods may be purchased across both, subject to screening."
+  },
+  {
+   "title": "Role of China",
+   "text": "China is the leading candidate for photovoltaic membrane, carbon fibre, gallium, magnets, power electronics, rectenna aluminium and industrial robots. Its large manufacturing base is also the largest supply dependence."
+  },
+  {
+   "title": "Legal position",
+   "text": "A joint US–China launch vehicle or spacecraft programme is not permitted under current US rules. It would require changes to US law and export control policy, together with a multilateral agreement."
+  },
+  {
+   "title": "Hardest items to obtain",
+   "text": "Laser pump diodes and amplifiers, photovoltaic membrane, and high-power argon Hall thrusters. None has an existing industry at the required scale."
+  }
+ ],
+ "partners": [
+  {
+   "country": "China",
+   "role": "Lead volume manufacturer of terrestrial materials and components; operator of a separate collector and launch chain",
+   "share": 80,
+   "shareText": "Supplied 80% of world photovoltaic module demand in 2024 and 90% of polysilicon and wafers",
+   "strengths": [
+    "99% of primary gallium production in 2025",
+    "59% of industrial robots installed worldwide in 2025",
+    "About 61% of aluminium smelting and 69% of rare-earth mining in 2025",
+    "Satellite plant at Wenchang designed for 1,000 units a year"
+   ],
+   "constraints": [
+    "US space and defence export restrictions",
+    "China's own export licensing",
+    "Forced-labour import rules"
+   ],
+   "source": "IEA, Energy Technology Perspectives 2026",
+   "url": "https://www.iea.org/reports/energy-technology-perspectives-2026/energy-technology-manufacturing-and-trade"
+  },
+  {
+   "country": "United States",
+   "role": "Lead for heavy-lift launch and laser systems in the second production chain",
+   "share": null,
+   "shareText": "About 70 Starlink satellites a week at Redmond; 38,500 industrial robots installed in 2025",
+   "strengths": [
+    "Highest published satellite production rate found",
+    "First Solar: 23 GW/year thin-film capacity at the end of 2025"
+   ],
+   "constraints": [
+    "Export policy of denial toward China for defence articles",
+    "Dependence on imported gallium"
+   ],
+   "source": "GeekWire, on the SpaceX IPO filing",
+   "url": "https://www.geekwire.com/2026/spacex-is-churning-out-70-starlink-satellites-a-week-in-redmond-and-other-tidbits-from-its-ipo-filing/"
+  },
+  {
+   "country": "European Union",
+   "role": "Electric propulsion, servicing vehicles, power electronics and industrial gases",
+   "share": null,
+   "shareText": "Contributes 45.6% of ITER construction cost, the closest precedent for in-kind work sharing",
+   "strengths": [
+    "Experience of multinational work sharing",
+    "New Hall thruster assembly line at Vernon, France"
+   ],
+   "constraints": [
+    "Industrial robot installations fell in 2025",
+    "Dependence on Chinese photovoltaics and magnets"
+   ],
+   "source": "ITER Organization, In a few lines",
+   "url": "https://www.iter.org/proj/inafewlines"
+  },
+  {
+   "country": "Japan",
+   "role": "Carbon fibre, polymer films, precision robots",
+   "share": 35,
+   "shareText": "Toray alone held about 35% of world carbon fibre capacity in 2019 (57,000 of 161,200 t/year). The present share is lower because Chinese capacity has grown",
+   "strengths": [
+    "Aerospace-qualified carbon fibre",
+    "Polyimide film (Kaneka)"
+   ],
+   "constraints": [
+    "Limited land and energy for new bulk plants"
+   ],
+   "source": "CompositesWorld, carbon fibre suppliers (2019 capacity table)",
+   "url": "https://www.compositesworld.com/articles/carbon-fiber-suppliers-gear-up-for-next-gen-growth"
+  },
+  {
+   "country": "South Korea",
+   "role": "Polyimide film, offshore launch platforms, microwave components",
+   "share": null,
+   "shareText": "30,000 industrial robots installed in 2025; one of the three leading polyimide film producers",
+   "strengths": [
+    "Heavy offshore fabrication (capacity unverified)"
+   ],
+   "constraints": [
+    "Shipyard capacity is shared with commercial orders (unverified)"
+   ],
+   "source": "International Federation of Robotics, World Robotics 2026",
+   "url": "https://ifr.org/ifr-press-releases/news/five-million-robots-now-operate-in-factories-globally"
+  },
+  {
+   "country": "India",
+   "role": "Second-source assembly, launch and rectenna construction",
+   "share": null,
+   "shareText": "Contributes 9.1% of ITER construction cost. Relevant manufacturing capacity was not verified",
+   "strengths": [
+    "Independent launch capability",
+    "Experience of in-kind contribution to ITER"
+   ],
+   "constraints": [
+    "Satellite series production not verified"
+   ],
+   "source": "ITER Organization, In a few lines",
+   "url": "https://www.iter.org/proj/inafewlines"
+  }
+ ],
+ "packages": [
+  {
+   "id": "pv-membrane",
+   "group": "Collector",
+   "item": "Photovoltaic membrane, perovskite absorber on polymer film",
+   "qtyPerCollector": 466000,
+   "qtyTotal": 51200000000,
+   "qtyPeakYear": 16400000000,
+   "unit": "m²",
+   "leadCountry": "China",
+   "manufacturers": [
+    {
+     "name": "UtmoLight",
+     "country": "China",
+     "publicCapacity": "One 1 GW/year perovskite module line in operation",
+     "source": "TaiyangNews, UtmoLight perovskite line",
+     "url": "https://taiyangnews.info/technology/utmolight-1-gw-perovskite-solar-module-production-line-online",
+     "evidence": "headline only"
+    },
+    {
+     "name": "GCL Optoelectronics",
+     "country": "China",
+     "publicCapacity": "One 1 GW/year perovskite module plant completed",
+     "source": "pv magazine India, GCL Optoelectronics factory",
+     "url": "https://www.pv-magazine-india.com/?p=12600",
+     "evidence": "headline only"
+    },
+    {
+     "name": "First Solar",
+     "country": "United States",
+     "publicCapacity": "23 GW/year at the end of 2025, cadmium telluride on glass; 19 GW/year projected for 2026",
+     "source": "TaiyangNews, First Solar 2025 results",
+     "url": "https://taiyangnews.info/business/first-solar-q4-2025-financial-results",
+     "evidence": "page read"
+    },
+    {
+     "name": "Oxford PV",
+     "country": "United Kingdom and Germany",
+     "publicCapacity": "Capacity unverified. Licenses perovskite patents to First Solar",
+     "source": "TaiyangNews, First Solar 2025 results",
+     "url": "https://taiyangnews.info/business/first-solar-q4-2025-financial-results",
+     "evidence": "page read"
+    }
+   ],
+   "secondSource": "First Solar (United States) and Oxford PV (Europe)",
+   "newCapacityNeeded": "16,386 km² in the peak year, about 142 times First Solar's end-2025 capacity by area. About 2,444 roll-to-roll lines, each 1.5 m wide at 10 m/min.",
+   "leadTimeMonths": 36,
+   "leadTimeKind": "assumption",
+   "unitCostUSD": null,
+   "costBasis": "No market exists for space-qualified perovskite membrane.",
+   "kind": "calculated",
+   "export": "Commercial goods; standard customs and sanctions screening",
+   "owner": "Head of materials and supply chain",
+   "note": "Existing perovskite lines coat rigid glass. No flexible, space-qualified line of this type was identified."
+  },
+  {
+   "id": "pet-film",
+   "group": "Collector",
+   "item": "Polyester (PET) film, 12.5 µm, ultraviolet-stabilised",
+   "qtyPerCollector": 8.67,
+   "qtyTotal": 954000,
+   "qtyPeakYear": 305000,
+   "unit": "t",
+   "leadCountry": "China",
+   "manufacturers": [
+    {
+     "name": "Shuangxing New Materials",
+     "country": "China",
+     "publicCapacity": "unverified",
+     "source": null,
+     "url": null,
+     "evidence": "not checked"
+    },
+    {
+     "name": "Toray Industries",
+     "country": "Japan",
+     "publicCapacity": "unverified",
+     "source": null,
+     "url": null,
+     "evidence": "not checked"
+    },
+    {
+     "name": "SK microworks",
+     "country": "South Korea",
+     "publicCapacity": "unverified",
+     "source": null,
+     "url": null,
+     "evidence": "not checked"
+    }
+   ],
+   "secondSource": "Toray Industries (Japan)",
+   "newCapacityNeeded": "About 5.1% of estimated world output. Existing lines suffice after qualification of a low-outgassing, ultraviolet-stabilised grade.",
+   "leadTimeMonths": 12,
+   "leadTimeKind": "assumption",
+   "unitCostUSD": null,
+   "costBasis": "No quotation obtained; no reliable public unit price.",
+   "kind": "calculated",
+   "export": "Commercial goods; standard customs and sanctions screening",
+   "owner": "Head of materials and supply chain"
+  },
+  {
+   "id": "pi-film",
+   "group": "Collector",
+   "item": "Polyimide film for high-temperature zones",
+   "qtyPerCollector": 0.454,
+   "qtyTotal": 50000,
+   "qtyPeakYear": 16000,
+   "unit": "t",
+   "leadCountry": "South Korea",
+   "manufacturers": [
+    {
+     "name": "PI Advanced Materials",
+     "country": "South Korea",
+     "publicCapacity": "Capacity unverified. One of three producers that together hold over 69% of the market",
+     "source": "GII, polyimide film market summary",
+     "url": "https://www.giiresearch.com/report/qyr1872143-polyimide-film-pi-film-global-market-share-ranking.html",
+     "evidence": "page read"
+    },
+    {
+     "name": "Kaneka",
+     "country": "Japan",
+     "publicCapacity": "Capacity unverified. One of the same three producers",
+     "source": "GII, polyimide film market summary",
+     "url": "https://www.giiresearch.com/report/qyr1872143-polyimide-film-pi-film-global-market-share-ranking.html",
+     "evidence": "page read"
+    },
+    {
+     "name": "DuPont",
+     "country": "United States",
+     "publicCapacity": "Capacity unverified. One of the same three producers",
+     "source": "GII, polyimide film market summary",
+     "url": "https://www.giiresearch.com/report/qyr1872143-polyimide-film-pi-film-global-market-share-ranking.html",
+     "evidence": "page read"
+    },
+    {
+     "name": "Rayitek",
+     "country": "China",
+     "publicCapacity": "unverified",
+     "source": null,
+     "url": null,
+     "evidence": "not checked"
+    }
+   ],
+   "secondSource": "Kaneka (Japan)",
+   "newCapacityNeeded": "Peak-year demand equals 78% of 2024 world production, reported as 20,529 t. New casting lines must be added without displacing electronics customers.",
+   "leadTimeMonths": 30,
+   "leadTimeKind": "assumption",
+   "unitCostUSD": null,
+   "costBasis": "No quotation obtained; no reliable public unit price.",
+   "kind": "calculated",
+   "export": "Commercial goods; standard customs and sanctions screening",
+   "owner": "Head of materials and supply chain"
+  },
+  {
+   "id": "carbon-fibre",
+   "group": "Collector",
+   "item": "Carbon fibre, high-strength grade",
+   "qtyPerCollector": 11.1,
+   "qtyTotal": 1220000,
+   "qtyPeakYear": 391000,
+   "unit": "t",
+   "leadCountry": "China",
+   "manufacturers": [
+    {
+     "name": "Zhongfu Shenying",
+     "country": "China",
+     "publicCapacity": "25,000 t/year at Xining, plus 30,000 t/year at Lianyungang due for completion in August 2026 (completion not confirmed)",
+     "source": "JEC Composites, Zhongfu Shenying Xining project",
+     "url": "https://www.jeccomposites.com/news/zhongfu-shenying-xinings-25000-tons-per-year-of-high-performance-carbon-fiber-project-fully-commissioned/",
+     "evidence": "page read"
+    },
+    {
+     "name": "Jilin Chemical Fiber",
+     "country": "China",
+     "publicCapacity": "unverified",
+     "source": null,
+     "url": null,
+     "evidence": "not checked"
+    },
+    {
+     "name": "Toray Industries",
+     "country": "Japan",
+     "publicCapacity": "57,000 t/year nameplate in 2019",
+     "source": "CompositesWorld, carbon fibre suppliers (2019 capacity table)",
+     "url": "https://www.compositesworld.com/articles/carbon-fiber-suppliers-gear-up-for-next-gen-growth",
+     "evidence": "page read"
+    },
+    {
+     "name": "Hexcel",
+     "country": "United States",
+     "publicCapacity": "16,000 t/year nameplate in 2019",
+     "source": "CompositesWorld, carbon fibre suppliers (2019 capacity table)",
+     "url": "https://www.compositesworld.com/articles/carbon-fiber-suppliers-gear-up-for-next-gen-growth",
+     "evidence": "page read"
+    },
+    {
+     "name": "SGL Carbon",
+     "country": "Germany",
+     "publicCapacity": "13,000 t/year nameplate in 2019",
+     "source": "CompositesWorld, carbon fibre suppliers (2019 capacity table)",
+     "url": "https://www.compositesworld.com/articles/carbon-fiber-suppliers-gear-up-for-next-gen-growth",
+     "evidence": "page read"
+    }
+   ],
+   "secondSource": "Toray Industries (Japan) and Hexcel (United States)",
+   "newCapacityNeeded": "391,000 t in the peak year, 2.6 times 2025 world demand. About 154 new carbonisation lines of 3,000 t/year, with matching precursor plants.",
+   "leadTimeMonths": 36,
+   "leadTimeKind": "assumption",
+   "unitCostUSD": null,
+   "costBasis": "No quotation obtained; no reliable public unit price.",
+   "kind": "calculated",
+   "export": "High-strength grades may require a dual-use export licence",
+   "owner": "Chief spacecraft engineer"
+  },
+  {
+   "id": "booms",
+   "group": "Collector",
+   "item": "Deployable lattice boom, 495 m, with deployment mechanism",
+   "qtyPerCollector": 4,
+   "qtyTotal": 440000,
+   "qtyPeakYear": 141000,
+   "unit": "units",
+   "leadCountry": "China and United States, as separate production chains",
+   "manufacturers": [
+    {
+     "name": "Redwire",
+     "country": "United States",
+     "publicCapacity": "unverified",
+     "source": null,
+     "url": null,
+     "evidence": "not checked"
+    },
+    {
+     "name": "Rolatube Technology",
+     "country": "United Kingdom",
+     "publicCapacity": "unverified",
+     "source": null,
+     "url": null,
+     "evidence": "not checked"
+    },
+    {
+     "name": "Sinoma Science & Technology",
+     "country": "China",
+     "publicCapacity": "unverified; composite structures producer, no space boom product confirmed",
+     "source": null,
+     "url": null,
+     "evidence": "not checked"
+    }
+   ],
+   "secondSource": "Each production chain qualifies its own source",
+   "newCapacityNeeded": "One boom every 3.7 minutes in the peak year. No producer of a 495 m deployable boom was identified; dedicated plants are required.",
+   "leadTimeMonths": 36,
+   "leadTimeKind": "assumption",
+   "unitCostUSD": null,
+   "costBasis": "No quotation obtained; no reliable public unit price.",
+   "kind": "calculated",
+   "export": "Spacecraft component: export licence required",
+   "owner": "Chief spacecraft engineer"
+  },
+  {
+   "id": "aramid",
+   "group": "Collector",
+   "item": "Aramid ripstop yarn",
+   "qtyPerCollector": 2.42,
+   "qtyTotal": 266000,
+   "qtyPeakYear": 85200,
+   "unit": "t",
+   "leadCountry": "Netherlands",
+   "manufacturers": [
+    {
+     "name": "Teijin Aramid",
+     "country": "Netherlands",
+     "publicCapacity": "unverified",
+     "source": null,
+     "url": null,
+     "evidence": "not checked"
+    },
+    {
+     "name": "Yantai Tayho",
+     "country": "China",
+     "publicCapacity": "unverified",
+     "source": null,
+     "url": null,
+     "evidence": "not checked"
+    },
+    {
+     "name": "Kolon Industries",
+     "country": "South Korea",
+     "publicCapacity": "unverified",
+     "source": null,
+     "url": null,
+     "evidence": "not checked"
+    }
+   ],
+   "secondSource": "Yantai Tayho (China)",
+   "newCapacityNeeded": "Peak-year demand is about 79% of estimated world output. New spinning capacity is required.",
+   "leadTimeMonths": 30,
+   "leadTimeKind": "assumption",
+   "unitCostUSD": null,
+   "costBasis": "No quotation obtained; no reliable public unit price.",
+   "kind": "assumption",
+   "export": "Commercial goods; standard customs and sanctions screening",
+   "owner": "Head of materials and supply chain"
+  },
+  {
+   "id": "pump-diodes",
+   "group": "Collector",
+   "item": "Laser pump diodes, gallium arsenide",
+   "qtyTotal": 5220,
+   "qtyPeakYear": 1670,
+   "unit": "GW optical",
+   "leadCountry": "China and United States, as separate production chains",
+   "manufacturers": [
+    {
+     "name": "Everbright Photonics",
+     "country": "China",
+     "publicCapacity": "unverified",
+     "source": null,
+     "url": null,
+     "evidence": "not checked"
+    },
+    {
+     "name": "Focuslight Technologies",
+     "country": "China",
+     "publicCapacity": "Diode capacity unverified. Reports 150 million beam-collimation lenses shipped",
+     "source": "Optica, Focuslight corporate news",
+     "url": "https://www.optica.org/about/newsroom/corporate_member_news/2026/focuslight_surpasses_150_million_fac_shipments_the_industrialization_journey_of_a_critical_micro-op/",
+     "evidence": "headline only"
+    },
+    {
+     "name": "Coherent",
+     "country": "United States",
+     "publicCapacity": "unverified",
+     "source": null,
+     "url": null,
+     "evidence": "not checked"
+    },
+    {
+     "name": "nLight",
+     "country": "United States",
+     "publicCapacity": "unverified",
+     "source": null,
+     "url": null,
+     "evidence": "not checked"
+    },
+    {
+     "name": "ams OSRAM",
+     "country": "Germany and Austria",
+     "publicCapacity": "unverified",
+     "source": null,
+     "url": null,
+     "evidence": "not checked"
+    }
+   ],
+   "secondSource": "Coherent (United States) and ams OSRAM (Europe)",
+   "newCapacityNeeded": "1,670 GW of optical output in the peak year, about 334 times an unverified estimate of world output. A new semiconductor industry is required.",
+   "leadTimeMonths": 48,
+   "leadTimeKind": "assumption",
+   "unitCostUSD": null,
+   "costBasis": "No quotation obtained; no reliable public unit price.",
+   "kind": "assumption",
+   "export": "High-power laser components: dual-use licence expected; US-origin items to China are restricted",
+   "owner": "Chief power systems engineer"
+  },
+  {
+   "id": "laser-tiles",
+   "group": "Collector",
+   "item": "Ytterbium fibre amplifiers for the transmitter tiles, 1 kW class",
+   "qtyPerCollector": 40300,
+   "qtyTotal": 4440000000,
+   "qtyPeakYear": 1420000000,
+   "unit": "units",
+   "leadCountry": "China",
+   "manufacturers": [
+    {
+     "name": "Raycus",
+     "country": "China",
+     "publicCapacity": "unverified",
+     "source": null,
+     "url": null,
+     "evidence": "not checked"
+    },
+    {
+     "name": "Maxphotonics",
+     "country": "China",
+     "publicCapacity": "unverified",
+     "source": null,
+     "url": null,
+     "evidence": "not checked"
+    },
+    {
+     "name": "IPG Photonics",
+     "country": "United States",
+     "publicCapacity": "unverified",
+     "source": null,
+     "url": null,
+     "evidence": "not checked"
+    },
+    {
+     "name": "TRUMPF",
+     "country": "Germany",
+     "publicCapacity": "unverified",
+     "source": null,
+     "url": null,
+     "evidence": "not checked"
+    }
+   ],
+   "secondSource": "IPG Photonics (United States) and TRUMPF (Germany)",
+   "newCapacityNeeded": "1.42 billion units in the peak year. No industrial laser production approaches this volume; coherent combination at this scale is undemonstrated.",
+   "leadTimeMonths": 48,
+   "leadTimeKind": "assumption",
+   "unitCostUSD": 775,
+   "costBasis": "Geometric mean of the US$0.30–2.00/W assumed for laser transmitters in materials.json, applied to 1 kW",
+   "kind": "assumption",
+   "export": "High-power lasers: dual-use licence expected",
+   "owner": "Chief power systems engineer"
+  },
+  {
+   "id": "gallium",
+   "group": "Collector",
+   "item": "Gallium metal, high purity",
+   "qtyPerCollector": 0.0104,
+   "qtyTotal": 1140,
+   "qtyPeakYear": 366,
+   "unit": "t",
+   "leadCountry": "China",
+   "manufacturers": [
+    {
+     "name": "Aluminum Corporation of China (Chalco)",
+     "country": "China",
+     "publicCapacity": "Company figure unverified. China as a whole: about 1,600 t/year capacity",
+     "source": "USGS, Mineral Commodity Summaries 2026, gallium",
+     "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-gallium.pdf",
+     "evidence": "page read"
+    },
+    {
+     "name": "Dowa Holdings",
+     "country": "Japan",
+     "publicCapacity": "Company figure unverified. Japan as a whole: 10 t/year primary capacity",
+     "source": "USGS, Mineral Commodity Summaries 2026, gallium",
+     "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-gallium.pdf",
+     "evidence": "page read"
+    },
+    {
+     "name": "Vital Materials",
+     "country": "China",
+     "publicCapacity": "unverified",
+     "source": null,
+     "url": null,
+     "evidence": "not checked"
+    }
+   ],
+   "secondSource": "Extraction at alumina refineries outside China, to be built",
+   "newCapacityNeeded": "Peak-year demand is 41% of 2025 primary production, which was 99% Chinese. About 800 t/year of idle capacity, nearly all in China, would cover it if restarted.",
+   "leadTimeMonths": 24,
+   "leadTimeKind": "assumption",
+   "unitCostUSD": 580000,
+   "costBasis": "USGS estimated average unit value of US gallium metal imports in 2025, US$580/kg",
+   "kind": "calculated",
+   "export": "Chinese export licence required; US ban suspended until 27 January 2027",
+   "owner": "Chief power systems engineer"
+  },
+  {
+   "id": "power-processing",
+   "group": "Collector",
+   "item": "Power processing units and converters, silicon carbide and gallium nitride",
+   "qtyPerCollector": 92.6,
+   "qtyTotal": 10200000,
+   "qtyPeakYear": 3260000,
+   "unit": "MW",
+   "leadCountry": "China",
+   "manufacturers": [
+    {
+     "name": "BYD Semiconductor",
+     "country": "China",
+     "publicCapacity": "unverified",
+     "source": null,
+     "url": null,
+     "evidence": "not checked"
+    },
+    {
+     "name": "Innoscience",
+     "country": "China",
+     "publicCapacity": "unverified",
+     "source": null,
+     "url": null,
+     "evidence": "not checked"
+    },
+    {
+     "name": "Infineon Technologies",
+     "country": "Germany",
+     "publicCapacity": "unverified",
+     "source": null,
+     "url": null,
+     "evidence": "not checked"
+    },
+    {
+     "name": "STMicroelectronics",
+     "country": "France and Italy",
+     "publicCapacity": "unverified",
+     "source": null,
+     "url": null,
+     "evidence": "not checked"
+    },
+    {
+     "name": "Wolfspeed",
+     "country": "United States",
+     "publicCapacity": "unverified",
+     "source": null,
+     "url": null,
+     "evidence": "not checked"
+    }
+   ],
+   "secondSource": "Infineon Technologies (Germany)",
+   "newCapacityNeeded": "3,260 GW of converter rating in the peak year, about 4.6 times the 706 GW of solar modules shipped in 2025. Each collector needs 90 MW for the laser supply and 3 MW for propulsion. New device capacity is required.",
+   "leadTimeMonths": 36,
+   "leadTimeKind": "assumption",
+   "unitCostUSD": null,
+   "costBasis": "No quotation obtained; no reliable public unit price.",
+   "kind": "calculated",
+   "export": "Radiation-hardened devices are controlled; commercial devices are widely traded",
+   "owner": "Chief power systems engineer",
+   "note": "Open risk: at an illustrative 5 kW/kg the laser supply converters would weigh about 18 t per collector, against 2.0 t allocated. A proposal to regulate only about 10% of the power would cut their rating from about 90 MW to 9 MW, but it is not validated and the decision is deferred."
+  },
+  {
+   "id": "hall-thrusters",
+   "group": "Collector",
+   "item": "Argon Hall thruster, 100 kW class",
+   "qtyPerCollector": 40,
+   "qtyTotal": 4400000,
+   "qtyPeakYear": 1410000,
+   "unit": "units",
+   "leadCountry": "China and United States, as separate production chains",
+   "manufacturers": [
+    {
+     "name": "Safran Spacecraft Propulsion",
+     "country": "France",
+     "publicCapacity": "New assembly line opened at Vernon in February 2026; rate unverified",
+     "source": "Safran, plasma thruster assembly line at Vernon (6 February 2026)",
+     "url": "https://www.safran-group.com/news/new-plasma-thruster-assembly-line-satellites-inaugurated-vernon-2026-02-06",
+     "evidence": "headline only"
+    },
+    {
+     "name": "Busek",
+     "country": "United States",
+     "publicCapacity": "Series production for OneWeb satellites; rate unverified",
+     "source": "SpaceDaily, Busek thruster production",
+     "url": "https://www.spacedaily.com/reports/Busek_scales_thruster_production_for_Airbus_OneWeb_satellites_999.html",
+     "evidence": "headline only"
+    },
+    {
+     "name": "SpaceX",
+     "country": "United States",
+     "publicCapacity": "In-house argon thrusters for Starlink; rate unverified",
+     "source": null,
+     "url": null,
+     "evidence": "not checked"
+    },
+    {
+     "name": "Shanghai Institute of Space Propulsion",
+     "country": "China",
+     "publicCapacity": "unverified",
+     "source": null,
+     "url": null,
+     "evidence": "not checked"
+    }
+   ],
+   "secondSource": "Safran Spacecraft Propulsion (France)",
+   "newCapacityNeeded": "One thruster every 22 seconds in the peak year. Testing each unit for 2 hours would occupy 378 large vacuum chambers continuously. No production of this power class was identified.",
+   "leadTimeMonths": 42,
+   "leadTimeKind": "assumption",
+   "unitCostUSD": null,
+   "costBasis": "No quotation obtained; no reliable public unit price.",
+   "kind": "calculated",
+   "export": "Spacecraft propulsion: export licence required",
+   "owner": "Chief spacecraft engineer",
+   "note": "40 units are installed per collector, of which 30 operate at a time at the approved 3 MW. The review board also proposes 150 units of 20 kW; that decision is deferred. It would require 5.28 million units in the peak year, one every 6 seconds, and about 1,420 test positions at 2 hours each. The smaller units could use existing vacuum chamber sizes, whereas the board found none able to test a 100 kW argon unit at low pressure. Includes boron nitride channel walls, 16,000 t in the peak year or about 64% of estimated world output."
+  },
+  {
+   "id": "argon-tanks",
+   "group": "Collector",
+   "item": "Argon propellant tank, about 1.9 m across, aluminium, for cold liquid",
+   "qtyPerCollector": 8,
+   "qtyTotal": 881000,
+   "qtyPeakYear": 282000,
+   "unit": "units",
+   "leadCountry": "China",
+   "manufacturers": [
+    {
+     "name": "CIMC Enric",
+     "country": "China",
+     "publicCapacity": "unverified",
+     "source": null,
+     "url": null,
+     "evidence": "not checked"
+    },
+    {
+     "name": "Luxfer",
+     "country": "United Kingdom",
+     "publicCapacity": "unverified",
+     "source": null,
+     "url": null,
+     "evidence": "not checked"
+    },
+    {
+     "name": "Hexagon Composites",
+     "country": "Norway",
+     "publicCapacity": "unverified",
+     "source": null,
+     "url": null,
+     "evidence": "not checked"
+    },
+    {
+     "name": "MT Aerospace",
+     "country": "Germany",
+     "publicCapacity": "unverified",
+     "source": null,
+     "url": null,
+     "evidence": "not checked"
+    }
+   ],
+   "secondSource": "MT Aerospace (Germany)",
+   "newCapacityNeeded": "281,600 units in the peak year. Automotive pressure vessel lines provide the process, but not the cryogenic space qualification.",
+   "leadTimeMonths": 24,
+   "leadTimeKind": "assumption",
+   "unitCostUSD": null,
+   "costBasis": "No quotation obtained; no reliable public unit price.",
+   "kind": "calculated",
+   "export": "Spacecraft component: export licence required",
+   "owner": "Chief spacecraft engineer",
+   "note": "Eight tanks carry 31.4 t of argon per collector and are 84 to 89% full when they are 1.86 m wide inside. Active cooling of two tanks per collector is an open decision."
+  },
+  {
+   "id": "radiators",
+   "group": "Collector",
+   "item": "Deployable thermal radiator, 12 m × 3 m",
+   "qtyPerCollector": 4,
+   "qtyTotal": 440000,
+   "qtyPeakYear": 141000,
+   "unit": "units",
+   "leadCountry": "China",
+   "manufacturers": [
+    {
+     "name": "Sanhua Intelligent Controls",
+     "country": "China",
+     "publicCapacity": "unverified; automotive thermal products, no space product confirmed",
+     "source": null,
+     "url": null,
+     "evidence": "not checked"
+    },
+    {
+     "name": "Airbus Defence and Space",
+     "country": "Germany and France",
+     "publicCapacity": "unverified",
+     "source": null,
+     "url": null,
+     "evidence": "not checked"
+    },
+    {
+     "name": "Lockheed Martin",
+     "country": "United States",
+     "publicCapacity": "unverified",
+     "source": null,
+     "url": null,
+     "evidence": "not checked"
+    }
+   ],
+   "secondSource": "Airbus Defence and Space (Europe)",
+   "newCapacityNeeded": "140,800 units in the peak year. Brazed aluminium heat exchanger lines can be adapted.",
+   "leadTimeMonths": 24,
+   "leadTimeKind": "assumption",
+   "unitCostUSD": null,
+   "costBasis": "No quotation obtained; no reliable public unit price.",
+   "kind": "calculated",
+   "export": "Commercial goods; standard customs and sanctions screening",
+   "owner": "Chief spacecraft engineer"
+  },
+  {
+   "id": "hub",
+   "group": "Collector",
+   "item": "Spacecraft bus (hub) structure, with robotic capture ring",
+   "qtyPerCollector": 1,
+   "qtyTotal": 110000,
+   "qtyPeakYear": 35200,
+   "unit": "units",
+   "leadCountry": "China and United States, as separate production chains",
+   "manufacturers": [
+    {
+     "name": "CASC satellite plant, Wenchang",
+     "country": "China",
+     "publicCapacity": "1,000 satellites/year design capacity; accepted in June 2026, trial production to follow",
+     "source": "Pandaily, satellite factories in China (24 August 2026)",
+     "url": "https://pandaily.com/china-satellite-sprint-wenchang-super-factory-aug2026",
+     "evidence": "page read"
+    },
+    {
+     "name": "GeeSpace (Geely)",
+     "country": "China",
+     "publicCapacity": "28-day delivery time; annual capacity unverified",
+     "source": "Pandaily, satellite factories in China (24 August 2026)",
+     "url": "https://pandaily.com/china-satellite-sprint-wenchang-super-factory-aug2026",
+     "evidence": "page read"
+    },
+    {
+     "name": "SpaceX, Redmond",
+     "country": "United States",
+     "publicCapacity": "About 70 satellites a week, December 2025 to April 2026",
+     "source": "GeekWire, on the SpaceX IPO filing",
+     "url": "https://www.geekwire.com/2026/spacex-is-churning-out-70-starlink-satellites-a-week-in-redmond-and-other-tidbits-from-its-ipo-filing/",
+     "evidence": "page read"
+    },
+    {
+     "name": "Airbus Defence and Space",
+     "country": "France and Germany",
+     "publicCapacity": "unverified",
+     "source": null,
+     "url": null,
+     "evidence": "not checked"
+    }
+   ],
+   "secondSource": "Each production chain builds its own",
+   "newCapacityNeeded": "35,200 units in the peak year. Large aluminium castings, as used in car bodies, are the proposed process.",
+   "leadTimeMonths": 30,
+   "leadTimeKind": "assumption",
+   "unitCostUSD": null,
+   "costBasis": "No quotation obtained; no reliable public unit price.",
+   "kind": "calculated",
+   "export": "Spacecraft: export licence required; US policy is denial for China",
+   "owner": "Chief spacecraft engineer"
+  },
+  {
+   "id": "control-electronics",
+   "group": "Collector",
+   "item": "Attitude and orbit control set with distributed controllers",
+   "qtyPerCollector": 1,
+   "qtyTotal": 110000,
+   "qtyPeakYear": 35200,
+   "unit": "sets",
+   "leadCountry": "China and United States, as separate production chains",
+   "manufacturers": [
+    {
+     "name": "Jena-Optronik",
+     "country": "Germany",
+     "publicCapacity": "unverified",
+     "source": null,
+     "url": null,
+     "evidence": "not checked"
+    },
+    {
+     "name": "Sodern",
+     "country": "France",
+     "publicCapacity": "unverified",
+     "source": null,
+     "url": null,
+     "evidence": "not checked"
+    },
+    {
+     "name": "Rocket Lab",
+     "country": "United States",
+     "publicCapacity": "unverified",
+     "source": null,
+     "url": null,
+     "evidence": "not checked"
+    },
+    {
+     "name": "SMIC",
+     "country": "China",
+     "publicCapacity": "unverified; controller integrated circuits, mature process nodes",
+     "source": null,
+     "url": null,
+     "evidence": "not checked"
+    }
+   ],
+   "secondSource": "Jena-Optronik and Sodern (Europe)",
+   "newCapacityNeeded": "Each set includes about 490,000 controllers, one per m²: 17.2 billion in the peak year. Star trackers and gyroscopes must move from hundreds to tens of thousands of units a year.",
+   "leadTimeMonths": 24,
+   "leadTimeKind": "assumption",
+   "unitCostUSD": null,
+   "costBasis": "No quotation obtained; no reliable public unit price.",
+   "kind": "assumption",
+   "export": "Spacecraft component: export licence required",
+   "owner": "Chief spacecraft engineer"
+  },
+  {
+   "id": "upper-stage",
+   "group": "Launch vehicle",
+   "item": "Reusable second stage (ship), 9 m diameter, stainless steel",
+   "qtyTotal": 1800,
+   "qtyPeakYear": 487,
+   "unit": "units",
+   "leadCountry": "China and United States, as separate production chains",
+   "manufacturers": [
+    {
+     "name": "SpaceX",
+     "country": "United States",
+     "publicCapacity": "No production rate disclosed. Weekly flights targeted for the first half of 2027",
+     "source": "SpaceX, third quarter 2026 webcast transcript",
+     "url": "https://s21.q4cdn.com/184289198/files/content_files/SpaceX-Third-Quarter-2026-Webcast-Transcript.pdf",
+     "evidence": "page read"
+    },
+    {
+     "name": "LandSpace",
+     "country": "China",
+     "publicCapacity": "unverified",
+     "source": null,
+     "url": null,
+     "evidence": "not checked"
+    },
+    {
+     "name": "China Aerospace Science and Technology Corporation (CASC)",
+     "country": "China",
+     "publicCapacity": "unverified",
+     "source": null,
+     "url": null,
+     "evidence": "not checked"
+    }
+   ],
+   "secondSource": "A separate Chinese vehicle built to the same payload interface",
+   "newCapacityNeeded": "One stage every 18 hours in the peak year, assuming 100 flights per stage.",
+   "leadTimeMonths": 36,
+   "leadTimeKind": "assumption",
+   "unitCostUSD": null,
+   "costBasis": "No quotation obtained; no reliable public unit price.",
+   "kind": "assumption",
+   "export": "Launch vehicle technology: no transfer between the United States and China",
+   "owner": "Chief launch vehicle engineer"
+  },
+  {
+   "id": "first-stage",
+   "group": "Launch vehicle",
+   "item": "Reusable first stage (booster), 33 engines",
+   "qtyTotal": 600,
+   "qtyPeakYear": 162,
+   "unit": "units",
+   "leadCountry": "China and United States, as separate production chains",
+   "manufacturers": [
+    {
+     "name": "SpaceX",
+     "country": "United States",
+     "publicCapacity": "No production rate disclosed",
+     "source": "SpaceX, third quarter 2026 webcast transcript",
+     "url": "https://s21.q4cdn.com/184289198/files/content_files/SpaceX-Third-Quarter-2026-Webcast-Transcript.pdf",
+     "evidence": "page read"
+    },
+    {
+     "name": "Blue Origin",
+     "country": "United States",
+     "publicCapacity": "unverified",
+     "source": null,
+     "url": null,
+     "evidence": "not checked"
+    },
+    {
+     "name": "China Aerospace Science and Technology Corporation (CASC)",
+     "country": "China",
+     "publicCapacity": "unverified",
+     "source": null,
+     "url": null,
+     "evidence": "not checked"
+    }
+   ],
+   "secondSource": "A separate Chinese vehicle",
+   "newCapacityNeeded": "One stage every 54 hours in the peak year, assuming 300 flights per stage.",
+   "leadTimeMonths": 36,
+   "leadTimeKind": "assumption",
+   "unitCostUSD": null,
+   "costBasis": "No quotation obtained; no reliable public unit price.",
+   "kind": "assumption",
+   "export": "Launch vehicle technology: no transfer between the United States and China",
+   "owner": "Chief launch vehicle engineer"
+  },
+  {
+   "id": "engines",
+   "group": "Launch vehicle",
+   "item": "Methane–oxygen staged-combustion engine",
+   "qtyTotal": 30600,
+   "qtyPeakYear": 8280,
+   "unit": "units",
+   "leadCountry": "China and United States, as separate production chains",
+   "manufacturers": [
+    {
+     "name": "SpaceX",
+     "country": "United States",
+     "publicCapacity": "Raptor production is being increased; no rate disclosed",
+     "source": "SpaceX, third quarter 2026 webcast transcript",
+     "url": "https://s21.q4cdn.com/184289198/files/content_files/SpaceX-Third-Quarter-2026-Webcast-Transcript.pdf",
+     "evidence": "page read"
+    },
+    {
+     "name": "Blue Origin",
+     "country": "United States",
+     "publicCapacity": "unverified",
+     "source": null,
+     "url": null,
+     "evidence": "not checked"
+    },
+    {
+     "name": "LandSpace",
+     "country": "China",
+     "publicCapacity": "unverified",
+     "source": null,
+     "url": null,
+     "evidence": "not checked"
+    },
+    {
+     "name": "Academy of Aerospace Propulsion Technology (CASC)",
+     "country": "China",
+     "publicCapacity": "unverified",
+     "source": null,
+     "url": null,
+     "evidence": "not checked"
+    }
+   ],
+   "secondSource": "Chinese engine families for the Chinese vehicle",
+   "newCapacityNeeded": "One engine every 64 minutes in the peak year. Excludes replacement engines.",
+   "leadTimeMonths": 36,
+   "leadTimeKind": "assumption",
+   "unitCostUSD": null,
+   "costBasis": "No quotation obtained; no reliable public unit price.",
+   "kind": "assumption",
+   "export": "Rocket engines: no transfer between the United States and China",
+   "owner": "Chief launch vehicle engineer"
+  },
+  {
+   "id": "stainless",
+   "group": "Launch vehicle",
+   "item": "Stainless steel for stages and cryogenic storage",
+   "qtyTotal": 1620000,
+   "qtyPeakYear": 414000,
+   "unit": "t",
+   "leadCountry": "China",
+   "manufacturers": [
+    {
+     "name": "Tsingshan",
+     "country": "China",
+     "publicCapacity": "unverified",
+     "source": null,
+     "url": null,
+     "evidence": "not checked"
+    },
+    {
+     "name": "TISCO (Baowu)",
+     "country": "China",
+     "publicCapacity": "unverified",
+     "source": null,
+     "url": null,
+     "evidence": "not checked"
+    },
+    {
+     "name": "Outokumpu",
+     "country": "Finland",
+     "publicCapacity": "unverified",
+     "source": null,
+     "url": null,
+     "evidence": "not checked"
+    },
+    {
+     "name": "Acerinox",
+     "country": "Spain",
+     "publicCapacity": "unverified",
+     "source": null,
+     "url": null,
+     "evidence": "not checked"
+    }
+   ],
+   "secondSource": "Outokumpu (Finland)",
+   "newCapacityNeeded": "About 0.66% of estimated world output. No new capacity is required.",
+   "leadTimeMonths": 9,
+   "leadTimeKind": "assumption",
+   "unitCostUSD": null,
+   "costBasis": "No quotation obtained; no reliable public unit price.",
+   "kind": "assumption",
+   "export": "Commercial goods; standard customs and sanctions screening",
+   "owner": "Chief launch vehicle engineer"
+  },
+  {
+   "id": "heat-shield",
+   "group": "Launch vehicle",
+   "item": "Silica-fibre thermal protection tiles",
+   "qtyTotal": 25200,
+   "qtyPeakYear": 6820,
+   "unit": "t",
+   "leadCountry": "United States",
+   "manufacturers": [
+    {
+     "name": "SpaceX",
+     "country": "United States",
+     "publicCapacity": "In-house tile production; rate unverified",
+     "source": null,
+     "url": null,
+     "evidence": "not checked"
+    },
+    {
+     "name": "Luyang Energy-Saving Materials",
+     "country": "China",
+     "publicCapacity": "unverified; ceramic fibre producer",
+     "source": null,
+     "url": null,
+     "evidence": "not checked"
+    },
+    {
+     "name": "Alkegen",
+     "country": "United States",
+     "publicCapacity": "unverified",
+     "source": null,
+     "url": null,
+     "evidence": "not checked"
+    }
+   ],
+   "secondSource": "Luyang Energy-Saving Materials (China), for the Chinese vehicle",
+   "newCapacityNeeded": "About 1.4 times estimated world output of high-purity silica fibre. New fibre plants are required.",
+   "leadTimeMonths": 30,
+   "leadTimeKind": "assumption",
+   "unitCostUSD": null,
+   "costBasis": "No quotation obtained; no reliable public unit price.",
+   "kind": "assumption",
+   "export": "Re-entry thermal protection: missile-related export controls apply",
+   "owner": "Chief launch vehicle engineer"
+  },
+  {
+   "id": "oxygen",
+   "group": "Propellant and ground",
+   "item": "Liquid oxygen, with air separation plants",
+   "qtyTotal": 514000000,
+   "qtyPeakYear": 164000000,
+   "unit": "t",
+   "leadCountry": "China",
+   "manufacturers": [
+    {
+     "name": "Hangzhou Oxygen Plant Group (Hangyang)",
+     "country": "China",
+     "publicCapacity": "unverified",
+     "source": null,
+     "url": null,
+     "evidence": "not checked"
+    },
+    {
+     "name": "Linde",
+     "country": "Germany and United Kingdom",
+     "publicCapacity": "unverified",
+     "source": null,
+     "url": null,
+     "evidence": "not checked"
+    },
+    {
+     "name": "Air Liquide",
+     "country": "France",
+     "publicCapacity": "unverified",
+     "source": null,
+     "url": null,
+     "evidence": "not checked"
+    },
+    {
+     "name": "Air Products",
+     "country": "United States",
+     "publicCapacity": "unverified",
+     "source": null,
+     "url": null,
+     "evidence": "not checked"
+    }
+   ],
+   "secondSource": "Linde and Air Liquide (Europe)",
+   "newCapacityNeeded": "About 95 air separation units of 5,000 t/day (assumed size). Demand is about 41% of estimated world oxygen output.",
+   "leadTimeMonths": 36,
+   "leadTimeKind": "assumption",
+   "unitCostUSD": null,
+   "costBasis": "No quotation obtained; no reliable public unit price.",
+   "kind": "calculated",
+   "export": "Commercial goods; standard customs and sanctions screening",
+   "owner": "Chief launch vehicle engineer"
+  },
+  {
+   "id": "methane",
+   "group": "Propellant and ground",
+   "item": "Liquid methane, propellant grade",
+   "qtyTotal": 143000000,
+   "qtyPeakYear": 45700000,
+   "unit": "t",
+   "leadCountry": "United States",
+   "manufacturers": [
+    {
+     "name": "Cheniere Energy",
+     "country": "United States",
+     "publicCapacity": "unverified",
+     "source": null,
+     "url": null,
+     "evidence": "not checked"
+    },
+    {
+     "name": "QatarEnergy",
+     "country": "Qatar",
+     "publicCapacity": "unverified",
+     "source": null,
+     "url": null,
+     "evidence": "not checked"
+    },
+    {
+     "name": "CNOOC",
+     "country": "China",
+     "publicCapacity": "unverified",
+     "source": null,
+     "url": null,
+     "evidence": "not checked"
+    }
+   ],
+   "secondSource": "QatarEnergy (Qatar)",
+   "newCapacityNeeded": "About 7 liquefaction trains of 8 Mt/year (assumed size) near the launch sites, plus purification.",
+   "leadTimeMonths": 48,
+   "leadTimeKind": "assumption",
+   "unitCostUSD": null,
+   "costBasis": "No quotation obtained; no reliable public unit price.",
+   "kind": "calculated",
+   "export": "Commercial goods; standard customs and sanctions screening",
+   "owner": "Chief launch vehicle engineer"
+  },
+  {
+   "id": "argon",
+   "group": "Propellant and ground",
+   "item": "Argon propellant",
+   "qtyPerCollector": 33,
+   "qtyTotal": 3630000,
+   "qtyPeakYear": 1160000,
+   "unit": "t",
+   "leadCountry": "China",
+   "manufacturers": [
+    {
+     "name": "Hangzhou Oxygen Plant Group (Hangyang)",
+     "country": "China",
+     "publicCapacity": "unverified",
+     "source": null,
+     "url": null,
+     "evidence": "not checked"
+    },
+    {
+     "name": "Linde",
+     "country": "Germany and United Kingdom",
+     "publicCapacity": "unverified",
+     "source": null,
+     "url": null,
+     "evidence": "not checked"
+    },
+    {
+     "name": "Air Liquide",
+     "country": "France",
+     "publicCapacity": "unverified",
+     "source": null,
+     "url": null,
+     "evidence": "not checked"
+    },
+    {
+     "name": "Air Products",
+     "country": "United States",
+     "publicCapacity": "unverified",
+     "source": null,
+     "url": null,
+     "evidence": "not checked"
+    }
+   ],
+   "secondSource": "Air Liquide (France)",
+   "newCapacityNeeded": "About 14% of world output, recoverable as a by-product of the oxygen plants above. Argon columns must be specified from the start.",
+   "leadTimeMonths": 36,
+   "leadTimeKind": "assumption",
+   "unitCostUSD": null,
+   "costBasis": "No quotation obtained; no reliable public unit price.",
+   "kind": "calculated",
+   "export": "Commercial goods; standard customs and sanctions screening",
+   "owner": "Chief launch vehicle engineer"
+  },
+  {
+   "id": "launch-pads",
+   "group": "Propellant and ground",
+   "item": "Launch and recovery pad, coastal or offshore",
+   "qtyTotal": 120,
+   "qtyPeakYear": 28,
+   "unit": "units",
+   "leadCountry": "China and South Korea",
+   "manufacturers": [
+    {
+     "name": "China State Shipbuilding Corporation (CSSC)",
+     "country": "China",
+     "publicCapacity": "unverified",
+     "source": null,
+     "url": null,
+     "evidence": "not checked"
+    },
+    {
+     "name": "CIMC Raffles",
+     "country": "China",
+     "publicCapacity": "unverified",
+     "source": null,
+     "url": null,
+     "evidence": "not checked"
+    },
+    {
+     "name": "HD Hyundai Heavy Industries",
+     "country": "South Korea",
+     "publicCapacity": "unverified",
+     "source": null,
+     "url": null,
+     "evidence": "not checked"
+    },
+    {
+     "name": "Hanwha Ocean",
+     "country": "South Korea",
+     "publicCapacity": "unverified",
+     "source": null,
+     "url": null,
+     "evidence": "not checked"
+    }
+   ],
+   "secondSource": "South Korean shipyards",
+   "newCapacityNeeded": "The peak year for pad construction is year 7, with 28 pads added (47 to 75). Offshore yards provide the closest fabrication base; tower and propellant systems are specific to each launch vehicle.",
+   "leadTimeMonths": 36,
+   "leadTimeKind": "assumption",
+   "unitCostUSD": null,
+   "costBasis": "No quotation obtained; no reliable public unit price.",
+   "kind": "assumption",
+   "export": "Structures are tradable; launch equipment is controlled",
+   "owner": "Chief launch vehicle engineer"
+  },
+  {
+   "id": "laser-converters",
+   "group": "Relays",
+   "item": "Laser power converters, indium gallium arsenide",
+   "qtyPerCollector": 245,
+   "qtyTotal": 27000000,
+   "qtyPeakYear": 8640000,
+   "unit": "m²",
+   "leadCountry": "United States and Germany",
+   "manufacturers": [
+    {
+     "name": "Spectrolab (Boeing)",
+     "country": "United States",
+     "publicCapacity": "unverified",
+     "source": null,
+     "url": null,
+     "evidence": "not checked"
+    },
+    {
+     "name": "AZUR SPACE",
+     "country": "Germany",
+     "publicCapacity": "unverified",
+     "source": null,
+     "url": null,
+     "evidence": "not checked"
+    },
+    {
+     "name": "San'an Optoelectronics",
+     "country": "China",
+     "publicCapacity": "unverified",
+     "source": null,
+     "url": null,
+     "evidence": "not checked"
+    }
+   ],
+   "secondSource": "San'an Optoelectronics (China)",
+   "newCapacityNeeded": "8.64 km² of semiconductor cell in the peak year, at 50-fold optical concentration. New epitaxy capacity is required.",
+   "leadTimeMonths": 42,
+   "leadTimeKind": "assumption",
+   "unitCostUSD": null,
+   "costBasis": "No quotation obtained; no reliable public unit price.",
+   "kind": "assumption",
+   "export": "Space-qualified cells: export licence required",
+   "owner": "Chief power systems engineer"
+  },
+  {
+   "id": "microwave-tubes",
+   "group": "Relays",
+   "item": "Phase-locked microwave tube, 5.8 GHz, 1 kW class",
+   "qtyPerCollector": 8470,
+   "qtyTotal": 932000000,
+   "qtyPeakYear": 298000000,
+   "unit": "units",
+   "leadCountry": "China",
+   "manufacturers": [
+    {
+     "name": "Midea Group",
+     "country": "China",
+     "publicCapacity": "unverified",
+     "source": null,
+     "url": null,
+     "evidence": "not checked"
+    },
+    {
+     "name": "Galanz",
+     "country": "China",
+     "publicCapacity": "unverified",
+     "source": null,
+     "url": null,
+     "evidence": "not checked"
+    },
+    {
+     "name": "LG Electronics",
+     "country": "South Korea",
+     "publicCapacity": "unverified",
+     "source": null,
+     "url": null,
+     "evidence": "not checked"
+    },
+    {
+     "name": "Thales",
+     "country": "France",
+     "publicCapacity": "unverified",
+     "source": null,
+     "url": null,
+     "evidence": "not checked"
+    }
+   ],
+   "secondSource": "LG Electronics (South Korea)",
+   "newCapacityNeeded": "298 million units in the peak year, about 3.0 times estimated microwave oven production. Oven tubes operate at 2.45 GHz and are not phase-locked.",
+   "leadTimeMonths": 30,
+   "leadTimeKind": "assumption",
+   "unitCostUSD": null,
+   "costBasis": "No quotation obtained; no reliable public unit price.",
+   "kind": "assumption",
+   "export": "Commercial goods; standard customs and sanctions screening",
+   "owner": "Chief power systems engineer"
+  },
+  {
+   "id": "magnets",
+   "group": "Relays",
+   "item": "Rare-earth permanent magnets",
+   "qtyPerCollector": 0.279,
+   "qtyTotal": 30700,
+   "qtyPeakYear": 9820,
+   "unit": "t",
+   "leadCountry": "China",
+   "manufacturers": [
+    {
+     "name": "JL MAG Rare-Earth",
+     "country": "China",
+     "publicCapacity": "unverified",
+     "source": null,
+     "url": null,
+     "evidence": "not checked"
+    },
+    {
+     "name": "Ningbo Yunsheng",
+     "country": "China",
+     "publicCapacity": "unverified",
+     "source": null,
+     "url": null,
+     "evidence": "not checked"
+    },
+    {
+     "name": "Shin-Etsu Chemical",
+     "country": "Japan",
+     "publicCapacity": "unverified",
+     "source": null,
+     "url": null,
+     "evidence": "not checked"
+    },
+    {
+     "name": "Vacuumschmelze",
+     "country": "Germany",
+     "publicCapacity": "unverified",
+     "source": null,
+     "url": null,
+     "evidence": "not checked"
+    },
+    {
+     "name": "MP Materials",
+     "country": "United States",
+     "publicCapacity": "unverified",
+     "source": null,
+     "url": null,
+     "evidence": "not checked"
+    }
+   ],
+   "secondSource": "Shin-Etsu Chemical (Japan)",
+   "newCapacityNeeded": "About 4.1% of estimated world output. Volume is available; export licensing is the constraint.",
+   "leadTimeMonths": 18,
+   "leadTimeKind": "assumption",
+   "unitCostUSD": null,
+   "costBasis": "No quotation obtained; no reliable public unit price.",
+   "kind": "assumption",
+   "export": "Chinese rare-earth export licences may apply",
+   "owner": "Chief power systems engineer"
+  },
+  {
+   "id": "relay-stations",
+   "group": "Relays",
+   "item": "Orbital power relay station, modular structure and radiators",
+   "qtyTotal": 1250,
+   "qtyPeakYear": 400,
+   "unit": "units",
+   "leadCountry": "International consortium",
+   "manufacturers": [
+    {
+     "name": "Thales Alenia Space",
+     "country": "France and Italy",
+     "publicCapacity": "unverified",
+     "source": null,
+     "url": null,
+     "evidence": "not checked"
+    },
+    {
+     "name": "Airbus Defence and Space",
+     "country": "France and Germany",
+     "publicCapacity": "unverified",
+     "source": null,
+     "url": null,
+     "evidence": "not checked"
+    },
+    {
+     "name": "Northrop Grumman",
+     "country": "United States",
+     "publicCapacity": "unverified",
+     "source": null,
+     "url": null,
+     "evidence": "not checked"
+    },
+    {
+     "name": "China Academy of Space Technology (CASC)",
+     "country": "China",
+     "publicCapacity": "unverified",
+     "source": null,
+     "url": null,
+     "evidence": "not checked"
+    }
+   ],
+   "secondSource": "Modules from at least two states",
+   "newCapacityNeeded": "One station per rectenna. Each is about 1 km square and assembled in orbit. No structure of this size has been built.",
+   "leadTimeMonths": 48,
+   "leadTimeKind": "assumption",
+   "unitCostUSD": null,
+   "costBasis": "No quotation obtained; no reliable public unit price.",
+   "kind": "assumption",
+   "export": "Spacecraft: export licence required",
+   "owner": "Chief power systems engineer"
+  },
+  {
+   "id": "rectenna-steel",
+   "group": "Rectennas",
+   "item": "Galvanised steel ground plane and supports",
+   "qtyTotal": 74600000,
+   "qtyPeakYear": 23800000,
+   "unit": "t",
+   "leadCountry": "Local to each site, with China as balancing supplier",
+   "manufacturers": [
+    {
+     "name": "Baowu",
+     "country": "China",
+     "publicCapacity": "unverified",
+     "source": null,
+     "url": null,
+     "evidence": "not checked"
+    },
+    {
+     "name": "ArcelorMittal",
+     "country": "Luxembourg",
+     "publicCapacity": "unverified",
+     "source": null,
+     "url": null,
+     "evidence": "not checked"
+    },
+    {
+     "name": "Nippon Steel",
+     "country": "Japan",
+     "publicCapacity": "unverified",
+     "source": null,
+     "url": null,
+     "evidence": "not checked"
+    },
+    {
+     "name": "Nucor",
+     "country": "United States",
+     "publicCapacity": "unverified",
+     "source": null,
+     "url": null,
+     "evidence": "not checked"
+    }
+   ],
+   "secondSource": "Regional mills",
+   "newCapacityNeeded": "About 1.3% of world raw steel. 14 km² must be installed each day in the peak year.",
+   "leadTimeMonths": 12,
+   "leadTimeKind": "assumption",
+   "unitCostUSD": null,
+   "costBasis": "No quotation obtained; no reliable public unit price.",
+   "kind": "assumption",
+   "export": "Import duties and carbon border charges may apply",
+   "owner": "Head of ground energy systems"
+  },
+  {
+   "id": "rectenna-aluminium",
+   "group": "Rectennas",
+   "item": "Aluminium dipoles, busbars and conductors",
+   "qtyTotal": 7620000,
+   "qtyPeakYear": 2440000,
+   "unit": "t",
+   "leadCountry": "China",
+   "manufacturers": [
+    {
+     "name": "Aluminum Corporation of China (Chalco)",
+     "country": "China",
+     "publicCapacity": "Company figure unverified. China as a whole: 45 million t of 74 million t smelted in 2025",
+     "source": "MeltValue table of USGS Mineral Commodity Summaries 2026 data (secondary)",
+     "url": "https://meltvalue.com/china-critical-minerals",
+     "evidence": "page read"
+    },
+    {
+     "name": "China Hongqiao",
+     "country": "China",
+     "publicCapacity": "unverified",
+     "source": null,
+     "url": null,
+     "evidence": "not checked"
+    },
+    {
+     "name": "Norsk Hydro",
+     "country": "Norway",
+     "publicCapacity": "unverified",
+     "source": null,
+     "url": null,
+     "evidence": "not checked"
+    },
+    {
+     "name": "Emirates Global Aluminium",
+     "country": "United Arab Emirates",
+     "publicCapacity": "unverified",
+     "source": null,
+     "url": null,
+     "evidence": "not checked"
+    }
+   ],
+   "secondSource": "Norsk Hydro (Norway) and Emirates Global Aluminium",
+   "newCapacityNeeded": "About 3.3% of world smelter output. New rolling and wire capacity, not new smelters.",
+   "leadTimeMonths": 12,
+   "leadTimeKind": "assumption",
+   "unitCostUSD": null,
+   "costBasis": "No quotation obtained; no reliable public unit price.",
+   "kind": "assumption",
+   "export": "Forced-labour import screening; aluminium origin must be documented",
+   "owner": "Head of ground energy systems"
+  },
+  {
+   "id": "rectifier-diodes",
+   "group": "Rectennas",
+   "item": "Schottky rectifier diodes",
+   "qtyTotal": 6500000000000,
+   "qtyPeakYear": 2070000000000,
+   "unit": "units",
+   "leadCountry": "China",
+   "manufacturers": [
+    {
+     "name": "Yangzhou Yangjie Electronic Technology",
+     "country": "China",
+     "publicCapacity": "unverified",
+     "source": null,
+     "url": null,
+     "evidence": "not checked"
+    },
+    {
+     "name": "Diodes Incorporated",
+     "country": "United States",
+     "publicCapacity": "unverified",
+     "source": null,
+     "url": null,
+     "evidence": "not checked"
+    },
+    {
+     "name": "Infineon Technologies",
+     "country": "Germany",
+     "publicCapacity": "unverified",
+     "source": null,
+     "url": null,
+     "evidence": "not checked"
+    },
+    {
+     "name": "Vishay",
+     "country": "United States",
+     "publicCapacity": "unverified",
+     "source": null,
+     "url": null,
+     "evidence": "not checked"
+    }
+   ],
+   "secondSource": "Infineon Technologies (Germany)",
+   "newCapacityNeeded": "2.07 trillion units in the peak year. Volume packaging is the constraint; printed or integrated rectifiers should be developed.",
+   "leadTimeMonths": 30,
+   "leadTimeKind": "assumption",
+   "unitCostUSD": null,
+   "costBasis": "No quotation obtained; no reliable public unit price.",
+   "kind": "assumption",
+   "export": "Commercial goods; standard customs and sanctions screening",
+   "owner": "Head of ground energy systems"
+  },
+  {
+   "id": "grid-inverters",
+   "group": "Rectennas",
+   "item": "Inverters and step-up transformers",
+   "qtyTotal": 566,
+   "qtyPeakYear": 181,
+   "unit": "GW",
+   "leadCountry": "China",
+   "manufacturers": [
+    {
+     "name": "Sungrow",
+     "country": "China",
+     "publicCapacity": "unverified",
+     "source": null,
+     "url": null,
+     "evidence": "not checked"
+    },
+    {
+     "name": "Huawei Digital Power",
+     "country": "China",
+     "publicCapacity": "unverified",
+     "source": null,
+     "url": null,
+     "evidence": "not checked"
+    },
+    {
+     "name": "Hitachi Energy",
+     "country": "Switzerland",
+     "publicCapacity": "unverified",
+     "source": null,
+     "url": null,
+     "evidence": "not checked"
+    },
+    {
+     "name": "Siemens Energy",
+     "country": "Germany",
+     "publicCapacity": "unverified",
+     "source": null,
+     "url": null,
+     "evidence": "not checked"
+    }
+   ],
+   "secondSource": "Hitachi Energy and Siemens Energy (Europe)",
+   "newCapacityNeeded": "Peak-year rating is about 26% of the 706 GW of solar modules shipped in 2025. Transformers have the longer lead time.",
+   "leadTimeMonths": 30,
+   "leadTimeKind": "assumption",
+   "unitCostUSD": null,
+   "costBasis": "No quotation obtained; no reliable public unit price.",
+   "kind": "calculated",
+   "export": "Grid cybersecurity rules may exclude some suppliers by country",
+   "owner": "Head of ground energy systems"
+  },
+  {
+   "id": "industrial-robots",
+   "group": "Robotics",
+   "item": "Industrial robots for the production plants",
+   "qtyTotal": 1330000,
+   "qtyPeakYear": 333000,
+   "unit": "units",
+   "leadCountry": "China",
+   "manufacturers": [
+    {
+     "name": "Estun Automation",
+     "country": "China",
+     "publicCapacity": "unverified",
+     "source": null,
+     "url": null,
+     "evidence": "not checked"
+    },
+    {
+     "name": "Inovance Technology",
+     "country": "China",
+     "publicCapacity": "unverified",
+     "source": null,
+     "url": null,
+     "evidence": "not checked"
+    },
+    {
+     "name": "FANUC",
+     "country": "Japan",
+     "publicCapacity": "unverified",
+     "source": null,
+     "url": null,
+     "evidence": "not checked"
+    },
+    {
+     "name": "KUKA (Midea Group)",
+     "country": "Germany, Chinese-owned",
+     "publicCapacity": "unverified",
+     "source": null,
+     "url": null,
+     "evidence": "not checked"
+    },
+    {
+     "name": "Yaskawa Electric",
+     "country": "Japan",
+     "publicCapacity": "unverified",
+     "source": null,
+     "url": null,
+     "evidence": "not checked"
+    }
+   ],
+   "secondSource": "FANUC (Japan)",
+   "newCapacityNeeded": "A quarter of the total in the peak year (assumption) equals about 55% of the 600,000 units installed worldwide in 2025.",
+   "leadTimeMonths": 12,
+   "leadTimeKind": "assumption",
+   "unitCostUSD": null,
+   "costBasis": "No quotation obtained; no reliable public unit price.",
+   "kind": "assumption",
+   "export": "Commercial goods; standard customs and sanctions screening",
+   "owner": "Head of production"
+  },
+  {
+   "id": "assembly-robots",
+   "group": "Robotics",
+   "item": "On-orbit relay assembly robots",
+   "qtyTotal": 12500,
+   "qtyPeakYear": 4000,
+   "unit": "units",
+   "leadCountry": "Canada and Europe",
+   "manufacturers": [
+    {
+     "name": "MDA Space",
+     "country": "Canada",
+     "publicCapacity": "unverified",
+     "source": null,
+     "url": null,
+     "evidence": "not checked"
+    },
+    {
+     "name": "GITAI",
+     "country": "United States",
+     "publicCapacity": "unverified",
+     "source": null,
+     "url": null,
+     "evidence": "not checked"
+    },
+    {
+     "name": "Airbus Defence and Space",
+     "country": "Germany",
+     "publicCapacity": "unverified",
+     "source": null,
+     "url": null,
+     "evidence": "not checked"
+    },
+    {
+     "name": "China Academy of Space Technology (CASC)",
+     "country": "China",
+     "publicCapacity": "unverified",
+     "source": null,
+     "url": null,
+     "evidence": "not checked"
+    }
+   ],
+   "secondSource": "Airbus Defence and Space (Germany)",
+   "newCapacityNeeded": "Space robot arms are produced singly today. A series production plant is required.",
+   "leadTimeMonths": 42,
+   "leadTimeKind": "assumption",
+   "unitCostUSD": null,
+   "costBasis": "No quotation obtained; no reliable public unit price.",
+   "kind": "assumption",
+   "export": "Spacecraft component: export licence required",
+   "owner": "Head of robotics"
+  },
+  {
+   "id": "servicing-vehicle",
+   "group": "Robotics",
+   "item": "Uncrewed servicing vehicle (Steward), with four robotic arms",
+   "qtyTotal": 1210,
+   "qtyPeakYear": 387,
+   "unit": "units",
+   "leadCountry": "China and United States, as separate production chains",
+   "manufacturers": [
+    {
+     "name": "Northrop Grumman (SpaceLogistics)",
+     "country": "United States",
+     "publicCapacity": "unverified",
+     "source": null,
+     "url": null,
+     "evidence": "not checked"
+    },
+    {
+     "name": "MDA Space",
+     "country": "Canada",
+     "publicCapacity": "unverified; robotic arms",
+     "source": null,
+     "url": null,
+     "evidence": "not checked"
+    },
+    {
+     "name": "Astroscale",
+     "country": "Japan",
+     "publicCapacity": "unverified",
+     "source": null,
+     "url": null,
+     "evidence": "not checked"
+    },
+    {
+     "name": "Airbus Defence and Space",
+     "country": "Germany and France",
+     "publicCapacity": "unverified",
+     "source": null,
+     "url": null,
+     "evidence": "not checked"
+    },
+    {
+     "name": "China Academy of Space Technology (CASC)",
+     "country": "China",
+     "publicCapacity": "unverified",
+     "source": null,
+     "url": null,
+     "evidence": "not checked"
+    }
+   ],
+   "secondSource": "Each production chain qualifies its own source",
+   "newCapacityNeeded": "About one vehicle a day in the peak year, at one pair per 200 collectors plus 10% spares (assumption). No series production of servicing vehicles with this capability was identified; radiation-tolerant manipulators are the constraint.",
+   "leadTimeMonths": 42,
+   "leadTimeKind": "assumption",
+   "unitCostUSD": null,
+   "costBasis": "No quotation obtained; no reliable public unit price.",
+   "kind": "assumption",
+   "export": "Spacecraft: export licence required; US policy is denial for China",
+   "owner": "Head of robotics",
+   "note": "Dry mass 7.5 t plus 1.5 t of argon each (assumption). Replaces the crewed control vehicle, which has been removed from the design."
+  }
+ ],
+ "massProduction": {
+  "taktMinutes": 14.9,
+  "taktMinutesAtAvailability": 12.7,
+  "availability": 0.85,
+  "lines": [
+   {
+    "name": "Collector integration and acceptance",
+    "stations": "Boom integration, bus integration, membrane folding, stowage, vibration, thermal-vacuum and electrical test",
+    "rate": "35,200 a year; one every 127 minutes of operating time in each plant",
+    "factories": 10,
+    "precedent": "SpaceX Redmond averaged about 70 satellites a week, or 3,640 a year. The programme needs ten times that number, and each collector has a dry mass of 73.5 t.",
+    "source": "GeekWire, on the SpaceX IPO filing",
+    "url": "https://www.geekwire.com/2026/spacex-is-churning-out-70-starlink-satellites-a-week-in-redmond-and-other-tidbits-from-its-ipo-filing/",
+    "basis": "Plants of 3,520 a year at full output (assumption); two further plants are recommended for losses and maintenance. About 2,410 collectors are in process at once."
+   },
+   {
+    "name": "Photovoltaic membrane coating",
+    "stations": "Film cleaning, electrode deposition, absorber coating, encapsulation, laser scribing, optical inspection",
+    "rate": "16,386 km² a year",
+    "factories": 25,
+    "precedent": "UtmoLight brought a 1 GW perovskite module line into operation. That line coats rigid modules, not flexible film.",
+    "source": "TaiyangNews, UtmoLight perovskite line",
+    "url": "https://taiyangnews.info/technology/utmolight-1-gw-perovskite-solar-module-production-line-online",
+    "basis": "2,444 lines, 1.5 m wide at 10 m/min and 85% availability, in plants of 100 lines (assumptions)."
+   },
+   {
+    "name": "Carbon fibre",
+    "stations": "Polymerisation, precursor spinning, oxidation, carbonisation, surface treatment",
+    "rate": "391,000 t a year",
+    "factories": 16,
+    "precedent": "Zhongfu Shenying built a 25,000 t/year site at Xining in four years.",
+    "source": "JEC Composites, Zhongfu Shenying Xining project",
+    "url": "https://www.jeccomposites.com/news/zhongfu-shenying-xinings-25000-tons-per-year-of-high-performance-carbon-fiber-project-fully-commissioned/",
+    "basis": "Number of Xining-size sites at full output (calculated)."
+   },
+   {
+    "name": "Hall thrusters",
+    "stations": "Magnet coil winding, ceramic channel fitting, cathode assembly, vacuum acceptance firing",
+    "rate": "1.41 million a year; one every 22 seconds",
+    "factories": 15,
+    "precedent": "Safran opened a new plasma thruster assembly line at Vernon in February 2026. Its rate and the power class of its units were not verified.",
+    "source": "Safran, plasma thruster assembly line at Vernon (6 February 2026)",
+    "url": "https://www.safran-group.com/news/new-plasma-thruster-assembly-line-satellites-inaugurated-vernon-2026-02-06",
+    "basis": "About 100,000 units a year per plant and 378 test chambers in total (assumptions). Statistical sampling would reduce the number of chambers."
+   },
+   {
+    "name": "Launch vehicle stages and engines",
+    "stations": "Ring forming, robotic welding, tank test, engine installation, thermal protection, static fire",
+    "rate": "487 second stages, 162 first stages and 8,280 engines a year",
+    "factories": 4,
+    "precedent": "SpaceX reports that construction of its Gigabay vehicle plant is advancing, without stating a rate.",
+    "source": "SpaceX, third quarter 2026 webcast transcript",
+    "url": "https://s21.q4cdn.com/184289198/files/content_files/SpaceX-Third-Quarter-2026-Webcast-Transcript.pdf",
+    "basis": "Two plants per production chain (assumption). Excludes vehicles lost and engines replaced."
+   },
+   {
+    "name": "Whole-programme comparison: vehicle assembly",
+    "stations": "Stamping, casting, body, paint, general assembly",
+    "rate": "Four million cars, cumulative output",
+    "factories": 1,
+    "precedent": "Tesla's Shanghai plant reached four million cars by December 2025. It is a precedent for speed and automation, not for spacecraft testing.",
+    "source": "City of Shanghai, Tesla plant output (9 December 2025)",
+    "url": "https://english.shanghai.gov.cn/en-Latest-WhatsNew/20251209/a4027762b8034a5c90cb6f78ee5c1c9c.html",
+    "basis": "The programme's peak dry mass of 2.59 Mt a year is similar to that of about 1.4 million cars of 1.8 t (assumed car mass)."
+   }
+  ],
+  "text": "To make 35,200 collectors a year, one must be ready every 14.9 minutes. If the plants stand still 15% of the time, it is every 12.7 minutes. Final integration is not the main constraint: membrane, laser diode and thruster plants must be built several years earlier. Factory counts are planning calculations and do not represent supplier commitments."
+ },
+ "constraints": [
+  {
+   "title": "US defence trade controls (ITAR)",
+   "text": "US policy is to deny licences for exports, re-exports, retransfers and temporary imports of defence articles and services to China. Even a proposal or presentation to a Chinese buyer requires approval, which policy is to refuse.",
+   "source": "US eCFR, 22 CFR 126.1",
+   "url": "https://www.ecfr.gov/current/title-22/chapter-I/subchapter-M/part-126/section-126.1",
+   "evidence": "page read"
+  },
+  {
+   "title": "Wolf Amendment",
+   "text": "NASA funds may not support bilateral activity with Chinese institutions or Chinese-owned companies. Section 526 of Public Law 119-74 sets the rule and the fiscal year 2027 continuing resolution extends it. Multilateral projects are not automatically exempt. Off-the-shelf purchases are not automatically barred, but customised items may be.",
+   "source": "NASA, Wolf Amendment guidance",
+   "url": "https://www.nasa.gov/researchsecurity/wolfamendment/",
+   "evidence": "page read"
+  },
+  {
+   "title": "Agreement required for a joint US–China programme",
+   "text": "Proposed route: (1) an act of Congress to lift or narrow the Wolf Amendment for this programme; (2) an amendment to the US policy of denial for China, with licences for each interface; (3) matching Chinese export approvals; (4) a multilateral treaty covering work share, liability, beam control and shutdown authority. Until all are in force, the production chains must remain technically separate.",
+   "source": null,
+   "url": null,
+   "evidence": "not checked; recalled, verify before use"
+  },
+  {
+   "title": "Chinese controls on gallium, germanium and antimony",
+   "text": "The suspension of the ban on exports to the United States was extended on 24 November 2026 and now ends on 27 January 2027, in the first month of the programme. Export licensing and end-use review remain in the wider regime. The programme needs a long-term licence before committing to laser production.",
+   "source": "S&P Global, China extends pause on US minerals ban (24 November 2026)",
+   "url": "https://www.spglobal.com/energy/en/news-research/latest-news/metals/112426-china-extends-pause-on-us-minerals-ban-to-january-2027",
+   "evidence": "page read"
+  },
+  {
+   "title": "Chinese controls on rare earths and graphite",
+   "text": "Further controls on holmium, erbium, thulium, europium and ytterbium are delayed until after 10 January 2027. Ytterbium is used in the fibre amplifiers. The source does not state whether the April 2025 rare-earth controls or graphite are covered by the extension; their current status was not verified.",
+   "source": "S&P Global, China extends pause on US minerals ban (24 November 2026)",
+   "url": "https://www.spglobal.com/energy/en/news-research/latest-news/metals/112426-china-extends-pause-on-us-minerals-ban-to-january-2027",
+   "evidence": "page read"
+  },
+  {
+   "title": "US forced-labour import rules (UFLPA)",
+   "text": "The US Entity List was expanded by 43 companies in August 2026, the largest single addition. Goods linked to Xinjiang are presumed to involve forced labour unless the importer proves otherwise (recalled). Polysilicon, aluminium and other inputs need documented origin.",
+   "source": "Troutman, UFLPA Entity List expansion",
+   "url": "https://www.troutman.com/insights/dhs-adds-43-companies-to-uflpa-entity-list-in-largest-ever-single-expansion-effective-august-3/",
+   "evidence": "headline only"
+  },
+  {
+   "title": "EU forced-labour regulation",
+   "text": "Regulation (EU) 2024/3015 will ban products made with forced labour from the EU market. Application from 14 December 2027 is recalled and must be confirmed. The programme should apply one traceability standard to both production chains.",
+   "source": "Morgan Lewis, EU regulation on forced labour (November 2026)",
+   "url": "https://www.morganlewis.com/pubs/2026/11/new-european-regulation-on-forced-labour-what-companies-need-to-know",
+   "evidence": "headline only"
+  },
+  {
+   "title": "Missile technology controls",
+   "text": "The Missile Technology Control Regime treats complete launch vehicles as its most sensitive category, with a strong presumption against export. This also limits transfers among other partner states.",
+   "source": null,
+   "url": null,
+   "evidence": "not checked; recalled, verify before use"
+  },
+  {
+   "title": "Spacecraft component supply",
+   "text": "Industry reports in September 2026 described waits of 18 months for satellite components, although prime contractors quoted factory rates of up to two satellites a day. Component plants must therefore be contracted before final assembly plants.",
+   "source": "SatNews, satellite component supply (27 September 2026)",
+   "url": "https://satnews.com/2026/09/27/satellite-primes-quoted-factory-rates-of-up-to-two-a-day-in-paris-the-component-tier-below-them-described-18-month-waits/",
+   "evidence": "headline only"
+  },
+  {
+   "title": "Precedent: ITER",
+   "text": "Europe pays 45.6% of construction cost and China, India, Japan, South Korea, Russia and the United States 9.1% each. About 90% of the value is delivered as completed components, systems or buildings. China and the United States therefore already share a multilateral project, but not one involving launch vehicles.",
+   "source": "ITER Organization, In a few lines",
+   "url": "https://www.iter.org/proj/inafewlines",
+   "evidence": "page read"
+  },
+  {
+   "title": "Precedents: International Space Station and Airbus",
+   "text": "The Space Station rests on an intergovernmental agreement under which each partner supplies and retains its own elements. China is not a partner. Airbus assigns major aircraft sections to national plants and joins them on common final assembly lines.",
+   "source": null,
+   "url": null,
+   "evidence": "not checked; recalled, verify before use"
+  }
+ ],
+ "corrections": [
+  {
+   "item": "Spares",
+   "baseline": "No spare collectors or manufacturing losses in the delivered count",
+   "should": "Plan installed capacity about 20% above the peak rate",
+   "why": "Ten integration plants meet the peak rate only at full output with no rejected units.",
+   "kind": "assumption"
+  }
+ ],
+ "basis": "Quantities derive from model.js and materials.json through test/procurement/takt.mjs. evidence: \"page read\" means the page text was consulted; \"headline only\" means only the title in a search listing was seen; \"not checked\" means no source was consulted. Lead times are assumptions, from order to first output of a volume production line; pilot lots must be bought separately and earlier. qtyPeakYear is the highest annual quantity for each item: year 10 for collectors, year 9 for launch vehicle stages and engines, year 7 for launch pads."
+}

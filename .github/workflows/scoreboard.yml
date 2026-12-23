@@ -1,0 +1,19 @@
+name: Scoreboard
+on:
+  push:
+    branches: [main]
+    paths: ['solutions/**']
+permissions:
+  contents: write
+jobs:
+  board:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scoreboard.py
+      - run: |
+          git config user.name "robot judge"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add SCOREBOARD.md
+          git diff --cached --quiet || (git commit -m "Update the scoreboard" && git push)

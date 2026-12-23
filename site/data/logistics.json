@@ -1,0 +1,595 @@
+{
+ "date": "2026-12-23",
+ "about": "Energy logistics and supply trade study. Kinds: sourced, calculated, assumption, unverified. Rectenna and aperture sizes are square, at 5.8 GHz: apertureKm serves a 3.6 km rectenna; rectennaKm results from the present 1.03 km relay. Shipping cases assume 100 t landed per flight and US$104/MWh. Scripts: test/logistics.",
+ "answers": [
+  {
+   "q": "How is the energy transported back to Earth?",
+   "a": "As beams, in two stages. Collectors send near-infrared laser light to orbital power relay stations. The relays convert it to 5.8 GHz microwaves for receiving sites on the ground. Nothing carrying stored energy is shipped. The laser stage has not been demonstrated at this range."
+  },
+  {
+   "q": "Should there be a station in orbit of Earth?",
+   "a": "Yes, about 1,250 of them, each about 1 km square and feeding about 450 MW to the grid. They convert and redirect power; they do not store it. A single station would need an area of 1,300 km² and would be a single point of failure."
+  },
+  {
+   "q": "Earth orbit already holds many satellites. Should the relays go elsewhere?",
+   "a": "Slightly elsewhere. The geostationary ring has physical space but not enough separate control positions. The recommended place has the same one-day period but is tilted 20 degrees, in two rings that cross the equator 420 km above and below the geostationary ring."
+  },
+  {
+   "q": "Where should all this energy be stored?",
+   "a": "Mostly nowhere: Arc One is in continuous sunlight, so power is used as it arrives. A small reserve belongs on the ground beside each receiving site. About 70 minutes of storage, 0.65 TWh in total, covers the periods when Earth blocks the beam."
+  },
+  {
+   "q": "Should the energy be parked on the Moon?",
+   "a": "No. The Moon is 10.7 times farther than geostationary altitude, and stored energy would still have to be beamed back. Riding through one lunar night at full output would need about 200 TWh of storage, at least 117 years of recent world battery deployment."
+  },
+  {
+   "q": "How far is the Moon from Earth and from the Sun?",
+   "a": "The Moon is 384,400 km from Earth on average, ranging from about 356,500 to 406,700 km. It is about 150 million km from the Sun, the same as Earth to within 0.3%. Moving energy to the Moon therefore gains no extra sunlight."
+  },
+  {
+   "q": "Is the Moon useful for supply logistics?",
+   "a": "Yes, later, as a source of material. Leaving the Moon takes 2.8 MJ/kg against 63 MJ/kg from Earth. Landing Earth-made equipment there is costly: about 8.6 t in low orbit for each tonne landed. It becomes useful once factories there use local material."
+  },
+  {
+   "q": "Could charged batteries be flown to Earth?",
+   "a": "Technically yes, but the energy is negligible. A flight landing 100 t of batteries returns about 20 MWh, worth about US$2,000. Launching the vehicle burns methane holding about 15,900 MWh. Matching the planned output would take about 28,000 landings an hour."
+  },
+  {
+   "q": "Could a plasma beacon deliver the energy?",
+   "a": "No. A plasma jet spreads over thousands of kilometres, Earth’s magnetic field bends charged particles, and the atmosphere stops them. The idea of a directed beam is sound, but the carrier must be an electromagnetic wave. A 5.8 GHz microwave beam passes through cloud with little loss."
+  },
+  {
+   "q": "What is the machine that catches the beam?",
+   "a": "It exists as a technology and is called a rectenna: a field of small antennas with rectifiers that turn microwaves into direct current. Each one here covers about 3.6 km by 3.6 km facing the beam and feeds about 450 MW to the grid, enough for a city."
+  }
+ ],
+ "siting": [
+  {
+   "name": "Geostationary ring (first idea)",
+   "distanceKm": 35786,
+   "apertureKm": 1.026,
+   "rectennaKm": 3.606,
+   "pros": "Each relay stays fixed over one longitude. Short link, small apertures, continuous view of its receiving site and proven operations.",
+   "cons": "The ring offers about 1,800 control positions of 0.2 degrees. 1,250 relays plus 577 active satellites in one-day orbits need 1,827. Large, light relays drift about 7 degrees in longitude without continuous thrust.",
+   "verdict": "Rejected for the full fleet",
+   "note": "Relays fill only 0.5% of the ring’s length, so physical space is not the limit. Some satellites share positions, so the count is indicative. Without avoidance, 4 to 5 debris collisions a year are estimated for the fleet; the object count is assumed.",
+   "kind": "calculated"
+  },
+  {
+   "name": "Inclined geosynchronous corridor, two rings",
+   "distanceKm": 35786,
+   "apertureKm": 1.026,
+   "rectennaKm": 3.606,
+   "pros": "Same distance, period and aperture as the geostationary ring. Stays 420 km clear of it at the equator and outside its protected region throughout. Beam blocking falls from 91 to 70 days a year.",
+   "cons": "Relays swing 20 degrees north and south each day, so rectennas become longer on average: 11% at 35 degrees latitude, 19% at 45 degrees. Station-keeping needs 510 to 680 m/s a year.",
+   "verdict": "Recommended for the ten-year programme",
+   "note": "Eccentricity 0.01 with the highest and lowest points on the equator. The rings pass 840 km apart. Beams must be inhibited whenever another satellite would enter them. Long-term control has not been simulated in closed loop.",
+   "kind": "calculated"
+  },
+  {
+   "name": "Medium orbit, 20,200 km",
+   "distanceKm": 20200,
+   "apertureKm": 0.5791,
+   "rectennaKm": 2.035,
+   "pros": "A smaller aperture or a smaller receiving site is possible.",
+   "cons": "A site at 35 degrees latitude has a given relay above 30 degrees elevation for only about 20% of the day. Relays cross the outer radiation belt and share altitudes with navigation satellites.",
+   "verdict": "Rejected",
+   "note": "At the same relay size and beam limit, each beam would deliver only about 145 MW. Relays must hand over between sites several times a day.",
+   "kind": "calculated"
+  },
+  {
+   "name": "Sun-synchronous orbit, 800 km",
+   "distanceKm": 800,
+   "apertureKm": 0.02293,
+   "rectennaKm": 1.03,
+   "pros": "Very short link and low launch energy. The dawn-dusk plane is almost always sunlit.",
+   "cons": "One relay sees a site above 30 degrees for at most about 5 minutes a pass. Its area invites about 7 collisions a year with objects above 10 cm, before avoidance.",
+   "verdict": "Rejected",
+   "note": "Aperture entry is the far-field formula; at this range the beam is in the near field and is about as wide as the relay. The collision estimate assumes evenly spread debris and 10 km/s.",
+   "kind": "calculated"
+  },
+  {
+   "name": "Earth-Moon L4 and L5",
+   "distanceKm": 378022,
+   "apertureKm": 10.84,
+   "rectennaKm": 38.09,
+   "pros": "Dynamically favourable, uncrowded and rarely shadowed. Earth and Arc One stay in view.",
+   "cons": "At lunar distance the aperture must be 10.8 km for the same receiving site. A site at 35 degrees latitude sees the relay above 10 degrees for about 10.6 hours a day.",
+   "verdict": "Rejected for relays; keep for storage of materials",
+   "note": "The points follow and lead the Moon by 60 degrees. A large construction yard could use them in a later phase. Station-keeping was not calculated here.",
+   "kind": "calculated"
+  },
+  {
+   "name": "Balance points of Sun and Earth (L1 and L2)",
+   "distanceKm": 1500000,
+   "apertureKm": 43,
+   "rectennaKm": 151.1,
+   "pros": "Uncrowded, with an almost constant direction to Earth and to the Sun.",
+   "cons": "A 43 km aperture is needed for a 3.6 km receiving site. Both points are unstable, and each faces only one half of Earth: L1 the day side, L2 the night side.",
+   "verdict": "Rejected for relays. Now chosen for the collectors",
+   "note": "This row asks if a relay could stand here. It could not: microwaves spread too much. Laser light spreads far less. So in the plan today the collectors stand at L1 and send laser light to relays near the Earth. L1 relays would serve the hours when ground solar already produces. Beam travel time is 5 seconds each way, which slows the safety interlock.",
+   "kind": "calculated"
+  },
+  {
+   "name": "Moon, near side",
+   "distanceKm": 378022,
+   "apertureKm": 10.84,
+   "rectennaKm": 38.09,
+   "pros": "Solid ground, no drag or orbital debris field, and no station-keeping. Earth remains in view permanently. Bases on both limbs take turns in sunlight. A transmitter can be built from many separate ground arrays.",
+   "cons": "Night lasts 14.8 days. Earth rotates, so one site sees the Moon for about 10.6 hours a day. Equipment on the surface radiates from one side only and runs near 158 °C instead of 89 °C.",
+   "verdict": "Not for relays; recommended as a long-term power site",
+   "note": "A 3.9 km transmitter with a 10 km rectenna would deliver about 3.5 GW. The published lunar solar power concept uses far larger arrays, 50 to 100 km across. Abrasive dust and surface heating from 95 to 390 K are further burdens.",
+   "kind": "calculated"
+  },
+  {
+   "name": "Direct from Arc One to the ground",
+   "distanceKm": 20870840,
+   "apertureKm": 598.3,
+   "rectennaKm": 2103,
+   "pros": "No relays. The leading and trailing arcs together stay above most horizons for nearly the whole day.",
+   "cons": "Microwaves would need a transmitter about 600 to 750 km wide. Laser light would fit, but cloud blocks it, and it would bring very strong unattended laser beams to the ground.",
+   "verdict": "Rejected",
+   "note": "Values are for 8 degrees separation; at 10 degrees the distance is 26.1 million km. Beam shutdown would take up to 174 seconds, against 0.24 seconds from geosynchronous altitude.",
+   "kind": "calculated"
+  }
+ ],
+ "siteChoice": {
+  "now": "Inclined geosynchronous corridor: 1,250 relays in two rings of 625, inclined 20 degrees, eccentricity 0.01, nodes on opposite sides. The first few relays may test in coordinated geostationary positions.",
+  "later": "Near-side lunar power bases on the eastern and western limbs, built mainly from lunar material and transmitting microwaves directly. The corridor relays remain for continuous supply, with replacements made from lunar material.",
+  "why": "Geostationary orbit has physical space, but not enough control positions for 1,250 relays. The corridor keeps the short link and avoids that conflict. Later, lunar generation removes the laser stage: about 27 W per square metre of panel reaches the grid, against 10.5 W from Arc One."
+ },
+ "storage": [
+  {
+   "name": "Lithium-ion batteries, shipped",
+   "whPerKg": 200,
+   "energyPerFlightMWh": 20,
+   "valuePerFlightUSD": 2080,
+   "verdict": "Rejected for transport; suitable on the ground",
+   "note": "A launch costs 3,800 to 14,000 times the value of the energy. The battery makes one cycle per trip, against about 365 a year beside a rectenna. The 200 Wh/kg figure is an assumption.",
+   "kind": "calculated"
+  },
+  {
+   "name": "Advanced batteries, 500 Wh/kg",
+   "whPerKg": 500,
+   "energyPerFlightMWh": 50,
+   "valuePerFlightUSD": 5200,
+   "verdict": "Rejected for transport",
+   "note": "A cell at this level is an assumption for a future product. The result improves 2.5 times and remains far below any useful level.",
+   "kind": "calculated"
+  },
+  {
+   "name": "Liquid hydrogen",
+   "whPerKg": 33300,
+   "energyPerFlightMWh": 1832,
+   "valuePerFlightUSD": 190500,
+   "verdict": "Rejected for transport; possible for seasonal storage on the ground",
+   "note": "Generous case with no tank mass and 55% conversion to electricity. Water must first be supplied in space. The flight still returns only 12% of the energy in the methane it burned.",
+   "kind": "calculated"
+  },
+  {
+   "name": "Aluminium as fuel",
+   "whPerKg": 8600,
+   "energyPerFlightMWh": 344,
+   "valuePerFlightUSD": 35780,
+   "verdict": "Rejected for transport",
+   "note": "Heat of oxidation is about 31 MJ/kg, with an assumed 40% conversion to electricity. Metal made in space is worth more as structure in space than as fuel on Earth.",
+   "kind": "calculated"
+  },
+  {
+   "name": "Iron as fuel",
+   "whPerKg": 2050,
+   "energyPerFlightMWh": 82,
+   "valuePerFlightUSD": 8528,
+   "verdict": "Rejected for transport",
+   "note": "Heavier than aluminium for the same energy. Iron powder can be burned and recycled on Earth, where mass matters less. Conversion of 40% is assumed.",
+   "kind": "calculated"
+  },
+  {
+   "name": "Flywheels",
+   "whPerKg": 100,
+   "energyPerFlightMWh": 10,
+   "valuePerFlightUSD": 1040,
+   "verdict": "Rejected for transport; useful for seconds of grid support",
+   "note": "The rotor value of 100 Wh/kg is an assumption and excludes housing and bearings. Losses over a trip of months would drain the wheel.",
+   "kind": "calculated"
+  },
+  {
+   "name": "Antimatter (limit case)",
+   "whPerKg": 50000000000000.0,
+   "energyPerFlightMWh": null,
+   "valuePerFlightUSD": null,
+   "verdict": "Not feasible",
+   "note": "Shows the physical ceiling only. About 99 kg a year would match the planned output. Production to date is a minute fraction of a gram, and making it consumes vastly more energy than it returns (recalled, not verified).",
+   "kind": "calculated + unverified"
+  },
+  {
+   "name": "Beamed power, for comparison",
+   "whPerKg": null,
+   "energyPerFlightMWh": 275000.0,
+   "valuePerFlightUSD": 29000000.0,
+   "verdict": "Selected",
+   "note": "Ten years of grid output of our first plan, with ageing, divided by all 125,100 launches: about 275 GWh for each flight. That is about 14,000 times a battery flight and about 17 times the energy in the methane that is burned.",
+   "kind": "calculated"
+  }
+ ],
+ "storagePlan": [
+  {
+   "title": "No storage for night or season",
+   "text": "Arc One is lit continuously, so its supply has no night. This is its main technical advantage over ground solar, which needs about 17 GWh of batteries per gigawatt of near-constant supply in Muscat (Ember).",
+   "kind": "sourced + calculated"
+  },
+  {
+   "title": "Beam blocking: 70 minutes at every site",
+   "text": "Earth comes between an arc and a relay, or lies behind the relay, for up to 69 minutes twice a day in season. Both arcs are lost together. Each site needs about 523 MWh; all sites need 654 GWh.",
+   "kind": "calculated"
+  },
+  {
+   "title": "Cost and supply of that reserve",
+   "text": "At US$89/kWh for battery racks (BloombergNEF, 2026), 654 GWh costs about US$58 billion before installation. It equals about 38% of 2025 world lithium-ion deployment, which is inferred from IEA figures at below 1.7 TWh.",
+   "kind": "sourced + calculated"
+  },
+  {
+   "title": "Weather",
+   "text": "Clouds and ordinary rain have little effect at 5.8 GHz. Very heavy rain reduces output for short periods. The blocking reserve is expected to cover this, provided the two do not coincide. Site rain statistics have not been analysed.",
+   "kind": "assumption"
+  },
+  {
+   "title": "Daily demand",
+   "text": "The full fleet supplies about 16% of mean world demand. It can run as constant base supply, and existing flexible plants follow the peaks. Four hours of firming at every site would need 2.3 TWh, about 1.3 years of recent world battery deployment.",
+   "kind": "calculated"
+  },
+  {
+   "title": "Long or common-cause outages",
+   "text": "Batteries are unsuitable here: one day at full output is 13.6 TWh, about 8 years of world deployment. Reserve comes from existing plants, pumped hydro and stored hydrogen. World pumped hydro is 201 GW, 36% of fleet output.",
+   "kind": "sourced + calculated"
+  },
+  {
+   "title": "Storage at the relays",
+   "text": "Not recommended. Covering one blocking period on board would need about 7,200 t of batteries on a relay whose sheet weighs 158 t. Relays carry only enough for their own computers, attitude control and safe shutdown.",
+   "kind": "calculated"
+  },
+  {
+   "title": "Storage on the Moon",
+   "text": "Only for the lunar base itself. Each gigawatt kept running through a 14.8-day night needs 354 GWh, or about 1.8 million tonnes of batteries. Bases on opposite limbs, one always in sunlight, avoid most of this.",
+   "kind": "calculated"
+  }
+ ],
+ "media": [
+  {
+   "name": "Microwave beam, 5.8 GHz",
+   "verdict": "Selected, space to ground",
+   "why": "Passes through cloud, and rectennas convert it efficiently. Peak power flux density is limited to 230 W/m², about a quarter of strong sunlight. Beyond the site fence it must stay below 10 W/m². Loss of the ground pilot signal stops the beam in about 0.24 seconds.",
+   "kind": "sourced + calculated"
+  },
+  {
+   "name": "Laser light, near-infrared",
+   "verdict": "Selected, space to space only",
+   "why": "The short wavelength keeps the beam about 1 km wide over 21 to 26 million km. Cloud interrupts it at the ground, and eye safety limits its intensity. The link needs nanoradian pointing and has not been demonstrated.",
+   "kind": "calculated"
+  },
+  {
+   "name": "Plasma beam",
+   "verdict": "Not feasible",
+   "why": "Even without a magnetic field, a hydrogen plasma jet at 100 km/s and 10 eV spreads about 31,000 km on the way from geosynchronous altitude. Earth’s magnetic field diverts it, and the upper atmosphere stops the remainder.",
+   "kind": "calculated"
+  },
+  {
+   "name": "Charged-particle beam",
+   "verdict": "Not feasible",
+   "why": "Like charges repel, which widens slow beams. Fast beams are bent instead: near the ground, a 1 GeV proton follows a curve of about 190 km radius. The atmosphere equals 10 m of water and absorbs the beam, producing ionising radiation.",
+   "kind": "calculated"
+  },
+  {
+   "name": "Reflected sunlight",
+   "verdict": "Rejected",
+   "why": "A mirror cannot make a spot smaller than the Sun’s image: 7.4 km from 800 km altitude, 333 km from geosynchronous altitude. One collector-sized mirror at 800 km gives about 15 W/m² for minutes. Night-time brightness would affect people, wildlife and astronomy.",
+   "kind": "calculated"
+  },
+  {
+   "name": "Cable or space elevator",
+   "verdict": "Not feasible with present materials",
+   "why": "Arc One moves relative to a rotating Earth, so no cable can join them. A cable from geostationary orbit needs 48 MJ/kg of specific strength. Good carbon fibre offers about 3.5 (recalled), which implies a taper ratio near one million.",
+   "kind": "calculated + unverified"
+  }
+ ],
+ "supply": [
+  {
+   "title": "Principle: energy travels as beams, mass travels rarely",
+   "text": "Only hardware, spare modules and argon are shipped. In steady state this is dominated by replacement collectors: 11,000 a year, about 1.2 million tonnes. No route in the plan carries stored energy.",
+   "kind": "calculated"
+  },
+  {
+   "title": "Relay delivery",
+   "text": "The thin sheet of one relay weighs 158 t. With its frame, its microwave parts and the tugs that move it, we count about 880 t. That is about eight or nine flights for each relay with the giant rocket of the first plan, and about 10,000 for all 1,250. They are part of the 15,000 flights that carry no collectors. Robots put each station together in space.",
+   "kind": "calculated"
+  },
+  {
+   "title": "Argon for the relays",
+   "text": "Sunlight pressure and lunar and solar gravity require 3.2 to 4.3 t per relay a year, or 4,100 to 5,400 t for the fleet. This is about 50 flights a year. Geostationary positions would need almost the same amount.",
+   "kind": "calculated"
+  },
+  {
+   "title": "Corridor depot",
+   "text": "Two depots, one per ring, hold argon, spare converter panels and Steward tools. Renewal of one tenth of the relays a year, with their transfer propellant and station-keeping argon, needs about 29,000 t annually, or some 290 flights.",
+   "kind": "calculated + assumption"
+  },
+  {
+   "title": "Arc depots",
+   "text": "Stewards use about 730 t of argon a year. Spare modules add about 1,100 t, assuming 100 kg per call. Delivery takes up to 14 months, so the arcs hold about 2,100 t in several depots beside the Steward groups.",
+   "kind": "calculated + assumption"
+  },
+  {
+   "title": "Launch propellant",
+   "text": "Methane and oxygen are the largest mass flow, about 5,250 t per flight. They stay on the ground side: production plants stand beside the launch sites. An orbital propellant depot is unnecessary for collectors, which carry their own argon.",
+   "kind": "calculated"
+  },
+  {
+   "title": "Return flows",
+   "text": "Launch vehicles return after each flight. A few failed modules come back for examination. Everything else is reused in the corridor or moved to a disposal orbit; returning bulk scrap to Earth has no value.",
+   "kind": "assumption"
+  },
+  {
+   "title": "Second phase: the Moon as supply base",
+   "text": "Begin with oxygen, aluminium, silicon and glass from lunar soil, for structure and later solar cells. Argon, carbon fibre and electronics continue to come from Earth. Lunar industry at this scale does not exist, and its timetable is unknown.",
+   "kind": "assumption"
+  }
+ ],
+ "moon": {
+  "distanceKm": [
+   356500,
+   384400,
+   406700
+  ],
+  "distanceSunAU": 1.0,
+  "dayNightDays": 29.53,
+  "text": "The Moon is 10.7 times farther away than geostationary altitude; a beam takes 1.3 seconds. The Sun is 389 times farther than the Moon. One lunar day and night lasts 29.5 Earth days, so night lasts about 14.8. Earth stays almost fixed in the near-side sky.",
+  "kind": "sourced + calculated",
+  "source": "NASA NSSDC Moon Fact Sheet; extremes as given in the brief, rounded by NASA to 357,000 and 407,000 km",
+  "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/moonfact.html"
+ },
+ "facts": [
+  {
+   "label": "Active satellites with a period of 23 to 25 hours, 27 November 2026",
+   "value": 577,
+   "unit": "satellites",
+   "kind": "sourced",
+   "source": "Jonathan’s Space Pages (574 above and 3 below 100 kg, any inclination)",
+   "url": "https://planet4589.org/space/stats/oactive.html"
+  },
+  {
+   "label": "Geostationary slots, approximate",
+   "value": "1,800",
+   "unit": "slots",
+   "kind": "sourced",
+   "source": "Orbital Radar, 9 October 2026 (secondary source); equal to 360 degrees divided by 0.2-degree boxes",
+   "url": "https://orbitalradar.com/blog/geo-orbital-slots-explainer"
+  },
+  {
+   "label": "Station-keeping box, plus or minus 0.1 degrees of longitude",
+   "value": 0.2,
+   "unit": "degrees",
+   "kind": "unverified",
+   "source": "Recalled from ITU practice; not checked",
+   "url": null
+  },
+  {
+   "label": "Length of the geostationary ring",
+   "value": 264900,
+   "unit": "km",
+   "kind": "calculated",
+   "source": "test/logistics/logistics.mjs",
+   "url": null
+  },
+  {
+   "label": "Mean spacing of 1,250 relays in the ring",
+   "value": 212,
+   "unit": "km (0.29 degrees)",
+   "kind": "calculated",
+   "source": "test/logistics/logistics.mjs",
+   "url": null
+  },
+  {
+   "label": "Geostationary protected region",
+   "value": "35,586 to 35,986 km altitude, 15 degrees north to south",
+   "unit": "",
+   "kind": "sourced",
+   "source": "ESA Space Environment Report 2026, Table 1.3",
+   "url": "https://www.sdo.esoc.esa.int/publications/Space_Environment_Report_I10R0_20260501.pdf"
+  },
+  {
+   "label": "Objects above 10 cm in low Earth orbit",
+   "value": "54,000",
+   "unit": "objects",
+   "kind": "sourced",
+   "source": "ESA Space Environment Report 2026, section 2.4 (model estimate)",
+   "url": "https://www.sdo.esoc.esa.int/publications/Space_Environment_Report_I10R0_20260501.pdf"
+  },
+  {
+   "label": "Uncontrolled objects near the geostationary ring, used for the collision estimate",
+   "value": "1,000",
+   "unit": "objects",
+   "kind": "assumption",
+   "source": null,
+   "url": null
+  },
+  {
+   "label": "Moon distance, range over a year",
+   "value": "357,000 to 407,000",
+   "unit": "km",
+   "kind": "sourced",
+   "source": "NASA NSSDC Moon Fact Sheet",
+   "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/moonfact.html"
+  },
+  {
+   "label": "Moon distance, mean orbital radius",
+   "value": 384400,
+   "unit": "km",
+   "kind": "sourced",
+   "source": "NASA NSSDC Moon Fact Sheet",
+   "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/moonfact.html"
+  },
+  {
+   "label": "Lunar equatorial surface temperature",
+   "value": "95 to 390",
+   "unit": "K",
+   "kind": "sourced",
+   "source": "NASA NSSDC Moon Fact Sheet",
+   "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/moonfact.html"
+  },
+  {
+   "label": "Lunar transmitter arrays in the lunar solar power concept",
+   "value": "50 to 100",
+   "unit": "km across",
+   "kind": "sourced",
+   "source": "Space Solar Power Review, vol. 11, 1992",
+   "url": "https://ssi.org/wp-content/fbs/ssisp_v11n0304_1992/19/"
+  },
+  {
+   "label": "Lunar solar power target for 2050",
+   "value": 20,
+   "unit": "TW from 20 to 40 bases",
+   "kind": "sourced",
+   "source": "American Institute of Physics release, 2002, at Spaceflight Now; a proposal, not a plan",
+   "url": "https://spaceflightnow.com/news/n0204/29moonpower/"
+  },
+  {
+   "label": "Relay temperature on lunar soil, night / noon",
+   "value": "158 / 186",
+   "unit": "°C",
+   "kind": "calculated",
+   "source": "test/logistics/logistics.mjs",
+   "url": null
+  },
+  {
+   "label": "Station-keeping, inclined corridor",
+   "value": "510 to 680",
+   "unit": "m/s a year",
+   "kind": "calculated",
+   "source": "test/logistics/orbits.py",
+   "url": null
+  },
+  {
+   "label": "Free drift of an uncontrolled relay in one year",
+   "value": "eccentricity 0.06; about 7 degrees in longitude",
+   "unit": "",
+   "kind": "calculated",
+   "source": "test/logistics/orbits.py",
+   "url": null
+  },
+  {
+   "label": "Beam-blocking season, geostationary / corridor",
+   "value": "91 / 70",
+   "unit": "days a year",
+   "kind": "calculated",
+   "source": "test/logistics/orbits.py",
+   "url": null
+  },
+  {
+   "label": "Mean output lost to beam blocking, geostationary / corridor",
+   "value": "1.9 / 1.5",
+   "unit": "%",
+   "kind": "calculated",
+   "source": "test/logistics/orbits.py",
+   "url": null
+  },
+  {
+   "label": "Electric vehicle battery deployment, 2025",
+   "value": 1.2,
+   "unit": "TWh, over 70% of the lithium-ion total",
+   "kind": "sourced",
+   "source": "IEA, Global EV Outlook 2026",
+   "url": "https://iea.org/reports/global-ev-outlook-2026/electric-vehicle-batteries"
+  },
+  {
+   "label": "World battery cell manufacturing capacity, end of 2025",
+   "value": "over 4",
+   "unit": "TWh a year, nameplate",
+   "kind": "sourced",
+   "source": "IEA, Global EV Outlook 2026",
+   "url": "https://iea.org/reports/global-ev-outlook-2026/electric-vehicle-batteries"
+  },
+  {
+   "label": "Battery storage added worldwide, 2025",
+   "value": 108,
+   "unit": "GW",
+   "kind": "sourced",
+   "source": "IEA, Global Energy Review 2026",
+   "url": "https://www.iea.org/reports/global-energy-review-2026/technology-battery-storage"
+  },
+  {
+   "label": "Stationary storage battery rack price, 2026",
+   "value": 89,
+   "unit": "US$/kWh",
+   "kind": "sourced",
+   "source": "BloombergNEF, 1 December 2026",
+   "url": "https://about.bnef.com/insights/clean-transport/battery-pack-prices-rise-5-to-117-per-kilowatt-hour-as-storage-demand-and-policy-changes-push-up-costs-bloombergnef/"
+  },
+  {
+   "label": "Pumped hydro capacity, 2025",
+   "value": 201,
+   "unit": "GW",
+   "kind": "sourced",
+   "source": "International Hydropower Association, 24 June 2026",
+   "url": "https://www.hydropower.org/news/year-of-the-water-battery-global-pumped-storage-capacity-surpasses-200-gw"
+  },
+  {
+   "label": "Ground solar with storage for 1 GW of near-constant supply, Muscat",
+   "value": "6 GW + 17 GWh",
+   "unit": "",
+   "kind": "sourced",
+   "source": "Ember, 2025, as recorded in research/power.json",
+   "url": "https://ember-energy.org/latest-insights/solar-electricity-every-hour-of-every-day-is-here-and-it-changes-everything/"
+  },
+  {
+   "label": "Methane energy burned per launch",
+   "value": 15850,
+   "unit": "MWh",
+   "kind": "calculated",
+   "source": "1,141 t at 50 MJ/kg (test/logistics/logistics.mjs)",
+   "url": null
+  },
+  {
+   "label": "Energy density at which shipping would pay for its launch",
+   "value": "770 to 2,900",
+   "unit": "kWh/kg; hydrogen holds 33",
+   "kind": "calculated",
+   "source": "US$8 to 30 million a flight (assumption), energy at US$104/MWh",
+   "url": null
+  },
+  {
+   "label": "Payload landed on Earth per flight",
+   "value": "100",
+   "unit": "t",
+   "kind": "assumption",
+   "source": "Generous; no vehicle has demonstrated it",
+   "url": null
+  },
+  {
+   "label": "Public exposure limit at 5.8 GHz",
+   "value": 10,
+   "unit": "W/m², whole body",
+   "kind": "sourced",
+   "source": "ICNIRP 2020, as recorded in research/power.json",
+   "url": "https://www.icnirp.org/cms/upload/publications/ICNIRPrfgdl2020.pdf"
+  },
+  {
+   "label": "Relay argon for station-keeping, fleet",
+   "value": "4,100 to 5,400",
+   "unit": "t a year",
+   "kind": "calculated",
+   "source": "test/logistics/logistics.mjs",
+   "url": null
+  }
+ ],
+ "changesNeeded": [
+  "Relay orbit: replace \"geostationary orbit\" with \"geosynchronous orbit inclined 20 degrees, two rings of 625, eccentricity 0.01\" in the simulator, HARDWARE.md, programme.json, policy.json and power.json. Mean distance and rectenna size normal to the beam are unchanged.",
+  "Relay mass budget: add 34 t of transfer argon and 3.2 to 4.3 t of argon a year per station, plus about 85 kW of electric propulsion. The present 158 t station has no stated propulsion or propellant.",
+  "Ground land area: increase by about 11% at 35 degrees latitude and 19% at 45 degrees for the inclined corridor, or select sites closer to the equator.",
+  "Ground storage: add 654 GWh (523 MWh per site), about US$58 billion for racks at 2026 prices, to cost and materials. materials.json excludes storage.",
+  "Output: apply a beam-blocking loss of about 1.5% (corridor) or 1.9% (geostationary); neither is in the efficiency chain. The review board’s 2.5% remains a safe upper bound.",
+  "Laser pressure on a relay is four times sunlight pressure. It cancels only if the leading and trailing arcs deliver equal power, so Arc One must be filled evenly on both sides.",
+  "policy.json quotes about 1,600 relays at 166 km spacing. The current figure is 1,250; spacing is 424 km within each of two rings.",
+  "Beam scheduling: inhibit a relay beam whenever a satellite, including those in the geostationary ring, would pass through it. Beam intensity at the relay is about 710 W/m².",
+  "Orbit control is estimated from one-year open-loop integration. A closed-loop, multi-year study with real relay attitude is required before the corridor is baselined."
+ ]
+}

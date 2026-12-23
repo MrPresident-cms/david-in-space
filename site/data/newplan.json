@@ -1,0 +1,490 @@
+{
+ "about": "The plan today, for the research file. Names and numbers follow review/DECISIONS.md. Numbers of one collector come from the design book (book/*.py). Texts of the first plan (700 m) stay in the other data files.",
+ "dropped": "We dropped that plan, because the laser beam spreads too much over that distance, the film could not aim it, the air could not take so many launches, and it costs too much.",
+ "band": "This page belongs to our first plan (700 m): 110,088 collectors in ten years, 21 to 26 million km away. We dropped that plan, because the laser beam spreads too much over that distance, the film could not aim it, the air could not take so many launches, and it costs too much. We keep the page because it shows what a very big swarm would need.",
+ "lead": "Arc One is the name of the project. Leaf is one collector. The first group, 1.5 million km from Earth, is the cloud. The arc is a later step. First we drew 110,088 big collectors in ten years. We tested that plan with numbers and it failed. So now we start small and go up a ladder. After each step people can stop.",
+ "ladder": [
+  [
+   "0",
+   "On a table",
+   "A folded plastic film, a few small heaters and a borrowed vacuum chamber. A few hundred to a few thousand euro.",
+   "none",
+   "none",
+   "Now",
+   "You could do this"
+  ],
+  [
+   "1",
+   "A small pair in orbit",
+   "A film of 40 by 40 m sends a little laser light to a small craft.",
+   "none",
+   "not worked out yet",
+   "2030s",
+   "Tested in small parts by others, not by us"
+  ],
+  [
+   "2",
+   "One collector",
+   "245 by 245 m. It flies to the balance point, 1.5 million km from Earth, and opens there.",
+   "none for the grid, it is a test",
+   "1",
+   "Around 2040",
+   "Calculated. The parts are not tested"
+  ],
+  [
+   "3",
+   "Light for the Moon",
+   "A small craft with the same laser frame, about 60,000 km from the Moon. It gives a machine there light in the long night.",
+   "10 kW, then 100 kW",
+   "1",
+   "Early 2040s, only with a signed customer",
+   "Possible first customer. Nobody has signed"
+  ],
+  [
+   "4",
+   "The first 24",
+   "24 collectors at the balance point, one relay station near Earth and one field on the ground.",
+   "about 21 MW when new",
+   "14 so far, and about 5 for the relay (old estimate)",
+   "After 2045",
+   "Works on paper. Relay and field are not designed for this plan yet"
+  ],
+  [
+   "5",
+   "A cloud of about 5,000",
+   "300 km² of film. Old collectors are replaced all the time.",
+   "about 4.4 GW when new, 0.1% of world electricity",
+   "about 235 a year",
+   "After 2065, if the air allows it",
+   "Held back by clean air"
+  ],
+  [
+   "6",
+   "The arc",
+   "Collectors along the path of the Earth, 21 to 26 million km away. The laser does not reach us from there, so the power would be used on the spot.",
+   "not worked out yet",
+   "needs parts made in space",
+   "No date",
+   "Not solved"
+  ],
+  [
+   "7",
+   "A ring",
+   "The arc closes round the Sun.",
+   "not worked out yet",
+   "needs factories in space",
+   "No date",
+   "An idea"
+  ],
+  [
+   "8",
+   "The sphere",
+   "A cloud of collectors on many paths, 2.13 times as far from the Sun as we are.",
+   "the power of a star",
+   "material from a planet such as Mercury",
+   "No date",
+   "An idea. No law of nature forbids it"
+  ]
+ ],
+ "ladderNote": "The years are our guess. Nobody has agreed to pay for any step.",
+ "collector": [
+  [
+   "Film",
+   "245 by 245 m, 59,987 m², about eight football pitches",
+   "Calculated"
+  ],
+  [
+   "Booms",
+   "Four carbon tubes of 173 m that roll up like a tape measure",
+   "Calculated, never made this long"
+  ],
+  [
+   "Weight",
+   "12.3 t without argon, 14.7 t with reserve, 19.4 t at launch with 4.7 t of argon",
+   "Calculated"
+  ],
+  [
+   "Engines",
+   "88 small argon engines of 5 kW, 15 N together",
+   "Calculated"
+  ],
+  [
+   "Place",
+   "The balance point, 1.5 million km from Earth, between us and the Sun",
+   "Calculated"
+  ],
+  [
+   "Trip",
+   "About four months. The engines push for about 80 days, then the Earth slows the collector down. It arrives on about day 119. The pull of the Sun and the Moon and the shadow of the Earth are left out",
+   "Calculated, first sum"
+  ],
+  [
+   "Signal",
+   "5 seconds each way",
+   "Calculated"
+  ],
+  [
+   "Power",
+   "81.7 MW of sunlight in, 15.5 MW of electricity, 6.9 MW of laser light, 0.9 MW to the grid",
+   "Calculated from assumed steps"
+  ],
+  [
+   "Life",
+   "Ten years planned. Then about 64% of the power is left",
+   "Assumed: the new solar cells must age slowly"
+  ],
+  [
+   "Rocket",
+   "One on the first flight, later two together on a rocket for 45 to 70 t",
+   "Bought. We found none that is ready today"
+  ],
+  [
+   "Price of the first one",
+   "About $250 million to $1.4 billion with the rocket. Design work, trial pieces, the relay and the field on the ground are not in it",
+   "Calculated from assumed prices"
+  ]
+ ],
+ "parts": [
+  [
+   "Film",
+   "The thin plastic sheet with solar cells",
+   "2.12",
+   "Must be invented: the solar layer on a film this thin"
+  ],
+  [
+   "Back of the film",
+   "96 million small lasers, glass threads, power units, graphite discs",
+   "3.00",
+   "Must be invented: lasers and power units this light"
+  ],
+  [
+   "Main cables and glass fibres",
+   "Four bundles of aluminium foil, 9,568 glass fibres",
+   "0.61",
+   "Made to order"
+  ],
+  [
+   "Four booms",
+   "Rolled carbon tubes of 173 m with drums, motors and guides",
+   "1.10",
+   "Must be invented: no stiff boom this long exists"
+  ],
+  [
+   "Core",
+   "A tube 3 m wide, the release ring with 24 hooks, four film spools",
+   "0.75",
+   "Made to order"
+  ],
+  [
+   "Engines",
+   "88 small argon engines with power units, in four pods",
+   "1.38",
+   "Must be invented: engines of this size on argon"
+  ],
+  [
+   "Argon store",
+   "Two aluminium balls of 1.54 m with blankets",
+   "0.20",
+   "Made to order"
+  ],
+  [
+   "Cooling",
+   "Eight wings with 336 panels",
+   "2.11",
+   "Made to order"
+  ],
+  [
+   "Laser frame",
+   "19 laser units in one stiff frame 4 m wide, with a cover",
+   "0.76",
+   "Must be invented: lasers that work as one while they are hot"
+  ],
+  [
+   "Control",
+   "Computers, battery, turning wheels, star cameras, radio",
+   "0.25",
+   "Can be bought"
+  ]
+ ],
+ "partsNote": "Together 12.3 t. We add 20% as a reserve, that makes 14.7 t. With 4.7 t of argon it is 19.4 t at launch. The structure is already about 1.0 t too heavy, and that uses 42% of the reserve. The rocket and the kick stage are bought ready.",
+ "build": [
+  [
+   "Make and test it: about 72 weeks for the first one, our guess",
+   [
+    [
+     1,
+     "Coat the film",
+     "Five thin layers go on a polyester sheet, 53 km long and 1.27 m wide.",
+     "Factory",
+     "12 weeks"
+    ],
+    [
+     2,
+     "Add the small lasers",
+     "96 million small lasers and their glass fibres go on the back. No factory makes a film like this today.",
+     "Factory",
+     "14 weeks"
+    ],
+    [
+     3,
+     "Test it with light",
+     "Every square metre is tested and then sealed.",
+     "Factory",
+     "14 weeks"
+    ],
+    [
+     4,
+     "Join, fold and roll",
+     "Each quarter of the film is folded like a paper fan, 98 layers thick. Then it is rolled on a spool.",
+     "Folding table, 250 m long",
+     "16 weeks"
+    ],
+    [
+     5,
+     "Press the booms",
+     "Two thin carbon shells are glued at the edges. The boom is 173 m long and rolls up like a tape measure. Nobody has made a stiff one this long.",
+     "Boom line",
+     "20 weeks"
+    ],
+    [
+     6,
+     "Put it together",
+     "The core, two balls for argon, 88 engines, the cooling wings and the laser frame. The frame needs the cleanest room and 30 weeks of its own.",
+     "Assembly hall",
+     "14 weeks"
+    ],
+    [
+     7,
+     "Test the folded craft",
+     "Shaking, sound, heat, cold and vacuum. Each boom rolls out once on a long bench. The whole film cannot be opened on Earth. It is too thin, and no vacuum chamber is big enough. So the first full opening happens in space.",
+     "Test centre",
+     "14 weeks, and 6 for repairs"
+    ],
+    [
+     8,
+     "Travel to the launch site",
+     "The box is 7 by 7 by 6 m, too wide for a normal road. It goes by ship. The argon is filled in at the launch site.",
+     "Ship and launch site",
+     "8 weeks"
+    ]
+   ]
+  ],
+  [
+   "Launch it: a few hours",
+   [
+    [
+     9,
+     "Lift-off",
+     "The rocket carries the folded collector to 350 km. The nose cone falls away after about 4 minutes. The first flight carries one collector.",
+     "From the launch pad to 350 km",
+     "Minutes"
+    ],
+    [
+     10,
+     "Health check",
+     "Everything is still folded. This is the last place from which all parts can be brought back down.",
+     "350 km",
+     "About an hour"
+    ],
+    [
+     11,
+     "Higher orbit",
+     "A small rocket stage, the kick stage, lifts the package to 2,000 km. Most old satellites and scrap fly below that height. So we cross it folded and fast.",
+     "350 to 2,000 km",
+     "About an hour"
+    ],
+    [
+     12,
+     "Engines out, small sail open",
+     "Four engine pods swing out. A small sail of 49 by 49 m opens and makes power for the engines. The kick stage still holds the collector. If something sticks, people can stop here.",
+     "2,000 km",
+     "23 minutes for the sail"
+    ],
+    [
+     13,
+     "Release",
+     "24 hooks, joined by one ring, open at the same moment. Springs push the collector away. The kick stage goes back down and burns up.",
+     "2,000 km",
+     "Seconds"
+    ]
+   ]
+  ],
+  [
+   "Climb: about four months",
+   [
+    [
+     14,
+     "The slow climb",
+     "The small argon engines push very gently for about 80 days. The collector circles the Earth about 276 times, wider and wider, and passes the Moon.",
+     "2,000 to about 430,000 km",
+     "About 80 days"
+    ],
+    [
+     15,
+     "Slowing down",
+     "The engines stop. The Earth slows the collector like a ball that is thrown up. It arrives almost at rest. Our sum leaves out the pull of the Sun and the Moon and the shadow of the Earth.",
+     "Up to the balance point, 1.5 million km",
+     "Until about day 119"
+    ]
+   ]
+  ],
+  [
+   "Open it and switch it on",
+   [
+    [
+     16,
+     "The whole film opens",
+     "The booms roll out to 173 m and pull the whole film flat. Each motor slips at 40 N, so that no boom can bend away. After this step the film stays open for good.",
+     "Balance point",
+     "About 1.5 hours"
+    ],
+    [
+     17,
+     "The cooling wings open",
+     "The engine pods first turn to 95 degrees, or they would stand in the way. Then the eight wings fold out.",
+     "Balance point",
+     "Hours"
+    ],
+    [
+     18,
+     "The cover comes off",
+     "The cover of the laser frame opens. Cameras send the first pictures, and people on Earth check them.",
+     "Balance point",
+     "Hours"
+    ],
+    [
+     19,
+     "The first beam",
+     "The frame looks for the relay near the Earth. Three must say yes: the relay, the timetable and the people. The beam starts weak and then gets stronger. The very first collector has no relay yet, so it only tests the beam.",
+     "Balance point",
+     "Days"
+    ]
+   ]
+  ],
+  [
+   "Work, repair and the end",
+   [
+    [
+     20,
+     "Normal work",
+     "The Sun never sets there. The collector pushes a little all the time to stay in its place. The film fades slowly. After ten years about 64% is left, if the new solar cells age as slowly as we need.",
+     "Balance point",
+     "Ten years planned"
+    ],
+    [
+     21,
+     "Repair",
+     "A robot, the Steward, changes worn parts in the middle, such as an engine. Holes in the film stay.",
+     "Balance point",
+     "About 21 days for one visit"
+    ],
+    [
+     22,
+     "The end",
+     "The lasers are switched off for good. The last argon gives a gentle push towards the Sun, about 10 m/s. Then the collector circles the Sun alone. This argon is not in our weight table yet, and nobody knows yet how to recycle a collector there.",
+     "Round the Sun",
+     "Not worked out yet"
+    ]
+   ]
+  ]
+ ],
+ "bands": {
+  "Supply chain": "",
+  "Workforce": "",
+  "Organisation": "",
+  "Transmission and storage": "",
+  "Radiation and durability": "The numbers below are for a film that is tilted by 45 degrees.",
+  "Impacts and recovery": "The numbers below are for a film of 700 m.",
+  "Parking spot": "",
+  "Schedule": ""
+ },
+ "today": {
+  "Supply chain": [
+   [
+    "One collector",
+    "The first collector needs only small amounts. In our parts list 20 of 58 kinds of parts can be bought, 29 can be made to order and 9 must still be invented. The hardest are the thin solar film, the small lasers and the boom of 173 m. We have not asked any company yet."
+   ]
+  ],
+  "Workforce": [
+   [
+    "One collector",
+    "Our guess for the first one is 118 people at the busiest time, for about 72 weeks in all. Design work, trial pieces and building the factory hall are not in it. To compare: Apollo had 400,000 people at its peak, and all of SpaceX has about 22,000."
+   ]
+  ],
+  "Organisation": [
+   [
+    "A small team first",
+    "The first collector needs a small team, not nine directorates. How it should be organised is not worked out yet. One rule stays: the people who check for danger do not work for the people who are in a hurry."
+   ]
+  ],
+  "Transmission and storage": [
+   [
+    "The way of the power",
+    "A collector at the balance point turns sunlight into laser light. After 5 seconds the light lands on a relay station near the Earth, about 1 km wide. The relay makes microwaves from it. A field of antennas on the ground, 3.6 by 3.6 km, makes electricity again. About 0.9 MW from one collector reaches the grid. The first 24 give about 21 MW when new."
+   ],
+   [
+    "The first relay",
+    "One relay must be ready before the 24 collectors can send power to the ground. Robots would put it together in space. Nobody has built one this big. We have not designed it for the new plan yet. Our old estimate is about five rocket flights. Its price is not worked out yet."
+   ],
+   [
+    "A fair comparison",
+    "21 MW from a field of 13 km² is only 1.6 W for each m² of land. Solar panels on the same field would give more and cost much less. We do it to learn how to build large things in space."
+   ],
+   [
+    "Storage",
+    "The relay loses the light when it flies through the shadow of the Earth, for up to 69 minutes a day in some weeks. A battery of about 25 MWh beside the field can cover that. This is our sum for the first 24 collectors."
+   ]
+  ],
+  "Radiation and durability": [
+   [
+    "More light on the film",
+    "The new collector faces the Sun. Each m² gets 1,361 W, not 963 W, and also 1.4 times more ultraviolet light. That can age the film faster. We have not worked out the new life yet. We still plan ten years."
+   ],
+   [
+    "Heat",
+    "1,600 small lasers on each m² spread the heat. By our sum the hottest points reach about 57 °C. Our limit is 70 °C."
+   ],
+   [
+    "A craft that is really there",
+    "The SOHO observatory works near the same balance point. Its solar panels lost about 24% in 19 years. Its cells are thick and well tested. Ours are not."
+   ]
+  ],
+  "Impacts and recovery": [
+   [
+    "Dust",
+    "Grains of 1 mm or more make about 50 holes a year in a film of 245 m (calculated). A hole stays a hole."
+   ],
+   [
+    "Scrap near the Earth",
+    "The kick stage carries the folded collector through the crowded zone in about an hour. The chance that something larger than 10 cm hits it on the whole climb is about 1 in 21,000 (calculated). If it dies near 2,000 km with the small sail open, it needs a tug. No such tug exists today."
+   ],
+   [
+    "If one dies at its place",
+    "The balance point is like the top of a hill. A small error grows 2.7 times every 23 days. We let 600 dead collectors drift in a simple computer model for 20 years. None hit the Earth. Tumbling ones all went away towards the Sun. If a dead film keeps facing the Sun, about half of them pass closer than 1 million km in the first year."
+   ],
+   [
+    "The planned end",
+    "After about ten years a collector uses its last argon for a gentle push of 5 to 20 m/s towards the Sun. In 900 runs over 40 years none came back closer than 1 million km. A hard push is worse: at 50 m/s, 2 of 300 hit the Earth. The argon for this push is not in our weight table yet. The model leaves out the Moon and the other planets."
+   ]
+  ],
+  "Parking spot": [
+   [
+    "Not the balance point",
+    "This test belongs to a later step, the arc along the path of the Earth. The first collectors do not use this spot. They go to the balance point, 1.5 million km from Earth, and need a little push from their engines all the time. We keep the page, because the result is useful for the arc."
+   ]
+  ]
+ },
+ "kids": {
+  "Overview": "We wanted to build a whole city of sails at once. Now we build one sail first and see if it works.",
+  "How to build it": "Make it, fold it, lift it, let it climb for four months, open it, switch it on.",
+  "Schedule": "This is a list of what must be ready before the next thing can start. If one thing is late, all are late.",
+  "Bill of materials": "Many things can be bought. The thin solar film and the tiny lasers must be invented first.",
+  "Supply chain": "No single country can make all of this. Two groups of countries would each build their own.",
+  "Workforce": "For the big plan, as many people as live in a small country would work on it. For one collector, about as many as in four school classes.",
+  "Organisation": "The people who check for danger do not work for the people who are in a hurry.",
+  "Transmission and storage": "Light goes to a station near the Earth. The station sends radio waves down. A field of antennas makes electricity from them.",
+  "Full sphere": "We can try to make one leaf. The whole tree is far, far away.",
+  "Radiation and durability": "Sunlight makes the power, and it also slowly wears the film out.",
+  "Impacts and recovery": "Small stones will make holes. That is fine, if a hole stays a hole."
+ }
+}

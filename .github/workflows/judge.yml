@@ -1,0 +1,18 @@
+name: Robot judge
+on:
+  pull_request:
+    paths: ['solutions/**']
+permissions:
+  contents: read
+jobs:
+  judge:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 0, persist-credentials: false }
+      - name: Take the judge from the main branch, not from the answer
+        run: git show "origin/$GITHUB_BASE_REF:check.py" > /tmp/check.py
+      - name: Check the new answers
+        run: |
+          git diff --name-only -z --diff-filter=AM "origin/$GITHUB_BASE_REF...HEAD" -- 'solutions/P-*/*.json' | xargs -0 -r python3 -I /tmp/check.py | tee -a "$GITHUB_STEP_SUMMARY"

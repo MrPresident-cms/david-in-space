@@ -1,0 +1,329 @@
+{
+ "date": "23 December 2026",
+ "findings": [
+  {
+   "id": "F-01",
+   "title": "A power antenna can cool itself above a certain radio frequency",
+   "label": "Maybe new",
+   "q": "How much extra metal does a thin power antenna need to spread the heat of its chips?",
+   "known": "Caltech built and planned thin antenna tiles for power from space, and saw that smaller chips that stand closer together stay cooler. We found no rule that connects the distance between the antennas with the thickness of the metal.",
+   "found": "The antennas must stand closer together at a higher frequency anyway. Above about 10.7 GHz that is close enough to spread the heat, so a metal layer of 1 micrometre is enough for 70 °C. At 5.8 GHz the same antenna needs 4.4 micrometres, or 11.8 g for each m².",
+   "how": "We put the distance between antennas (0.57 wavelengths, to steer 50 degrees) into the heat formula of F-02 and solved for the metal thickness.",
+   "limits": "Efficiency of the chips is held at 60% for every frequency. Real chips lose efficiency at higher frequency. Rain and permits are not in it.",
+   "wrong": "Two test films with the same heat for each area. The one with 17 mm between heaters must stay within 65 K of its average, and the one with 29 mm must go above 140 K.",
+   "code": "code/unique_calc.py",
+   "sources": [
+    {
+     "source": "Caltech, light solar power satellite, 2022",
+     "url": "https://eprints.soton.ac.uk/471530/1/2206.08373v2.pdf"
+    },
+    {
+     "source": "Caltech, thin antenna at 9.4 to 10.4 GHz, 2019",
+     "url": "https://authors.library.caltech.edu/94732"
+    }
+   ],
+   "need": "A small lab"
+  },
+  {
+   "id": "F-02",
+   "title": "One short formula for heat in thin power films",
+   "label": "New use of known science",
+   "q": "How many small heat sources does a thin film in space need on each m², so that no point gets too hot?",
+   "known": "How heat spreads from a small source is well known in electronics, and good formulas exist. Caltech solved one space tile by computer. We found no tested chart for a bare film in vacuum that cools only by its own glow.",
+   "found": "Rise above the average = q ÷ (2π · N · k · t) × [ln(R ÷ r) − ¼]. In 89 cases with rises of 3 to 60 K, it was between 2% too low and 18% too high against the full calculation.",
+   "how": "We compared the formula with a full calculation of heat flow and glow for 89 different films.",
+   "limits": "Wrinkles, bad contact and metal that is thinner than ordered are not in it. Very thin metal carries heat worse than thick metal.",
+   "wrong": "Nine films with small heaters in a vacuum chamber. A repeatable miss of more than 20% proves the chart wrong.",
+   "code": "code/unique_calc.py",
+   "sources": [
+    {
+     "source": "University of Waterloo, spreading of heat, 1998",
+     "url": "https://uwaterloo.ca/microelectronics-heat-transfer-laboratory/sites/default/files/uploads/documents/spreading_resistance_1-mhtl98-2.pdf"
+    },
+    {
+     "source": "Caltech, light solar power satellite, 2022",
+     "url": "https://eprints.soton.ac.uk/471530/1/2206.08373v2.pdf"
+    }
+   ],
+   "need": "A small lab"
+  },
+  {
+   "id": "F-03",
+   "title": "The best size of a solar cell when small stones punch holes",
+   "label": "Maybe new",
+   "q": "If a tiny stone kills one cell, how big should a cell be?",
+   "known": "NASA calculated how much power a solar array loses to small stones. Toyota and others shot particles at new thin cells. We found no rule that gives the best cell size from the number of holes.",
+   "found": "If a hit cell is lost but bypassed, the best side of a cell is the cube root of (gap between cells ÷ holes on each m²). Small cells waste area in gaps, large cells lose more with each hole. Also: with 134 cells in a chain, 99.9% of chains contain a hit cell after ten years. So a bypass is not a luxury.",
+   "how": "We wrote down both losses, gaps and holes, and looked for the size where their sum is smallest.",
+   "limits": "It assumes 51 holes on each m² in a year, only from grains above 25 micrometres. Smaller grains are more common.",
+   "wrong": "Pierce 60 small cells and leave 60 whole. If pierced cells in dry nitrogen do not fail open, the bypass matters less than we say.",
+   "code": "code/unique_calc.py",
+   "sources": [
+    {
+     "source": "NASA, stones and the solar array of a space station, 1989",
+     "url": "https://ntrs.nasa.gov/citations/19890016664"
+    },
+    {
+     "source": "NASA, chance of open circuits, 1988",
+     "url": "https://ntrs.nasa.gov/api/citations/19880019575/downloads/19880019575.pdf"
+    }
+   ],
+   "need": "A lab that makes solar cells"
+  },
+  {
+   "id": "F-04",
+   "title": "A shiny film cannot hold its place with its own beam",
+   "label": "Maybe new",
+   "q": "A film that sends out a power beam gets pushed back a little. Can this push hold it in place against sunlight?",
+   "known": "A thesis from Kyoto already showed that the push of a microwave beam moves the balance point of a power satellite. Solar sail papers study how wrinkles and shine change the push of sunlight. We found no limit for shine on a film that also sends a beam.",
+   "found": "For our old film, the balance only exists while less than 16.9% of the reflected light is mirror-like. When the beam falls to 90% of its first strength, the limit drops to 6.0%. Smooth glass alone reflects about 4.5% at 45 degrees.",
+   "how": "We solved the balance of gravity, sunlight and beam push, and raised the shine until no answer was left.",
+   "limits": "It belongs to our old plan, with a tilted film far along the orbit of the Earth. Our first collectors do not need it.",
+   "wrong": "Measure the shine of a coated film, flat and crumpled. Above 17% the idea is dead for this film.",
+   "code": "code/unique_calc.py",
+   "sources": [
+    {
+     "source": "Kyoto University, push of sunlight and microwaves on a power satellite",
+     "url": "https://repository.kulib.kyoto-u.ac.jp/dspace/bitstream/2433/51069/3/KJ00004828848.pdf"
+    },
+    {
+     "source": "University of Pisa, wrinkled solar sail, 2021",
+     "url": "https://arpi.unipi.it/bitstream/11568/1111098/1/%5B2021%5D%20Collinear%20artificial%20equilibrium%20point%20maintenance%20with%20a%20wrinkled%20solar%20sail.pdf"
+    }
+   ],
+   "need": "A university optics lab"
+  },
+  {
+   "id": "F-05",
+   "title": "Leave heat on the big film, not in the small frame",
+   "label": "New use of known science",
+   "q": "Where should a large thin craft lose its waste heat?",
+   "known": "That a large area cools well is school physics. We did not search for this exact comparison yet.",
+   "found": "On our film of 245 m, 1 MW more heat makes it only 1.3 degrees warmer and costs no weight. The same 1 MW in the small laser frame needs cooling wings of 4 to 5 tonnes. So every step that makes heat should sit on the film when it can.",
+   "how": "We compared the glow of the whole film with eight different ways to cool the frame.",
+   "limits": "Not every part can sit on the film. Lasers that must work in step need the stiff frame.",
+   "wrong": "A design that cools 1 MW in a frame at 120 °C with less than 2 tonnes, parts included.",
+   "code": "code/heat2.py",
+   "sources": [],
+   "need": "Only a laptop"
+  },
+  {
+   "id": "F-06",
+   "title": "Argon engines need far more gas flow than the first test suggests",
+   "label": "New use of known science",
+   "q": "Can the well-known Hall engines run on cheap argon in place of xenon?",
+   "known": "NASA and others have run such engines on argon and measured the results. That argon works worse at low flow is known.",
+   "found": "With the first settings only 6% of our runs were efficient enough. With 2.4 times the gas flow, 220 V and 2.1 times the cooling area, 94% passed. The largest unknown is not the gas. It is the other losses in the engine.",
+   "how": "We matched a model to published tests first. Then we ran it a million times with random losses.",
+   "limits": "Nobody has published how fast argon wears the walls of such an engine. We use a guess for it.",
+   "wrong": "One engine test at the new flow that stays below 50% efficiency.",
+   "code": "code/simlab.js",
+   "sources": [],
+   "need": "A real space lab"
+  },
+  {
+   "id": "F-07",
+   "title": "Two votes are not enough to switch off a power beam",
+   "label": "New use of known science",
+   "q": "How many countries should be needed to stop a power beam?",
+   "known": "Voting rules are an old subject. We did not search for this exact case yet.",
+   "found": "If any two countries can stop it, friends act together and stop it far too often. Three votes, or the safety authority alone, give far fewer wrong stops. The automatic safety stop stays separate and never waits for a vote.",
+   "how": "A game of chance on the computer, with countries that agree more often with their friends.",
+   "limits": "How often friends vote together is a guess.",
+   "wrong": "Voting records of a real body that show friends vote no more alike than strangers.",
+   "code": "code/supply_business_calc.py",
+   "sources": [],
+   "need": "Only a laptop"
+  },
+  {
+   "id": "F-08",
+   "title": "Carry the film folded through the crowded part of space",
+   "label": "New use of known science",
+   "q": "How does a sheet as large as a stadium get past old satellites and junk?",
+   "known": "That a small area is hit less often is known. We did not search for this exact plan yet.",
+   "found": "Do not open the film low down. A kick stage carries the folded package from 350 to 2,000 km in under an hour. Then only a small sail opens for the climb, and the large film opens at the end.",
+   "how": "We compared the chance of being hit for the open film, the folded package and the small sail.",
+   "limits": "Our new sum says that the kick stage makes the stack sway too much when two collectors fly together. One alone is fine.",
+   "wrong": "A junk model from a space agency that gives more hits for the folded path than for the open one.",
+   "code": "code/engineering_calc.py",
+   "sources": [],
+   "need": "Only a laptop"
+  }
+ ],
+ "fails": [
+  {
+   "id": "X-01",
+   "title": "The place that was too far",
+   "tried": "Laser light from 21 to 26 million km away.",
+   "why": "The beam gets too wide, and a floating film cannot aim it.",
+   "skip": "Before you plan a power beam, calculate the spot first. Distance decides everything.",
+   "now": "The first collectors stand 1.5 million km away."
+  },
+  {
+   "id": "X-02",
+   "title": "Two collectors of 700 m",
+   "tried": "One film of 700 m on one rocket.",
+   "why": "It is too heavy, its booms do not fit, and it is slow to turn.",
+   "skip": "A smaller craft that fits in one launch beats a large one that must be joined in space.",
+   "now": "The film is now 245 m wide."
+  },
+  {
+   "id": "X-03",
+   "title": "The trip that never braked",
+   "tried": "Engines that push all the way.",
+   "why": "The craft would pass its place at 1.7 km/s.",
+   "skip": "Check the speed on arrival, not only the travel time.",
+   "now": "The engines stop after about 80 days."
+  },
+  {
+   "id": "X-04",
+   "title": "The engines can push only one way",
+   "tried": "A push of 80 days with a film that always faces the Sun.",
+   "why": "An independent check found that the engine arms cannot point in every direction. If the whole craft must turn, the push takes 126 to 156 days and more argon.",
+   "skip": "Draw how far each arm can turn before you calculate the trip.",
+   "now": "Open. A team is working on it."
+  },
+  {
+   "id": "X-05",
+   "title": "Still too heavy",
+   "tried": "A collector of 245 m with 14.7 t.",
+   "why": "Honest weights for cooling, glass and pipes add 3.9 to 4.9 t. It is 2.0 to 3.4 t too heavy.",
+   "skip": "Weigh the pipes and the cooling first. They grow the most.",
+   "now": "Open. The film must shrink to about 203 m, or the cooling must get lighter."
+  },
+  {
+   "id": "X-06",
+   "title": "Cooling wings that were too hot",
+   "tried": "840 m² of wings, planned for 79 °C.",
+   "why": "They reach 116 °C, and the lasers stand on a plate of 158 to 193 °C.",
+   "skip": "Count that a wing sees the warm film behind it, and that thin skin does not carry heat well.",
+   "now": "Larger, thinner wings and a liquid that boils. Not drawn yet."
+  },
+  {
+   "id": "X-07",
+   "title": "The converter rule was not new",
+   "tried": "A rule for when a power converter is not worth its weight.",
+   "why": "NASA wrote about leaving out the converter in 1995. We found that only in our second search.",
+   "skip": "Search twice, with other words, before you call something new.",
+   "now": "Moved from the ideas to the fails."
+  },
+  {
+   "id": "X-08",
+   "title": "Four hooks",
+   "tried": "Four hooks between the collector and its stage.",
+   "why": "The thin wall next to them gets crushed, and one late hook makes the craft turn.",
+   "skip": "Use many small hooks and one ring that opens them together.",
+   "now": "24 hooks and one ring."
+  },
+  {
+   "id": "X-09",
+   "title": "The boom motor that was too strong",
+   "tried": "A motor that may pull with 150 N.",
+   "why": "The boom of 173 m bends away at 124 N.",
+   "skip": "The motor must slip before the boom bends. The limit must fall as the boom gets longer.",
+   "now": "It slips at 40 N. A limit that changes with the length is calculated."
+  },
+  {
+   "id": "X-10",
+   "title": "Small lasers with too much space between them",
+   "tried": "400 heat points on each m².",
+   "why": "They reach 82 °C, and the limit is 70 °C.",
+   "skip": "Use formula F-02 before you choose the number.",
+   "now": "1,600 on each m², about 57 °C."
+  },
+  {
+   "id": "X-11",
+   "title": "Argon that looked too good",
+   "tried": "An engine model from one paper.",
+   "why": "We mixed two test runs from the same paper. It said 63% and the right number was 6%.",
+   "skip": "Never take two numbers from two rows of a table.",
+   "now": "Corrected, see F-06."
+  },
+  {
+   "id": "X-12",
+   "title": "68% that was really 60%",
+   "tried": "One mirror of 3.3 m for the beam.",
+   "why": "We had left out shaking, coatings and gaps.",
+   "skip": "A result without losses is not a result.",
+   "now": "19 lasers in one stiff frame and a correcting mirror. Works in the simulation."
+  },
+  {
+   "id": "X-13",
+   "title": "1,000 full missions, and none reached the plan",
+   "tried": "The collector as drawn, with random bad luck.",
+   "why": "About three of four flights are lost, most of them because the argon boils away before the last stop.",
+   "skip": "Test the whole chain, not only the parts. Every part passed alone.",
+   "now": "With the fixes about one in three comes close to the plan."
+  }
+ ],
+ "tasks": [
+  {
+   "need": "Only a laptop",
+   "items": [
+    [
+     "Run the code again",
+     "Run one of our programs and tell us if you get the same numbers. A “no” is worth more than a “yes”."
+    ],
+    [
+     "Search for older work",
+     "Take one finding with the label “maybe new”, and look for somebody who did it before us."
+    ],
+    [
+     "Break the 1,000 missions",
+     "Change our guesses to better ones, with a source, and show what happens."
+    ],
+    [
+     "A lighter cooling system",
+     "Lose 1.1 MW at 120 °C with less than 3 tonnes."
+    ],
+    [
+     "A trip with engines that turn only a little",
+     "Find the shortest climb if the engine arms move 45 degrees and the film must face the Sun."
+    ]
+   ]
+  },
+  {
+   "need": "A small lab",
+   "items": [
+    [
+     "The heat film test",
+     "Nine films with small heaters in a vacuum chamber. Our guess is €500 to €4,000. It checks F-01 and F-02."
+    ],
+    [
+     "A film in a roll",
+     "Leave coated film in a tight roll for four months and measure how much it sticks. Nobody could tell us this number, and it ends about 8 of 100 flights."
+    ],
+    [
+     "A rolled boom",
+     "Press a thin carbon tube flat, roll it up, wait, and measure how straight it comes out."
+    ]
+   ]
+  },
+  {
+   "need": "A real lab",
+   "items": [
+    [
+     "Holes in new solar cells",
+     "Pierce 60 cells, keep half in dry nitrogen, and measure every day."
+    ],
+    [
+     "Argon wear",
+     "Run a Hall engine on argon for 500 hours and measure the wall."
+    ],
+    [
+     "The correcting mirror while it is hot",
+     "Show that it still corrects at its working heat. In our missions we give it only an even chance."
+    ]
+   ]
+  },
+  {
+   "need": "An expert’s eye",
+   "items": [
+    [
+     "Read one chapter of the design book",
+     "Each chapter has a list of open points. Tell us which one is wrong, or which one we forgot."
+    ]
+   ]
+  }
+ ]
+}

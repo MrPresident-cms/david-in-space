@@ -1,0 +1,37 @@
+// The heating simulator. Energy balance of the film: sunlight in, laser light out, heat radiated from both faces. Hot spots come from research/heat/spots.py.
+const S = 5.670374e-8, G0 = 1361, AL = 0.85, EM = 1.7, ETA = 0.19, LAS = 0.45, LIMIT = 70;
+const lerp = (a, b, t) => a + (b - a) * t, clamp = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x));
+const RAMP = [[-140, 12, 16, 60], [-40, 30, 60, 170], [10, 40, 130, 200], [40, 90, 190, 150], [60, 250, 210, 80], [75, 255, 120, 40], [110, 235, 40, 30], [200, 255, 225, 200]];
+const colour = t => { let i = 0; while (i < RAMP.length - 2 && t > RAMP[i + 1][0]) i++; const a = RAMP[i], b = RAMP[i + 1], u = clamp((t - a[0]) / (b[0] - a[0])); return [lerp(a[1], b[1], u), lerp(a[2], b[2], u), lerp(a[3], b[3], u)]; };
+// A thin graphite pad under each laser spreads the heat about 20 times better than the bare metal. From the design book: +8 degrees for 1,600 lasers, +33 for 400.
+const PAD = 0.047;
+export function sunOn(st) { return st.shadow ? 0 : G0 / st.au ** 2 * Math.cos(st.tilt * Math.PI / 180); }
+export function balance(st) { const g = sunOn(st), out = st.link ? g * ETA * LAS : 0; return { g, out, T: ((AL * g - out) / (EM * S)) ** 0.25 }; }
+export function riseAt(tab, n) { const x = Math.log(n); let i = 0; while (i < tab.n.length - 2 && n > tab.n[i + 1]) i++; const a = Math.log(tab.n[i]), b = Math.log(tab.n[i + 1]); return Math.exp(lerp(Math.log(tab.rise[i]), Math.log(tab.rise[i + 1]), clamp((x - a) / (b - a)))); }
+export async function mountHeat(box) {
+  const tab = await (await fetch(new URL('../data/heat.json', import.meta.url))).json(), st = { tilt: 0, au: 1, link: true, shadow: false, pad: true, n: 1600, T: balance({ tilt: 0, au: 1, link: true }).T };
+  box.innerHTML = `<div class="hl"><div class="hlv"><canvas width="480" height="300" role="img" aria-label="Temperature map of a small patch of film"></canvas><p class="hls" role="status"></p></div>
+  <div class="hlc"><dl><div><dt>Film</dt><dd data-r="film"></dd></div><div><dt>Hottest point, at a laser</dt><dd data-r="hot"></dd></div><div><dt>Sunlight on the film</dt><dd data-r="sun"></dd></div><div><dt>Heat at each laser</dt><dd data-r="each"></dd></div></dl>
+  <label>Lasers on each square metre <output data-o="n"></output><input type="range" data-k="n" min="0" max="1" step="0.002" value="${Math.log(1600) / Math.log(20000)}"></label>
+  <label>Tilt away from the Sun <output data-o="tilt"></output><input type="range" data-k="tilt" min="0" max="85" step="1" value="0"></label>
+  <label>Distance from the Sun <output data-o="au"></output><input type="range" data-k="au" min="0.4" max="1.6" step="0.01" value="1"></label>
+  <div class="hlb"><button type="button" data-a="link" aria-pressed="true">Lasers on</button><button type="button" data-a="pad" aria-pressed="true">Heat pads on</button><button type="button" data-a="shadow" aria-pressed="false">Pass through a shadow</button><button type="button" data-a="one">One laser per m²</button><button type="button" data-a="reset">Reset</button></div></div></div>`;
+  const cv = box.querySelector('canvas'), g = cv.getContext('2d'), im = g.createImageData(160, 100), off = Object.assign(document.createElement('canvas'), { width: 160, height: 100 }), og = off.getContext('2d'), $ = s => box.querySelector(s);
+  let raf = 0, last = 0, on = false, burnt = 0;
+  const fmt = v => (v > 400 ? 'over 400' : Math.round(v)) + ' °C', set = (k, v) => { $(`[data-r=${k}]`).textContent = v; };
+  function step(ms) {
+    raf = on ? requestAnimationFrame(step) : 0; const dt = Math.min(0.05, (ms - (last || ms)) / 1000); last = ms; const b = balance(st);
+    for (let i = 0; i < 20; i++) st.T += (AL * b.g - b.out - EM * S * st.T ** 4) / tab.c * dt * 4 / 20;                       // four times faster than real time
+    const film = st.T - 273.15, r = st.link ? riseAt(tab, st.n) * b.g / 962.4 * (st.pad ? PAD : 1) : 0, hot = film + r, R = Math.sqrt(1 / st.n / Math.PI), pitch = 1 / Math.sqrt(st.n), W = Math.max(0.06, Math.min(1.2, pitch * 3.2)), H = W * 100 / 160, r0 = Math.min(0.0005, R / 2), ln = Math.log(R / r0);
+    burnt = clamp(burnt + (hot > 250 ? dt * 0.5 : -dt), 0, 1);
+    for (let y = 0; y < 100; y++) for (let x = 0; x < 160; x++) { const px = (x / 160 - 0.5) * W, py = (y / 100 - 0.5) * H, dx = px - Math.round(px / pitch) * pitch, dy = py - Math.round(py / pitch) * pitch, d = Math.max(r0, Math.hypot(dx, dy)); const t = film + r * clamp(Math.log(R / d) / ln), k = (y * 160 + x) * 4; let c = colour(t); if (burnt > 0 && t > 250 && d < R * burnt) c = [3, 4, 9]; im.data[k] = c[0]; im.data[k + 1] = c[1]; im.data[k + 2] = c[2]; im.data[k + 3] = 255; }
+    og.putImageData(im, 0, 0); g.imageSmoothingEnabled = true; g.drawImage(off, 0, 0, 480, 300); if (st.link) { g.fillStyle = '#fff'; const q = 480 / W; for (let a = Math.ceil(-W / 2 / pitch); a <= W / 2 / pitch; a++) for (let c = Math.ceil(-H / 2 / pitch); c <= H / 2 / pitch; c++) { g.beginPath(); g.arc(240 + a * pitch * q, 150 + c * pitch * q, 2.2, 0, 7); g.fill(); } }
+    const bar = W > 0.5 ? 0.2 : 0.01, bw = bar / W * 480, z = clamp(480 / (cv.clientWidth || 480), 1, 1.6); g.fillStyle = '#000a'; g.fillRect(10, 292 - 24 * z, bw + 26 + 48 * z, 24 * z); g.fillStyle = '#fff'; g.fillRect(18, 292 - 11 * z, bw, 3); g.font = `600 ${14 * z}px sans-serif`; g.fillText(W > 0.5 ? '20 cm' : '1 cm', 26 + bw, 292 - 6 * z);
+    set('film', fmt(film)); set('hot', fmt(hot)); $('[data-r=hot]').style.color = hot > LIMIT ? '#ff8a6a' : ''; set('sun', Math.round(b.g) + ' W/m²'); const e = st.link ? tab.heat * b.g / 962.4 / st.n : 0; set('each', e >= 1 ? e.toFixed(0) + ' W' : e.toFixed(3) + ' W');
+    $('.hls').textContent = st.shadow ? 'In shadow there is nothing to warm it. The film loses over 100 °C in less than a minute.' : hot > 250 ? 'Far too hot. The film melts around each laser.' : hot > LIMIT ? 'Too hot. This plastic film softens at about 70 to 80 °C.' : film < -60 ? 'Cold, but safe for the plastic.' : 'Within the 70 °C limit.';
+  }
+  const show = () => { const o = { n: st.n < 10 ? st.n.toFixed(0) : (Math.round(st.n / 10 ** (Math.floor(Math.log10(st.n)) - 1)) * 10 ** (Math.floor(Math.log10(st.n)) - 1)).toLocaleString('en-GB'), tilt: st.tilt + '°', au: st.au.toFixed(2) + ' au' }; for (const k in o) $(`[data-o=${k}]`).textContent = o[k]; $('[data-a=link]').textContent = st.link ? 'Lasers on' : 'Lasers off'; $('[data-a=link]').setAttribute('aria-pressed', st.link); $('[data-a=pad]').textContent = st.pad ? 'Heat pads on' : 'Heat pads off'; $('[data-a=pad]').setAttribute('aria-pressed', st.pad); $('[data-a=shadow]').setAttribute('aria-pressed', st.shadow); $('[data-a=shadow]').textContent = st.shadow ? 'Back into sunlight' : 'Pass through a shadow'; };
+  box.addEventListener('input', e => { const k = e.target.dataset.k; if (!k) return; st[k] = k === 'n' ? Math.max(1, Math.exp(+e.target.value * Math.log(20000))) : +e.target.value; show(); });
+  box.addEventListener('click', e => { const a = e.target.closest('button')?.dataset.a; if (!a) return; e.stopPropagation(); if (a === 'link' || a === 'shadow' || a === 'pad') st[a] = !st[a]; if (a === 'one' || a === 'reset') { st.n = a === 'one' ? 1 : 1600; $('[data-k=n]').value = Math.log(st.n) / Math.log(20000); } if (a === 'reset') { Object.assign(st, { tilt: 0, au: 1, link: true, shadow: false, pad: true }); $('[data-k=tilt]').value = 0; $('[data-k=au]').value = 1; } show(); });
+  show(); new IntersectionObserver(([e]) => { on = e.isIntersecting; last = 0; if (on && !raf) raf = requestAnimationFrame(step); }).observe(cv);
+}

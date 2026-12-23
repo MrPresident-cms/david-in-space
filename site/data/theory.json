@@ -1,0 +1,1219 @@
+{
+ "intro": "Three questions decide how a Dyson swarm behaves: where a collector rests, how large a swarm can be kept, and whether industry can complete it. Each is solved from stated assumptions and checked numerically. The results are preliminary theory by the project team and have not been peer reviewed. The first two sums use the large 700 m collectors of our first plan. The first one is about the arc, a later step.",
+ "scripts": "test/theory/: p1_balance.py, tilt_signed.c, p2_ceiling.py, p3_growth.py, build_theory.py",
+ "date": "2026-12-23",
+ "problems": [
+  {
+   "id": "recoil-balance",
+   "title": "Recoil balance angle of a power-beaming collector",
+   "question": "At what angle from Earth, along Earth's own orbit, does the recoil of the optical power link cancel Earth's gravity and the transverse light force, and is that position stable?",
+   "assumptions": [
+    "Circular orbit for Earth; Earth and Moon treated as one mass; planar motion.",
+    "Tilt fixed relative to the Sun line, with the transmitting face turned towards Earth.",
+    "All light forces and beam power scale with the inverse square of solar distance.",
+    "Beam directed exactly at Earth. Relay stations lie near Earth, less than 0.2% of the range away.",
+    "Beam power falls in proportion to membrane power. Medians from radiation.json are used."
+   ],
+   "result": "The balance angle grows with the square root of areal density and does not depend on distance from the star. For Leaf it is 12.5 degrees. It is stable, with a 24-year oscillation, but disappears once beam power falls below 84%.",
+   "formula": "φ* ≈ √[ (m_p/M★)(σ/σ_c) / K ],  σ_c = L/(4πGM★c),  K = a_f cos α [ η_b − sin α ( ⅔ρ_d + ⅔(1−ρ−η_b)Δ + 2ρ_s cos α ) ];  exists if b − T > √(b g_p/2)",
+   "symbols": [
+    {
+     "s": "φ*",
+     "meaning": "Balance angle from the planet, radians",
+     "value": "0.218 (12.5°), exact root"
+    },
+    {
+     "s": "m_p/M★",
+     "meaning": "Planet to star mass ratio, Earth and Moon",
+     "value": "3.04 × 10⁻⁶"
+    },
+    {
+     "s": "σ",
+     "meaning": "Areal density on station",
+     "value": "0.153 kg/m² (75 t)"
+    },
+    {
+     "s": "σ_c",
+     "meaning": "Areal density at which fully absorbed sunlight equals solar gravity",
+     "value": "0.766 g/m²"
+    },
+    {
+     "s": "a_f",
+     "meaning": "Active-area fraction",
+     "value": "0.95"
+    },
+    {
+     "s": "α",
+     "meaning": "Tilt from the Sun line",
+     "value": "45°"
+    },
+    {
+     "s": "η_b",
+     "meaning": "Sunlight on active area to optical beam",
+     "value": "0.09"
+    },
+    {
+     "s": "ρ, ρ_d, ρ_s",
+     "meaning": "Reflectivity: total, diffuse, mirror-like",
+     "value": "0.15, 0.15, 0"
+    },
+    {
+     "s": "Δ",
+     "meaning": "Emissivity contrast, (front − rear)/(front + rear)",
+     "value": "0"
+    },
+    {
+     "s": "K",
+     "meaning": "Net recoil coefficient",
+     "value": "0.0130"
+    },
+    {
+     "s": "b",
+     "meaning": "Recoil acceleration",
+     "value": "1.79 × 10⁻⁶ m/s²"
+    },
+    {
+     "s": "T",
+     "meaning": "Transverse light acceleration towards Earth",
+     "value": "1.41 × 10⁻⁶ m/s²"
+    },
+    {
+     "s": "g_p",
+     "meaning": "Planet mass term, G m_p/a²",
+     "value": "1.80 × 10⁻⁸ m/s²"
+    }
+   ],
+   "derivation": [
+    "Beam recoil b acts along the line from Earth to the collector. Its along-track part is b cos(φ/2), directed away from Earth.",
+    "Earth's direct pull and the acceleration of the Sun by Earth combine to g_p[cos(φ/2)/(4 sin²(φ/2)) − sin φ], directed towards Earth. This term alone vanishes at 60 degrees, the Lagrange points L4 and L5.",
+    "Diffuse reflection, thermal emission and mirror reflection act along the membrane normal. Their transverse part T points towards Earth when the rear face looks at Earth.",
+    "Set the along-track sum f(φ) = b cos(φ/2) − T − g_p[cos(φ/2)/(4 sin²(φ/2)) − sin φ] to zero. For small angles, φ*² = g_p/(b − T).",
+    "Each term varies as 1/a², so distance cancels. Substituting the solar luminosity gives the closed form above.",
+    "The radial balance fixes the orbit: the collector circulates about 181,000 km inside Earth's orbit and so keeps a one-year period.",
+    "In the rotating frame, Coriolis coupling converts an along-track push into the opposite drift: φ″ = −3f(φ)/a. The balance is therefore stable where f increases with φ, although the force itself points away from balance.",
+    "The slow oscillation has frequency n√(6m_p/M★)/φ*^(3/2), where n is the orbital rate. The averaged motion has a conserved potential, so turning points follow in closed form.",
+    "Light forces are not conservative. Their curl adds a weak growth to one of the two oscillations, with e-folding time V/(2b cos(φ/2) − T), about 430 years. No fixed attitude gives lasting passive stability.",
+    "Because b cos(φ/2) falls with angle, the balance exists only if b − T exceeds √(b g_p/2). At this limit it merges with an unstable outer point near 32 degrees."
+   ],
+   "check": "Closed form 12.41°, exact root 12.51°, full planar solution 12.49°. A 15-year integration with Earth's eccentric orbit, Venus and Jupiter gives 12.54° to 12.57°. Ten parameter sets agree with the exact root within 0.08° (0.8%). Period: 24.02 years from eigenvalues, 24.01 from integration, 23.6 from the closed form. Station-keeping agrees with the earlier integrations within 0.3 m/s a year from 4 to 10 degrees.",
+   "numbers": [
+    {
+     "label": "Balance angle, new collector",
+     "value": 12.5,
+     "unit": "degrees"
+    },
+    {
+     "label": "Oscillation period about balance",
+     "value": 24.0,
+     "unit": "years"
+    },
+    {
+     "label": "Growth time of the weak instability",
+     "value": 433,
+     "unit": "years"
+    },
+    {
+     "label": "Unstable outer point",
+     "value": 77,
+     "unit": "degrees"
+    },
+    {
+     "label": "Beam power below which no balance exists",
+     "value": 34.1,
+     "unit": "MW (84% of 40.3 MW)"
+    },
+    {
+     "label": "Age at which this occurs, median decay",
+     "value": 3.3,
+     "unit": "years"
+    },
+    {
+     "label": "Station-keeping at 8 degrees, year 0 / 15",
+     "value": "17.7 / 44.2",
+     "unit": "m/s a year"
+    },
+    {
+     "label": "Station-keeping at 8 degrees, 15-year total",
+     "value": 492,
+     "unit": "m/s, of 1,332 m/s available"
+    },
+    {
+     "label": "Station-keeping at 10 degrees, 15-year total",
+     "value": 335,
+     "unit": "m/s"
+    },
+    {
+     "label": "Residual at balance, planets and eccentric orbit",
+     "value": 2.2,
+     "unit": "m/s a year"
+    },
+    {
+     "label": "Balance with areal density 0.10 / 0.30 kg/m²",
+     "value": "10.1 / 17.6",
+     "unit": "degrees"
+    },
+    {
+     "label": "Balance with 10% reflectivity",
+     "value": 8.3,
+     "unit": "degrees"
+    },
+    {
+     "label": "Emissivity contrast that cancels diffuse reflection at any tilt",
+     "value": 0.197,
+     "unit": "(rear − front)/(rear + front)"
+    },
+    {
+     "label": "Balance with that contrast, 45° tilt",
+     "value": 5.7,
+     "unit": "degrees"
+    },
+    {
+     "label": "Contrast that holds 10 degrees, year 0 / 15",
+     "value": "0.03 / 0.14",
+     "unit": "same definition"
+    }
+   ],
+   "priorWork": [
+    {
+     "title": "Solar sail orbits at artificial Sun-Earth libration points",
+     "authors": "Baoyin and McInnes (authorship recalled)",
+     "year": 2005,
+     "url": "https://strathprints.strath.ac.uk/6256/",
+     "relation": "Related class of problem: light pressure displaces equilibrium points. Title located, text not read."
+    },
+    {
+     "title": "The effect of Poynting-Robertson drag on the triangular Lagrangian points",
+     "authors": "Lhotka and Celletti",
+     "year": 2014,
+     "url": "https://arxiv.org/abs/1412.1630",
+     "relation": "Radiation forces displace L4 and L5 for dust, and leave only temporary stability. Same mechanism as the weak growth found here."
+    },
+    {
+     "title": "The effect of radiation pressure on the restricted three-body problem",
+     "authors": "Schuerman (authorship and year recalled)",
+     "year": 1980,
+     "url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/2E80DA3BDCDF40737118DD04245193C2/S0074180900066894a.pdf/effect_of_radiation_pressure_on_the_restricted_threebody_problem.pdf",
+     "relation": "Earlier treatment of radiation in the same three-body setting. Title located, text not read."
+    },
+    {
+     "title": "Station-keeping integrations for Arc One",
+     "authors": "Project science section",
+     "year": 2026,
+     "url": null,
+     "relation": "research/science.json already reported 12.5 degrees numerically. The closed form, stability and disappearance with ageing are added here."
+    }
+   ],
+   "novelty": "The ingredients are standard. In 4 searches, no earlier statement was found of a balance set by power-beam recoil, of its independence from distance, or of its disappearance with ageing. Specialist databases were not searched, so priority is not claimed.",
+   "limits": [
+    "The net force is a small difference between two larger ones. A 1 percentage point error in reflectivity shifts the angle by 1.3 to 2 degrees.",
+    "A mirror-like reflection share of 15% removes the balance entirely.",
+    "Pointing at a tilt of 45 degrees requires steering 51 degrees off the rear normal. Smaller tilts move the balance inwards but need steering beyond 56 degrees at 10 degrees.",
+    "Membrane wrinkling, attitude error and link outages are excluded. With the link off no balance exists near Earth.",
+    "The ageing curve rests on an assumed perovskite requirement, not on flight data."
+   ],
+   "curve": {
+    "xLabel": "Optical beam power (MW)",
+    "yLabel": "Balance angle (degrees)",
+    "points": [
+     [
+      34.08,
+      30.74
+     ],
+     [
+      34.68,
+      23.24
+     ],
+     [
+      34.96,
+      21.74
+     ],
+     [
+      35.24,
+      20.56
+     ],
+     [
+      35.52,
+      19.58
+     ],
+     [
+      35.79,
+      18.76
+     ],
+     [
+      36.07,
+      18.04
+     ],
+     [
+      36.35,
+      17.41
+     ],
+     [
+      36.63,
+      16.84
+     ],
+     [
+      36.91,
+      16.34
+     ],
+     [
+      37.19,
+      15.87
+     ],
+     [
+      37.47,
+      15.45
+     ],
+     [
+      37.75,
+      15.06
+     ],
+     [
+      38.03,
+      14.71
+     ],
+     [
+      38.31,
+      14.37
+     ],
+     [
+      38.71,
+      13.93
+     ],
+     [
+      39.6,
+      13.09
+     ],
+     [
+      40.49,
+      12.38
+     ],
+     [
+      41.38,
+      11.79
+     ],
+     [
+      42.27,
+      11.27
+     ],
+     [
+      43.16,
+      10.81
+     ],
+     [
+      44.05,
+      10.41
+     ],
+     [
+      44.94,
+      10.05
+     ],
+     [
+      45.83,
+      9.73
+     ],
+     [
+      46.72,
+      9.43
+     ],
+     [
+      47.61,
+      9.16
+     ],
+     [
+      48.5,
+      8.91
+     ],
+     [
+      49.39,
+      8.68
+     ],
+     [
+      50.28,
+      8.47
+     ],
+     [
+      51.17,
+      8.28
+     ],
+     [
+      52.06,
+      8.09
+     ],
+     [
+      52.95,
+      7.92
+     ],
+     [
+      53.84,
+      7.76
+     ],
+     [
+      54.73,
+      7.61
+     ],
+     [
+      55.62,
+      7.46
+     ],
+     [
+      56.51,
+      7.33
+     ],
+     [
+      57.4,
+      7.2
+     ],
+     [
+      58.29,
+      7.08
+     ],
+     [
+      59.18,
+      6.96
+     ],
+     [
+      60.07,
+      6.85
+     ],
+     [
+      60.96,
+      6.75
+     ],
+     [
+      61.85,
+      6.65
+     ],
+     [
+      62.74,
+      6.55
+     ],
+     [
+      63.63,
+      6.46
+     ],
+     [
+      64.52,
+      6.37
+     ]
+    ],
+    "marker": [
+     40.3,
+     12.5,
+     "New collector: 40.3 MW, 12.5 degrees"
+    ]
+   }
+  },
+  {
+   "id": "replacement-ceiling",
+   "title": "Replacement ceiling of a swarm supplied at a limited rate",
+   "question": "If collectors arrive at a limited rate and have a limited life, how large can the swarm become, and what share of a star can any planet-launched swarm intercept?",
+   "assumptions": [
+    "Arrival rate constant once the plateau is reached; 35,200 collectors a year from 40,000 flights.",
+    "Service life counted from launch; phasing time of up to one year is not deducted.",
+    "Initial output 5.14 MW per collector; mean output 79% over 10 years and 72% over 15 years, from radiation.json.",
+    "Launch heat: all methane combustion energy, 50 MJ/kg (recalled), is counted as heat released at Earth. This is an upper bound.",
+    "One geometric layer at 1 au, 0.15 kg/m² dry."
+   ],
+   "result": "The swarm stops growing at arrival rate times mean life, whatever the distribution of failures. At 35,200 collectors a year the ceiling is 352,000 for a 10-year life, delivering 1.43 TW. Longer building does not raise it. This needs about 40,000 large rockets a year, and the air cannot take that. With 4,000 flights a year the ceiling is about 35,000 collectors of 700 m for a 10-year life. With 235 flights it is about 2,000. For the new plan the same rule gives: 235 flights, two collectors of 245 m in each, ten years of life, so about 4,700.",
+   "formula": "N_max = R τ;  P = R p₀ ∫₀^∞ S(t)D(t) dt;  Φ_max = Ṁ τ/(4π r² σ) ≤ Q τ/(4π r² σ e)",
+   "symbols": [
+    {
+     "s": "N_max",
+     "meaning": "Largest steady number of collectors",
+     "value": "352,000 (10 years)"
+    },
+    {
+     "s": "R",
+     "meaning": "Collectors arriving a year",
+     "value": "35,200"
+    },
+    {
+     "s": "τ",
+     "meaning": "Mean service life",
+     "value": "10 to 15 years"
+    },
+    {
+     "s": "p₀",
+     "meaning": "Initial grid power per collector",
+     "value": "5.14 MW"
+    },
+    {
+     "s": "S(t)",
+     "meaning": "Share of collectors still working at age t",
+     "value": "1 until retirement"
+    },
+    {
+     "s": "D(t)",
+     "meaning": "Remaining power at age t",
+     "value": "0.99, 0.78, 0.64, 0.52 at 0, 5, 10, 15 years"
+    },
+    {
+     "s": "Φ",
+     "meaning": "Covered fraction of the sphere at radius r",
+     "value": "6.1 × 10⁻¹³"
+    },
+    {
+     "s": "Ṁ",
+     "meaning": "Dry collector mass launched a year",
+     "value": "2.59 × 10⁹ kg"
+    },
+    {
+     "s": "Q",
+     "meaning": "Heat allowed at the launching planet",
+     "value": "5.1 × 10¹⁴ W for 1 W/m² over Earth"
+    },
+    {
+     "s": "e",
+     "meaning": "Heat released per kg of collector launched",
+     "value": "0.88 GJ/kg (methane rockets)"
+    }
+   ],
+   "derivation": [
+    "The number in service equals all arrivals weighted by the share that survives: N(t) = ∫ R(t−s) S(s) ds.",
+    "For constant R this tends to R times the integral of S, which is the mean life. The shape of the failure distribution has no effect. This is Little's law from queueing theory.",
+    "A fixed life reaches the ceiling exactly one life after the rate becomes constant. Exponential failure approaches it with time constant τ.",
+    "While launches grow at rate g, the swarm stays below its ceiling by the factor (1 − e^(−gτ))/(gτ) for fixed life, or 1/(1 + gτ) for exponential failure.",
+    "Power replaces S by S × D. Its integral is an effective life: 7.9 years for a 10-year collector and 10.8 years for a 15-year collector.",
+    "The integral stays finite even without retirement. Ageing alone caps this launch rate at about 4.2 TW.",
+    "Dividing collector area by the sphere's area gives the covered fraction Φ = Ṁτ/(4πr²σ). Only supply rate, life, areal density and distance appear.",
+    "A launching planet can accept only limited heat Q. With e joules released per kilogram, Ṁ cannot exceed Q/e. Economic scale does not remove this limit.",
+    "If the delivered power is also used on the planet, it becomes heat there. Over 10 years a collector delivers about 20 times its launch heat, so delivered power, not launch, becomes the binding limit."
+   ],
+   "check": "Simulation of 7 million individual collectors under four life distributions agrees with R × mean life within 0.08%. The crash programme followed by a constant 35,200 a year reaches 352,000 in year 19. If launches stop in year 10, the swarm is empty by year 20.",
+   "numbers": [
+    {
+     "label": "Ceiling, 10-year life",
+     "value": 352000,
+     "unit": "collectors"
+    },
+    {
+     "label": "Ceiling, 15-year life",
+     "value": 528000,
+     "unit": "collectors"
+    },
+    {
+     "label": "Same, 10-year life and 2% annual loss",
+     "value": 319000,
+     "unit": "collectors"
+    },
+    {
+     "label": "Delivered power, 10 / 15 years",
+     "value": "1.43 / 1.95",
+     "unit": "TW"
+    },
+    {
+     "label": "Share of present world electricity, 10 / 15 years",
+     "value": "39 / 54",
+     "unit": "%"
+    },
+    {
+     "label": "Ceiling set by ageing alone",
+     "value": 4.2,
+     "unit": "TW"
+    },
+    {
+     "label": "Arrivals needed to match world electricity, 10-year life",
+     "value": 89200,
+     "unit": "collectors a year"
+    },
+    {
+     "label": "Arrivals needed to hold 110,090 collectors, 10-year life",
+     "value": 11000,
+     "unit": "a year (12,500 flights)"
+    },
+    {
+     "label": "Covered fraction at the ceiling, 1 au",
+     "value": 6.1e-13,
+     "unit": ""
+    },
+    {
+     "label": "Shortfall from a complete layer at 1 au",
+     "value": 1600000000000.0,
+     "unit": "times"
+    },
+    {
+     "label": "Covered fraction per 1 W/m² of launch heat, methane rockets",
+     "value": 4.3e-09,
+     "unit": "10-year life"
+    },
+    {
+     "label": "Same, perfect launch at 62.6 MJ/kg",
+     "value": 6.1e-08,
+     "unit": "10-year life"
+    },
+    {
+     "label": "Same, when all power is used on Earth",
+     "value": 2.1e-10,
+     "unit": "10-year life; about 490 TW"
+    }
+   ],
+   "priorWork": [
+    {
+     "title": "A proof for the queuing formula L = λW",
+     "authors": "Little (recalled, not opened)",
+     "year": 1961,
+     "url": null,
+     "relation": "General theorem behind the first formula."
+    },
+    {
+     "title": "Space-Based Solar Power",
+     "authors": "Rodgers et al., NASA",
+     "year": 2024,
+     "url": "https://www.nasa.gov/wp-content/uploads/2024/01/otps-sbsp-report-final-tagged-approved-1-8-24-tagged-v2.pdf",
+     "relation": "Uses a 10-year hardware life with replacement, for two 2 GW systems."
+    },
+    {
+     "title": "Spare Strategy Analysis and Design for Mega Satellite Constellations Using Markov Chain",
+     "authors": "see arXiv record",
+     "year": 2025,
+     "url": "https://arxiv.org/abs/2509.09957",
+     "relation": "Replacement planning for large constellations. Title located, text not read."
+    },
+    {
+     "title": "Viability of a Dyson Swarm as a Form of Dyson Sphere",
+     "authors": "Smith",
+     "year": 2021,
+     "url": "https://arxiv.org/abs/2109.11443",
+     "relation": "Finds launch cadence to be the limit on growth of a Mars-launched swarm."
+    }
+   ],
+   "novelty": "The steady-state rule is established theory and is not new. The combination into a heat-limited covered fraction for any planet-launched swarm was not found, but only 1 search addressed it. It is best described as an application, not a discovery.",
+   "limits": [
+    "Recovery or refurbishment of retired collectors in orbit would raise effective life. No such capability is assumed.",
+    "The heat limit is a choice: 1 W/m² is a reference unit, not a safe value. All results scale with it.",
+    "Exhaust chemistry in the upper atmosphere may bind long before heat does.",
+    "The arrival rate itself is an assumption of the crash programme, about 40,000 heavy-lift flights a year.",
+    "Failures of lasers, relays and rectennas are excluded from delivered power."
+   ],
+   "curve": {
+    "xLabel": "Service life (years)",
+    "yLabel": "Steady delivered power (TW)",
+    "points": [
+     [
+      0,
+      0.0
+     ],
+     [
+      1,
+      0.175
+     ],
+     [
+      2,
+      0.342
+     ],
+     [
+      3,
+      0.501
+     ],
+     [
+      4,
+      0.652
+     ],
+     [
+      5,
+      0.797
+     ],
+     [
+      6,
+      0.935
+     ],
+     [
+      7,
+      1.068
+     ],
+     [
+      8,
+      1.196
+     ],
+     [
+      9,
+      1.318
+     ],
+     [
+      10,
+      1.437
+     ],
+     [
+      11,
+      1.55
+     ],
+     [
+      12,
+      1.659
+     ],
+     [
+      13,
+      1.763
+     ],
+     [
+      14,
+      1.863
+     ],
+     [
+      15,
+      1.959
+     ],
+     [
+      16,
+      2.051
+     ],
+     [
+      17,
+      2.14
+     ],
+     [
+      18,
+      2.224
+     ],
+     [
+      19,
+      2.306
+     ],
+     [
+      20,
+      2.384
+     ],
+     [
+      21,
+      2.459
+     ],
+     [
+      22,
+      2.531
+     ],
+     [
+      23,
+      2.599
+     ],
+     [
+      24,
+      2.665
+     ],
+     [
+      25,
+      2.729
+     ],
+     [
+      26,
+      2.79
+     ],
+     [
+      27,
+      2.848
+     ],
+     [
+      28,
+      2.904
+     ],
+     [
+      29,
+      2.958
+     ],
+     [
+      30,
+      3.009
+     ],
+     [
+      31,
+      3.059
+     ],
+     [
+      32,
+      3.106
+     ],
+     [
+      33,
+      3.152
+     ],
+     [
+      34,
+      3.195
+     ],
+     [
+      35,
+      3.237
+     ],
+     [
+      36,
+      3.277
+     ],
+     [
+      37,
+      3.316
+     ],
+     [
+      38,
+      3.353
+     ],
+     [
+      39,
+      3.388
+     ],
+     [
+      40,
+      3.422
+     ]
+    ],
+    "marker": [
+     10,
+     1.43,
+     "10-year life: 352,000 collectors"
+    ]
+   }
+  },
+  {
+   "id": "growth-condition",
+   "title": "Growth condition for a full sphere",
+   "question": "Under what conditions can self-replicating industry complete a Dyson swarm, how long does it take from the arc of our first plan, and what ends exponential growth?",
+   "assumptions": [
+    "Two stocks: industrial plant and collectors. Output is limited by plant or by swarm power, whichever is smaller.",
+    "Collectors at 2.13 au, randomly overlapping. Optical depth m covers a fraction 1 − e^(−m) of the Sun's output.",
+    "6% of sunlight reaches industry as useful power; 1 GJ to make and launch 1 kg. Both are assumptions.",
+    "Reference case: plant yields its own mass in 1 year; 10-year life for plant and collectors. Slow case: 5 years and 7 GJ/kg.",
+    "Automation, material quality and closure of all supply chains are assumed for growth, then tested separately."
+   ],
+   "result": "Growth requires that plant build time divided by plant life, plus energy payback time divided by collector life, stays below one. Completion also requires radiating launch heat and recycling nearly all retired collectors. Heat, not doubling time, sets the schedule.",
+   "formula": "κ/τ_K + T_p/τ < 1;  m/(1−e^(−m)) < (1−κ/τ_K)τ/T_p;  (1−r) m M₁/τ < Ṁ,  Ṁ_heat = 3σ_SB T⁴/(χGρ);  T_d = ln 2 (κ+T_p)/(1−κ/τ_K−T_p/τ)",
+   "symbols": [
+    {
+     "s": "κ",
+     "meaning": "Plant mass per unit of yearly output",
+     "value": "1 year (slow case 5)"
+    },
+    {
+     "s": "τ_K, τ",
+     "meaning": "Mean life of plant, of collectors",
+     "value": "10 years each"
+    },
+    {
+     "s": "T_p",
+     "meaning": "Energy payback time, including ageing",
+     "value": "0.33 years (slow case 2.3)"
+    },
+    {
+     "s": "T_d",
+     "meaning": "Doubling time",
+     "value": "1.07 years (slow case 19)"
+    },
+    {
+     "s": "m",
+     "meaning": "Optical depth, in layers of collectors",
+     "value": "1 covers 63%; 3 covers 95%"
+    },
+    {
+     "s": "m₀",
+     "meaning": "The arc of our first plan at year 10, in layers at 2.13 au",
+     "value": "4.2 × 10⁻¹⁴"
+    },
+    {
+     "s": "M₁",
+     "meaning": "Mass of one layer at 2.13 au",
+     "value": "1.91 × 10²³ kg"
+    },
+    {
+     "s": "r",
+     "meaning": "Share of retired collector mass recycled in orbit",
+     "value": "above 0.999 needed"
+    },
+    {
+     "s": "Ṁ",
+     "meaning": "Supply rate of new material",
+     "value": "source-dependent"
+    },
+    {
+     "s": "χ",
+     "meaning": "Heat left on the body per joule of launch energy",
+     "value": "0.1 (assumption)"
+    },
+    {
+     "s": "T, ρ",
+     "meaning": "Radiating temperature, density of the source body",
+     "value": "600 K, 5,427 kg/m³ (Mercury)"
+    },
+    {
+     "s": "σ_SB",
+     "meaning": "Stefan-Boltzmann constant",
+     "value": "5.67 × 10⁻⁸ W/(m²·K⁴)"
+    }
+   ],
+   "derivation": [
+    "Balanced growth at rate g needs plant κQ and collectors T_p Q for output Q. With losses, (κ + T_p) g = 1 − κ/τ_K − T_p/τ.",
+    "With fixed lives and delays the rate solves 1 = gκ/(1 − e^(−gτ_K)) + g T_p e^(gδ)/(1 − e^(−gτ)), where δ is transit time. At g = 0 it gives the same threshold, so delay slows growth but never decides it.",
+    "For equal lives, the condition is simple: doubling time without losses must be shorter than 0.69 of equipment life. For 10-year equipment this is 6.9 years.",
+    "As collectors overlap, power saturates. If energy alone limits output and losses are ignored, the covered fraction obeys df/dt = f(1 − f)/T_p exactly. This is the logistic law.",
+    "Exponential growth therefore becomes linear in mass near completion. The energy loop does not produce faster-than-exponential growth in this model.",
+    "Holding depth m needs collectors replaced from remaining power. This gives m/(1 − e^(−m)) < (1 − κ/τ_K)τ/T_p, the largest swarm that can maintain itself.",
+    "Launching from a body leaves heat χGM/R per kilogram, radiated from area 4πR². The export rate is 3σ_SB T⁴/(χGρ). Body size cancels, so mass removal from one body is linear in time.",
+    "Any limited supply Ṁ brings back the ceiling of problem 2: m cannot exceed Ṁτ/[(1 − r)M₁]. For Mercury at 600 K without recycling this is 0.1% of one layer.",
+    "The same rule applies to parts imported from Earth. Their share of collector mass must stay below the Earth supply rate times τ, divided by M₁: about 10⁻¹³ at the peak launch rate."
+   ],
+   "check": "A cohort simulation with fixed lives matches the predicted growth rate within 0.4% in four growing cases, gives zero growth at the threshold, and decline above it. The logistic law holds to 2 × 10⁻¹¹. Completion times agree within 10⁻⁵. A linear programme shows balanced growth is within about 0.5 year of the fastest schedule. Heat-limited removal matches stepwise integration within 10⁻⁹.",
+   "numbers": [
+    {
+     "label": "Doublings from the arc to one layer",
+     "value": 44.4,
+     "unit": ""
+    },
+    {
+     "label": "Time to 63% coverage, reference case, heat ignored",
+     "value": 47,
+     "unit": "years"
+    },
+    {
+     "label": "Time to 95%, reference case, heat ignored",
+     "value": 49,
+     "unit": "years"
+    },
+    {
+     "label": "Doubling time, slow case",
+     "value": 19,
+     "unit": "years"
+    },
+    {
+     "label": "Time to 63%, slow case, heat ignored",
+     "value": 860,
+     "unit": "years"
+    },
+    {
+     "label": "Largest self-maintained coverage, slow case",
+     "value": 83,
+     "unit": "%"
+    },
+    {
+     "label": "Load factor, reference / slow case (must be below 1)",
+     "value": "0.13 / 0.73",
+     "unit": ""
+    },
+    {
+     "label": "Heat-limited export from Mercury, 600 K, 10% loss",
+     "value": 1.9e+19,
+     "unit": "kg a year"
+    },
+    {
+     "label": "Time to one layer with that limit",
+     "value": 10000,
+     "unit": "years"
+    },
+    {
+     "label": "Same at 1,000 K",
+     "value": 1300,
+     "unit": "years"
+    },
+    {
+     "label": "Coverage at which heat ends exponential growth",
+     "value": 0.003,
+     "unit": "%, about year 32"
+    },
+    {
+     "label": "Recycling needed to hold one layer",
+     "value": 99.9,
+     "unit": "%"
+    },
+    {
+     "label": "Launcher efficiency at which exported material carries its own heat away",
+     "value": 95,
+     "unit": "%, exporting 500 K hotter than mined"
+    },
+    {
+     "label": "Imported share allowed at peak launch rate",
+     "value": 1.4e-13,
+     "unit": "of collector mass"
+    },
+    {
+     "label": "Plant needed to use the power of the arc",
+     "value": 24000000000.0,
+     "unit": "kg"
+    }
+   ],
+   "priorWork": [
+    {
+     "title": "Eternity in six hours",
+     "authors": "Armstrong and Sandberg",
+     "year": 2013,
+     "url": "https://www.fhi.ox.ac.uk/wp-content/uploads/intergalactic-spreading.pdf",
+     "relation": "Energy feedback model: Mercury dismantled in 31 years. Heat rejection is not analysed. Removing half of Mercury in 4 years would imply about 4,000 K even at 10% loss (calculated here)."
+    },
+    {
+     "title": "Disassembling Mercury at High Temperature",
+     "authors": "author not named on the page",
+     "year": null,
+     "url": "https://thequantummilkman.substack.com/p/disassembling-mercury-at-high-temperature",
+     "relation": "Already makes the waste-heat objection, including heat carried off with material. Our addition is the size-independent rate and its link to replacement."
+    },
+    {
+     "title": "Energy cannibalism",
+     "authors": "Wikipedia summary; concept usually credited to Pearce (recalled)",
+     "year": null,
+     "url": "https://en.wikipedia.org/wiki/Energy_cannibalism",
+     "relation": "States that growth cannot exceed the inverse of energy payback time. Our condition reduces to this when plant and losses are ignored."
+    },
+    {
+     "title": "Affordable, Rapid Bootstrapping of the Space Industry and Solar System Civilization",
+     "authors": "Metzger et al.",
+     "year": 2013,
+     "url": "https://arxiv.org/abs/1612.03238",
+     "relation": "Growth of lunar industry from a landed seed, with imports falling over time."
+    },
+    {
+     "title": "Self-Replication Growth Simulator",
+     "authors": "Project Dyson website",
+     "year": null,
+     "url": "https://project-dyson.pages.dev/questions/self-replication-closure-threshold/simulator",
+     "relation": "Simulates closure and imported parts. It does not cover equipment life, energy payback or waste heat."
+    },
+    {
+     "title": "A Model of General Economic Equilibrium; renewal equation",
+     "authors": "von Neumann; Lotka (recalled, not opened)",
+     "year": null,
+     "url": null,
+     "relation": "Mathematical basis of balanced growth and of the growth-rate equation."
+    }
+   ],
+   "novelty": "Balanced growth, energy payback limits and the Mercury heat objection were known. In 3 searches, no earlier statement was found of the exact logistic form, the size-independent export rate, or the combined condition. Informal discussions may contain them; one relevant page could not be opened.",
+   "limits": [
+    "Plant productivity, energy per kilogram and heat fraction are assumptions. No self-replicating industry exists against which to test them.",
+    "Random overlap is assumed. Ordered orbits could cover more with less mass, but collision control then becomes harder.",
+    "95% coverage needs three layers, 1.7 Mercury masses at 0.15 kg/m². Mercury alone is insufficient at this areal density.",
+    "The heat limit applies per body. Several bodies in parallel, detached radiators or hot exported material raise it. Absorbed sunlight, excluded here, lowers it.",
+    "A seed plant of 100 t needs about 14 further years before the power of the arc becomes the limit.",
+    "Doubling times use random failure. Fixed lives shorten them: 0.93 instead of 1.07 years, and 11 instead of 19 years. The threshold does not change.",
+    "The times follow from stated assumptions and are not a schedule."
+   ],
+   "curve": {
+    "xLabel": "Years after the arc, heat ignored",
+    "yLabel": "Covered fraction (log₁₀ of %)",
+    "points": [
+     [
+      0.0,
+      -11.374
+     ],
+     [
+      1.0,
+      -11.094
+     ],
+     [
+      2.0,
+      -10.814
+     ],
+     [
+      3.0,
+      -10.534
+     ],
+     [
+      4.0,
+      -10.254
+     ],
+     [
+      5.0,
+      -9.974
+     ],
+     [
+      6.0,
+      -9.694
+     ],
+     [
+      6.9,
+      -9.414
+     ],
+     [
+      7.9,
+      -9.134
+     ],
+     [
+      8.9,
+      -8.854
+     ],
+     [
+      9.9,
+      -8.574
+     ],
+     [
+      10.9,
+      -8.294
+     ],
+     [
+      11.9,
+      -8.014
+     ],
+     [
+      12.9,
+      -7.734
+     ],
+     [
+      13.9,
+      -7.454
+     ],
+     [
+      14.9,
+      -7.174
+     ],
+     [
+      15.9,
+      -6.894
+     ],
+     [
+      16.9,
+      -6.614
+     ],
+     [
+      17.9,
+      -6.335
+     ],
+     [
+      18.9,
+      -6.055
+     ],
+     [
+      19.9,
+      -5.775
+     ],
+     [
+      20.8,
+      -5.495
+     ],
+     [
+      21.8,
+      -5.215
+     ],
+     [
+      22.8,
+      -4.935
+     ],
+     [
+      23.8,
+      -4.655
+     ],
+     [
+      24.8,
+      -4.375
+     ],
+     [
+      25.8,
+      -4.095
+     ],
+     [
+      26.8,
+      -3.815
+     ],
+     [
+      27.8,
+      -3.535
+     ],
+     [
+      28.8,
+      -3.255
+     ],
+     [
+      29.8,
+      -2.975
+     ],
+     [
+      30.8,
+      -2.695
+     ],
+     [
+      31.8,
+      -2.415
+     ],
+     [
+      32.8,
+      -2.135
+     ],
+     [
+      33.7,
+      -1.855
+     ],
+     [
+      34.7,
+      -1.575
+     ],
+     [
+      35.7,
+      -1.295
+     ],
+     [
+      36.7,
+      -1.015
+     ],
+     [
+      37.7,
+      -0.735
+     ],
+     [
+      38.7,
+      -0.456
+     ],
+     [
+      39.7,
+      -0.176
+     ],
+     [
+      40.7,
+      0.103
+     ],
+     [
+      41.7,
+      0.382
+     ],
+     [
+      42.7,
+      0.659
+     ],
+     [
+      43.7,
+      0.934
+     ],
+     [
+      44.7,
+      1.204
+     ],
+     [
+      45.7,
+      1.464
+     ],
+     [
+      46.6,
+      1.702
+     ],
+     [
+      47.6,
+      1.89
+     ],
+     [
+      48.6,
+      1.98
+     ],
+     [
+      49.6,
+      1.998
+     ],
+     [
+      50.6,
+      2.0
+     ],
+     [
+      51.6,
+      2.0
+     ],
+     [
+      52.6,
+      2.0
+     ],
+     [
+      53.6,
+      2.0
+     ],
+     [
+      54.6,
+      2.0
+     ]
+    ],
+    "marker": [
+     47.1,
+     1.8,
+     "63% covered, year 47"
+    ]
+   }
+  }
+ ]
+}

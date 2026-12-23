@@ -1,0 +1,1201 @@
+{
+ "terms": [
+  {
+   "term": "Velocity increment (delta-v)",
+   "symbol": "Δv",
+   "unit": "m/s",
+   "discipline": "Astrodynamics",
+   "definition": "Total change of velocity that propulsion must supply for a manoeuvre or mission, including losses. It measures propulsive effort, not the speed finally reached.",
+   "usedFor": "Argon needed for the trip from 2,000 km to the balance point.",
+   "source": "Wikipedia, Spacecraft flight dynamics",
+   "url": "https://wikipedia.com/wiki/Spacecraft_flight_dynamics",
+   "sourceRead": false
+  },
+  {
+   "term": "Parking orbit",
+   "discipline": "Astrodynamics",
+   "definition": "Temporary orbit in which a spacecraft waits, is checked out or is deployed before the next manoeuvre.",
+   "usedFor": "The round orbit at 350 km, where the rocket lets the package go and we check it.",
+   "source": "Wikipedia, Spacecraft flight dynamics",
+   "url": "https://wikipedia.com/wiki/Spacecraft_flight_dynamics",
+   "sourceRead": false
+  },
+  {
+   "term": "Geostationary orbit",
+   "symbol": "GEO",
+   "discipline": "Astrodynamics",
+   "definition": "Circular, equatorial, prograde Earth orbit whose period equals one sidereal day, so the satellite stays above one longitude. Radius about 42,164 km; altitude about 35,786 km.",
+   "usedFor": "Our relay flies at the same height, but in a tilted orbit, to stay clear of other satellites.",
+   "source": "NASA, Basics of Space Flight Glossary",
+   "url": "https://science.nasa.gov/learn/basics-of-space-flight/glossary",
+   "sourceRead": true
+  },
+  {
+   "term": "Heliocentric orbit",
+   "discipline": "Astrodynamics",
+   "definition": "Orbit whose central body is the Sun.",
+   "usedFor": "The arc, a later step, and old collectors after their last push. At the balance point a collector goes round the Sun together with the Earth.",
+   "source": "NASA, Basics of Space Flight Glossary",
+   "url": "https://science.nasa.gov/learn/basics-of-space-flight/glossary",
+   "sourceRead": true
+  },
+  {
+   "term": "Low-thrust spiral",
+   "discipline": "Astrodynamics",
+   "definition": "Gradual orbit raising by continuous small thrust, so the path is a slowly widening spiral and not an impulsive transfer ellipse.",
+   "usedFor": "About 80 days of gentle push from 2,000 km up, about 276 turns round the Earth.",
+   "source": "University of Michigan and NASA, IEPC-2017-228",
+   "url": "https://pepl.engin.umich.edu/pdf/IEPC-2017-228.pdf",
+   "sourceRead": false
+  },
+  {
+   "term": "Escape velocity",
+   "symbol": "v_esc",
+   "unit": "m/s",
+   "discipline": "Astrodynamics",
+   "definition": "Least speed at a given distance for an unpowered body to recede without limit from one attracting mass, ignoring other forces.",
+   "usedFor": "Readout of escape speed from the Sun at the camera distance.",
+   "source": "Wikipedia, Spacecraft flight dynamics",
+   "url": "https://wikipedia.com/wiki/Spacecraft_flight_dynamics",
+   "sourceRead": false
+  },
+  {
+   "term": "Circular orbital velocity",
+   "symbol": "v_c",
+   "unit": "m/s",
+   "discipline": "Astrodynamics",
+   "definition": "Speed of a body in circular orbit at a given radius: the square root of gravitational parameter divided by radius.",
+   "usedFor": "Orbital speed readout and collector motion along Earth's orbit.",
+   "source": "Wikipedia, Spacecraft flight dynamics",
+   "url": "https://wikipedia.com/wiki/Spacecraft_flight_dynamics",
+   "sourceRead": false
+  },
+  {
+   "term": "Hyperbolic excess velocity",
+   "symbol": "v_∞",
+   "unit": "m/s",
+   "discipline": "Astrodynamics",
+   "definition": "Speed remaining relative to a body after escape, as the distance from it becomes very large. Zero for a parabolic escape.",
+   "usedFor": "Only for the arc, a later step. A collector for the balance point never fully leaves the Earth.",
+   "source": "Wikipedia, Spacecraft flight dynamics",
+   "url": "https://wikipedia.com/wiki/Spacecraft_flight_dynamics",
+   "sourceRead": false
+  },
+  {
+   "term": "Sphere of influence",
+   "symbol": "r_SOI",
+   "unit": "km",
+   "discipline": "Astrodynamics",
+   "definition": "Approximate region around a body within which its gravity is treated as dominant when a trajectory is split into two-body arcs.",
+   "usedFor": "Marks the change from Earth-centred to Sun-centred trajectory analysis.",
+   "source": "Wikipedia, Spacecraft flight dynamics",
+   "url": "https://wikipedia.com/wiki/Spacecraft_flight_dynamics",
+   "sourceRead": false
+  },
+  {
+   "term": "Co-orbital configuration",
+   "discipline": "Astrodynamics",
+   "definition": "Arrangement in which bodies share nearly the same orbital period about a common primary, a one-to-one mean-motion resonance.",
+   "usedFor": "The arc, a later step: collectors ahead of and behind Earth on the same path.",
+   "source": "Common textbook meaning, no page checked",
+   "url": null,
+   "sourceRead": false
+  },
+  {
+   "term": "Earth-leading and Earth-trailing",
+   "discipline": "Astrodynamics",
+   "definition": "Positions on a heliocentric orbit close to Earth's, respectively ahead of and behind Earth in its direction of motion.",
+   "usedFor": "Naming the two halves of the arc, a later step.",
+   "source": "Common textbook meaning, no page checked",
+   "url": null,
+   "sourceRead": false
+  },
+  {
+   "term": "Orbital phasing",
+   "discipline": "Astrodynamics",
+   "definition": "Small change of orbital period that lets a spacecraft drift to a chosen angular position, followed by a manoeuvre that stops the drift.",
+   "usedFor": "Moving a collector to its place in the arc, a later step.",
+   "source": "Wikipedia, Spacecraft flight dynamics",
+   "url": "https://wikipedia.com/wiki/Spacecraft_flight_dynamics",
+   "sourceRead": false
+  },
+  {
+   "term": "Station-keeping",
+   "discipline": "Astrodynamics",
+   "definition": "Periodic or continuous manoeuvres that hold a spacecraft within a set tolerance of its assigned orbital position.",
+   "usedFor": "Small pushes that hold a collector at the balance point. Later, holding places in the arc.",
+   "source": "Common textbook meaning, no page checked",
+   "url": null,
+   "sourceRead": false
+  },
+  {
+   "term": "Astronomical unit",
+   "symbol": "au",
+   "unit": "m",
+   "discipline": "Astrodynamics",
+   "definition": "Defined length of exactly 149,597,870,700 m, close to the mean distance between Earth and the Sun.",
+   "usedFor": "Heliocentric distance readouts.",
+   "source": "NASA, Basics of Space Flight Glossary",
+   "url": "https://science.nasa.gov/learn/basics-of-space-flight/glossary",
+   "sourceRead": true
+  },
+  {
+   "term": "One-way light time",
+   "symbol": "OWLT",
+   "unit": "s",
+   "discipline": "Astrodynamics",
+   "definition": "Time an electromagnetic signal takes to travel from transmitter to receiver.",
+   "usedFor": "Delay on optical power links, commands and shutdown requests.",
+   "source": "NASA, Basics of Space Flight Glossary",
+   "url": "https://science.nasa.gov/learn/basics-of-space-flight/glossary",
+   "sourceRead": true
+  },
+  {
+   "term": "Specific impulse",
+   "symbol": "I_sp",
+   "unit": "s",
+   "discipline": "Propulsion",
+   "definition": "Impulse delivered per unit weight of propellant at standard gravity. Multiplied by standard gravity, it gives effective exhaust velocity.",
+   "usedFor": "Argon consumption of the collector's Hall thrusters.",
+   "source": "NASA, Basics of Space Flight Glossary",
+   "url": "https://science.nasa.gov/learn/basics-of-space-flight/glossary",
+   "sourceRead": true
+  },
+  {
+   "term": "Effective exhaust velocity",
+   "symbol": "v_e",
+   "unit": "m/s",
+   "discipline": "Propulsion",
+   "definition": "Thrust divided by propellant mass flow rate.",
+   "usedFor": "Rocket-equation input, derived from specific impulse.",
+   "source": "NASA Glenn, Specific Impulse",
+   "url": "https://www.grc.nasa.gov/WWW/BGH/specimp.html",
+   "sourceRead": false
+  },
+  {
+   "term": "Characteristic velocity (c-star)",
+   "symbol": "c*",
+   "unit": "m/s",
+   "discipline": "Propulsion",
+   "definition": "Combustion performance measure: chamber pressure times throat area, divided by propellant mass flow rate. It is not a mission velocity increment.",
+   "usedFor": "Chemical engines only; never a synonym for delta-v in this project.",
+   "source": "Common textbook meaning, no page checked",
+   "url": null,
+   "sourceRead": false
+  },
+  {
+   "term": "Rocket equation",
+   "discipline": "Propulsion",
+   "definition": "Tsiolkovsky relation: ideal velocity increment equals effective exhaust velocity times the natural logarithm of initial over final mass.",
+   "usedFor": "Computes the argon load of each collector.",
+   "source": "NASA Glenn, Guide to Rockets",
+   "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/guide-to-rockets/",
+   "sourceRead": false
+  },
+  {
+   "term": "Thrust-to-weight ratio",
+   "symbol": "T/W",
+   "discipline": "Propulsion",
+   "definition": "Thrust divided by vehicle weight at a stated gravity. It must exceed one for vertical lift-off.",
+   "usedFor": "Lift-off performance; far below one for electric propulsion.",
+   "source": "NASA Glenn, Guide to Rockets",
+   "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/guide-to-rockets/",
+   "sourceRead": false
+  },
+  {
+   "term": "Oxidiser-to-fuel ratio",
+   "symbol": "O/F",
+   "discipline": "Propulsion",
+   "definition": "Mass flow of oxidiser divided by mass flow of fuel, also called the mixture ratio.",
+   "usedFor": "Splits launch propellant demand into liquid oxygen and methane.",
+   "source": "Common textbook meaning, no page checked",
+   "url": null,
+   "sourceRead": false
+  },
+  {
+   "term": "Hall thruster",
+   "discipline": "Propulsion",
+   "definition": "Electric thruster in which a radial magnetic field traps electrons and an axial electric field accelerates ions to produce thrust.",
+   "usedFor": "Argon thruster pods on every collector spacecraft.",
+   "source": "University of Michigan and NASA, IEPC-2017-228",
+   "url": "https://pepl.engin.umich.edu/pdf/IEPC-2017-228.pdf",
+   "sourceRead": false
+  },
+  {
+   "term": "Total thruster efficiency",
+   "symbol": "η_T",
+   "discipline": "Propulsion",
+   "definition": "Jet kinetic power divided by electrical power supplied to the thruster.",
+   "usedFor": "Tells how much of the electric power of the argon engines becomes push. We use about half.",
+   "source": "University of Michigan and NASA, IEPC-2017-228",
+   "url": "https://pepl.engin.umich.edu/pdf/IEPC-2017-228.pdf",
+   "sourceRead": false
+  },
+  {
+   "term": "Propellant",
+   "discipline": "Propulsion",
+   "definition": "Mass expelled to produce thrust. In chemical rockets it comprises fuel and oxidiser; in electric propulsion it is one working gas.",
+   "usedFor": "Methane and oxygen at launch; argon on the collector.",
+   "source": "NASA Glenn, Guide to Rockets",
+   "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/guide-to-rockets/",
+   "sourceRead": false
+  },
+  {
+   "term": "Hot staging",
+   "discipline": "Propulsion",
+   "definition": "Stage separation in which upper-stage engines ignite before the lower stage has fully separated, avoiding a coast without thrust.",
+   "usedFor": "Separation event in the launch sequence.",
+   "source": "Common textbook meaning, no page checked",
+   "url": null,
+   "sourceRead": false
+  },
+  {
+   "term": "Main engine cut-off",
+   "symbol": "MECO",
+   "discipline": "Propulsion",
+   "definition": "Commanded shutdown of a stage's main engines at the end of powered flight. With hot staging, some engines may stay lit.",
+   "usedFor": "Event marker in the launch sequence.",
+   "source": "Common textbook meaning, no page checked",
+   "url": null,
+   "sourceRead": false
+  },
+  {
+   "term": "Gravity loss",
+   "symbol": "Δv_g",
+   "unit": "m/s",
+   "discipline": "Propulsion",
+   "definition": "Part of the propulsive velocity increment spent opposing gravity along the flight path, increasing with burn time and flight-path angle.",
+   "usedFor": "Ascent budget of the launch vehicle.",
+   "source": "Common textbook meaning, no page checked",
+   "url": null,
+   "sourceRead": false
+  },
+  {
+   "term": "Dynamic pressure",
+   "symbol": "q",
+   "unit": "Pa",
+   "discipline": "Aerodynamics",
+   "definition": "Half the product of air density and the square of airspeed; it sets the scale of aerodynamic forces.",
+   "usedFor": "Structural load indicator during ascent.",
+   "source": "NASA Glenn, Guide to Rockets",
+   "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/guide-to-rockets/",
+   "sourceRead": false
+  },
+  {
+   "term": "Maximum dynamic pressure (max q)",
+   "symbol": "q_max",
+   "unit": "Pa",
+   "discipline": "Aerodynamics",
+   "definition": "Highest dynamic pressure met during ascent, where falling air density offsets rising speed. Aerodynamic load per unit area scales with it.",
+   "usedFor": "Event marker in the launch sequence.",
+   "source": "NASA Glenn, Guide to Rockets",
+   "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/guide-to-rockets/",
+   "sourceRead": false
+  },
+  {
+   "term": "Aerodynamic drag",
+   "symbol": "D",
+   "unit": "N",
+   "discipline": "Aerodynamics",
+   "definition": "Component of aerodynamic force that opposes motion through the air: dynamic pressure times reference area times drag coefficient.",
+   "usedFor": "Losses on the way up, and how old craft in low orbit come down.",
+   "source": "NASA Glenn, Guide to Rockets",
+   "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/guide-to-rockets/",
+   "sourceRead": false
+  },
+  {
+   "term": "Standard gravitational parameter",
+   "symbol": "μ",
+   "unit": "m³/s²",
+   "discipline": "Gravitation",
+   "definition": "Product of the gravitational constant and a body's mass, usually known far more accurately than either factor.",
+   "usedFor": "Input to gravity, orbital speed and escape speed calculations.",
+   "source": "Wikipedia, Spacecraft flight dynamics",
+   "url": "https://wikipedia.com/wiki/Spacecraft_flight_dynamics",
+   "sourceRead": false
+  },
+  {
+   "term": "Local gravitational acceleration",
+   "symbol": "g",
+   "unit": "m/s²",
+   "discipline": "Gravitation",
+   "definition": "Acceleration that gravity would give an unsupported test body at a stated point: gravitational parameter divided by distance squared.",
+   "usedFor": "Readout at the camera, for the Sun's gravity only.",
+   "source": "Common textbook meaning, no page checked",
+   "url": null,
+   "sourceRead": false
+  },
+  {
+   "term": "Standard gravity",
+   "symbol": "g_0",
+   "unit": "m/s²",
+   "discipline": "Gravitation",
+   "definition": "Conventional constant of exactly 9.80665 m/s², used to express specific impulse in seconds and accelerations in g.",
+   "usedFor": "Specific impulse conversion; not Earth's local gravity.",
+   "source": "NASA Glenn, Specific Impulse",
+   "url": "https://www.grc.nasa.gov/WWW/BGH/specimp.html",
+   "sourceRead": false
+  },
+  {
+   "term": "Free fall",
+   "discipline": "Gravitation",
+   "definition": "Motion under gravity alone. An object in free fall has no apparent weight, although gravitational acceleration is not zero.",
+   "usedFor": "State of every orbiting vehicle; the gravity readout is not a felt load.",
+   "source": "Common textbook meaning, no page checked",
+   "url": null,
+   "sourceRead": false
+  },
+  {
+   "term": "Shell theorem",
+   "discipline": "Gravitation",
+   "definition": "A uniform spherical shell exerts no net gravitational force on a body inside it and acts as a point mass outside.",
+   "usedFor": "Explains why a rigid Dyson shell has no restoring force.",
+   "source": "Common textbook meaning, no page checked",
+   "url": null,
+   "sourceRead": false
+  },
+  {
+   "term": "Neutral stability",
+   "discipline": "Gravitation",
+   "definition": "Condition in which a displaced system experiences neither a restoring nor a diverging force, so any disturbance leaves a lasting drift.",
+   "usedFor": "Rigid Dyson shell relative to the Sun; it would need active control.",
+   "source": "Common textbook meaning, no page checked",
+   "url": null,
+   "sourceRead": false
+  },
+  {
+   "term": "Effective temperature",
+   "symbol": "T_eff",
+   "unit": "K",
+   "discipline": "Heliophysics",
+   "definition": "Temperature of a black body that would emit the same total radiant power per unit area as the star.",
+   "usedFor": "The 5,772 K value for the Sun; not a measured surface temperature.",
+   "source": "Common textbook meaning, no page checked",
+   "url": null,
+   "sourceRead": false
+  },
+  {
+   "term": "Photosphere",
+   "discipline": "Heliophysics",
+   "definition": "Layer from which most visible sunlight escapes, conventionally treated as the solar surface although the Sun has no solid boundary.",
+   "usedFor": "Reference level for solar radius and surface gravity.",
+   "source": "NOAA SWPC, Space Weather Glossary",
+   "url": "https://www.spaceweather.gov/content/space-weather-glossary",
+   "sourceRead": true
+  },
+  {
+   "term": "Optical depth",
+   "symbol": "τ",
+   "discipline": "Heliophysics",
+   "definition": "Dimensionless measure of attenuation along a path; transmitted intensity falls by a factor e for each unit.",
+   "usedFor": "Defines the photosphere and the depth of light in the solar model.",
+   "source": "Common textbook meaning, no page checked",
+   "url": null,
+   "sourceRead": false
+  },
+  {
+   "term": "Limb darkening",
+   "discipline": "Heliophysics",
+   "definition": "Decrease in brightness of the solar disc from centre to edge, because oblique lines of sight reach higher, cooler layers.",
+   "usedFor": "Shading of the visible solar disc.",
+   "source": "LASP, SORCE Glossary",
+   "url": "https://lasp.colorado.edu/sorce/reference/glossary/",
+   "sourceRead": true
+  },
+  {
+   "term": "Granulation",
+   "discipline": "Heliophysics",
+   "definition": "Cellular pattern of the photosphere formed by the tops of convection cells, typically about 1,000 km across and lasting minutes.",
+   "usedFor": "Fine surface texture of the Sun.",
+   "source": "ESA/NASA SOHO, Glossary",
+   "url": "https://soho.nascom.nasa.gov/explore/glossary.html",
+   "sourceRead": true
+  },
+  {
+   "term": "Supergranulation",
+   "discipline": "Heliophysics",
+   "definition": "Larger pattern of horizontal flow in cells about 30,000 km across, with magnetic flux gathered at the cell borders.",
+   "usedFor": "Large-scale surface pattern and chromospheric network.",
+   "source": "ESA/NASA SOHO, Glossary",
+   "url": "https://soho.nascom.nasa.gov/explore/glossary.html",
+   "sourceRead": true
+  },
+  {
+   "term": "Radiative zone",
+   "discipline": "Heliophysics",
+   "definition": "Layer of the solar interior, between core and tachocline, in which radiation carries energy outward.",
+   "usedFor": "Interior cutaway, from about 0.25 to 0.71 solar radii.",
+   "source": "NASA Marshall, The Solar Interior",
+   "url": "https://solarscience.msfc.nasa.gov/interior.shtml",
+   "sourceRead": true
+  },
+  {
+   "term": "Tachocline",
+   "discipline": "Heliophysics",
+   "definition": "Thin shear layer at the base of the convection zone, where near-uniform rotation below meets differential rotation above.",
+   "usedFor": "Interior cutaway, near 0.71 solar radii.",
+   "source": "NASA Marshall, The Solar Interior",
+   "url": "https://solarscience.msfc.nasa.gov/interior.shtml",
+   "sourceRead": true
+  },
+  {
+   "term": "Convection zone",
+   "discipline": "Heliophysics",
+   "definition": "Outer part of the solar interior, in which rising and sinking plasma carries most of the energy.",
+   "usedFor": "Interior cutaway, above about 0.71 solar radii.",
+   "source": "NASA Marshall, The Solar Interior",
+   "url": "https://solarscience.msfc.nasa.gov/interior.shtml",
+   "sourceRead": true
+  },
+  {
+   "term": "Differential rotation",
+   "discipline": "Heliophysics",
+   "definition": "Variation of rotation rate with latitude; the Sun's equator completes a turn faster than its polar regions.",
+   "usedFor": "Motion of sunspots and surface features.",
+   "source": "ESA/NASA SOHO, Glossary",
+   "url": "https://soho.nascom.nasa.gov/explore/glossary.html",
+   "sourceRead": true
+  },
+  {
+   "term": "Sunspot",
+   "discipline": "Heliophysics",
+   "definition": "Dark area of the photosphere where strong magnetic flux suppresses convection, leaving it cooler than its surroundings.",
+   "usedFor": "Surface features in the close solar view.",
+   "source": "NOAA SWPC, Space Weather Glossary",
+   "url": "https://www.spaceweather.gov/content/space-weather-glossary",
+   "sourceRead": true
+  },
+  {
+   "term": "Umbra and penumbra",
+   "discipline": "Heliophysics",
+   "definition": "Dark core of a sunspot, and the lighter, radially streaked zone around it.",
+   "usedFor": "Internal structure of rendered sunspots.",
+   "source": "LASP, SORCE Glossary",
+   "url": "https://lasp.colorado.edu/sorce/reference/glossary/",
+   "sourceRead": true
+  },
+  {
+   "term": "Facula",
+   "discipline": "Heliophysics",
+   "definition": "Small bright area of the photosphere above concentrated magnetic field, most visible in white light near the limb. Plural: faculae.",
+   "usedFor": "Bright patches near the limb around active regions.",
+   "source": "NOAA SWPC, Space Weather Glossary",
+   "url": "https://www.spaceweather.gov/content/space-weather-glossary",
+   "sourceRead": true
+  },
+  {
+   "term": "Plage",
+   "discipline": "Heliophysics",
+   "definition": "Bright chromospheric area in an active region, observed in spectral lines such as H-alpha and not in ordinary white light.",
+   "usedFor": "Chromospheric filter view only.",
+   "source": "NOAA SWPC, Space Weather Glossary",
+   "url": "https://www.spaceweather.gov/content/space-weather-glossary",
+   "sourceRead": true
+  },
+  {
+   "term": "Spicule",
+   "discipline": "Heliophysics",
+   "definition": "Narrow, short-lived jet of chromospheric plasma that rises to about 10,000 km and lasts several minutes.",
+   "usedFor": "Fringe at the solar limb.",
+   "source": "ESA/NASA SOHO, Glossary",
+   "url": "https://soho.nascom.nasa.gov/explore/glossary.html",
+   "sourceRead": true
+  },
+  {
+   "term": "Prominence and filament",
+   "discipline": "Heliophysics",
+   "definition": "One structure, two viewing geometries: cool dense plasma held by magnetic field, bright beyond the limb and dark against the disc.",
+   "usedFor": "Label according to background: prominence at the limb, filament on the disc.",
+   "source": "ESA/NASA SOHO, Glossary",
+   "url": "https://soho.nascom.nasa.gov/explore/glossary.html",
+   "sourceRead": true
+  },
+  {
+   "term": "Coronal loop",
+   "discipline": "Heliophysics",
+   "definition": "Bright arch of hot plasma that follows closed magnetic field lines rooted in the photosphere.",
+   "usedFor": "Structures above active regions in the extreme-ultraviolet view.",
+   "source": "NOAA SWPC, Space Weather Glossary",
+   "url": "https://www.spaceweather.gov/content/space-weather-glossary",
+   "sourceRead": true
+  },
+  {
+   "term": "Coronal hole",
+   "discipline": "Heliophysics",
+   "definition": "Region of low coronal density and open magnetic field, dark in extreme ultraviolet and X-rays, from which fast solar wind escapes.",
+   "usedFor": "Corona rendering and solar wind sources.",
+   "source": "NOAA SWPC, Space Weather Glossary",
+   "url": "https://www.spaceweather.gov/content/space-weather-glossary",
+   "sourceRead": true
+  },
+  {
+   "term": "Helmet streamer",
+   "discipline": "Heliophysics",
+   "definition": "Bright, tapering coronal structure with closed magnetic arches at its base and a long stalk extending outward.",
+   "usedFor": "White-light corona, as at a total eclipse.",
+   "source": "NOAA SWPC, Space Weather Glossary",
+   "url": "https://www.spaceweather.gov/content/space-weather-glossary",
+   "sourceRead": true
+  },
+  {
+   "term": "Solar wind",
+   "discipline": "Heliophysics",
+   "definition": "Continuous outflow of coronal plasma and embedded magnetic field through the heliosphere.",
+   "usedFor": "Environment load on collectors; its pressure is far below radiation pressure.",
+   "source": "NOAA SWPC, Space Weather Glossary",
+   "url": "https://www.spaceweather.gov/content/space-weather-glossary",
+   "sourceRead": true
+  },
+  {
+   "term": "Parker spiral",
+   "discipline": "Heliophysics",
+   "definition": "Mean shape of the interplanetary magnetic field, wound into a spiral as the rotating Sun releases a radial solar wind.",
+   "usedFor": "Magnetic field overlay beyond the corona.",
+   "source": "NASA, The Heliopedia",
+   "url": "https://science.nasa.gov/reference/the-heliopedia/",
+   "sourceRead": true
+  },
+  {
+   "term": "Alfvén surface",
+   "discipline": "Heliophysics",
+   "definition": "Boundary where outflow speed first exceeds the Alfvén speed, so magnetic disturbances can no longer travel back to the Sun.",
+   "usedFor": "Outer boundary of the corona in the solar model.",
+   "source": "NASA, The Heliopedia",
+   "url": "https://science.nasa.gov/reference/the-heliopedia/",
+   "sourceRead": true
+  },
+  {
+   "term": "Coronal mass ejection",
+   "symbol": "CME",
+   "discipline": "Heliophysics",
+   "definition": "Large eruption that expels plasma and magnetic field from the corona into interplanetary space. Distinct from a solar flare.",
+   "usedFor": "Space weather alerts and spacecraft operating rules.",
+   "source": "NOAA SWPC, Space Weather Glossary",
+   "url": "https://www.spaceweather.gov/content/space-weather-glossary",
+   "sourceRead": true
+  },
+  {
+   "term": "Solar flare",
+   "discipline": "Heliophysics",
+   "definition": "Sudden release of magnetic energy in the solar atmosphere, emitting radiation across the spectrum for minutes to hours.",
+   "usedFor": "Space weather alerts; not a synonym for coronal mass ejection.",
+   "source": "NOAA SWPC, Space Weather Glossary",
+   "url": "https://www.spaceweather.gov/content/space-weather-glossary",
+   "sourceRead": true
+  },
+  {
+   "term": "Areal density",
+   "symbol": "σ",
+   "unit": "kg/m²",
+   "discipline": "Spacecraft systems",
+   "definition": "Mass per unit area of a surface or structure. State whether structure, bus and propellant are included.",
+   "usedFor": "Dry value of the collector, including structure and bus, excluding argon.",
+   "source": "Abiri et al. (Caltech), arXiv 2206.08373",
+   "url": "https://arxiv.org/abs/2206.08373",
+   "sourceRead": false
+  },
+  {
+   "term": "Solar radiation pressure",
+   "symbol": "P",
+   "unit": "Pa",
+   "discipline": "Spacecraft systems",
+   "definition": "Force per unit area from sunlight: irradiance divided by light speed for full absorption, twice that for ideal reflection.",
+   "usedFor": "Disturbance force on each collector, distinct from solar wind pressure.",
+   "source": "Radiation Pressure on a Diffractive Sailcraft, arXiv 1703.02940",
+   "url": "https://arxiv.org/pdf/1703.02940",
+   "sourceRead": false
+  },
+  {
+   "term": "Lightness number",
+   "symbol": "β",
+   "discipline": "Spacecraft systems",
+   "definition": "Ratio of solar radiation pressure acceleration to local solar gravitational acceleration. It does not depend on distance from the Sun.",
+   "usedFor": "Shows that the collector orbits, and is not held up by light.",
+   "source": "Wikipedia, Solar sail",
+   "url": "https://Wikipedia.com/wiki/Solar_sail",
+   "sourceRead": false
+  },
+  {
+   "term": "Spacecraft bus",
+   "discipline": "Spacecraft systems",
+   "definition": "Part of a spacecraft that supplies structure, power distribution, control, communications and thermal services to the payload.",
+   "usedFor": "Central hub of the collector spacecraft.",
+   "source": "Common textbook meaning, no page checked",
+   "url": null,
+   "sourceRead": false
+  },
+  {
+   "term": "Equilibrium temperature",
+   "symbol": "T_eq",
+   "unit": "K",
+   "discipline": "Spacecraft systems",
+   "definition": "Steady temperature at which radiated power, exported power and absorbed power balance.",
+   "usedFor": "Two-sided flat-plate estimate for the collector film.",
+   "source": "Project calculation, sim/js/model.js",
+   "url": null,
+   "sourceRead": false
+  },
+  {
+   "term": "Rigid-shell membrane stress",
+   "symbol": "σ_c",
+   "unit": "Pa",
+   "discipline": "Spacecraft systems",
+   "definition": "Compressive stress in a thin, static, self-supporting spherical shell under the Sun's gravity: density times gravitational parameter over twice the radius.",
+   "usedFor": "Demonstrates that a rigid Dyson sphere is not feasible.",
+   "source": "Project calculation, sim/js/model.js",
+   "url": null,
+   "sourceRead": false
+  },
+  {
+   "term": "Compressive yield strength",
+   "symbol": "σ_y",
+   "unit": "Pa",
+   "discipline": "Spacecraft systems",
+   "definition": "Compressive stress at which a material begins permanent deformation. A thin shell normally buckles at a much lower stress.",
+   "usedFor": "Compared with the calculated shell stress; a material property, not a load.",
+   "source": "Common textbook meaning, no page checked",
+   "url": null,
+   "sourceRead": false
+  },
+  {
+   "term": "Dyson swarm",
+   "discipline": "Space power",
+   "definition": "Very large set of independently orbiting collectors that intercept part of a star's output. Unlike a Dyson shell, it is not rigid.",
+   "usedFor": "The idea behind the project. Our steps build only the very first part.",
+   "source": "Wright (2020), Dyson Spheres",
+   "url": "https://arxiv.org/abs/2006.16734",
+   "sourceRead": false
+  },
+  {
+   "term": "Irradiance",
+   "symbol": "E",
+   "unit": "W/m²",
+   "discipline": "Space power",
+   "definition": "Radiant power arriving per unit area of a surface, from all directions above it.",
+   "usedFor": "Solar input at the collector and at the camera distance.",
+   "source": "LASP, SORCE Glossary",
+   "url": "https://lasp.colorado.edu/sorce/reference/glossary/",
+   "sourceRead": true
+  },
+  {
+   "term": "Total solar irradiance",
+   "symbol": "TSI",
+   "unit": "W/m²",
+   "discipline": "Space power",
+   "definition": "Solar power over all wavelengths per unit area normal to the rays, outside the atmosphere; about 1,361 W/m² at 1 au.",
+   "usedFor": "Sizing input at Earth's distance.",
+   "source": "LASP, SORCE Glossary",
+   "url": "https://lasp.colorado.edu/sorce/reference/glossary/",
+   "sourceRead": true
+  },
+  {
+   "term": "Radiance",
+   "symbol": "L",
+   "unit": "W/(m²·sr)",
+   "discipline": "Space power",
+   "definition": "Radiant power per unit projected area per unit solid angle. For an extended source it does not fall with distance.",
+   "usedFor": "Rendered brightness of the solar disc; relative values, not absolute.",
+   "source": "Common textbook meaning, no page checked",
+   "url": null,
+   "sourceRead": false
+  },
+  {
+   "term": "Photovoltaic conversion efficiency",
+   "symbol": "η_PV",
+   "discipline": "Space power",
+   "definition": "Electrical output divided by incident solar power, at stated spectrum and temperature. State whether it applies to cell, module or array.",
+   "usedFor": "Sunlight-to-electricity step of the power chain, at array level.",
+   "source": "Abiri et al. (Caltech), arXiv 2206.08373",
+   "url": "https://arxiv.org/abs/2206.08373",
+   "sourceRead": false
+  },
+  {
+   "term": "Laser wall-plug efficiency",
+   "symbol": "η_WP",
+   "discipline": "Space power",
+   "definition": "Optical output power divided by electrical input power, including driver losses when stated.",
+   "usedFor": "Electricity-to-light step on the collector spacecraft.",
+   "source": "Common textbook meaning, no page checked",
+   "url": null,
+   "sourceRead": false
+  },
+  {
+   "term": "Laser power converter",
+   "symbol": "LPC",
+   "discipline": "Space power",
+   "definition": "Photovoltaic device with a band gap matched to one laser wavelength, so its efficiency can exceed that under sunlight.",
+   "usedFor": "Light-to-electricity step at the relay station.",
+   "source": "Fraunhofer ISE, press release 12/2021",
+   "url": "https://www.ise.fraunhofer.de/en/press-media/press-releases/2021/record-efficiency-68-9-percent-for-gaas-thin-film-photovoltaic-cell.html",
+   "sourceRead": false
+  },
+  {
+   "term": "Coherent phased array",
+   "discipline": "Space power",
+   "definition": "Antenna of many elements with controlled relative phase, whose combined wavefront can be focused and steered without mechanical motion.",
+   "usedFor": "Relay station transmitter at 5.8 GHz.",
+   "source": "Mankins, SPS-ALPHA, NASA NIAC 2011 Phase I report",
+   "url": "https://www.nasa.gov/sites/default/files/atoms/files/niac_2011_phasei_mankins_spsalpha_tagged.pdf",
+   "sourceRead": false
+  },
+  {
+   "term": "Retrodirective pilot beam",
+   "discipline": "Space power",
+   "definition": "Low-power signal sent from the receiver; the transmitter conjugates its measured phase to return power towards the source.",
+   "usedFor": "Beam pointing and loss-of-signal shutdown at each rectenna.",
+   "source": "Mankins, SPS-ALPHA, NASA NIAC 2011 Phase I report",
+   "url": "https://www.nasa.gov/sites/default/files/atoms/files/niac_2011_phasei_mankins_spsalpha_tagged.pdf",
+   "sourceRead": false
+  },
+  {
+   "term": "Rectenna",
+   "discipline": "Space power",
+   "definition": "Rectifying antenna: elements that receive microwave power and convert it directly to direct current.",
+   "usedFor": "Ground receiving site; conversion to grid alternating current is separate.",
+   "source": "Mankins, SPS-ALPHA, NASA NIAC 2011 Phase I report",
+   "url": "https://www.nasa.gov/sites/default/files/atoms/files/niac_2011_phasei_mankins_spsalpha_tagged.pdf",
+   "sourceRead": false
+  },
+  {
+   "term": "Beam collection efficiency",
+   "symbol": "BCE",
+   "discipline": "Space power",
+   "definition": "Fraction of radiated beam power that falls on the receiving aperture, set by diffraction, aperture taper, pointing and receiver size.",
+   "usedFor": "Optical link and microwave path steps, before absorption losses.",
+   "source": "Mankins, SPS-ALPHA, NASA NIAC 2011 Phase I report",
+   "url": "https://www.nasa.gov/sites/default/files/atoms/files/niac_2011_phasei_mankins_spsalpha_tagged.pdf",
+   "sourceRead": false
+  },
+  {
+   "term": "First-null beam diameter",
+   "symbol": "d",
+   "unit": "m",
+   "discipline": "Space power",
+   "definition": "Diameter of the first dark ring of a uniformly illuminated circular aperture's diffraction pattern: 2.44 times wavelength times range over aperture.",
+   "usedFor": "Beam spot calculation; about 84% of the power falls inside.",
+   "source": "Abiri et al. (Caltech), arXiv 2206.08373",
+   "url": "https://arxiv.org/abs/2206.08373",
+   "sourceRead": false
+  },
+  {
+   "term": "Power flux density",
+   "symbol": "S",
+   "unit": "W/m²",
+   "discipline": "Space power",
+   "definition": "Electromagnetic power crossing unit area normal to propagation.",
+   "usedFor": "Beam-centre limit and public exposure limit at the rectenna.",
+   "source": "ICNIRP RF Guidelines 2020",
+   "url": "https://www.icnirp.org/cms/upload/publications/ICNIRPrfgdl2020.pdf",
+   "sourceRead": false
+  },
+  {
+   "term": "Technology readiness level",
+   "symbol": "TRL",
+   "discipline": "Programme and safety",
+   "definition": "Nine-point scale of technical maturity, from observed basic principles at 1 to proven operational use at 9.",
+   "usedFor": "Maturity of each power chain step and critical technology.",
+   "source": "NASA Systems Engineering Handbook, Appendix B",
+   "url": "https://www.nasa.gov/reference/appendix-b-glossary",
+   "sourceRead": true
+  },
+  {
+   "term": "Key decision point",
+   "symbol": "KDP",
+   "discipline": "Programme and safety",
+   "definition": "Formal event at which the decision authority judges whether a programme may enter its next life-cycle phase.",
+   "usedFor": "The vote before each new step.",
+   "source": "NASA Systems Engineering Handbook, Appendix B",
+   "url": "https://www.nasa.gov/reference/appendix-b-glossary",
+   "sourceRead": true
+  },
+  {
+   "term": "Critical path",
+   "discipline": "Programme and safety",
+   "definition": "Longest chain of dependent activities in a schedule. It fixes the earliest finish, and slippage on it delays completion.",
+   "usedFor": "Schedule view managed by the programme manager.",
+   "source": "NASA/SP-2016-6105 Rev 2, Systems Engineering Handbook",
+   "url": "https://www.nasa.gov/sites/default/files/atoms/files/nasa_systems_engineering_handbook_0.pdf",
+   "sourceRead": false
+  },
+  {
+   "term": "Work breakdown structure",
+   "symbol": "WBS",
+   "discipline": "Programme and safety",
+   "definition": "Product-based hierarchy that divides the whole project scope into manageable elements.",
+   "usedFor": "Basis for the team list, workforce and procurement list.",
+   "source": "NASA Systems Engineering Handbook, Appendix B",
+   "url": "https://www.nasa.gov/reference/appendix-b-glossary",
+   "sourceRead": true
+  },
+  {
+   "term": "Margin",
+   "discipline": "Programme and safety",
+   "definition": "Allowance held above the expected value of mass, power, cost or schedule to cover uncertainty.",
+   "usedFor": "Collector mass and argon budgets, and the schedule.",
+   "source": "NASA Systems Engineering Handbook, Appendix B",
+   "url": "https://www.nasa.gov/reference/appendix-b-glossary",
+   "sourceRead": true
+  },
+  {
+   "term": "Hazard",
+   "discipline": "Programme and safety",
+   "definition": "Existing or potential condition that could lead to an accident. It is a condition, not the accident itself.",
+   "usedFor": "Entries in the safety register.",
+   "source": "ECSS-Q-ST-40-02C, Hazard analysis",
+   "url": "https://ecss-reader.pages.dev/docs/standards/product-assurance/ECSS-Q-ST-40-02C",
+   "sourceRead": true
+  },
+  {
+   "term": "Hazard severity",
+   "discipline": "Programme and safety",
+   "definition": "Ranking of the worst credible consequence of a hazard: catastrophic, critical, marginal or negligible in ECSS usage.",
+   "usedFor": "One axis of the risk matrix.",
+   "source": "ECSS-Q-ST-40-02C, Hazard analysis",
+   "url": "https://ecss-reader.pages.dev/docs/standards/product-assurance/ECSS-Q-ST-40-02C",
+   "sourceRead": true
+  },
+  {
+   "term": "Likelihood",
+   "discipline": "Programme and safety",
+   "definition": "Estimated chance that a stated consequence occurs within a stated scope or period, given as a probability or a ranked level.",
+   "usedFor": "The other axis of the risk matrix.",
+   "source": "NASA NPR 8000.4C, Agency Risk Management",
+   "url": "https://soma.larc.nasa.gov/STP/DYNAMIC/pdf_files/NPR%208000.4C%20AgencyRiskMngmt.pdf",
+   "sourceRead": false
+  },
+  {
+   "term": "Residual risk",
+   "discipline": "Programme and safety",
+   "definition": "Risk that remains after reduction measures have been applied, and that the responsible authority must formally accept.",
+   "usedFor": "Final column of the risk register.",
+   "source": "ECSS-S-ST-00-01C Rev.1, Glossary of terms",
+   "url": "https://ecss.nl/wp-content/uploads/2023/10/ECSS-S-ST-00-01C_Rev.1%2811October2023%29.pdf",
+   "sourceRead": true
+  },
+  {
+   "term": "Single point failure",
+   "symbol": "SPF",
+   "discipline": "Programme and safety",
+   "definition": "Failure of one item that alone causes unrecoverable loss of the function or product.",
+   "usedFor": "Design reviews of deployment, pointing and relay equipment.",
+   "source": "ECSS-S-ST-00-01C Rev.1, Glossary of terms",
+   "url": "https://ecss.nl/wp-content/uploads/2023/10/ECSS-S-ST-00-01C_Rev.1%2811October2023%29.pdf",
+   "sourceRead": true
+  },
+  {
+   "term": "Uncrewed servicing vehicle (Steward)",
+   "discipline": "Spacecraft systems",
+   "definition": "Robotic spacecraft that inspects, repairs and replaces units on collectors. It carries manipulators, tools and spare units, and has no crew accommodation.",
+   "usedFor": "Repairs at the balance point, watched from control rooms on Earth.",
+   "source": "Project definition, HARDWARE.md",
+   "url": null,
+   "sourceRead": true
+  },
+  {
+   "term": "Scale figure (David)",
+   "discipline": "Programme and safety",
+   "definition": "Human figure 1.75 m tall, shown beside hardware to convey size. The same figure represents a control-room operator on Earth, never a crew member.",
+   "usedFor": "Size comparison beside spacecraft, and operator in the Earth control room view.",
+   "source": "Project definition, HARDWARE.md",
+   "url": null,
+   "sourceRead": true
+  },
+  {
+   "term": "Arc One",
+   "discipline": "Words on this site",
+   "definition": "The name of the whole project.",
+   "usedFor": "Not the name of one collector, and not the name of the arc.",
+   "source": "Our own words",
+   "url": null,
+   "sourceRead": false
+  },
+  {
+   "term": "Leaf",
+   "discipline": "Words on this site",
+   "definition": "Our name for one collector: a film of 245 by 245 m with a hub in the middle.",
+   "usedFor": "As big as eight football pitches, 12.3 t without argon.",
+   "source": "Our own words",
+   "url": null,
+   "sourceRead": false
+  },
+  {
+   "term": "Collector",
+   "discipline": "Words on this site",
+   "definition": "A spacecraft that catches sunlight with a large, thin film.",
+   "usedFor": "See Leaf.",
+   "source": "Our own words",
+   "url": null,
+   "sourceRead": false
+  },
+  {
+   "term": "The cloud",
+   "discipline": "Words on this site",
+   "definition": "The group of collectors at the balance point. First 24, later perhaps about 5,000.",
+   "usedFor": "Steps 4 and 5 of the plan.",
+   "source": "Our own words",
+   "url": null,
+   "sourceRead": false
+  },
+  {
+   "term": "The arc",
+   "discipline": "Words on this site",
+   "definition": "Two groups of collectors on Earth’s path round the Sun, 21 to 26 million km ahead of us and behind us.",
+   "usedFor": "A later step. It is not solved and has no date.",
+   "source": "Our own words",
+   "url": null,
+   "sourceRead": false
+  },
+  {
+   "term": "Balance point (L1)",
+   "discipline": "Words on this site",
+   "definition": "A place 1.5 million km from Earth towards the Sun. A spacecraft there goes round the Sun together with the Earth. It is like the top of a hill: without small pushes a craft slowly rolls away.",
+   "usedFor": "The working place of our first collectors. With the push of sunlight on the film it moves to about 1.59 million km.",
+   "source": "Calculated, design book page 12.6",
+   "url": null,
+   "sourceRead": false
+  },
+  {
+   "term": "Low Earth orbit",
+   "discipline": "Words on this site",
+   "definition": "Orbits up to about 2,000 km high. Most satellites and old scrap are there.",
+   "usedFor": "We cross it folded, in about an hour.",
+   "source": "Our own words",
+   "url": null,
+   "sourceRead": false
+  },
+  {
+   "term": "Rocket",
+   "discipline": "Words on this site",
+   "definition": "The machine that carries the package from the ground to 350 km.",
+   "usedFor": "We would buy it. No rocket for two collectors is ready today.",
+   "source": "Our own words",
+   "url": null,
+   "sourceRead": false
+  },
+  {
+   "term": "Nose cone",
+   "discipline": "Words on this site",
+   "definition": "The pointed cover on top of a rocket. It protects the load from the air and then falls away.",
+   "usedFor": "It falls away after about 4 minutes.",
+   "source": "Our own words",
+   "url": null,
+   "sourceRead": false
+  },
+  {
+   "term": "Kick stage",
+   "discipline": "Words on this site",
+   "definition": "A small rocket stage that carries the package from the first orbit to a higher one.",
+   "usedFor": "From 350 km to 2,000 km in about an hour. We would buy it.",
+   "source": "Our own words",
+   "url": null,
+   "sourceRead": false
+  },
+  {
+   "term": "Release ring",
+   "discipline": "Words on this site",
+   "definition": "The ring that holds the collector to the kick stage. One ring moves all the hooks together, so that the collector does not start to turn.",
+   "usedFor": "24 hooks and 12 push springs in our design. Not built or tested.",
+   "source": "Arc One design book",
+   "url": null,
+   "sourceRead": false
+  },
+  {
+   "term": "Small sail",
+   "discipline": "Words on this site",
+   "definition": "A small piece of film, 49 by 49 m, that opens first.",
+   "usedFor": "It makes the power for the argon engines on the way up. The large film stays rolled.",
+   "source": "Our own words",
+   "url": null,
+   "sourceRead": false
+  },
+  {
+   "term": "Spiral",
+   "discipline": "Words on this site",
+   "definition": "A path that goes round and round and gets a little wider each time.",
+   "usedFor": "The engines push for about 80 days, about 276 turns round the Earth.",
+   "source": "Calculated: pull of the Earth only",
+   "url": null,
+   "sourceRead": false
+  },
+  {
+   "term": "Argon engine",
+   "discipline": "Words on this site",
+   "definition": "A small electric engine. It makes argon gas electric and shoots it out very fast. The push is tiny but lasts for months.",
+   "usedFor": "Each collector has 88 of them, together 15 N. That is like the weight of 1.5 litres of water.",
+   "source": "Our own words",
+   "url": null,
+   "sourceRead": false
+  },
+  {
+   "term": "Argon",
+   "discipline": "Words on this site",
+   "definition": "A gas from the air we breathe. It does not burn.",
+   "usedFor": "The engines shoot it out to move. Each collector carries 4.7 t.",
+   "source": "Our own words",
+   "url": null,
+   "sourceRead": false
+  },
+  {
+   "term": "Boom",
+   "discipline": "Words on this site",
+   "definition": "A long, light arm that pulls the film open.",
+   "usedFor": "Four for each collector, 173 m long. They roll up flat like a tape measure.",
+   "source": "Our own words",
+   "url": null,
+   "sourceRead": false
+  },
+  {
+   "term": "Spool",
+   "discipline": "Words on this site",
+   "definition": "A drum with film or cord rolled on it.",
+   "usedFor": "The film flies rolled on spools and is pulled out by the booms.",
+   "source": "Our own words",
+   "url": null,
+   "sourceRead": false
+  },
+  {
+   "term": "Film",
+   "discipline": "Words on this site",
+   "definition": "The thin sheet that turns sunlight into electricity.",
+   "usedFor": "59,987 m² on each collector.",
+   "source": "Our own words",
+   "url": null,
+   "sourceRead": false
+  },
+  {
+   "term": "Hub",
+   "discipline": "Words on this site",
+   "definition": "The middle of the collector, with engines, tanks and computers.",
+   "usedFor": "The booms start here.",
+   "source": "Our own words",
+   "url": null,
+   "sourceRead": false
+  },
+  {
+   "term": "Cooling wing",
+   "discipline": "Words on this site",
+   "definition": "A flat panel that gives heat away into space. There is no air, so heat can leave only as invisible light.",
+   "usedFor": "Eight on each collector. They open after the large film and cool the laser.",
+   "source": "Arc One design book",
+   "url": null,
+   "sourceRead": false
+  },
+  {
+   "term": "Relay",
+   "discipline": "Words on this site",
+   "definition": "A station near Earth that catches the laser light and sends the power down as microwaves.",
+   "usedFor": "The first 24 collectors need one. It is not designed yet.",
+   "source": "Our own words",
+   "url": null,
+   "sourceRead": false
+  },
+  {
+   "term": "Laser link",
+   "discipline": "Words on this site",
+   "definition": "A narrow beam of invisible light that carries power from the collector to the relay.",
+   "usedFor": "1.5 million km long. Nobody has done this yet.",
+   "source": "Our own words",
+   "url": null,
+   "sourceRead": false
+  },
+  {
+   "term": "Microwaves",
+   "discipline": "Words on this site",
+   "definition": "Radio waves, like in Wi-Fi. They pass through clouds.",
+   "usedFor": "They bring the power from the relay to a field of antennas on the ground.",
+   "source": "Our own words",
+   "url": null,
+   "sourceRead": false
+  },
+  {
+   "term": "Steward",
+   "discipline": "Words on this site",
+   "definition": "Our repair robot.",
+   "usedFor": "Two for the first 24 collectors.",
+   "source": "Our own words",
+   "url": null,
+   "sourceRead": false
+  },
+  {
+   "term": "Watt, kW, MW, GW",
+   "discipline": "Words on this site",
+   "definition": "A watt measures power, how fast energy flows. 1 kW is 1,000 watts, about half a kettle. 1 MW is 1,000 kW. 1 GW is 1,000 MW, like a large power plant.",
+   "usedFor": "One collector gives about 0.9 MW to the grid when new.",
+   "source": "Our own words",
+   "url": null,
+   "sourceRead": false
+  },
+  {
+   "term": "MWh",
+   "discipline": "Words on this site",
+   "definition": "The energy of 1 MW during one hour. A home uses a few MWh in a year.",
+   "usedFor": "Prices for electricity are given for each MWh.",
+   "source": "Our own words",
+   "url": null,
+   "sourceRead": false
+  },
+  {
+   "term": "TWh",
+   "discipline": "Words on this site",
+   "definition": "One million MWh.",
+   "usedFor": "The world makes about 31,750 TWh of electricity in a year.",
+   "source": "Project figure from Ember data",
+   "url": null,
+   "sourceRead": false
+  },
+  {
+   "term": "Perovskite",
+   "discipline": "Words on this site",
+   "definition": "A material for very thin and cheap solar cells. It still ages too fast.",
+   "usedFor": "A possible layer on our film. Thin silicon is the other way.",
+   "source": "Our own words",
+   "url": null,
+   "sourceRead": false
+  },
+  {
+   "term": "Soot",
+   "discipline": "Words on this site",
+   "definition": "Tiny black grains in smoke. High up they warm the air and can harm the ozone layer.",
+   "usedFor": "The reason for our cap of about 235 rocket flights a year.",
+   "source": "Our own words",
+   "url": null,
+   "sourceRead": false
+  },
+  {
+   "term": "Ozone layer",
+   "discipline": "Words on this site",
+   "definition": "Gas high in the air that protects us from harmful sunlight.",
+   "usedFor": "Rocket smoke could harm it.",
+   "source": "Our own words",
+   "url": null,
+   "sourceRead": false
+  },
+  {
+   "term": "Wholesale price",
+   "discipline": "Words on this site",
+   "definition": "What power companies pay for electricity, before wires and taxes.",
+   "usedFor": "We use US$48 to 95 for each MWh.",
+   "source": "IEA, Electricity 2026",
+   "url": "https://iea.org/reports/electricity-2026/prices",
+   "sourceRead": true
+  },
+  {
+   "term": "Interest",
+   "discipline": "Words on this site",
+   "definition": "What you pay to borrow money.",
+   "usedFor": "We use 5% a year in the 100-year plan. It is an assumption.",
+   "source": "Our own words",
+   "url": null,
+   "sourceRead": false
+  },
+  {
+   "term": "Break even",
+   "discipline": "Words on this site",
+   "definition": "When all the income is as large as all the cost.",
+   "usedFor": "By our sums not before 2150, and probably never from sales to Earth.",
+   "source": "Our own words",
+   "url": null,
+   "sourceRead": false
+  }
+ ]
+}

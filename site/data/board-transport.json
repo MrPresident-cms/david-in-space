@@ -1,0 +1,996 @@
+{
+ "about": "Independent design review board: transport. Kinds: sourced, calculated, assumption, unverified. Scripts: test/board/transport.py, test/board/ascent-payload.mjs; results: test/board/transport-results.json. Transfer days are powered days and exclude a phasing coast of up to one year.",
+ "date": "2026-12-23",
+ "seats": [
+  {
+   "id": "propulsion",
+   "name": "Propulsion specialist",
+   "remit": "Thruster class, specific impulse, power, plume, propellant supply and storage."
+  },
+  {
+   "id": "launch",
+   "name": "Launch systems specialist",
+   "remit": "Vehicle capability, release orbit, launch windows, range safety and abort."
+  },
+  {
+   "id": "astro",
+   "name": "Astrodynamicist",
+   "remit": "Spiral, orbital plane, attitude, debris, radiation belt transit and phasing."
+  }
+ ],
+ "trades": [
+  {
+   "topic": "Propulsion class for transfer to station",
+   "criteria": [
+    "Launched mass",
+    "Propellant supply for 110,000 collectors",
+    "Technology readiness",
+    "Transfer time",
+    "Propulsion mass"
+   ],
+   "basis": "4 MW input, 8,000 m/s class mission, 64.5 t collector without propulsion, 5.1 t adapter and margin. Specific masses and readiness levels are board assumptions.",
+   "options": [
+    {
+     "name": "Argon Hall, 2,500 s, 50%",
+     "propellantT": 28.4,
+     "launchMassT": 107.0,
+     "thrustN": 163,
+     "days": 49,
+     "trl": "9 at 4 kW; 3 to 4 at 100 kW",
+     "supply": "About 1.0 Mt in the peak year, a co-product of the same air separation plants",
+     "verdict": "Selected",
+     "note": "2.25 kg/kW assumed. Performance is flown at 4.2 kW only, according to the manufacturer.",
+     "kind": "calculated"
+    },
+    {
+     "name": "Krypton Hall, 2,567 s, 51%",
+     "propellantT": 27.5,
+     "launchMassT": 106.1,
+     "thrustN": 162,
+     "days": 49,
+     "trl": "5 at 45 kW",
+     "supply": "World output equals about 15 loads a year; the fleet needs 3.0 Mt",
+     "verdict": "Rejected: supply",
+     "note": "Saves 0.9 t. A 45 kW ground test is sourced. The mass gain cannot justify the supply problem.",
+     "kind": "calculated"
+    },
+    {
+     "name": "Xenon Hall, 2,650 s, 63%",
+     "propellantT": 28.2,
+     "launchMassT": 111.8,
+     "thrustN": 194,
+     "days": 44,
+     "trl": "5 at 100 kW",
+     "supply": "World output equals about two loads a year",
+     "verdict": "Rejected: supply",
+     "note": "The X3 laboratory thruster reached 102 kW and 5.4 N on xenon at NASA Glenn. Thruster mass was about 230 kg.",
+     "kind": "calculated"
+    },
+    {
+     "name": "Gridded ion, argon, 5,000 s, 68%",
+     "propellantT": 16.6,
+     "launchMassT": 114.2,
+     "thrustN": 111,
+     "days": 85,
+     "trl": "9 on xenon at 7 kW; 3 on argon",
+     "supply": "Argon, as above",
+     "verdict": "Rejected: mass and grid area",
+     "note": "Needs about 141 m2 of grid, or 1,400 engines of 36 cm diameter. Matches Hall mass only below 5.5 kg/kW; 7 kg/kW assumed.",
+     "kind": "calculated"
+    },
+    {
+     "name": "Applied-field MPD, argon, 3,000 s, 30%",
+     "propellantT": 24.3,
+     "launchMassT": 105.9,
+     "thrustN": 82,
+     "days": 102,
+     "trl": "3 to 4",
+     "supply": "Argon, as above",
+     "verdict": "Rejected: efficiency and life",
+     "note": "Mass is competitive on paper. Low efficiency halves thrust, and cathode life at this power remains unproven. Performance figures are assumed.",
+     "kind": "assumption + calculated"
+    },
+    {
+     "name": "VASIMR class, argon, 4,900 s, 68%",
+     "propellantT": 16.2,
+     "launchMassT": 109.8,
+     "thrustN": 113,
+     "days": 80,
+     "trl": "5",
+     "supply": "Argon, as above",
+     "verdict": "Retain as technology option",
+     "note": "Ground tests reached 5.8 N at 200 kW in runs up to 30 s. Beats Hall below about 5.4 kg/kW; superconducting magnets are required. 6 kg/kW assumed.",
+     "kind": "calculated"
+    },
+    {
+     "name": "Methane-oxygen upper stage, 370 s",
+     "propellantT": 141.8,
+     "launchMassT": 227.1,
+     "thrustN": null,
+     "days": 3,
+     "trl": "9 for the class",
+     "supply": "Methane and oxygen, as launch vehicle",
+     "verdict": "Rejected: launched mass",
+     "note": "3,551 m/s. Needs 2.1 launches per collector. It avoids long belt and debris exposure, and removes most electric propulsion. Best fallback if thruster production fails.",
+     "kind": "calculated"
+    },
+    {
+     "name": "Solar sailing on the collector membrane",
+     "propellantT": 0,
+     "launchMassT": null,
+     "thrustN": 2.4,
+     "days": 7490,
+     "trl": "3 at this size",
+     "supply": "None required",
+     "verdict": "Rejected: drag and time",
+     "note": "Lightness 0.0056. Drag at 500 km exceeds sail force. Escape takes about 20 years from 1,000 km, then about 8 years of phasing.",
+     "kind": "calculated"
+    },
+    {
+     "name": "Sail-assisted electric",
+     "propellantT": 28.3,
+     "launchMassT": 106.9,
+     "thrustN": 164,
+     "days": 49,
+     "trl": "3",
+     "supply": "Argon, as above",
+     "verdict": "Rejected for transfer",
+     "note": "The sail adds 0.5% of thrust and saves 0.12 t, but requires full deployment in low orbit. It remains useful for station-keeping by tilt control.",
+     "kind": "calculated"
+    }
+   ],
+   "choice": "Argon Hall-effect propulsion",
+   "why": "No other class combines launched mass near 107 t, industrial-scale propellant and flight heritage. Krypton and xenon fail on supply, chemical propulsion on mass, sailing on time.",
+   "changeFromBaseline": false,
+   "kind": "calculated"
+  },
+  {
+   "topic": "Specific impulse",
+   "criteria": [
+    "Launched mass",
+    "Demonstrated performance",
+    "Transfer time"
+   ],
+   "basis": "4 MW, 2.25 kg/kW. Argon efficiency above 2,500 s is an assumed curve.",
+   "options": [
+    {
+     "name": "2,500 s, 50%",
+     "propellantT": 28.4,
+     "launchMassT": 107.0,
+     "thrustN": 163,
+     "days": 49,
+     "trl": "9 at 4 kW",
+     "supply": "Argon",
+     "verdict": "Selected for design",
+     "note": "Equals the performance the manufacturer states for the flown argon unit.",
+     "kind": "calculated"
+    },
+    {
+     "name": "3,000 s, 53%",
+     "propellantT": 23.0,
+     "launchMassT": 101.6,
+     "thrustN": 145,
+     "days": 54,
+     "trl": "3",
+     "supply": "Argon",
+     "verdict": "Development target",
+     "note": "Saves 5.4 t for five more days.",
+     "kind": "calculated"
+    },
+    {
+     "name": "3,500 s, 55%",
+     "propellantT": 19.4,
+     "launchMassT": 98.0,
+     "thrustN": 129,
+     "days": 60,
+     "trl": "2 to 3",
+     "supply": "Argon",
+     "verdict": "Later upgrade",
+     "note": "Saves 9.0 t. Requires higher discharge voltage and faster wall erosion control.",
+     "kind": "calculated"
+    },
+    {
+     "name": "5,600 s at 5.1 MW, free optimum for 60 days to escape",
+     "propellantT": 12.0,
+     "launchMassT": 93.1,
+     "thrustN": 110,
+     "days": null,
+     "trl": "2",
+     "supply": "Argon",
+     "verdict": "Not credible for Hall",
+     "note": "The mass optimum lies far above Hall practice. Membrane power is cheap, so higher exhaust velocity always reduces launched mass.",
+     "kind": "calculated"
+    }
+   ],
+   "choice": "2,500 s for design; 3,000 s as funded target",
+   "why": "The baseline is not the mass optimum. It is the highest value with flight evidence. The next 1,000 s would save 9 t per collector.",
+   "changeFromBaseline": false,
+   "kind": "calculated"
+  },
+  {
+   "topic": "Propulsion power",
+   "criteria": [
+    "Launched mass",
+    "Thruster production",
+    "Time in low orbit",
+    "Orbital plane drift"
+   ],
+   "basis": "2,500 s, 350 km release, argon for 15 years of station-keeping with the link off, 250 m/s margin. Eclipse seasons add a few days.",
+   "options": [
+    {
+     "name": "4 MW",
+     "propellantT": 32.2,
+     "launchMassT": 110.8,
+     "thrustN": 163,
+     "days": 56,
+     "trl": "as above",
+     "supply": "1.13 Mt argon in peak year",
+     "verdict": "Exceeds mass allocation",
+     "note": "44 days to escape at the baseline reserve. The 107 t baseline does not carry full station-keeping argon.",
+     "kind": "calculated"
+    },
+    {
+     "name": "3 MW",
+     "propellantT": 31.4,
+     "launchMassT": 107.8,
+     "thrustN": 122,
+     "days": 73,
+     "trl": "as above",
+     "supply": "1.11 Mt argon in peak year",
+     "verdict": "Selected",
+     "note": "About 59 days to escape. Annual thruster production falls from 141 to 106 GW. About 700 collectors are below 2,000 km at peak.",
+     "kind": "calculated"
+    },
+    {
+     "name": "2 MW",
+     "propellantT": 30.7,
+     "launchMassT": 104.8,
+     "thrustN": 82,
+     "days": 107,
+     "trl": "as above",
+     "supply": "1.08 Mt argon in peak year",
+     "verdict": "Rejected",
+     "note": "About 87 days to escape. The orbital plane lags the Sun by about 70 degrees, and over 1,000 collectors occupy low orbit.",
+     "kind": "calculated"
+    }
+   ],
+   "choice": "3 MW",
+   "why": "The mass optimum is shallow. Reducing power by a quarter pays for 15 years of station-keeping argon within about 108 t, at a cost of some 13 to 15 days.",
+   "changeFromBaseline": true,
+   "kind": "calculated"
+  },
+  {
+   "topic": "Thruster number and unit size",
+   "criteria": [
+    "Ground test capability",
+    "Flight evidence",
+    "Fault tolerance",
+    "Production rate"
+   ],
+   "basis": "Counts for 4 MW, then scaled. Specific mass is assumed except at 4.2 kW.",
+   "options": [
+    {
+     "name": "952 x 4.2 kW",
+     "propellantT": null,
+     "launchMassT": null,
+     "thrustN": 163,
+     "days": null,
+     "trl": "9",
+     "supply": "33.5 million units a year",
+     "verdict": "Fallback",
+     "note": "2.0 t of thrusters. Flown unit: 170 mN, 2,500 s, 50%, 2.1 kg (manufacturer figures). Complexity lies in feed lines and cathodes.",
+     "kind": "calculated"
+    },
+    {
+     "name": "200 x 20 kW (150 at 3 MW)",
+     "propellantT": null,
+     "launchMassT": null,
+     "thrustN": 163,
+     "days": null,
+     "trl": "4 to 5",
+     "supply": "7.0 million a year; 5.3 million at 3 MW",
+     "verdict": "Selected",
+     "note": "33 mg/s per unit. Needs about 390,000 L/s of pumping at 4e-5 Torr, within existing large chambers. One failure costs 0.5 to 0.7% of thrust.",
+     "kind": "calculated"
+    },
+    {
+     "name": "40 x 100 kW (baseline)",
+     "propellantT": null,
+     "launchMassT": null,
+     "thrustN": 163,
+     "days": null,
+     "trl": "3 to 4",
+     "supply": "1.41 million a year",
+     "verdict": "Rejected as sole design",
+     "note": "166 mg/s of argon per unit needs about 1.9 million L/s at 4e-5 Torr. NASA Glenn VF-5 is rated at 700,000 L/s on xenon.",
+     "kind": "calculated"
+    },
+    {
+     "name": "20 x 200 kW",
+     "propellantT": null,
+     "launchMassT": null,
+     "thrustN": 163,
+     "days": null,
+     "trl": "2 to 3",
+     "supply": "0.70 million a year",
+     "verdict": "Rejected",
+     "note": "Test pumping doubles again. One failure costs 5% of thrust.",
+     "kind": "calculated"
+    }
+   ],
+   "choice": "150 thrusters of 20 kW in ten independent strings, plus rear station-keeping units",
+   "why": "20 kW is about the largest argon unit that existing chambers can test credibly. Losing a complete string still leaves 90% of thrust.",
+   "changeFromBaseline": true,
+   "kind": "calculated"
+  },
+  {
+   "topic": "Thruster placement and plume impingement",
+   "criteria": [
+    "Ions striking the membrane",
+    "Thrust loss",
+    "Membrane erosion",
+    "Control torque"
+   ],
+   "basis": "Monte Carlo, 2 million ions, 90% of core current within 40 degrees (assumed), 0.3 atoms sputtered per ion (assumed). Losses are upper bounds.",
+   "options": [
+    {
+     "name": "Baseline: four pods 2 m behind full membrane, thrust in the membrane plane",
+     "propellantT": null,
+     "launchMassT": null,
+     "thrustN": 83,
+     "days": null,
+     "trl": null,
+     "supply": null,
+     "verdict": "Fails",
+     "note": "49% of ions strike the membrane. Net thrust could fall from 163 to about 83 N. The +X pod would also fire into the hub. Firing rearwards avoids this, but then thrust cannot follow the velocity vector.",
+     "kind": "calculated"
+    },
+    {
+     "name": "125 m square, same pods",
+     "propellantT": null,
+     "launchMassT": null,
+     "thrustN": 89,
+     "days": null,
+     "trl": null,
+     "supply": null,
+     "verdict": "Fails",
+     "note": "46% of ions strike the membrane. Mean erosion is about 75 micrometres, against a laminate of about 25 micrometres.",
+     "kind": "calculated"
+    },
+    {
+     "name": "125 m square, thrusters canted 45 degrees",
+     "propellantT": null,
+     "launchMassT": null,
+     "thrustN": 115,
+     "days": null,
+     "trl": null,
+     "supply": null,
+     "verdict": "Poor",
+     "note": "2% impingement, but 29% cosine loss of thrust and strong local erosion.",
+     "kind": "calculated"
+    },
+    {
+     "name": "Only the +Y and -Y quadrants open; one thrust frame on the -X side",
+     "propellantT": null,
+     "launchMassT": null,
+     "thrustN": 122,
+     "days": null,
+     "trl": null,
+     "supply": null,
+     "verdict": "Selected",
+     "note": "0.14% of ions strike the membrane; mean erosion is 0.2 micrometres. Local peaks near 13 micrometres require a shield along the inner edges.",
+     "kind": "calculated"
+    }
+   ],
+   "choice": "Open one opposed quadrant pair and fire through the empty quadrant",
+   "why": "The diagonal booms leave a clear 90 degree sector for the exhaust. A single thrust frame about 8 m from the hub centre gives 253 N m of control torque.",
+   "changeFromBaseline": true,
+   "kind": "calculated"
+  },
+  {
+   "topic": "Where to deploy the full membrane",
+   "criteria": [
+    "Debris collisions",
+    "Gravity-gradient torque",
+    "Radiation belt exposure",
+    "Recovery from deployment failure"
+   ],
+   "basis": "3 MW from 350 km; 35,200 collectors a year; uniform debris density, as in the launch section.",
+   "options": [
+    {
+     "name": "Full deployment in low orbit (baseline)",
+     "propellantT": null,
+     "launchMassT": null,
+     "thrustN": null,
+     "days": null,
+     "trl": null,
+     "supply": null,
+     "verdict": "Fails",
+     "note": "About 1,600 collisions a year with objects above 10 cm. Gravity-gradient torque of 4,300 to 4,600 N m exceeds 980 N m of control.",
+     "kind": "calculated"
+    },
+    {
+     "name": "Partial to 2,000 km, then full",
+     "propellantT": null,
+     "launchMassT": null,
+     "thrustN": null,
+     "days": null,
+     "trl": null,
+     "supply": null,
+     "verdict": "Insufficient",
+     "note": "Solves drag and debris, but exposes the complete membrane to the radiation belts and to the thruster plume.",
+     "kind": "calculated"
+    },
+    {
+     "name": "18,400 m2 in two quadrants until arrival, then full deployment on station",
+     "propellantT": null,
+     "launchMassT": null,
+     "thrustN": null,
+     "days": null,
+     "trl": null,
+     "supply": null,
+     "verdict": "Selected",
+     "note": "3.8% of the membrane is exposed. About 73 to 134 collisions a year. Torque is 38 N m, and the attitude is passively stable.",
+     "kind": "calculated"
+    }
+   ],
+   "choice": "Deploy the remaining 96% on station",
+   "why": "The membrane earns nothing before arrival. Deploying early buys only drag, torque, debris risk, belt damage and plume erosion.",
+   "changeFromBaseline": true,
+   "kind": "calculated"
+  },
+  {
+   "topic": "Release altitude",
+   "criteria": [
+    "Payload",
+    "Natural decay of a failed collector",
+    "Drag"
+   ],
+   "basis": "Stowed collector, 100 m2 mean area. Atmospheric densities are recalled values for solar maximum, mean and minimum.",
+   "options": [
+    {
+     "name": "275 km",
+     "propellantT": null,
+     "launchMassT": null,
+     "thrustN": null,
+     "days": null,
+     "trl": null,
+     "supply": null,
+     "verdict": "Rejected",
+     "note": "Best payload, but a stowed failure re-enters within 1 to 4 months, too soon for rescue. Broadside drag can exceed thrust.",
+     "kind": "calculated"
+    },
+    {
+     "name": "350 km",
+     "propellantT": null,
+     "launchMassT": null,
+     "thrustN": null,
+     "days": null,
+     "trl": null,
+     "supply": null,
+     "verdict": "Selected",
+     "note": "A failed collector decays in about 0.6 to 4 years. Edge-on drag is about 0.1 to 1 N. Gains 5.6 t of payload over 500 km for 84 m/s.",
+     "kind": "calculated"
+    },
+    {
+     "name": "500 km (baseline)",
+     "propellantT": null,
+     "launchMassT": null,
+     "thrustN": null,
+     "days": null,
+     "trl": null,
+     "supply": null,
+     "verdict": "Rejected",
+     "note": "A stowed failure stays in orbit for about 8 to 300 years. Broadside drag on the full membrane averages 16 N.",
+     "kind": "calculated"
+    },
+    {
+     "name": "800 km",
+     "propellantT": null,
+     "launchMassT": null,
+     "thrustN": null,
+     "days": null,
+     "trl": null,
+     "supply": null,
+     "verdict": "Rejected",
+     "note": "Costs 19 t of payload, enters the densest debris region, and failures never decay on a useful timescale.",
+     "kind": "calculated"
+    }
+   ],
+   "choice": "350 km, with thrust within one day",
+   "why": "Lower release increases payload and lets the atmosphere remove failures. Raising the launch vehicle further wastes propellant that the thrusters use seven times more effectively.",
+   "changeFromBaseline": true,
+   "kind": "calculated"
+  },
+  {
+   "topic": "Orbital plane",
+   "criteria": [
+    "Payload",
+    "Sunlight with thrust along the velocity vector",
+    "Launch windows"
+   ],
+   "basis": "Simulator launch vehicle, 120 t ship dry mass, 30 t return reserve, 500 km target.",
+   "options": [
+    {
+     "name": "26 degree inclination, launched eastward (as simulated)",
+     "propellantT": null,
+     "launchMassT": null,
+     "thrustN": null,
+     "days": null,
+     "trl": null,
+     "supply": null,
+     "verdict": "Rejected for this geometry",
+     "note": "Payload 166 t, but the fixed membrane faces the Sun with thrust near the velocity vector for only 20 to 39% of each orbit. Transfer takes several times longer.",
+     "kind": "calculated"
+    },
+    {
+     "name": "Dawn-dusk Sun-synchronous, about 97 degrees",
+     "propellantT": null,
+     "launchMassT": null,
+     "thrustN": null,
+     "days": null,
+     "trl": null,
+     "supply": null,
+     "verdict": "Selected",
+     "note": "Payload 123 t. Continuous power except during eclipse seasons. Requires polar launch sites and two short windows a day.",
+     "kind": "calculated"
+    }
+   ],
+   "choice": "Dawn-dusk Sun-synchronous, plane biased about 25 degrees ahead",
+   "why": "It is the only plane in which a fixed membrane faces the Sun while the vehicle thrusts along its velocity. The bias centres a plane lag of 49 degrees.",
+   "changeFromBaseline": true,
+   "kind": "calculated"
+  },
+  {
+   "topic": "Integrated propulsion or reusable electric tug",
+   "criteria": [
+    "Thruster production",
+    "Launched mass",
+    "Launch plane",
+    "Radiation life"
+   ],
+   "basis": "4 MW tug, 3 t structure, refuelled in low orbit, eight trips per tug. All tug masses are assumed.",
+   "options": [
+    {
+     "name": "Integrated propulsion",
+     "propellantT": 31.4,
+     "launchMassT": 107.8,
+     "thrustN": 122,
+     "days": 73,
+     "trl": "as above",
+     "supply": "5.3 million 20 kW units a year",
+     "verdict": "Selected for demonstration",
+     "note": "Simple and independent. Propulsion worth about 6.8 t is used for about two months, then becomes mostly redundant.",
+     "kind": "calculated"
+    },
+    {
+     "name": "Reusable tug to escape, light arrays",
+     "propellantT": 36.0,
+     "launchMassT": 106.4,
+     "thrustN": 163,
+     "days": 67,
+     "trl": "3",
+     "supply": "1.6 million 20 kW units a year",
+     "verdict": "Study before serial production",
+     "note": "Gimballed arrays allow low-inclination launch, worth about 34 t. Needs about 7,400 tugs, routine docking, and arrays surviving some 16 belt transits.",
+     "kind": "calculated"
+    },
+    {
+     "name": "Reusable tug, radiation-hardened arrays at 5 t/MW",
+     "propellantT": 52.5,
+     "launchMassT": 123.0,
+     "thrustN": 163,
+     "days": 101,
+     "trl": "3",
+     "supply": "1.6 million 20 kW units a year",
+     "verdict": "Marginal",
+     "note": "Array mass removes the launched-mass advantage. Low-inclination launch still compensates.",
+     "kind": "calculated"
+    }
+   ],
+   "choice": "Integrated now; tug decision before serial production",
+   "why": "A tug could reduce thruster production by about two thirds. Its case depends on array radiation life, for which no data were found in this review.",
+   "changeFromBaseline": false,
+   "kind": "assumption + calculated"
+  },
+  {
+   "topic": "Argon storage for 15 years",
+   "criteria": [
+    "Boil-off",
+    "Mass",
+    "Power"
+   ],
+   "basis": "0.7 W/m2 through insulation and 161 kJ/kg latent heat, both assumed.",
+   "options": [
+    {
+     "name": "Passive cryogenic storage (baseline)",
+     "propellantT": null,
+     "launchMassT": null,
+     "thrustN": null,
+     "days": null,
+     "trl": null,
+     "supply": null,
+     "verdict": "Fails",
+     "note": "Boil-off is about 1.3 t per tank a year. The station-keeping reserve of 3.4 t would be lost within about three years.",
+     "kind": "calculated"
+    },
+    {
+     "name": "Two actively cooled tanks for phasing and station-keeping; six passive tanks for the spiral",
+     "propellantT": null,
+     "launchMassT": null,
+     "thrustN": null,
+     "days": null,
+     "trl": null,
+     "supply": null,
+     "verdict": "Selected",
+     "note": "About 14 W of cooling at 87 K. The thrusters consume the passive tanks first. Cooler mass of order 0.1 t is assumed.",
+     "kind": "calculated"
+    }
+   ],
+   "choice": "Active cooling on two of eight tanks, enlarged from 1.75 to 1.78 m",
+   "why": "The mission holds argon for years, not weeks. The required cooling power is negligible for this spacecraft.",
+   "changeFromBaseline": true,
+   "kind": "calculated"
+  }
+ ],
+ "route": [
+  {
+   "n": 1,
+   "title": "Factory to pad",
+   "text": "The collector is folded into a package 7.9 m in diameter. It travels by sea, because 8 m loads exceed normal road and rail limits. Argon is loaded at the pad, shortly before launch.",
+   "figure": "7.9 m diameter; about 71 t dry",
+   "kind": "assumption"
+  },
+  {
+   "n": 2,
+   "title": "Lift-off",
+   "text": "A two-stage methane-oxygen vehicle carries the collector inside its payload bay. The launch azimuth is roughly south or north, over water, from a high-latitude or offshore site.",
+   "figure": "33 engines; about 5,250 t of propellant",
+   "kind": "assumption + calculated"
+  },
+  {
+   "n": 3,
+   "title": "Booster separation",
+   "text": "The first stage shuts down after about 138 seconds, at about 63 km altitude and 2.1 km/s. It returns to the launch tower. The ship continues to orbit. Values come from the simulator, eastward case.",
+   "figure": "138 s; 63 km; 2.1 km/s",
+   "kind": "calculated"
+  },
+  {
+   "n": 4,
+   "title": "Release orbit",
+   "text": "The ship reaches a dawn-dusk Sun-synchronous orbit at 350 km, not 500 km. It releases the stowed collector, then returns to the launch site when its ground track allows.",
+   "figure": "350 km; 96.85 degrees; 7.7 km/s",
+   "kind": "calculated"
+  },
+  {
+   "n": 5,
+   "title": "Checkout and first deployment",
+   "text": "Automated checks are completed while the package is compact. The booms extend to 136 m and open two opposed quadrants, 18,400 m2 in all. Failed units decay naturally or are removed by a servicing vehicle.",
+   "figure": "3.8% of the membrane; 3 MW",
+   "kind": "calculated"
+  },
+  {
+   "n": 6,
+   "title": "Climb through the debris region",
+   "text": "Thrust along the velocity vector enlarges the orbit continuously. The membrane remains edge-on to the airflow. Operators avoid tracked objects by adjusting thrust.",
+   "figure": "122 N; 2,000 km after about 7 days",
+   "kind": "calculated"
+  },
+  {
+   "n": 7,
+   "title": "Radiation belt transit",
+   "text": "The spiral crosses 1,000 to 20,000 km in about 32 days. Only the opened quadrants are exposed directly. Bare cells would lose about 28%, or 67% if the belts are three times stronger, so the open film now carries 5 µm of silica.",
+   "figure": "32 days; 5 µm silica on the open film",
+   "kind": "calculated + assumption"
+  },
+  {
+   "n": 8,
+   "title": "Escape",
+   "text": "After about 59 days the collector is no longer bound to Earth. The spiral uses about 7.0 km/s, against 3.2 km/s for an impulsive departure. High exhaust velocity still makes it far lighter in propellant.",
+   "figure": "59 days; about 25 t of argon",
+   "kind": "calculated"
+  },
+  {
+   "n": 9,
+   "title": "Phasing to station",
+   "text": "A small change in orbital period lets the collector drift 8 to 10 degrees along Earth's orbit. A second manoeuvre stops the drift. The coast lasts up to one year.",
+   "figure": "443 to 554 m/s; 6 to 12 months",
+   "kind": "calculated"
+  },
+  {
+   "n": 10,
+   "title": "Full deployment and commissioning",
+   "text": "On station, the booms extend to 495 m and the remaining quadrants open. A Steward servicing vehicle stands by. The collector tilts to 45 degrees and transmits power.",
+   "figure": "490,000 m2; 8 to 10 degrees",
+   "kind": "calculated"
+  }
+ ],
+ "questions": [
+  {
+   "q": "Is the argon Hall thruster the best choice?",
+   "seat": "propulsion",
+   "answer": "Yes, as a class. Krypton saves 0.9 t but world output covers about 15 collectors a year. Ion and VASIMR engines save argon, yet add more propulsion mass than they save under our assumptions.",
+   "verdict": "Upheld",
+   "action": "Retain argon Hall. Monitor VASIMR; it wins below about 5.4 kg/kW.",
+   "kind": "calculated"
+  },
+  {
+   "q": "Are 40 thrusters of 100 kW the right size?",
+   "seat": "propulsion",
+   "answer": "No. No 100 kW argon Hall unit was found, and existing chambers cannot test one at low pressure. Performance equal to the design is flown only at 4.2 kW, according to the manufacturer.",
+   "verdict": "Change required",
+   "action": "Use 150 units of 20 kW in ten strings, with clusters of 4.2 kW units as fallback.",
+   "kind": "calculated"
+  },
+  {
+   "q": "Where does the exhaust go?",
+   "seat": "propulsion",
+   "answer": "In the baseline, about half of it strikes the collector's own membrane. Net thrust could halve, and erosion could cut through a partly deployed film. This is the most serious fault we found.",
+   "verdict": "Change required",
+   "action": "Open only the +Y and -Y quadrants and fire through the empty -X quadrant.",
+   "kind": "calculated"
+  },
+  {
+   "q": "How does it get from Earth to space?",
+   "seat": "launch",
+   "answer": "A reusable two-stage launch vehicle carries it, folded, to low orbit in minutes. Its own electric thrusters then spiral outwards for about two months. Drifting to its station takes up to another year.",
+   "verdict": "Upheld",
+   "action": "Show both phases clearly; the rocket covers only the first 350 km.",
+   "kind": "calculated"
+  },
+  {
+   "q": "Can any existing rocket lift it?",
+   "seat": "launch",
+   "answer": "Not demonstrated. The largest payload flown is about 52 t, estimated from satellite count. The manufacturer claims more than 100 t. This mission needs the equivalent of about 142 t to 275 km at low inclination.",
+   "verdict": "Open",
+   "action": "Fly a 52 t demonstrator first, about 488 m square. Hold the 700 m design until 142 t is demonstrated.",
+   "kind": "calculated"
+  },
+  {
+   "q": "Does the simulated launch reach the correct orbit?",
+   "seat": "launch",
+   "answer": "No. The simulator launches east from 26 degrees north, but the membrane needs a dawn-dusk polar orbit. In the same simulator, polar payload falls from 166 to 123 t, which still exceeds 108 t.",
+   "verdict": "Change required",
+   "action": "Set a polar azimuth from a suitable site, 350 km altitude and 108 t payload in the simulator.",
+   "kind": "calculated"
+  },
+  {
+   "q": "Can 110 rockets a day launch into one orbital plane?",
+   "seat": "launch",
+   "answer": "Each site passes under the plane twice daily. A one degree error, four minutes, costs 134 m/s or about 9 t. Twelve pads at one site would launch 44 to 87 seconds apart.",
+   "verdict": "Open",
+   "action": "Study several parallel planes and many dispersed sites. Treat peak cadence as unproven.",
+   "kind": "calculated"
+  },
+  {
+   "q": "Is 500 km the right place to deploy?",
+   "seat": "astro",
+   "answer": "No. A failed stowed unit could remain there for decades. At 350 km it decays in roughly 0.6 to 4 years, and payload improves by 5.6 t. Full deployment is wrong at either altitude.",
+   "verdict": "Change required",
+   "action": "Release at 350 km, open 3.8% of the membrane, and deploy fully on station.",
+   "kind": "calculated"
+  },
+  {
+   "q": "Can the thrusters control a 700 m sheet near Earth?",
+   "seat": "astro",
+   "answer": "No. Gravity-gradient torque reaches about 4,300 N m at 500 km, against 980 N m available. With two quadrants open, torque is 38 N m against 253 N m, and the attitude is passively stable.",
+   "verdict": "Change required",
+   "action": "Adopt the quadrant-pair configuration with its long axis along the local vertical.",
+   "kind": "calculated"
+  },
+  {
+   "q": "What do the radiation belts do to bare solar film?",
+   "seat": "astro",
+   "answer": "We do not know well enough. The transit takes about 32 days. One review cites perovskite cells retaining over 90% of performance up to 1e14 protons/cm2, but the belt dose on bare film was not calculated.",
+   "verdict": "Open",
+   "action": "Calculate the fluence, then test film. Keep 96% stowed through the belts.",
+   "kind": "sourced + unverified"
+  },
+  {
+   "q": "Could it sail out on sunlight and need no fuel?",
+   "seat": "astro",
+   "answer": "Not from low orbit. Sunlight provides 2.4 N at most, less than drag at 500 km. Escape from 1,000 km would take about 20 years. Sail assistance saves only 0.12 t of argon.",
+   "verdict": "Upheld",
+   "action": "Use radiation pressure only for station-keeping.",
+   "kind": "calculated"
+  },
+  {
+   "q": "Why not use an ordinary rocket stage and leave in days?",
+   "seat": "propulsion",
+   "answer": "It would work and would avoid long exposure to belts and debris. However, launched mass rises from 107 to 227 t, so every collector needs 2.1 launches instead of one.",
+   "verdict": "Upheld",
+   "action": "Keep the chemical stage as contingency if thruster production falls short.",
+   "kind": "calculated"
+  },
+  {
+   "q": "Is 2,500 s the best specific impulse?",
+   "seat": "propulsion",
+   "answer": "Not for mass. Power is abundant, so the optimum lies above 5,000 s, beyond Hall practice. At 3,000 s the collector would be 5.4 t lighter, but no argon flight data were found.",
+   "verdict": "Upheld",
+   "action": "Design at 2,500 s; fund a 3,000 s development programme.",
+   "kind": "calculated"
+  },
+  {
+   "q": "Will the argon survive 15 years in the tanks?",
+   "seat": "propulsion",
+   "answer": "Not with insulation alone. Each tank would lose about 1.3 t a year. The spiral uses its share quickly, but the 3.4 t reserved for station-keeping would disappear within about three years.",
+   "verdict": "Change required",
+   "action": "Actively cool two of the eight tanks.",
+   "kind": "calculated"
+  },
+  {
+   "q": "Does the launch mass include argon for station-keeping?",
+   "seat": "astro",
+   "answer": "Only partly. The baseline reserve covers 15 years with the power link on, or about eight with it off. Full cover plus margin makes the 4 MW design 110.8 t.",
+   "verdict": "Change required",
+   "action": "Reduce power to 3 MW, which returns launch mass to 107.8 t with full cover.",
+   "kind": "calculated"
+  },
+  {
+   "q": "Which thrusters hold station once the membrane is open?",
+   "seat": "propulsion",
+   "answer": "The main frame would then fire into the membrane. Separate units must fire rearwards. Fifteen years of worst-case operation needs 86 MN s, about 14 units of 170 mN if each lasts 10,000 hours (assumed).",
+   "verdict": "Change required",
+   "action": "Add 16 rear-facing 4.2 kW units, about 34 kg of thrusters.",
+   "kind": "calculated"
+  },
+  {
+   "q": "Can the hub reject the waste heat?",
+   "seat": "propulsion",
+   "answer": "Not with conventional power processors. At 3 MW they would lose about 226 kW, against 165 kW of radiator capacity at 330 K. Direct drive from the membrane reduces this to about 46 kW.",
+   "verdict": "Change required",
+   "action": "Baseline direct drive. Demonstrate arc-free operation at about 300 V in low-orbit plasma.",
+   "kind": "calculated"
+  },
+  {
+   "q": "What if it is hit by debris on the way up?",
+   "seat": "astro",
+   "answer": "Expected collisions fall from about 2,500 to 97 a year at peak, assuming uniform density, or 134 with a realistic spread of heights. Most would puncture film, not hit the hub. The true density near 800 to 1,000 km is higher.",
+   "verdict": "Open",
+   "action": "Repeat with a debris model and require avoidance of tracked objects.",
+   "kind": "calculated"
+  },
+  {
+   "q": "Can the world build enough thrusters?",
+   "seat": "propulsion",
+   "answer": "Not today. Peak demand is 5.3 million units of 20 kW a year, or 106 GW. No production near this scale was identified. Reusable tugs could reduce the count to about 1.6 million.",
+   "verdict": "Open",
+   "action": "Decide on tugs before serial production, after array radiation tests.",
+   "kind": "calculated"
+  },
+  {
+   "q": "What if full deployment fails far from Earth?",
+   "seat": "astro",
+   "answer": "That is the price of our recommendation. A failure 21 to 26 million km away cannot be recovered quickly. Full deployment should therefore be proven first on test articles in high Earth orbit, where servicing vehicles can reach them.",
+   "verdict": "Open",
+   "action": "Fully deploy about ten test articles in high Earth orbit before committing to deployment on station.",
+   "kind": "assumption"
+  },
+  {
+   "q": "Do 700 collectors climbing through low orbit endanger other satellites?",
+   "seat": "astro",
+   "answer": "Yes. They cross the busiest Sun-synchronous altitudes, about 96 new vehicles a day at peak. All follow one plane, which limits relative speed among themselves, not against other traffic.",
+   "verdict": "Open",
+   "action": "Obtain international traffic coordination before exceeding a few launches a day.",
+   "kind": "calculated + assumption"
+  }
+ ],
+ "mustChange": [
+  {
+   "item": "Plume and deployment geometry",
+   "baseline": "Four pods behind a square membrane",
+   "proposed": "Two opposed quadrants, 18,400 m2, one -X thrust frame",
+   "effect": "Ion impingement 49% to 0.14%"
+  },
+  {
+   "item": "Full deployment",
+   "baseline": "Low orbit or 2,000 km",
+   "proposed": "On station; proven first on test articles in high Earth orbit",
+   "effect": "At 3 MW, collisions fall from about 2,500 to 97 a year"
+  },
+  {
+   "item": "Release orbit",
+   "baseline": "500 km",
+   "proposed": "350 km dawn-dusk Sun-synchronous, 96.85 degrees",
+   "effect": "5.6 t more payload; failures decay in 0.6 to 4 years"
+  },
+  {
+   "item": "Main propulsion",
+   "baseline": "4 MW, 40 x 100 kW, 163 N",
+   "proposed": "3 MW, 150 x 20 kW, 122 N, direct drive",
+   "effect": "Escape 43 to 59 days"
+  },
+  {
+   "item": "Argon and launch mass",
+   "baseline": "28.4 t; 107 t",
+   "proposed": "31.4 t; 107.8 t",
+   "effect": "15 years of station-keeping included"
+  },
+  {
+   "item": "Station-keeping",
+   "baseline": "Not separate",
+   "proposed": "16 rear 4.2 kW units; two actively cooled tanks",
+   "effect": "Prevents loss of 3.4 t reserve"
+  },
+  {
+   "item": "Launch vehicle",
+   "baseline": "100 t payload, 94 degree azimuth in the simulator",
+   "proposed": "108 t to polar 350 km, equal to 142 t at 275 km low inclination",
+   "effect": "Polar site needed"
+  }
+ ],
+ "sources": [
+  {
+   "id": "starlink-argon",
+   "label": "Flown argon Hall unit",
+   "value": "170 mN, 2,500 s, 50%, 4.2 kW, 2.1 kg",
+   "kind": "sourced",
+   "url": "https://teslanorth.com/2023/02/26/spacex-unveils-starlink-v2-mini-satellites-with-step-forward-improvements",
+   "note": "Secondary report of manufacturer figures; life not stated."
+  },
+  {
+   "id": "x3",
+   "label": "X3 Hall thruster",
+   "value": "102 kW maximum, 5.4 N, 1,800 to 2,650 s, 54 to 67%, about 230 kg, xenon",
+   "kind": "sourced",
+   "url": "https://pepl.engin.umich.edu/pdf/IEPC-2017-228.pdf",
+   "note": "Tested in NASA Glenn VF-5, 700,000 L/s on xenon. Resolves the unverified X3 entry in launch.json."
+  },
+  {
+   "id": "h9-kr",
+   "label": "45 kW krypton Hall test",
+   "value": "2,567 s, 51%, 1.84 N",
+   "kind": "sourced",
+   "url": "https://pepl.engin.umich.edu/pdf/SciTech_2023_UM.pdf",
+   "note": "Taken from launch.json; not reopened."
+  },
+  {
+   "id": "vx200",
+   "label": "VASIMR VX-200 on argon",
+   "value": "200 kW RF, 5.8 N, 4,900 s, 72%, up to 30 s",
+   "kind": "sourced",
+   "url": "https://www.adastrarocket.com/technical-papers-archives/Ben-AIAA-2012-3930-JPC.pdf",
+   "note": "68% used here after DC-to-RF loss."
+  },
+  {
+   "id": "pv-proton",
+   "label": "Perovskite proton tolerance",
+   "value": "Over 90% of performance up to 1e14 protons/cm2, 0.05 to 68 MeV",
+   "kind": "sourced",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7238692",
+   "note": "Earlier work cited by this paper; not belt-specific."
+  },
+  {
+   "id": "spiral",
+   "label": "Escape and mass calculations",
+   "value": "test/board/transport.py",
+   "kind": "calculated",
+   "url": null,
+   "note": ""
+  },
+  {
+   "id": "ascent",
+   "label": "Simulator payload limits",
+   "value": "166 t eastward, 123 t polar, 500 km, 120 t ship",
+   "kind": "calculated",
+   "url": null,
+   "note": "No payload margin included. Model vehicle, not a demonstrated capability."
+  },
+  {
+   "id": "noble",
+   "label": "World krypton and xenon output",
+   "value": "About 15 and 2 collector loads a year",
+   "kind": "calculated",
+   "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf",
+   "note": "Taken from materials.json."
+  },
+  {
+   "id": "assumed",
+   "label": "Unverified inputs",
+   "value": "Specific masses, plume shape, sputter yield, belt loss, atmospheric densities, insulation heat flux, readiness levels",
+   "kind": "assumption",
+   "url": null,
+   "note": "Verify before publication."
+  }
+ ]
+}
