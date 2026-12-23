@@ -24,15 +24,15 @@ tipQ=max(x[2] for x in hist if x[0]<70); tipM=max(x[2] for x in hist); fm120=min
 # 2. film: absorbs 85%, both faces radiate (sum of emissivities 1.70); power that leaves as light or goes to the engines is taken off
 def film(sun=G,out=0,ir=0,alb=0): return ((.85*(sun+alb)+.85*ir-out)/(1.70*sg))**.25
 ir2000=237*(6371/8371)**2
-A=245**2*.98; station=film(G*(1/.99)**2,6.9e6/A); idle=film(G*(1/.99)**2,0)
-small=film(G,.19*1361*440/620,ir2000*.35); shadow=film(0,0,ir2000*.5)
+CH=json.load(open('./design.json')); K=CH['chain']; A=CH['cells']; station=film(G*(1/.99)**2,K['gathered']*1e6/A); idle=film(G*(1/.99)**2,0)
+small=film(G,.19*1361*443/1144,ir2000*.35); shadow=film(0,0,ir2000*.5)
 # laser points on the film: heat of the small lasers, 1,600 or 400 graphite discs per m2 (10 g/m2 of graphite, about 5 um, 1500 W/mK) 
-heat=(15.5e6-6.9e6)/A
+heat=(K['used']-K['gathered'])*1e6/A
 def rise(n,kt=7.5e-3,r0=.5e-3): q=heat/n; return q/2/math.pi/kt*math.log(math.sqrt(1/n/math.pi)/r0)
 # 3. parts behind the film see its back on one side and space on the other
 behind=lambda F,Tf: (F*Tf**4)**.25
 boom=behind(.5,station); wingoff=behind(.25,station); cover=behind(.09,station)
-wing=273.15+116; wingoff=273.15-4   # chapter 7 (calc67.py) has the better sum: a wing sees the warm film with half of its view and its partner. The first sum gave 79 and -44
+wing=273.15+CH['hot']['wing']; wingoff=273.15-30   # from the one model (sizemodel.js, heat): cold strip above the wings, 85% of the light. Idle: b=196 W/m2, about -31 C
 out=dict(tip_maxq=tipQ,tip_max=tipM,free_molecular_at_115km=fm120,film_station_lasers_on=J(station),film_station_idle=J(idle),film_small_sail=J(small),film_in_shadow=J(shadow),heat_of_small_lasers_W_m2=heat,rise_400=rise(400),rise_1600=rise(1600),boom_behind_film=J(boom),wings_lasers_off=J(wingoff),wings_lasers_on=J(wing),cover=J(cover))
 r=lambda x:int(round(x))
 # part: [temperature per step], steps in the order of the simulator
