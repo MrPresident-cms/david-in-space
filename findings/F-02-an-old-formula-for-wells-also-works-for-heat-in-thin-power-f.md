@@ -1,4 +1,4 @@
-# F-02. One short formula for heat in thin power films
+# F-02. An old formula for wells also works for heat in thin power films
 
 **Label:** New use of known science  
 **State:** calculated, not tested, not reviewed  
@@ -9,7 +9,7 @@
 How many small heat sources does a thin film in space need on each m², so that no point gets too hot?
 
 ## Earlier work
-How heat spreads from a small source is well known in electronics, and good formulas exist. Caltech solved one space tile by computer. We found no tested chart for a bare film in vacuum that cools only by its own glow.
+How heat spreads from a small source is well known in electronics, and good formulas exist. Caltech solved one space tile by computer. The formula itself is not ours. Oil and water engineers use the same one for the flow to a well in the middle of a closed circle. We only show when it also holds for a bare film in vacuum that cools by its own glow.
 
 ## Result
 Rise of the hottest point above the average = q ÷ (2π · N · k · t) × [ln(R ÷ r) − ¼]. Here q is the heat on each m², N the number of heat sources on each m², k how well the metal carries heat, t its thickness, r the radius of a source, and R = 1 ÷ √(π · N) the radius of its share of the film. In 89 cases with rises of 3 to 60 K, it was between 2% too low and 18% too high against the full calculation. There is a simple check: when N · k · t is above 2 W/K for each m², the formula is right within about 7%.
@@ -24,5 +24,6 @@ With few sources on very thin metal it fails: below 0.3 W/K for each m² it can 
 Nine films with small heaters in a vacuum chamber. A miss of more than 20% against the full calculation, on the same film twice, proves it wrong. The short formula itself only counts on films above 1 W/K for each m².
 
 ## Sources
+- [PetroWiki, flow through rock to a well (title seen, not opened)](https://petrowiki.spe.org/Fluid_flow_through_permeable_media)
 - [University of Waterloo, spreading of heat, 1998](https://uwaterloo.ca/microelectronics-heat-transfer-laboratory/sites/default/files/uploads/documents/spreading_resistance_1-mhtl98-2.pdf)
 - [Caltech, light solar power satellite, 2022](https://eprints.soton.ac.uk/471530/1/2206.08373v2.pdf)

@@ -734,7 +734,7 @@ export function openStory(container, { onClose, onPick, voice = {}, reduced = ma
 
   function key(e) {
     if (e.ctrlKey || e.metaKey || e.altKey) return; const k = e.key, onBtn = e.target.closest?.('button');
-    if (k === 'Tab') { const f = [...el.querySelectorAll('button,.sv-src a')].filter(b => !b.disabled && b.offsetParent !== null), n = f.indexOf(document.activeElement); if (e.shiftKey ? n <= 0 : n === f.length - 1) { e.preventDefault(); f[e.shiftKey ? f.length - 1 : 0].focus(); } e.stopPropagation(); return; }
+    if (k === 'Tab') { const f = [...el.querySelectorAll('button,.sv-src a')].filter(b => !b.disabled && b.offsetParent !== null); if (!f.length) return; const n = f.indexOf(document.activeElement); if (e.shiftKey ? n <= 0 : n === f.length - 1) { e.preventDefault(); f[e.shiftKey ? f.length - 1 : 0].focus(); } e.stopPropagation(); return; }
     const m = { ArrowRight: 'next', ArrowLeft: 'back', PageDown: 'next', PageUp: 'back', Escape: 'close', Home: 'replay', k: 'play', r: 'say' }[k] || (k === ' ' && !onBtn ? 'play' : null);
     e.stopPropagation(); if (!m) return; e.preventDefault(); if (m === 'next' && i === last || m === 'back' && i === 0 || m === 'say' && btn('say').hidden) return; act[m]();
   }

@@ -23,7 +23,7 @@ It does not work yet. We flew the full mission 10,000 times on the computer, wit
 | P-02 | [The way there takes too long](problems/P-02-the-way-there-takes-too-long.md) | A path to the balance point in at most 35 days, with at most 0.6 t of argon and a craft of at least 12 t without argon. | robot |
 | P-03 | [No second chance at the brakes](problems/P-03-no-second-chance-at-the-brakes.md) | A plan B that still reaches the balance point when the engines start 20 days late, with at most 200 kg more. | people |
 | P-04 | [The cooling is too heavy and too hot](problems/P-04-the-cooling-is-too-heavy-and-too-hot.md) | Lose 1.1 MW with a plate of 120 °C or less and with at most 3 t for everything: wings, pipes, liquid and pumps. | robot |
-| P-05 | [The film may stick after four months in its roll](problems/P-05-the-film-may-stick-after-four-months-in-its-roll.md) | A measured number for the stick after a long, warm, tight time in the roll. At or below 0.03 J for each m² is good. Above 0.12 is bad. | people |
+| P-05 | [The film may stick in its roll](problems/P-05-the-film-may-stick-in-its-roll.md) | A measured number for the stick after a long, warm, tight time in the roll. At or below 0.03 J for each m² is good. Above 0.12 is bad. | people |
 | P-06 | [Thousands of light threads must become one](problems/P-06-thousands-of-light-threads-must-become-one.md) | A way to bring the power from the film to the frame that loses less than 5%, brings less than 1 MW of heat into the frame, and weighs less than 1 tonne. | people |
 | P-07 | [The mirror that corrects the light must work while it is warm](problems/P-07-the-mirror-that-corrects-the-light-must-work-while-it-is-war.md) | Proof from a real test, or a paper, that a correcting mirror for space keeps its shape and its strength at 45 °C for more than a year. | people |
 | P-08 | [Is the far collector worth it at all?](problems/P-08-is-the-far-collector-worth-it-at-all.md) | A job that only a swarm far from the Earth can do, with a customer and with numbers. Or a proof that there is none. | people |
@@ -36,14 +36,15 @@ Small answers that can help others. “Maybe new” means that we searched for o
 | | Finding | Label | You need |
 |---|---|---|---|
 | F-01 | [A power antenna can cool itself above a certain radio frequency](findings/F-01-a-power-antenna-can-cool-itself-above-a-certain-radio-freque.md) | Maybe new | A small lab |
-| F-02 | [One short formula for heat in thin power films](findings/F-02-one-short-formula-for-heat-in-thin-power-films.md) | New use of known science | A small lab |
-| F-03 | [The best size of a solar cell when small stones punch holes](findings/F-03-the-best-size-of-a-solar-cell-when-small-stones-punch-holes.md) | Maybe new | A lab that makes solar cells |
+| F-02 | [An old formula for wells also works for heat in thin power films](findings/F-02-an-old-formula-for-wells-also-works-for-heat-in-thin-power-f.md) | New use of known science | A small lab |
+| F-03 | [The best size of a solar cell when small stones punch holes](findings/F-03-the-best-size-of-a-solar-cell-when-small-stones-punch-holes.md) | New use of known science | A lab that makes solar cells |
 | F-04 | [A shiny film cannot hold its place with its own beam](findings/F-04-a-shiny-film-cannot-hold-its-place-with-its-own-beam.md) | Maybe new | A university optics lab |
-| F-05 | [Leave heat on the big film, not in the small frame](findings/F-05-leave-heat-on-the-big-film-not-in-the-small-frame.md) | New use of known science | Only a laptop |
-| F-06 | [Argon engines need far more gas flow than the first test suggests](findings/F-06-argon-engines-need-far-more-gas-flow-than-the-first-test-sug.md) | New use of known science | A real space lab |
-| F-07 | [Two votes are not enough to switch off a power beam](findings/F-07-two-votes-are-not-enough-to-switch-off-a-power-beam.md) | New use of known science | Only a laptop |
-| F-08 | [Carry the film folded through the crowded part of space](findings/F-08-carry-the-film-folded-through-the-crowded-part-of-space.md) | New use of known science | Only a laptop |
-| F-09 | [A folded film must be peeled along a line that is 100 times longer than the roll](findings/F-09-a-folded-film-must-be-peeled-along-a-line-that-is-100-times-.md) | Maybe new | A kitchen table, then a small vacuum oven |
+| F-05 | [Leave heat on the big film, not in the small frame](findings/F-05-leave-heat-on-the-big-film-not-in-the-small-frame.md) | Known, new numbers | Only a laptop |
+| F-06 | [Argon engines need more gas flow](findings/F-06-argon-engines-need-more-gas-flow.md) | Known, new numbers | A real space lab |
+| F-07 | [Two votes are not enough to switch off a power beam](findings/F-07-two-votes-are-not-enough-to-switch-off-a-power-beam.md) | Known, new numbers | Only a laptop |
+| F-08 | [Carry the film folded through the crowded part of space](findings/F-08-carry-the-film-folded-through-the-crowded-part-of-space.md) | Known, new numbers | Only a laptop |
+| F-09 | [Each boom peels a line as long as itself](findings/F-09-each-boom-peels-a-line-as-long-as-itself.md) | Maybe new | A kitchen table, then a small vacuum oven |
+| F-10 | [A dead flat sheet seldom lies edge on to the wind](findings/F-10-a-dead-flat-sheet-seldom-lies-edge-on-to-the-wind.md) | New use of known science | Only a laptop |
 
 The same as a paper: [paper/arc-one-findings.pdf](paper/arc-one-findings.pdf)
 

@@ -1,6 +1,6 @@
 # F-05. Leave heat on the big film, not in the small frame
 
-**Label:** New use of known science  
+**Label:** Known, new numbers  
 **State:** calculated, not tested, not reviewed  
 **You need:** only a laptop  
 **Program:** [code/heat2.py](../code/heat2.py)
@@ -9,7 +9,7 @@
 Where should a large thin craft lose its waste heat?
 
 ## Earlier work
-That a large area cools well is school physics. We did not search for this exact comparison yet.
+That a large area cools well is school physics. This is no discovery, only a sum for our craft.
 
 ## Result
 On our film of 245 m, 1 MW more heat makes it only 1.3 degrees warmer. The film itself does not get heavier, but graphite must spread the heat, about 0.2 t for each MW. The same 1 MW in the small laser frame needs cooling wings of 4 to 5 tonnes. So every step that makes heat should sit on the film when it can.

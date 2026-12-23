@@ -1,6 +1,6 @@
 # F-08. Carry the film folded through the crowded part of space
 
-**Label:** New use of known science  
+**Label:** Known, new numbers  
 **State:** calculated, not tested, not reviewed  
 **You need:** only a laptop  
 **Program:** [code/engineering_calc.py](../code/engineering_calc.py)
@@ -9,7 +9,7 @@
 How does a sheet as large as a stadium get past old satellites and junk?
 
 ## Earlier work
-That a small area is hit less often is known. We did not search for this exact plan yet.
+That a small area is hit less often is known. The gain here is only the ratio of the two areas, 25 to 1. So this is a design choice, not a discovery.
 
 ## Result
 Do not open the film low down. A kick stage carries the folded package from 350 to 2,000 km in under an hour. Then only a small sail opens for the climb, and the large film opens at the end.

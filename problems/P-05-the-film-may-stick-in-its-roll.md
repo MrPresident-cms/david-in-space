@@ -1,7 +1,7 @@
-# P-05. The film may stick after four months in its roll
+# P-05. The film may stick in its roll
 
 ## What is broken
-The large film stays rolled up for about four months, warm and tight. By our sum each boom must peel about 166 m of film edge. In 36% of our tries that needs more than the 40 N where the motor slips.
+The large film stays rolled up for weeks or months, from the factory to space, warm and tight. By our sum each boom must peel about 166 m of film edge. In 36% of our tries that needs more than the 40 N where the motor slips.
 
 ## What we already tried
 - Roll back and try again. It helps only if the film sticks a little.
@@ -12,7 +12,7 @@ The large film stays rolled up for about four months, warm and tight. By our sum
 A measured number for the stick after a long, warm, tight time in the roll. At or below 0.03 J for each m² is good. Above 0.12 is bad.
 
 ## Think outside the box
-You can start at a kitchen table for about €40: [the home test](HOME-TEST.md). And: is there a way to roll the film with fewer layers? That would help more than any coating.
+You can start at a kitchen table for about €40: [the home test](HOME-TEST.md). Our own idea of fewer layers does not help: by our newest sum the pull is the stick times the length of the boom, for any number of layers. What peels the layers apart before the boom has to pull?
 
 ## Your turn
 - **You have an idea?** [Post it here](https://github.com/MrPresident-cms/david-in-space/issues/new?template=1-idea.yml&title=P-05%3A+). One sentence is enough. No code, no maths.
