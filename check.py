@@ -16,7 +16,8 @@ def p01(a):
     if miss: raise ValueError('these parts are missing: ' + ', '.join(sorted(miss)))
     dry = sum(num(parts, k, 0, 1e5) for k in parts); w = num(a, 'film_width_m', 1, 5000); g = num(parts, 'film') / w**2 * 1000
     bad = [f'the film would weigh {g:.1f} g for each m², and plain plastic of 2 micrometres already weighs 2.8'] if g < 2.8 else []
-    return bad, {'all parts': f'{dry/1000:.2f} t', 'with 20% reserve': f'{dry*1.2/1000:.2f} t'}, dry * 1.2 <= 14700 and w >= 245, dry * 1.2
+    ar, wide = num(a, 'argon_kg', 0, 1e5), num(a, 'package_width_m', .5, 30); pack = dry * 1.15 + ar + 400
+    return bad, {'all parts': f'{dry/1000:.2f} t', 'package with 15% reserve, argon and ring': f'{pack/1000:.2f} t', 'width of the package': f'{wide:.1f} m'}, pack <= 14900 and w >= 205 and wide <= 4.6, pack
 def p02(a):
     dry, ar, days, ve, kw, n, brake = num(a, 'dry_kg', 100), num(a, 'argon_kg', 1), num(a, 'arrival_day', 1, 5000), num(a, 'exhaust_speed_m_s', 1000, 100000), num(a, 'power_kW', 1), num(a, 'engine_efficiency', .01, 1), num(a, 'days_of_push', .1, 5000)
     dv = ve * math.log((dry + ar) / dry); jet = .5 * ar * ve**2 / (brake * 86400) / 1000; bad = []
@@ -30,7 +31,7 @@ def p04(a):
     out = e * SB * A * (T**4 - v * Tf**4); pump = num(a, 'heat_pump_W', 0) if 'heat_pump_W' in a else 0; bad = []
     if out < (Q + pump) * .995: bad.append(f'the surface can lose {out/1e6:.2f} MW, and you need {(Q+pump)/1e6:.2f} MW')
     if Tp <= T and pump < Q * (T - Tp) / Tp: bad.append(f'heat does not flow from a plate of {Tp-273.15:.0f} °C to a wing of {T-273.15:.0f} °C by itself. A perfect heat pump would need {Q*(T-Tp)/Tp/1000:.0f} kW')
-    return bad, {'heat that leaves': f'{out/1e6:.2f} MW', 'weight': f'{kg/1000:.2f} t'}, Q >= 1.1e6 and Tp <= 393.2 and kg <= 3000, kg
+    return bad, {'heat that leaves': f'{out/1e6:.2f} MW', 'weight': f'{kg/1000:.2f} t'}, Q >= 6.6e5 and Tp <= 393.2 and kg <= 2000, kg
 CHECK = {'P-01': p01, 'P-02': p02, 'P-04': p04}
 def run(path):
     pid = os.path.basename(os.path.dirname(os.path.abspath(path)))

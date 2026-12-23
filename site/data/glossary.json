@@ -6,7 +6,7 @@
    "unit": "m/s",
    "discipline": "Astrodynamics",
    "definition": "Total change of velocity that propulsion must supply for a manoeuvre or mission, including losses. It measures propulsive effort, not the speed finally reached.",
-   "usedFor": "Argon needed for the trip from 2,000 km to the balance point.",
+   "usedFor": "How much our engines must brake: 0.40 to 0.48 km/s in the middle, up to 0.61.",
    "source": "Wikipedia, Spacecraft flight dynamics",
    "url": "https://en.wikipedia.org/wiki/Spacecraft_flight_dynamics",
    "sourceRead": false
@@ -15,7 +15,7 @@
    "term": "Parking orbit",
    "discipline": "Astrodynamics",
    "definition": "Temporary orbit in which a spacecraft waits, is checked out or is deployed before the next manoeuvre.",
-   "usedFor": "The round orbit at 350 km, where the rocket lets the package go and we check it.",
+   "usedFor": "The round orbit at 200 km. The package flies once round the Earth and we check it. Then the rocket pushes again.",
    "source": "Wikipedia, Spacecraft flight dynamics",
    "url": "https://en.wikipedia.org/wiki/Spacecraft_flight_dynamics",
    "sourceRead": false
@@ -43,7 +43,7 @@
    "term": "Low-thrust spiral",
    "discipline": "Astrodynamics",
    "definition": "Gradual orbit raising by continuous small thrust, so the path is a slowly widening spiral and not an impulsive transfer ellipse.",
-   "usedFor": "About 80 days of gentle push from 2,000 km up, about 276 turns round the Earth.",
+   "usedFor": "The slow climb, our second choice now. In our older plan the engines pushed for months, round and round the Earth.",
    "source": "University of Michigan and NASA, IEPC-2017-228",
    "url": "https://pepl.engin.umich.edu/pdf/IEPC-2017-228.pdf",
    "sourceRead": false
@@ -54,7 +54,7 @@
    "unit": "m/s",
    "discipline": "Astrodynamics",
    "definition": "Least speed at a given distance for an unpowered body to recede without limit from one attracting mass, ignoring other forces.",
-   "usedFor": "Readout of escape speed from the Sun at the camera distance.",
+   "usedFor": "The rocket throws the collector away with 10.99 km/s, just under this speed (11.01 km/s at 200 km). It is also the readout of escape speed from the Sun.",
    "source": "Wikipedia, Spacecraft flight dynamics",
    "url": "https://en.wikipedia.org/wiki/Spacecraft_flight_dynamics",
    "sourceRead": false
@@ -912,8 +912,8 @@
   {
    "term": "Leaf",
    "discipline": "Words on this site",
-   "definition": "Our name for one collector: a film of 245 by 245 m with a hub in the middle.",
-   "usedFor": "As big as eight football pitches, 12.3 t without argon as drawn. Our newest sum says that it must be smaller or lighter.",
+   "definition": "Our name for one collector: a film of 205 by 205 m with a hub in the middle.",
+   "usedFor": "As big as almost six football pitches, 12.5 t without argon.",
    "source": "Our own words",
    "url": null,
    "sourceRead": false
@@ -958,7 +958,7 @@
    "term": "Low Earth orbit",
    "discipline": "Words on this site",
    "definition": "Orbits up to about 2,000 km high. Most satellites and old scrap are there.",
-   "usedFor": "We cross it folded, in about an hour.",
+   "usedFor": "We cross it folded, in about 11 minutes.",
    "source": "Our own words",
    "url": null,
    "sourceRead": false
@@ -966,8 +966,8 @@
   {
    "term": "Rocket",
    "discipline": "Words on this site",
-   "definition": "The machine that carries the package from the ground to 350 km.",
-   "usedFor": "We would buy it. No rocket for two collectors is ready today.",
+   "definition": "The machine that carries the package from the ground to 200 km and then throws it away from the Earth.",
+   "usedFor": "We would buy it. We count on the New Glenn 9x4, which is only planned.",
    "source": "Our own words",
    "url": null,
    "sourceRead": false
@@ -985,7 +985,7 @@
    "term": "Kick stage",
    "discipline": "Words on this site",
    "definition": "A small rocket stage that carries the package from the first orbit to a higher one.",
-   "usedFor": "From 350 km to 2,000 km in about an hour. We would buy it.",
+   "usedFor": "Our older plan needed one, from 350 km to 2,000 km. The plan of today does not.",
    "source": "Our own words",
    "url": null,
    "sourceRead": false
@@ -993,7 +993,7 @@
   {
    "term": "Release ring",
    "discipline": "Words on this site",
-   "definition": "The ring that holds the collector to the kick stage. One ring moves all the hooks together, so that the collector does not start to turn.",
+   "definition": "The ring that holds the collector to the rocket. One ring moves all the hooks together, so that the collector does not start to turn.",
    "usedFor": "24 hooks and 12 push springs in our design. Not built or tested.",
    "source": "Arc One design book",
    "url": null,
@@ -1002,8 +1002,8 @@
   {
    "term": "Small sail",
    "discipline": "Words on this site",
-   "definition": "A small piece of film, 49 by 49 m, that opens first.",
-   "usedFor": "It makes the power for the argon engines on the way up. The large film stays rolled.",
+   "definition": "A small piece of film that opens first and makes power for a slow climb.",
+   "usedFor": "Our older plan had one of 49 m. The plan of today does not need it: the whole film opens on day 1 to 3.",
    "source": "Our own words",
    "url": null,
    "sourceRead": false
@@ -1012,7 +1012,7 @@
    "term": "Spiral",
    "discipline": "Words on this site",
    "definition": "A path that goes round and round and gets a little wider each time.",
-   "usedFor": "The engines push for about 80 days, about 276 turns round the Earth.",
+   "usedFor": "The way of our older plan: about 276 turns round the Earth. Today the rocket throws the collector straight away.",
    "source": "Calculated: pull of the Earth only",
    "url": null,
    "sourceRead": false
@@ -1020,8 +1020,8 @@
   {
    "term": "Argon engine",
    "discipline": "Words on this site",
-   "definition": "A small electric engine. It makes argon gas electric and shoots it out very fast. The push is tiny but lasts for months.",
-   "usedFor": "Each collector has 88 of them. 74 work at one time, together 15 N. That is like the weight of 1.5 litres of water.",
+   "definition": "A small electric engine. It makes argon gas electric and shoots it out very fast. The push is tiny but lasts for days or months.",
+   "usedFor": "Each collector has 60 of them. 44 brake at one time, together 9 N. That is like the weight of 0.9 litres of water.",
    "source": "Our own words",
    "url": null,
    "sourceRead": false
@@ -1030,7 +1030,7 @@
    "term": "Argon",
    "discipline": "Words on this site",
    "definition": "A gas from the air we breathe. It does not burn.",
-   "usedFor": "The engines shoot it out to move. Each collector carries 4.7 t.",
+   "usedFor": "The engines shoot it out to move. Each collector carries 0.62 t, as gas in 12 bottles.",
    "source": "Our own words",
    "url": null,
    "sourceRead": false
@@ -1039,7 +1039,7 @@
    "term": "Boom",
    "discipline": "Words on this site",
    "definition": "A long, light arm that pulls the film open.",
-   "usedFor": "Four for each collector, 173 m long. They roll up flat like a tape measure.",
+   "usedFor": "Four for each collector, 145 m long. They roll up flat like a tape measure.",
    "source": "Our own words",
    "url": null,
    "sourceRead": false
@@ -1057,7 +1057,7 @@
    "term": "Film",
    "discipline": "Words on this site",
    "definition": "The thin sheet that turns sunlight into electricity.",
-   "usedFor": "59,987 m² on each collector.",
+   "usedFor": "41,881 m² in the light on each collector.",
    "source": "Our own words",
    "url": null,
    "sourceRead": false
@@ -1065,7 +1065,7 @@
   {
    "term": "Hub",
    "discipline": "Words on this site",
-   "definition": "The middle of the collector, with engines, tanks and computers.",
+   "definition": "The middle of the collector, with engines, gas bottles and computers.",
    "usedFor": "The booms start here.",
    "source": "Our own words",
    "url": null,
@@ -1075,7 +1075,7 @@
    "term": "Cooling wing",
    "discipline": "Words on this site",
    "definition": "A flat panel that gives heat away into space. There is no air, so heat can leave only as invisible light.",
-   "usedFor": "Eight on each collector. They open after the large film and cool the laser.",
+   "usedFor": "Eight on each collector. They open at the balance point and cool the lasers.",
    "source": "Arc One design book",
    "url": null,
    "sourceRead": false
@@ -1120,7 +1120,7 @@
    "term": "Watt, kW, MW, GW",
    "discipline": "Words on this site",
    "definition": "A watt measures power, how fast energy flows. 1 kW is 1,000 watts, about half a kettle. 1 MW is 1,000 kW. 1 GW is 1,000 MW, like a large power plant.",
-   "usedFor": "One collector gives about 0.8 to 0.9 MW to the grid when new.",
+   "usedFor": "One collector gives about 0.5 MW to the grid when new.",
    "source": "Our own words",
    "url": null,
    "sourceRead": false

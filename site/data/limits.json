@@ -2,19 +2,19 @@
  "items": [
   {
    "title": "The sunlight near the Earth beats our beam",
-   "text": "The relay near the Earth stands in sunlight that is 6 to 10 times stronger than the laser light of the first 24 collectors. So the same film near the Earth would give more power. This is the biggest doubt about the plan. We have not decided yet what to do."
+   "text": "The relay near the Earth stands in sunlight that is more than ten times stronger than the laser light of the first 24 collectors. So the same film near the Earth would give more power. This is the biggest doubt about the plan. We have not decided yet what to do."
   },
   {
    "title": "No rocket is ready today",
-   "text": "Two collectors together need a rocket that lifts 45 to 70 t. The first flight carries only one. We found no rocket for it that is ready today. New Glenn exploded in May 2026 and badly damaged its only launch pad. Its maker plans the next flight for January 2027. The larger rocket is not built. Starship flies, but it has no wide door, as far as we found."
+   "text": "One folded collector weighs 15.4 t with its ring, and the rocket must throw it away from the Earth. We count on the New Glenn 9x4, but it is only planned. The smaller New Glenn exploded in May 2026 and badly damaged its only launch pad. Its maker plans the next flight for January 2027. A Falcon Heavy flies today. It could carry a collector with a film of 175 m, but the package must then be narrower, and nobody has drawn that. Starship flies too, but it has no wide door, as far as we found."
   },
   {
    "title": "The air could not take many launches",
-   "text": "Our first plan needed 40,000 rocket flights a year. That is not acceptable. Our own careful limit is about 235 flights a year, until somebody has measured the soot of methane engines high up. Even with clean engines it should never be more than about 4,000. With 235 flights, two collectors in each and ten years of life, about 5,000 collectors can work at one time."
+   "text": "Our first plan needed 40,000 rocket flights a year. That is not acceptable. Our own careful limit is about 235 flights a year, until somebody has measured the soot of methane engines high up. Even with clean engines it should never be more than about 4,000. With 235 flights, one collector in each and ten years of life, about 2,350 collectors can work at one time. For 5,000 it would take 500 flights a year."
   },
   {
    "title": "No boom this long has been made",
-   "text": "The first design had four stiff booms of 495 m. They did not fit in the rocket. The new collector is 245 m wide and has four booms of 173 m that roll up like a tape measure. On paper they fit. But the longest stiff rolled booms tested so far are about 30 m long."
+   "text": "The first design had four stiff booms of 495 m. They did not fit in the rocket. The collector of today is 205 m wide and has four booms of 145 m that roll up like a tape measure. On paper they fit. But the longest stiff rolled booms tested so far are about 30 m long."
   },
   {
    "title": "Nobody has shown the laser link",
@@ -22,19 +22,19 @@
   },
   {
    "title": "It is not the cheapest power for Earth",
-   "text": "The first 24 collectors give about 19 to 21 MW and need a field of 13 km² on the ground. Solar panels on the same field would give more and cost much less. We do it to learn how to build large things in space. In our first plan the same solar film in a desert would even have given about 3.8 times more electricity."
+   "text": "The first 24 collectors give about 12 MW and need a field of 13 km² on the ground. Solar panels on the same field would give more and cost much less. We do it to learn how to build large things in space. In our first plan the same solar film in a desert would even have given about 3.8 times more electricity."
   },
   {
-   "title": "The trip is only a first sum",
-   "text": "As drawn, the collector needs about four months to its place. Engines that can push only one way need seven to eight months. Our newest sum lets the rocket throw it straight away from the Earth: about six weeks, but then the engines must brake in time. Nobody outside has checked this. The argon to stay there for ten years and to leave at the end is not in the weight table yet."
+   "title": "The film has only one chance",
+   "text": "The rocket throws the collector straight away from the Earth. After about six weeks it is at its place. But the film must open and the engines must brake within about ten days, far from the Earth. If the film sticks in its roll, there is no power, and the collector is lost. The slow way of our older plan left months to repair a fault by radio. A dead collector can also come back: 5 to 16 of 100 fall to the Earth within 100 years, by our sums. Nobody outside has checked this."
   },
   {
-   "title": "It is too heavy",
-   "text": "The new collector weighs 205 g for each m², without argon. NASA’s 2024 design is about 2.6 times heavier for each m². Our newest sums for cooling, glass and pipes are 2.0 to 3.4 t more than our reserve of 20% can hold. So the film must shrink from 245 m to about 203 m, or the cooling must get much lighter."
+   "title": "It fits on paper, and only just",
+   "text": "The collector weighs 298 g for each m², without argon. NASA’s 2024 design is about 1.8 times as heavy for each m². Our drawing of 245 m was 2.0 to 3.4 t too heavy, so we made the film smaller and the cooling better. Now weight, heat and rocket fit together in one model. But no part has been weighed. The lasers must live on a plate of about 107 °C. If a laser maker allows only 100 °C, 68% of the light is left. With 25 °C, as lasers are cooled today, it is 13%."
   },
   {
    "title": "Hardware wears out",
-   "text": "We plan ten years of work. Then about 64% of the power is left, if the new solar cells age as slowly as we need. A cloud of 5,000 needs about 500 new collectors every year. That is 250 flights, a little more than our limit of 235. So the cloud can only reach this size if collectors last longer or if rockets prove cleaner."
+   "text": "We plan ten years of work. Then about 61% of the power is left, if the new solar cells age as slowly as we need. A cloud of 5,000 needs about 500 new collectors every year. That is 500 flights, twice our limit of 235. So the cloud can only reach this size if collectors last longer or if rockets prove cleaner."
   },
   {
    "title": "We know too little about the high air",

@@ -7,7 +7,15 @@
 **[See it in 3D](https://davidinspace.com)** · **[Pick a problem](#pick-a-problem)** · **[Findings](#findings)** · **[Fails](#fails)** · **[Scoreboard](SCOREBOARD.md)**
 
 ## Where we are
-It does not work yet. We flew the full mission 10,000 times on the computer, with random bad luck. As drawn, 76.9% of the flights were lost and none reached the plan. With our fixes, 25.7% came close. Nothing was tested in a lab, and no expert has reviewed it.
+We are at the third version, and it exists only on paper.
+
+| Version | What it was | Why we changed it |
+|---|---|---|
+| 700 m | 110,088 collectors, 21 to 26 million km away | The laser beam gets too wide on such a long way, the air cannot take 125,100 rocket flights, and the booms do not fit in a rocket |
+| 245 m | One collector, 1.5 million km away, two on each rocket | Eight things failed at once: too heavy, too hot, and the last argon boiled away before it could stop |
+| **205 m, today** | One on each rocket. The rocket throws it straight away from the Earth, the film opens on day 1 to 3, and it arrives after about six weeks. About 0.5 MW on the ground | All sums fit together on paper. The film has only one chance to open, and the rocket is only planned |
+
+We flew the full mission 10,000 times on the computer, with random bad luck. With the version of 245 m, 76.9% of the flights were lost and none reached the plan. With the version of today, 53.3% came close and 12.1% were lost. Nothing was tested in a lab, and no expert has reviewed it.
 
 ## How it works
 1. **Pick a problem.** Each page says what is broken, what we tried, and the number you must reach.
@@ -19,15 +27,15 @@ It does not work yet. We flew the full mission 10,000 times on the computer, wit
 ## Pick a problem
 | | Problem | The goal | Judge |
 |---|---|---|---|
-| P-01 | [The collector is too heavy](problems/P-01-the-collector-is-too-heavy.md) | All parts together, plus 20% reserve, stay at 14.7 t or less, and the film stays 245 m wide. | robot |
+| P-01 | [It fits only on a rocket that does not fly yet](problems/P-01-it-fits-only-on-a-rocket-that-does-not-fly-yet.md) | A film of 205 m or more. All parts, plus 15% reserve, plus argon, plus 0.4 t for the ring that lets go: at most 14.9 t, in a package at most 4.6 m wide. | robot |
 | P-02 | [The way there takes too long](problems/P-02-the-way-there-takes-too-long.md) | A path to the balance point in at most 35 days, with at most 0.6 t of argon and a craft of at least 12 t without argon. | robot |
 | P-03 | [No second chance at the brakes](problems/P-03-no-second-chance-at-the-brakes.md) | A plan B that still reaches the balance point when the engines start 20 days late, with at most 200 kg more. | people |
-| P-04 | [The cooling is too heavy and too hot](problems/P-04-the-cooling-is-too-heavy-and-too-hot.md) | Lose 1.1 MW with a plate of 120 °C or less and with at most 3 t for everything: wings, pipes, liquid and pumps. | robot |
+| P-04 | [The cooling is the heaviest part, and nobody has flown it](problems/P-04-the-cooling-is-the-heaviest-part-and-nobody-has-flown-it.md) | Lose 0.66 MW with a plate of 120 °C or less and with at most 2 t for everything: wings, pipes, liquid and pumps. | robot |
 | P-05 | [The film may stick in its roll](problems/P-05-the-film-may-stick-in-its-roll.md) | A measured number for the stick after a long, warm, tight time in the roll. At or below 0.03 J for each m² is good. Above 0.12 is bad. | people |
 | P-06 | [Thousands of light threads must become one](problems/P-06-thousands-of-light-threads-must-become-one.md) | A way to bring the power from the film to the frame that loses less than 5%, brings less than 1 MW of heat into the frame, and weighs less than 1 tonne. | people |
 | P-07 | [The mirror that corrects the light must work while it is warm](problems/P-07-the-mirror-that-corrects-the-light-must-work-while-it-is-war.md) | Proof from a real test, or a paper, that a correcting mirror for space keeps its shape and its strength at 45 °C for more than a year. | people |
 | P-08 | [Is the far collector worth it at all?](problems/P-08-is-the-far-collector-worth-it-at-all.md) | A job that only a swarm far from the Earth can do, with a customer and with numbers. Or a proof that there is none. | people |
-| P-09 | [A dead collector must not stay up](problems/P-09-a-dead-collector-must-not-stay-up.md) | A way for the large film to be safe also between 500 and 2,000 km, with nothing that needs power or a computer, and at most 100 kg. | people |
+| P-09 | [A dead collector can fall back to the Earth](problems/P-09-a-dead-collector-can-fall-back-to-the-earth.md) | A path and a plan with which at most 1 of 100 dead craft falls to the Earth, for every day on which it can die, and with at most 0.7 km/s of braking. | people |
 | P-10 | [Who pays for the first step?](problems/P-10-who-pays-for-the-first-step.md) | One real organisation, one real programme, and the sentence that makes them say yes. | people |
 
 ## Findings
@@ -75,8 +83,8 @@ What did not work, so that you can skip it.
 ## Run it yourself
 ```
 cd code
-node fly.mjs 1000            # 1,000 full missions, as drawn
-node fly.mjs 1000 fixed      # with the fixes
+node fly.mjs 1000            # 1,000 full missions, plan of today (205 m)
+node fly.mjs 1000 old        # the old plan as drawn (245 m)
 ```
 The website on your own computer: `cd site && python3 -m http.server`, then open http://localhost:8000.
 

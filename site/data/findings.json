@@ -107,9 +107,9 @@
    "label": "Known, new numbers",
    "q": "Where should a large thin craft lose its waste heat?",
    "known": "That a large area cools well is school physics. This is no discovery, only a sum for our craft.",
-   "found": "On our film of 245 m, 1 MW more heat makes it only 1.3 degrees warmer. The film itself does not get heavier, but graphite must spread the heat, about 0.2 t for each MW. The same 1 MW in the small laser frame needs cooling wings of 4 to 5 tonnes. So every step that makes heat should sit on the film when it can.",
+   "found": "On our film of 205 m, 1 MW more heat makes it only about 2 degrees warmer. The film itself does not get heavier, but graphite must spread the heat, about 0.2 t for each MW. The same 1 MW in the small laser frame needs cooling wings of 4 to 5 tonnes. So every step that makes heat should sit on the film when it can.",
    "how": "We compared the glow of the whole film with eight different ways to cool the frame.",
-   "limits": "Both faces of the film must glow well (85% of the best possible), and the heat must be spread evenly over all 59,987 m². Warmer solar cells give a little less power. Not every part can sit on the film. Lasers that must work in step need the stiff frame.",
+   "limits": "Both faces of the film must glow well (85% of the best possible), and the heat must be spread evenly over all 41,881 m². Warmer solar cells give a little less power. Not every part can sit on the film. Lasers that must work in step need the stiff frame.",
    "wrong": "A design that cools 1 MW in a frame at 120 °C with less than 2 tonnes, parts included.",
    "code": "code/heat2.py",
    "sources": [],
@@ -167,9 +167,9 @@
    "label": "Known, new numbers",
    "q": "How does a sheet as large as a stadium get past old satellites and junk?",
    "known": "That a small area is hit less often is known. The gain here is only the ratio of the two areas, 25 to 1. So this is a design choice, not a discovery.",
-   "found": "Do not open the film low down. A kick stage carries the folded package from 350 to 2,000 km in under an hour. Then only a small sail opens for the climb, and the large film opens at the end.",
-   "how": "We compared the chance of being hit for the open film, the folded package and the small sail.",
-   "limits": "The kick stage can fail too. In our test flights that ends about 2.4% of missions. The hit that it avoids is rarer: about 1 in 1,800 for a slow climb with only the small sail open, and 1 in 73 with the whole film open. So the gain is mostly for others, because a hit makes new junk. There is a second reason to stay folded: at 350 km the thin air can push back an open film with 10 to 80 N when it stands across the path, and our engines give 15 N. Our new sum says that the kick stage makes the stack sway too much when two collectors fly together. One alone is fine.",
+   "found": "Do not open the film low down. The rocket throws the folded package straight through the crowded zone in about 11 minutes, and the film opens on day 1 to 3, far away. The chance of being hit by something larger than 10 cm is then about 1 in 110 million. An open film that stayed in the zone would be hit with a chance of 1 in 3 each year, the folded package with 1 in 2,700.",
+   "how": "We compared the chance of being hit for the open film and the folded package, with 54,000 objects spread evenly between 300 and 2,000 km.",
+   "limits": "It needs a rocket that can throw the package almost out of the pull of the Earth. For our older plan, a slow climb, the chance was about 1 in 1,800 with only a small sail open and 1 in 73 with the whole film open. The gain is also for others, because a hit makes new junk. The price: the film must then open far from the Earth, at the first try. A dead craft can also fall back later, 5 to 16 of 100 within 100 years.",
    "wrong": "A junk model from a space agency that gives more hits for the folded path than for the open one.",
    "code": "code/engineering_calc.py",
    "sources": [],
@@ -181,7 +181,7 @@
    "label": "Maybe new",
    "q": "How hard must a motor pull to open a large film that was folded in many layers and then rolled up?",
    "known": "The stick between two plastic films has been measured. Roll-out solar wings have flown, but they roll one single blanket. We found no published number for coated plastic that was rolled tight, kept warm for months, in vacuum. That the pull is stick times width is textbook knowledge from tape. We found nobody who used it for a folded pack.",
-   "found": "For a square film with four booms from the middle to the corners there is a very short rule: pull on one boom = stick of the film × length of the boom that is out. The number of layers does not matter. That is why small sails did not notice it: a boom of 7 m feels less than 1 N. Our boom of 173 m pays for about 166 m of peel line, although the roll is only 1.25 m wide. Long booms also bend more easily, so for the same boom the problem grows with the third power of the length. For clean, smooth plastic that is about 20 N, on top of the normal pull. In our tries 36% of the booms need more than the 40 N where the motor slips. Hard printed dots of 0.02 mm between the layers and a wire against static charge bring that down to a few percent, for about 28 kg.",
+   "found": "For a square film with four booms from the middle to the corners there is a very short rule: pull on one boom = stick of the film × length of the boom that is out. The number of layers does not matter. That is why small sails did not notice it: a boom of 7 m feels less than 1 N. A boom of 173 m, as in our older drawing of 245 m, pays for about 166 m of peel line, although the roll is only 1.25 m wide. The booms of today have 145 m, so they pay a little less. Long booms also bend more easily, so for the same boom the problem grows with the third power of the length. For clean, smooth plastic that is about 20 N, on top of the normal pull. In our tries for 173 m, 36% of the booms need more than the 40 N where the motor slips. Hard printed dots of 0.02 mm between the layers and a wire against static charge bring that down to about 5 of 100, for about 31 kg on the collector of today.",
    "how": "We divided the area that must part by the way that a boom moves, and added random grains, glue and charge. 100,000 tries.",
    "limits": "How much of the film really clings, how much glue is open and how high the charge gets are guesses. One bad spot of glue is not in the sum. The rule holds if the layers come apart evenly. If the pack opens late and all at once, the pull can be almost three times higher.",
    "wrong": "Pull a tight, warm, aged pack of coated film open in vacuum. If it needs less than 0.03 J for each m² without dots, the dots are not needed.",
@@ -233,7 +233,7 @@
    "tried": "One film of 700 m on one rocket.",
    "why": "It is too heavy, its booms do not fit, and it is slow to turn.",
    "skip": "A smaller craft that fits in one launch beats a large one that must be joined in space.",
-   "now": "The film is now 245 m wide."
+   "now": "First we drew 245 m. That did not close either (X-05). The film is now 205 m wide."
   },
   {
    "id": "X-03",
@@ -241,7 +241,7 @@
    "tried": "Engines that push all the way.",
    "why": "The craft would pass its place at 1.7 km/s.",
    "skip": "Check the speed on arrival, not only the travel time.",
-   "now": "The engines stop after about 80 days."
+   "now": "The craft of today arrives too fast on purpose, and its engines brake twice, 8 to 13 days in all."
   },
   {
    "id": "X-04",
@@ -249,7 +249,7 @@
    "tried": "A push of 80 days with a film that always faces the Sun.",
    "why": "An independent check found that the engine arms cannot point in every direction. If the whole craft must turn, the push takes 126 to 156 days and more argon.",
    "skip": "Draw how far each arm can turn before you calculate the trip.",
-   "now": "Solved on paper in two ways. Lean the craft and push only in the useful part of each turn: about 226 days. Or let the rocket bring it almost to escape speed: about six weeks, but then the engines must sit on the side of the Sun to brake."
+   "now": "Changed. The rocket brings it almost to escape speed. The engines sit on the side of the Sun and only brake, and it takes about six weeks. The slow climb is the second choice: about eight months, with a craft that leans."
   },
   {
    "id": "X-05",
@@ -257,7 +257,7 @@
    "tried": "A collector of 245 m with 14.7 t.",
    "why": "Honest weights for cooling, glass and pipes add 4.5 to 5.9 t. The reserve holds 2.45 t. So it is 2.0 to 3.4 t too heavy.",
    "skip": "Weigh the pipes and the cooling first. They grow the most.",
-   "now": "Solved on paper: 205 m, one on each rocket, with better cooling. The drawings still show 245 m."
+   "now": "Solved on paper: 205 m, one on each rocket, with better cooling. The design book is drawn new with 205 m."
   },
   {
    "id": "X-06",
@@ -265,7 +265,7 @@
    "tried": "840 m² of wings, planned for 79 °C.",
    "why": "They reach 116 °C, and the lasers stand on a plate of 158 to 193 °C.",
    "skip": "Count that a wing sees the warm film behind it, and that thin skin does not carry heat well.",
-   "now": "Larger, thinner wings and a liquid that boils. Not drawn yet."
+   "now": "Larger, thinner wings and a liquid that boils, and only 85% of the light. Now 107 °C on paper (93 to 120). Drawn, not tested."
   },
   {
    "id": "X-07",
@@ -287,9 +287,9 @@
    "id": "X-09",
    "title": "The boom motor that was too strong",
    "tried": "A motor that may pull with 150 N.",
-   "why": "The boom of 173 m bends away at 124 N.",
+   "why": "Our boom of 173 m bent away at 124 N.",
    "skip": "The motor must slip before the boom bends. The limit must fall as the boom gets longer.",
-   "now": "It slips at 40 N. A limit that changes with the length is calculated."
+   "now": "It slips at 40 N, and the boom of 145 m bends away at 120 N. A limit that changes with the length is calculated."
   },
   {
    "id": "X-10",
@@ -327,7 +327,7 @@
    "id": "X-15",
    "title": "Light from far away for the grid",
    "tried": "24 collectors at 1.5 million km that send light to a relay near the Earth.",
-   "why": "The relay already stands in sunlight that is 6 to 10 times stronger than all their beams. Panels near the Earth give more power for the same film.",
+   "why": "The relay already stands in sunlight that is more than ten times stronger than all their beams. Panels near the Earth give more power for the same film.",
    "skip": "Before you plan a long road for power, look at what the end of the road already has.",
    "now": "Open. See “Are we on the right road?”."
   },
@@ -337,7 +337,7 @@
    "tried": "The rocket throws the folded collector straight away from the Earth. We were happy about the short trip.",
    "why": "Nobody had asked where the power comes from before the film is open. The battery lasts about 9 hours, and the film opens on day 1 to 3.",
    "skip": "When you change one step, ask again what every part lives on during that step.",
-   "now": "Four small solar panels on the body, 1 by 2 m each, about 20 kg. Our sum, not checked."
+   "now": "Four small solar panels on the body, 1.25 by 2 m each, about 20 to 30 kg. Our sum, not checked."
   },
   {
    "id": "X-17",
@@ -358,10 +358,10 @@
   {
    "id": "X-13",
    "title": "1,000 full missions, and none reached the plan",
-   "tried": "The collector as drawn, with random bad luck.",
+   "tried": "Our old collector of 245 m as drawn, with random bad luck.",
    "why": "About three of four flights are lost, most of them because the argon boils away before the last stop.",
    "skip": "Test the whole chain, not only the parts. Every part passed alone.",
-   "now": "With the fixes about one in three comes close to the plan, if the collector has the weight we planned. As drawn it is heavier."
+   "now": "We changed the size, the cooling and the ride. With the plan of today about half of the flights come close to the plan, and about 12 of 100 are lost."
   }
  ],
  "tasks": [
@@ -382,11 +382,11 @@
     ],
     [
      "A lighter cooling system",
-     "Lose 1.1 MW at 120 °C with less than 3 tonnes."
+     "Lose 0.66 MW at 107 °C with less than 2.5 tonnes. Our own sum says 3.5."
     ],
     [
      "A second chance at the brakes",
-     "The collector flies straight away from the Earth. Find a path that still reaches the balance point when the engines start 20 days late."
+     "The collector flies straight away from the Earth. Find a path that still reaches the balance point when the engines start 20 days late. Ours needs the first push by about day 11."
     ]
    ]
   },
@@ -408,7 +408,7 @@
     ],
     [
      "A film in a roll",
-     "Leave coated film in a tight roll for one, four and twelve weeks and measure how much it sticks. Nobody could tell us this number, and as drawn it ends about 5 of 100 flights."
+     "Leave coated film in a tight roll for one, four and twelve weeks and measure how much it sticks. Nobody could tell us this number, and in our old plan it ended about 5 of 100 flights."
     ],
     [
      "A rolled boom",

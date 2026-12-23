@@ -35,13 +35,15 @@
   ]
  ],
  "chain": {
-  "active_area": 0.95,
+  "active_area": 0.925,
   "solar_cells": 0.2,
+  "light_used": 0.85,
   "power_electronics": 0.9,
   "pump_diodes": 0.6,
+  "gathering": 0.91,
   "fibre": 0.97,
   "laser": 0.85,
-  "lands_on_relay": 0.7,
+  "lands_on_relay": 0.75,
   "relay_cells": 0.5,
   "microwave_maker": 0.6,
   "down_to_earth": 0.82,

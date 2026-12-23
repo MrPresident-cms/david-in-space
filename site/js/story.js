@@ -8,7 +8,7 @@ import { C, sphere } from './model.js';
 // The words about the plan are typed by hand, because they must be the same as the recorded voice. Numbers: review/DECISIONS.md.
 const ONE_IN = 4 * C.AU ** 2 / C.earth.R ** 2;                       // Earth's share of sunlight: 1 part in 2.2 billion
 const MERCURY = sphere().mercuries;                                  // 0.58 of the planet
-const SIDE = 245, SAIL = 49;                                         // m: one collector, and the small sail that opens first
+const SIDE = 205;                                                    // m: one collector
 export const STORY_FACTS = { oneIn: ONE_IN, mercuries: MERCURY, pitches: SIDE / 105, messageSeconds: 1.5e9 / C.c };
 
 const PART = ['Part 1: the idea', 'Part 2: our plan'];
@@ -18,12 +18,12 @@ export const SCENES = [
   { part: 0, dur: 9.6, still: 7.4, text: 'That light is energy we could use. What if one giant shell caught it all? It would crack, and nothing would hold it in place.', note: 'Not to scale' },
   { part: 0, dur: 9.6, still: 7, text: 'So picture a swarm: lots of thin sheets that catch sunlight, each circling the Sun. We call them collectors. Together they are a Dyson swarm.', note: 'Not to scale', more: 'the collectors are drawn much too big' },
   { part: 1, dur: 10.6, still: 4.9, text: 'Here is our plan. It is called Arc One, and nothing is built yet. A factory folds up one collector, and a rocket carries it to space.', note: 'Not to scale' },
-  { part: 1, dur: 11.6, still: 8.7, text: 'Up there the lid opens, and the package comes out. A small engine stage lifts it higher. Then a small sail opens, and the hooks let go.', note: 'Not to scale' },
-  { part: 1, dur: 10, still: 10, text: 'Little electric engines push it round the Earth, in bigger and bigger circles, out past the Moon. The trip takes about four months.', note: 'Not to scale', more: 'the real path has about 276 turns' },
-  { part: 1, dur: 10.6, still: 9, text: 'Now it is 1.5 million kilometres away, between us and the Sun. Only here the whole sheet opens, longer than two football pitches.', note: 'Only the pitches are to scale' },
+  { part: 1, dur: 11.6, still: 8.7, text: 'Up there the lid opens. The rocket flies once round the Earth. Then it pushes again, throws the folded package far away, and lets go.', note: 'Not to scale' },
+  { part: 1, dur: 10.6, still: 9, text: 'When it is as far away as the Moon, the big sheet opens, almost as long as two football pitches. It must work at the first try.', note: 'Only the pitches are to scale' },
+  { part: 1, dur: 11.4, still: 8.3, text: 'Little electric engines brake it softly. After about six weeks it is at its place: 1.5 million kilometres away, between us and the Sun.', note: 'Not to scale' },
   { part: 1, dur: 9.6, still: 8.4, text: 'Collectors turn sunlight into beams of light. A station near Earth sends the power down to a field, and lamps come on.', note: 'Not to scale', more: 'and real beams cannot be seen' },
   { part: 1, dur: 10, still: 6.6, text: 'Nobody is on board. Robots change worn parts. David, who started this, watches from Earth. A message takes five seconds each way.', note: 'Not to scale', more: 'the robot is really 1.5 million kilometres away' },
-  { part: 1, dur: 10.4, still: 10, text: 'First we test one. Then 24 could power a town. About 5,000 could make one part in a thousand of the world\u2019s electricity.', note: 'Not to scale. Only ideas, nothing is agreed' },
+  { part: 1, dur: 10.4, still: 10, text: 'First we test one. Then 24 could power a small town. About 5,000 could make less than one part in a thousand of the world\u2019s electricity.', note: 'Not to scale. Only ideas, nothing is agreed' },
   { part: 1, dur: 9, still: 7, text: 'That is only a tiny start. A full swarm, called a Dyson sphere, would use up more than half of a planet like Mercury.', note: 'Not to scale' },
 ];
 
@@ -419,8 +419,8 @@ function makePainter(g, A, getB) {
 
   const label = (t, x, y, s, col = '#fff6df', al = 'center', a = 1) => { if (a <= 0) return; g.save(); g.globalAlpha *= a; g.textAlign = al; g.fillStyle = col; g.font = `600 ${s}px "Saira Semi Condensed","Arial Narrow",sans-serif`; String(t).split('\n').forEach((l, i) => g.fillText(l, x, y + i * s * 1.12)); g.restore(); };
 
-  // ---- The package: folded film in the middle, four engine arms, a small sail, and the bought stage that carries it up ----
-  // s = half the small sail in pixels. sail and arms run from 0 to 1. face: 0 = standing on its stage, 1 = the sail looks at the Sun.
+  // ---- The package: folded film in the middle. A small sail and arms can be drawn too, for the small first craft and the old plans ----
+  // s = half the small sail in pixels. sail and arms run from 0 to 1. face: 0 = standing on the rocket, 1 = it looks at the Sun.
   const craftM = (x, y, s, face = 1) => lerpM([1, .05, -.36, .3], [.9, .16, -.3, .62], face).map(v => v * s).concat([x, y]);
   function craft(x, y, s, o = {}) {
     const m = craftM(x, y, s, o.face), sail = o.sail ?? 1, arms = o.arms ?? 1, b = s * .8 * (o.pack ?? 1), up = s * .16 * (1 - (o.face ?? 1)), E4 = [[1.55, 0], [-1.55, 0], [0, 1.55], [0, -1.55]].map(([u, v]) => { const p = at(m, u * mix(.25, 1, arms), v * mix(.25, 1, arms)); return [p[0], p[1] + (1 - arms) * s * .3]; });
@@ -435,56 +435,62 @@ function makePainter(g, A, getB) {
     g.fillStyle = INK; g.fillRect(-w * .5 - 1.5, -1.5, w + 3, w + 3); g.fillStyle = '#f6eee6'; g.fillRect(-w * .5, 0, w, w); g.fillStyle = '#cfc2de'; g.fillRect(w * .18, 0, w * .32, w); g.fillStyle = CORAL; g.fillRect(-w * .5, w * .62, w, w * .16); for (const q of [-.42, -.14, .14, .42]) line(g, [[q * w, 0], [q * w, -w * .14]], CREAM, max(1.5, w * .06)); g.restore(); }
   const moon = (x, y, r) => { g.save(); g.beginPath(); g.arc(x, y, r, 0, TAU); g.fillStyle = '#d9cfc6'; g.fill(); g.clip(); for (const [a, b, c] of [[-.3, -.2, .3], [.35, .25, .24], [.1, -.55, .16], [-.35, .5, .18]]) disc(g, x + a * r, y + b * r, c * r, '#a99a9c'); g.fillStyle = 'rgba(16,12,54,.5)'; g.beginPath(); g.arc(x + r * .5, y + r * .35, r * 1.02, 0, TAU); g.arc(x - r * .12, y - r * .1, r * 1.02, TAU, 0, true); g.fill(); g.restore(); };
 
-  // ---- Up there: lid off, package out, small stage, engine arms, small sail, hooks ----
+  // ---- Up there: lid off, once round the Earth, then the rocket throws the folded package away ----
   const SPIN = -.95;                                                 // turns land, not the ice cap, towards us
   const limb = () => ({ x: W * .5, y: H * L(.92, .9) + S * 1.45, R: S * 1.45 });
   const launchEnd = () => H * 1.55 + B.Rk.y - 3.4 ** 2.1 * H * .125;
   const freeAt = () => [W * .5, H * .36, S * L(.17, .175)];           // where it flies alone, and how large
   const sunGlow = (k = .0036, a = .8) => { g.save(); put(g, A.glow, L(-.02, .02) * W, .02 * H, S * k, 0, a); g.restore(); };
   function orbit(t) {
-    const e = limb(), rise = E(t, 0, 2.2), hi = E(t, 3.9, 6.4), [fx, fy, fs] = freeAt(); space(0, 0); sunGlow(); earth(e.x, e.y + (1 - rise) * H * .5 - (1 - hi) * H * .13, e.R, .9, 1, SPIN);
-    const h = B.Rk.h, mv = E(t, .2, 1.8), aw = E(t, 3.1, 4.9), X = mix(B.Rk.x, W * .5, mv) + aw * W * .3, Y = mix(launchEnd(), H * .56 + h * .83, mv) + aw * H * .9, sy = Y - h * .83;
-    const go = E(t, 2.3, 3.5), arms = pop(seg(t, 6.3, 7.3)), sail = E(t, 7.1, 8.5), free = E(t, 9, 11.4), face = E(t, 9.6, 11.4), b0 = h * .15 * .72, s = mix(b0 / .8, fs, go), px = mix(mix(B.Rk.x, W * .5, mv), fx, go), py = mix(mix(launchEnd(), H * .56 + h * .83, mv) - h * .83 - h * .07, mix(H * .4, fy, hi), go) + sin(now * 1.1) * 2 * go, w = s * .52;
-    const pack = () => { if (t > .15) stage(px + free * s * .5, py + s * .34 + free * H * .42 + (free > 0 ? s * .1 : 0), w, seg(t, 3.9, 4.3) * (1 - seg(t, 6, 6.4)), free * .5); craft(px, py, s, { sail, arms: arms || 0, face, push: [E(t, 10.2, 11.4), .86, -.5] }); };
-    if (go < .8) pack();
-    if (t < 4.95) { g.save(); g.translate(X, sy); g.rotate(aw * .7); g.translate(-X, -sy); rocket(X, Y, { drop: E(t, .3, 2.6) * H * 1.1, spin: E(t, .3, 2.4) * .5, noBooster: t > 2.6, flame: 1 - seg(t, 0, .35), burn: seg(t, .5, .8) * (1 - seg(t, 1, 1.4)), open: E(t, 1.3, 2) * .3, off: seg(t, 1.8, 3.1) }); g.restore(); }
-    if (go >= .8) pack();
-    const hk = seg(t, 8.9, 9.1) * (1 - seg(t, 9.6, 10.1)); if (hk > 0) for (const q of [-1, 1]) for (let i = 0; i < 3; i++) { const a = q > 0 ? -.4 + i * .4 : PI_ - .4 + i * .4, r = w * (.75 + .3 * seg(t, 8.9, 9.6)); line(g, [[px + cos(a) * r, py + s * .36 + sin(a) * r * .5], [px + cos(a) * r * 1.35, py + s * .36 + sin(a) * r * .68]], GOLD, S * .005, hk); }
+    const e = limb(), rise = E(t, 0, 2.2), round = E(t, 2.4, 5), hi = E(t, 5.2, 9.2), [fx, fy, fs] = freeAt(); space(0, 0); sunGlow(); e.R *= mix(1, .42, hi); e.y = H * mix(L(.88, .78), L(.93, .9), hi) + (1 - rise) * H * .5 + e.R; earth(e.x, e.y, e.R, .9, 1, SPIN - round * TAU);
+    const h = B.Rk.h, mv = E(t, .2, 1.8), aw = E(t, 8.7, 11.2), X = mix(B.Rk.x, W * .5, mv) + aw * W * .34, Y = mix(launchEnd(), H * .56 + h * .83, mv) + aw * H * .8, sy = Y - h * .83;
+    const go = E(t, 8.5, 10.4), s = mix(h * .15 * .9, fs * .62, go), px = mix(X, fx, go), py = mix(sy - h * .07, fy, go) + sin(now * 1.1) * 2 * go, burn = seg(t, 5.2, 5.5) * (1 - seg(t, 7.9, 8.2));
+    craft(px, py, s, { sail: 0, arms: 0, face: 0, pack: 1.1 });
+    g.save(); g.translate(X, sy); g.rotate(aw * .6); g.translate(-X, -sy); rocket(X, Y, { drop: E(t, .3, 2.6) * H * 1.1, spin: E(t, .3, 2.4) * .5, noBooster: t > 2.6, flame: 1 - seg(t, 0, .35), burn: max(seg(t, .5, .8) * (1 - seg(t, 1, 1.4)), burn), open: E(t, 1.3, 2) * .3, off: seg(t, 1.8, 3.1) }); g.restore();
+    if (go > .02) craft(px, py, s, { sail: 0, arms: 0, face: 0, pack: 1.1 });
+    const hk = seg(t, 8.4, 8.6) * (1 - seg(t, 9.1, 9.6)), w = s * .52; if (hk > 0) for (const q of [-1, 1]) for (let i = 0; i < 3; i++) { const a = q > 0 ? -.4 + i * .4 : PI_ - .4 + i * .4, r = w * (1.3 + .4 * seg(t, 8.4, 9.1)); line(g, [[px + cos(a) * r, py + s * .3 + sin(a) * r * .5], [px + cos(a) * r * 1.35, py + s * .3 + sin(a) * r * .68]], GOLD, S * .005, hk); }
   }
   const PI_ = Math.PI;
   function pitch(m, u0, u1, v0, v1, k) { const cu = (u0 + u1) / 2, cv = (v0 + v1) / 2, P = (a, b) => { const p = at(m, mix(cu, mix(u0, u1, a), k), mix(cv, mix(v0, v1, b), k)); return [p[0], p[1] - (1 - k) * 30]; }; g.lineJoin = 'round';
     const poly = (pts, f) => { g.fillStyle = f; g.beginPath(); pts.forEach(p => g.lineTo(...p)); g.fill(); }; poly([P(0, 0), P(1, 0), P(1, 1), P(0, 1)], '#4f9a5b'); for (let i = 0; i < 3; i++) poly([P(i / 3, 0), P(i / 3 + 1 / 6, 0), P(i / 3 + 1 / 6, 1), P(i / 3, 1)], '#6fb566');
     const w = max(.8, S * .0022), ln = (...p) => line(g, p, '#fbf6e4', w); ln(P(.06, .08), P(.94, .08), P(.94, .92), P(.06, .92), P(.06, .08)); ln(P(.5, .08), P(.5, .92)); ln(P(.06, .3), P(.2, .3), P(.2, .7), P(.06, .7)); ln(P(.94, .3), P(.8, .3), P(.8, .7), P(.94, .7)); ln(...Array.from({ length: 13 }, (_, i) => P(.5 + cos(i / 12 * TAU) * .1, .5 + sin(i / 12 * TAU) * .16))); }
 
-  // ---- The slow trip: turns round the Earth until just past the Moon, then the engines stop and it glides to its place ----
+  // ---- The way: from the Earth past the Moon to its place. The engines brake twice, in between it glides ----
   const FLAT = .8, tripE = () => ({ x: L(.6, .68) * W, y: L(.64, .56) * H, R: L(.07, .065) * S, rm: L(.27, .25) * S, px: L(.2, .19) * W, py: L(.22, .27) * H });
-  function route() { // points [x, y, engine on], cached for this window
-    if (B.route) return B.route; const e = tripE(), dx = e.px - e.x, dy = (e.py - e.y) / FLAT, D = hypot(dx, dy), aE = atan2(dy, dx), r0 = e.R * 1.45, r1 = e.rm * 1.13, T = TAU * 4.4, q1 = .92, sl = (r1 - r0) * 1.5 / q1 * (1 - q1), pts = []; let len = 0;
-    for (let i = 0; i <= 520; i++) { const q = i / 520, u = max(0, (q - q1) / (1 - q1)), r = q < q1 ? r0 + (r1 - r0) * (q / q1) ** 1.5 : r1 + sl * u + (D - r1 - sl) * u ** 1.6, a = aE - T * (1 - q), x = e.x + cos(a) * r, y = e.y + sin(a) * r * FLAT; if (i) len += hypot(x - pts[i - 1][0], y - pts[i - 1][1]); pts.push([x, y, q < q1, len]); }
-    pts.len = len; pts.off = pts.find(p => !p[2])[3] / len; return B.route = pts; }
+  function route() { // points [x, y, engine on, length], cached for this window. Like the real way: once half round the Earth, then out, a little beside the straight line
+    if (B.route) return B.route; const e = tripE(), dx = e.px - e.x, dy = (e.py - e.y) / FLAT, D = hypot(dx, dy), aE = atan2(dy, dx), r0 = e.R * 1.3, pts = []; let len = 0;
+    for (let i = 0; i <= 420; i++) { const q = i / 420, r = r0 + (D - r0) * q, a = aE + .5 * (1 - q) - 2.6 * Math.exp(-q * 20), x = e.x + cos(a) * r, y = e.y + sin(a) * r * FLAT; if (i) len += hypot(x - pts[i - 1][0], y - pts[i - 1][1]); pts.push([x, y, r > e.rm * 1.02 && r < e.rm + (D - e.rm) * .38 || q > .93, len]); }
+    pts.len = len; pts.film = pts.find(p => p[2])[3] / len; return B.route = pts; }
   function onRoute(f) { const P = route(), d = f * P.len; let a = 0, b = P.length - 1; while (b - a > 1) { const i = a + b >> 1; P[i][3] > d ? b = i : a = i; } const k = clamp((d - P[a][3]) / (P[b][3] - P[a][3] || 1)); return [mix(P[a][0], P[b][0], k), mix(P[a][1], P[b][1], k), a]; }
-  const CS = () => S * L(.034, .027);                                // the craft on the map, drawn much too big
+  const CS = () => S * L(.04, .032);                                 // the craft on the map, drawn much too big
   function map(e, f, a = 1, km = 1) { // Moon path, trail and goal
     if (a <= 0) return; g.save(); g.globalAlpha *= a; g.strokeStyle = '#8f7ed6'; g.lineWidth = 1.6; g.setLineDash([3, 8]); g.lineCap = 'round'; g.beginPath(); g.ellipse(e.x, e.y, e.rm, e.rm * FLAT, 0, 0, TAU); g.stroke(); g.setLineDash([]); g.restore();
     const am = 1.05 - f * .9, mx = e.x + cos(am) * e.rm, my = e.y + sin(am) * e.rm * FLAT, fs = max(15, S * .036); g.save(); g.globalAlpha *= a; moon(mx, my, S * .017 * km); label('the Moon', mx, my + S * .02 + fs * 1.15, fs, '#d9cdf5', 'center', km > .9 ? 1 : 0); g.restore(); }
-  function trip(t) {
-    const k = E(t, 0, 1.8), a = limb(), b = tripE(), e = { x: mix(a.x, b.x, k), R: a.R * (b.R / a.R) ** k }; e.y = mix(a.y - a.R, b.y - b.R, k) + e.R; space(0, 0); sunGlow();
-    const P = route(), f = P.off * seg(t, 1.5, 6.3) + (1 - P.off) * out(seg(t, 6.3, 9.3)) , [x, y, n] = onRoute(f), vis = seg(t, 1, 1.9), [fx, fy, fs] = freeAt(), at0 = onRoute(max(0, f - .004)), at1 = onRoute(min(1, f + .004)); let dx = at1[0] - at0[0], dy = at1[1] - at0[1]; const d = hypot(dx, dy) || 1;
-    map(b, f, vis); g.save(); for (let i = 0; i <= n; i += 2) { g.globalAlpha = vis * (.35 + .55 * i / max(1, n)); g.fillStyle = P[i][2] ? '#ffb07a' : '#cfc6ff'; g.beginPath(); g.arc(P[i][0], P[i][1], S * .0036, 0, TAU); g.fill(); } g.restore();
-    earth(e.x, e.y, e.R, .9, 1, SPIN * (1 - k)); goal(b.px, b.py, S * .06, vis);
-    const on = f < P.off ? E(t, 0, .1) : 1 - seg(t, 6.3, 6.7); craft(mix(fx, x, k), mix(fy, y, k), fs * (CS() / fs) ** k, { push: [on, mix(.86, dx / d, k), mix(-.5, dy / d, k)] });
-    const day = f < P.off ? 80 * f / P.off : mix(80, 119, seg(t, 6.3, 9.3)), lx = L(.5, .13) * W, ly = L(.95, .9) * H, q = max(17, S * .05); label('month ' + max(1, Math.ceil(day / 30)), lx, ly, q, PAPER, 'center', vis); label(f < P.off ? 'engines on' : 'engines off, it glides', lx, ly - q * 1.15, q * .72, f < P.off ? '#ffb07a' : '#cfc6ff', 'center', vis);
-  }
-  const goal = (x, y, r, a) => { if (a <= 0) return; g.save(); g.globalAlpha *= a; g.strokeStyle = GOLD; g.lineWidth = 2; g.setLineDash([6, 6]); g.lineDashOffset = -now * 6; g.beginPath(); g.arc(x, y, r, 0, TAU); g.stroke(); g.restore(); label('its place', x + r * 1.4, y + max(16, S * .04) * .35, max(16, S * .04), PAPER, 'left', a); };
-
-  // ---- Its place: between us and the Sun. Only here the whole sheet opens ----
+  const goal = (x, y, r, a) => { if (a <= 0) return; g.save(); g.globalAlpha *= a; g.strokeStyle = GOLD; g.lineWidth = 2; g.setLineDash([6, 6]); g.lineDashOffset = -now * 6; g.beginPath(); g.arc(x, y, r, 0, TAU); g.stroke(); g.restore(); label('its place', x, y + r + max(16, S * .04) * 1.1, max(16, S * .04), PAPER, 'center', a); };
   const openM = () => { const h = min(W * .32, H * .33); return [h * .92, h * .13, -h * .27, h * .68, L(.5, .48) * W, L(.4, .39) * H]; };
-  function arrive(t, gone = 0) { // gone: 0 to 1, how far the next scene has pushed it aside
-    const z = E(t, 0, 2), b = tripE(), m = openM(), o = E(t, 2.4, 5.4), e2 = { x: L(.86, .9) * W, y: L(.9, .82) * H, R: S * .03, rm: S * .085 }, e = { x: mix(b.x, e2.x, z), y: mix(b.y, e2.y, z), R: b.R * (e2.R / b.R) ** z, rm: b.rm * (e2.rm / b.rm) ** z }; space(-.05 * gone, 0); sunGlow(); sun(L(-.02, .02) * W, .02 * H, S * .13 * z);
-    if (gone < 1) { g.save(); g.globalAlpha = 1 - gone; map(e, 1, 1, mix(1, .5, z)); earth(e.x, e.y, e.R, .9); label('Earth', e.x, e.y - S * .1, max(15, S * .034), '#d9cdf5', 'center', seg(z, .8, 1)); const P = route(); if (z < 1) { g.fillStyle = '#cfc6ff'; for (let i = 0; i < P.length; i += 2) { g.globalAlpha = .8 * (1 - z) ** 2 * (1 - gone); g.fillStyle = P[i][2] ? '#ffb07a' : '#cfc6ff'; g.beginPath(); g.arc(mix(P[i][0], e.x, z), mix(P[i][1], e.y, z), S * .003, 0, TAU); g.fill(); } } g.restore(); goal(b.px, b.py, S * .06 * (1 + z * 3), 1 - seg(t, 0, .7)); }
-    const cx = mix(b.px, m[4], z), cy = mix(b.py, m[5], z) + sin(now * 1.1) * 2 * z, k = SAIL / SIDE, cs = mix(CS(), hypot(m[0], m[1]) * k / .914, z), M = [...m.slice(0, 4), cx, cy]; if (gone < .02) { if (o > 0) leaf(M, mix(k, 1, o), false, false); craft(cx, cy, cs, { pack: mix(1, .62, o) }); }
-    g.save(); g.globalAlpha = 1 - seg(gone, 0, .3); g.beginPath(); for (const [u, v] of [[-1, -.2], [1, -.2], [1, 2], [-1, 2]]) g.lineTo(...at(M, u, v)); g.clip(); if (gone < .3) for (let i = 0; i < 3; i++) { const q = pop(seg(t, 5.9 + i * .3, 6.5 + i * .3)), w = 2 * 105 / SIDE; if (q > 0) pitch(M, -1 + i * w, -1 + i * w + w * .975, 1.14, 1.14 + 2 * 68 / SIDE, q); } g.restore();
+  const farE = () => ({ x: L(.86, .9) * W, y: L(.9, .82) * H, R: S * .03, rm: S * .085 }), bigMoon = a => { if (a <= 0) return; const x = L(.84, .87) * W, y = L(.74, .3) * H; g.save(); g.globalAlpha *= a; moon(x, y, S * .042); label('the Moon', x, y + S * .05 + max(15, S * .034), max(15, S * .034), '#d9cdf5'); g.restore(); };
+
+  // ---- As far out as the Moon the whole sheet opens, one try only ----
+  function unroll(t) {
+    const p = E(t, 0, 2), m = openM(), o = E(t, 2.3, 5.4), a = limb(), e2 = farE(), [fx, fy, fs] = freeAt(), R0 = a.R * .42, y0 = H * L(.93, .9) + R0, R = R0 * (e2.R / R0) ** p, cy0 = mix(y0 - R0, e2.y - e2.R, p) + R; space(0, 0); sunGlow(); sun(L(-.02, .02) * W, .02 * H, S * .13 * p);
+    earth(mix(a.x, e2.x, p), cy0, R, .9, 1, SPIN * (1 - p)); label('Earth', e2.x, e2.y - S * .05, max(15, S * .034), '#d9cdf5', 'center', seg(p, .9, 1)); bigMoon(seg(t, 1, 2));
+    const cx = mix(fx, m[4], p), cy = mix(fy, m[5], p) + sin(now * 1.1) * 2, M = [...m.slice(0, 4), cx, cy], k0 = .1; craft(cx, cy, mix(fs * .62, hypot(m[0], m[1]) * .2, p), { sail: 0, arms: 0, face: p, pack: 1.1 * (1 - .7 * o) }); if (o > 0) leaf(M, mix(k0, 1, o), false);
+    g.save(); g.beginPath(); for (const [u, v] of [[-1, -.2], [1, -.2], [1, 2], [-1, 2]]) g.lineTo(...at(M, u, v)); g.clip(); for (let i = 0; i < 2; i++) { const q = pop(seg(t, 5.9 + i * .35, 6.5 + i * .35)), w = 2 * 105 / SIDE; if (q > 0) pitch(M, -1 + i * w, -1 + i * w + w * .975, 1.14, 1.14 + 2 * 68 / SIDE, q); } g.restore();
   }
+  // z = 0: the map. z = 1: close to the open sheet. (x, y) = where the sheet is on the map
+  function zoom(z, x, y, f, goalA, gone = 0) {
+    const b = tripE(), m = openM(), e2 = farE(), e = { x: mix(b.x, e2.x, z), y: mix(b.y, e2.y, z), R: b.R * (e2.R / b.R) ** z, rm: b.rm * (e2.rm / b.rm) ** z }; space(-.05 * gone, 0); sunGlow(); sun(L(-.02, .02) * W, .02 * H, S * .13 * z);
+    if (gone < 1) { g.save(); g.globalAlpha = 1 - gone; map(e, f, 1 - z, 1); label('Earth', e2.x, e2.y - S * .05, max(15, S * .034), '#d9cdf5', 'center', seg(z, .8, 1)); if (z < 1) { const P = route(), n = onRoute(f)[2]; for (let i = 0; i <= n; i += 2) { g.globalAlpha = .85 * (1 - z) ** 2; g.fillStyle = P[i][2] ? '#ffb07a' : '#cfc6ff'; g.beginPath(); g.arc(mix(P[i][0], e.x, z), mix(P[i][1], e.y, z), S * .0036, 0, TAU); g.fill(); } g.globalAlpha = 1 - gone; } earth(e.x, e.y, e.R, .9); g.restore(); goal(b.px, b.py, S * .06 * (1 + z * 3), goalA); }
+    const q = CS() / hypot(m[0], m[1]), c = q ** (1 - z); return [m[0] * c, m[1] * c, m[2] * c, m[3] * c, mix(x, m[4], z), mix(y, m[5], z) + sin(now * 1.1) * 2 * z];
+  }
+  function trip(t) {
+    const P = route(), f0 = P.film, f = t < 4.6 ? mix(f0, .5, E(t, 1.6, 4.6)) : t < 6.9 ? mix(.5, .9, seg(t, 4.6, 6.9) * (2 - seg(t, 4.6, 6.9)) * .6 + seg(t, 4.6, 6.9) * .4) : mix(.9, 1, out(seg(t, 6.9, 8.4))), [x, y, n] = onRoute(f), z = t < 4 ? 1 - E(t, 0, 1.7) : E(t, 8.7, 10.7), vis = 1 - z, M = zoom(z, x, y, f, t < 4 ? seg(t, 1, 1.9) : 1 - seg(t, 8.5, 9.3)); if (t < 1.5) bigMoon(1 - seg(t, 0, .6));
+    const A1 = onRoute(max(0, f - .004)), A2 = onRoute(min(1, f + .004)); let dx = A2[0] - A1[0], dy = A2[1] - A1[1]; const d = hypot(dx, dy) || 1, on = t > 1.6 && t < 8.5 ? P[n][2] ? 1 : 0 : 0;
+    if (on) { const s = CS(), an = atan2(dy, dx); g.save(); for (let i = 0; i < 12; i++) { const h = (now * .5 + i / 12) % 1, l = s * (.5 + h * 1.9); put(g, A.ion, M[4] + dx / d * l, M[5] + dy / d * l, s * .0075 * (.6 + h), an, vis * (1 - h) * .85, s * .006 * (.5 + h)); } g.restore(); }      // they push against the flight: the stream goes ahead
+    leaf(M, 1, false);
+    const lx = L(.5, .13) * W, ly = L(.95, .9) * H, q = max(17, S * .05), wk = f < .5 ? mix(1, 2, seg(f, f0, .5)) : f < .9 ? mix(2, 5, seg(f, .5, .9)) : mix(5, 6, seg(f, .9, 1)); label('week ' + min(6, floor(wk)), lx, ly, q, PAPER, 'center', vis); label(on ? 'engines brake' : 'engines off, it glides', lx, ly - q * 1.15, q * .72, on ? '#ffb07a' : '#cfc6ff', 'center', vis * seg(t, 1.2, 1.7));
+  }
+  function arrive(gone) { const b = tripE(), M = zoom(1, b.px, b.py, 1, 0, gone); if (gone < .02) leaf(M, 1, false); }      // the end of the way, which the next scene pushes aside (gone: 0 to 1)
 
   // ---- Robot and David ----
   const HOLE = [0, 0];                                               // the middle: robots swap parts in the hub, nobody mends the film
@@ -561,7 +567,7 @@ function makePainter(g, A, getB) {
     g.save(); g.globalAlpha = vis; g.strokeStyle = '#8f7ed6'; g.lineWidth = 1.8; g.setLineDash([3, 9]); g.lineCap = 'round'; g.beginPath(); g.ellipse(st.x, st.y, a, b, 0, 0, TAU); g.stroke(); g.setLineDash([]); g.restore(); if (vis > 0) { g.save(); g.globalAlpha = vis; light(st.x, st.y, st.R, S * .5, .35 * vis, 70); g.restore(); sun(st.x, st.y, st.R * out(vis), vis); }
     earth(ex, ey, eR, 1.57); if (t < 1.6) { g.save(); g.globalAlpha = 1 - seg(t, .7, 1.2); if (t < 1.2) { g.save(); const z = 1 / (1 + E(t, .1, 1.3) * 2); g.translate(W / 2, H); g.scale(z, z); g.translate(-W / 2, -H); care(9 + t); g.restore(); } g.restore(); cover(seg(t, .3, 1.6)); }
     cloud(st, t < 1.9 ? 0 : t < 3.6 ? 1 : t < 5.4 ? 1 + 23 * seg(t, 3.6, 4.4) : 24 + 126 * seg(t, 5.4, 7.2), E(t, 8.2, 9.8), seg(t, 1.9, 2.3));
-    const fs = L(W * .105, min(W * .058, H * .12)), x = L(.37, .765) * W, y0 = L(.66, .3) * H, dy = L(fs * 1.25, fs * 1.75); [['1', 'a first test', 2.1], ['24', 'power for a town', 3.6], ['5,000', 'one part in a thousand\nof the world\u2019s electricity', 5.4]].forEach(([n, w, t0], i) => { const q = seg(t, t0, t0 + .5), z = max(15, fs * .32), two = w.includes('\n'); label(n, x, y0 + i * dy, fs, '#fff6df', 'right', q); label(w, x + fs * .25, y0 + i * dy - (two ? z * 1.05 : z * .25), z, PAPER, 'left', q); });
+    const fs = L(W * .105, min(W * .058, H * .12)), x = L(.37, .765) * W, y0 = L(.66, .3) * H, dy = L(fs * 1.25, fs * 1.75); [['1', 'a first test', 2.1], ['24', 'power for a small town', 3.6], ['5,000', 'less than a thousandth\nof the world\u2019s electricity', 5.4]].forEach(([n, w, t0], i) => { const q = seg(t, t0, t0 + .5), z = max(15, fs * .32), two = w.includes('\n'); label(n, x, y0 + i * dy, fs, '#fff6df', 'right', q); label(w, x + fs * .25, y0 + i * dy - (two ? z * 1.05 : z * .25), z, PAPER, 'left', q); });
   }
 
   function full(t) {
@@ -590,8 +596,8 @@ function makePainter(g, A, getB) {
     else if (i === 3) { const st = sysMix(2, 3, E(t, .2, 2)); space(0, 0); light(st.x, st.y, st.R, hypot(W, H) * .6, .6 * seg(t, 1, 2.5), 150); swarm(t, st, seg(t, .1, 2.8)); earth(st.ex, st.ey, st.e, atan2(st.ey - st.y, st.ex - st.x)); }
     else if (i === 4) { if (t < 1.3) { const st = sysKey(3), k = E(t, 0, 1.9) , z = (S * 2.6 / st.e) ** min(1, k * 1.25), ex = mix(st.ex, W * .5, out(k)), ey = mix(st.ey, H * .55, out(k)), q = z ** .55; space(0, 0); const s2 = { x: ex + (st.x - st.ex) * q, y: ey + (st.y - st.ey) * q, R: st.R * q }; if (s2.x > -s2.R * 3 && s2.y > -s2.R * 3) { g.save(); g.translate(s2.x, s2.y); g.scale(q, q); g.translate(-st.x, -st.y); swarm(t, st, 1); g.restore(); } earth(ex, ey, st.e * z, 0); }
       if (t > .85) { g.save(); g.globalAlpha = seg(t, .85, 1.3); const z = mix(1.5, 1, out(seg(t, .85, 2))); g.translate(W * .4, H * .8); g.scale(z, z); g.translate(-W * .4, -H * .8); if (t < 1.3) { g.drawImage(B.dawn.c, 0, 0, W, H); g.drawImage(B.coast.c, 0, 0, W, H); } else launch(t * 9 / SCENES[4].dur); g.restore(); } if (t < 1.9) cover(seg(t, .35, 1.9)); }
-    else if (i === 5) orbit(t); else if (i === 6) trip(t); else if (i === 7) arrive(t);
-    else if (i === 8) { const p = E(t, 0, 2); if (p < 1) { arrive(99, p); town(t, 1 - p); } else town(t); }
+    else if (i === 5) orbit(t); else if (i === 6) unroll(t); else if (i === 7) trip(t);
+    else if (i === 8) { const p = E(t, 0, 2); if (p < 1) { arrive(p); town(t, 1 - p); } else town(t); }
     else if (i === 9) { const p = E(t, 0, 2); if (p < 1) { space(-.05 * (1 - p), 0); town(9, max(.0001, p), workM); } care(t, 1 - p); }
     else if (i === 10) steps(t); else full(t);
   };

@@ -6,4 +6,4 @@
 
 **What you can skip.** When you change one step, ask again what every part lives on during that step.
 
-**Now.** Four small solar panels on the body, 1 by 2 m each, about 20 kg. Our sum, not checked.
+**Now.** Four small solar panels on the body, 1.25 by 2 m each, about 20 to 30 kg. Our sum, not checked.

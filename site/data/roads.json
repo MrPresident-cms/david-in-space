@@ -4,30 +4,30 @@
  "why": [
   [
    "The Sun beats our own beam",
-   "The relay near the Earth stands in sunlight. That light is 6 to 10 times stronger than the laser light of our first 24 collectors. It depends on the size of the relay. So 16 flat panels near the Earth would give about 3 times more power than all 24."
+   "The relay near the Earth stands in sunlight. That light is more than ten times stronger than the laser light of our first 24 collectors. So a few flat panels near the Earth would give more power than all 24. We worked this out for 16 films of 245 m, our old size: about 66 MW on the ground."
   ],
   [
    "More collectors do not repair it",
-   "One more film near the Earth adds 3.3 to 5.1 MW on the ground. One more collector at the balance point adds 0.8 to 0.9 MW. The far place has only 2% more sunlight."
+   "One more film near the Earth gives about six times more power on the ground than one more collector of the same size at the balance point, if many fly together. The far place has only 2% more sunlight."
   ],
   [
    "But the machine is still useful",
-   "Film, folding, booms, the small sail, engines and the trip are the hard parts of any swarm. All of them stay useful. What becomes doubtful is the last part: the laser frame, the relay and the field on the ground."
+   "Film, folding, booms, engines and the trip are the hard parts of any swarm. All of them stay useful. What becomes doubtful is the last part: the laser frame, the relay and the field on the ground."
   ]
  ],
  "roads": [
   [
    "A. The plan of today",
-   "24 collectors of 245 m, or smaller, send laser light to a relay near the Earth",
-   "About 19 to 21 MW on the ground",
+   "24 collectors of 205 m send laser light to a relay near the Earth",
+   "About 12 MW on the ground",
    "The dream as we drew it. Everything on this site shows it",
-   "The panels near the Earth would do it better. The laser frame is too heavy and too hot"
+   "The panels near the Earth would do it better. The laser frame is heavy and hot, and nobody has shown that it works"
   ],
   [
    "B. Panels near the Earth first",
-   "The same film without laser, 16 of them, send radio waves to the ground",
+   "The same film without laser, 16 of them (245 m, our old size), send radio waves to the ground",
    "About 66 MW, by our sum",
-   "Simple, and three times more power",
+   "Simple, and much more power",
    "It is a power station near the Earth, and not yet a swarm around the Sun. Others already plan such stations"
   ],
   [
@@ -48,7 +48,6 @@
  "keep": [
   "Film, folding and spools",
   "Booms",
-  "The small sail",
   "Engines and the trip",
   "The simulator and the tests",
   "One shared fund of all countries"

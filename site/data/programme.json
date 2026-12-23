@@ -1067,7 +1067,7 @@
    "owner": "Chief launch vehicle engineer",
    "severity": 5,
    "likelihood": 5,
-   "residual": "All steps up to the first 24 collectors need about 14 flights, and the relay about 5 more, and even a good rocket can fail. In our first plan, with 40,000 flights a year and one failure in 1,000, about 40 rockets would be lost each year."
+   "residual": "All steps up to the first 24 collectors need about 26 flights, and the relay about 5 more, and even a good rocket can fail. In our first plan, with 40,000 flights a year and one failure in 1,000, about 40 rockets would be lost each year."
   },
   {
    "id": "propellant",
@@ -1100,13 +1100,13 @@
    "name": "Collision in low Earth orbit",
    "cause": "The rocket and the collector cross heights that are full of satellites and old scrap.",
    "effect": "Loss of a collector, damage to other spacecraft and further fragmentation debris.",
-   "control": "The collector crosses the zone below 2,000 km folded, in about an hour. Only a small sail of 49 m opens near Earth. It steps aside for known objects.",
+   "control": "The collector crosses the zone below 2,000 km folded, in about 11 minutes. The film opens only far away from the Earth, on day 1 to 3.",
    "detect": "Conjunction assessment using shared radar and optical tracking.",
    "respond": "Manoeuvre early. Suspend launches after any collision.",
    "owner": "Flight operations director",
    "severity": 5,
    "likelihood": 4,
-   "residual": "Calculated, simple model: about 1 chance in 20,000 for each trip of hitting something larger than 10 cm. Pieces of 1 to 10 cm are about 20 times more common and nobody can see them coming. Our first plan had 73 to 134 hits a year before avoidance."
+   "residual": "Calculated, simple model: about 1 chance in 110 million for each trip of hitting something larger than 10 cm. Pieces of 1 to 10 cm are about 22 times more common and nobody can see them coming. Our first plan had 73 to 134 hits a year before avoidance."
   },
   {
    "id": "swarm-collision",
@@ -1210,7 +1210,7 @@
    "owner": "Chief spacecraft engineer",
    "severity": 4,
    "likelihood": 3,
-   "residual": "Control of a flexible film 245 m wide to the required accuracy has not been demonstrated."
+   "residual": "Control of a flexible film 205 m wide to the required accuracy has not been demonstrated."
   },
   {
    "id": "thermal",
@@ -1228,7 +1228,7 @@
   {
    "id": "sail",
    "name": "Membrane and boom structural dynamics",
-   "cause": "Solar radiation pressure and thruster transients excite a very light film 245 m wide.",
+   "cause": "Solar radiation pressure and thruster transients excite a very light film 205 m wide.",
    "effect": "Low-frequency oscillation, boom buckling or a propagating tear.",
    "control": "Rip-stop seams, thrust ramp limits, boom damping and releasable membrane quadrants.",
    "detect": "Photogrammetry and boom strain gauges.",
@@ -1241,15 +1241,15 @@
   {
    "id": "night-sky",
    "name": "Sky brightness and astronomy",
-   "cause": "Large shiny craft near Earth: small sails on the way up, and relays that stay.",
-   "effect": "Spoiled pictures for astronomers and a changed night sky. Calculated: in its first weeks one small sail is about as bright as the brightest stars. After about day 56 no eye can see it. The relays stay. With a pale coating each would shine at about magnitude -1.6, close to the brightest star. Our first plan had 1,250 of them.",
-   "control": "Dark coatings, only a small sail open near Earth, and its flat side turned a few degrees away from the Earth.",
+   "cause": "Large shiny craft near Earth: collectors in their first days, and relays that stay.",
+   "effect": "Spoiled pictures for astronomers and a changed night sky. Calculated: when the film opens on day 1, the collector is so far away that it looks like a very faint star, magnitude 6.4. After some days no eye can see it. Sometimes it could flash like a mirror over a small part of the Earth. The relays stay. With a pale coating each would shine at about magnitude -1.6, close to the brightest star. Our first plan had 1,250 of them.",
+   "control": "Dark coatings, the film opens only far from the Earth, and its flat side is turned a few degrees away from the Earth in the first days.",
    "detect": "Photometry by independent observatories.",
    "respond": "Change attitude or coating. Suspend launches if agreed limits are exceeded.",
    "owner": "Chief scientist",
    "severity": 3,
    "likelihood": 5,
-   "residual": "One relay and a few sails can still be seen. For thousands of collectors and many relays, harm to astronomy is close to certain."
+   "residual": "One relay can still be seen. For thousands of collectors and many relays, harm to astronomy is close to certain."
   },
   {
    "id": "atmosphere",
@@ -1336,11 +1336,11 @@
    "effect": "Old collectors that nobody steers, near the balance point and on paths round the Sun.",
    "control": "Fuel kept back for a last gentle push towards the Sun, and a design that can be taken apart in space one day.",
    "detect": "A yearly health check of each collector.",
-   "respond": "At the end the beam goes dark and the collector pushes itself towards the Sun, at 5 to 20 m/s. Then it circles the Sun.",
+   "respond": "At the end the beam goes dark and the collector pushes itself towards the Sun, at 5 to 10 m/s. Then it circles the Sun.",
    "owner": "Chief safety engineer",
    "severity": 4,
    "likelihood": 4,
-   "residual": "Calculated, simple model: after such a push none of 900 runs came back closer than 1 million km in 40 years. A harder push is not better: at 50 m/s, 2 of 300 runs hit the Earth. This is parking, not cleaning. The argon for the push is not in our weight table yet, and recycling in space does not exist."
+   "residual": "Calculated, simple model: after such a push none of 600 runs came back closer than 1 million km in 40 years. A harder push is not better: at 50 m/s, 7 of 300 runs came back that close. The push needs 3 to 6 kg of argon. This is parking, not cleaning. Recycling in space does not exist."
   },
   {
    "id": "dead-balance",
@@ -1349,37 +1349,37 @@
    "effect": "It drifts away. Its distance from the point doubles about every 16 days. Most likely it goes towards the Sun, but it may first swing back near the Earth.",
    "control": "Everything that moves gets two motors and a sensor. The engines can push the collector away while it still answers.",
    "detect": "Radio tracking every day, and its own health report.",
-   "respond": "Push it gently towards the Sun while it still answers. If it is silent, warn everybody and track it.",
+   "respond": "Push it gently towards the Sun while it still answers. If it is silent for 7 days, a clock on board should let two corners of the film go, so that it tumbles and drifts away. Warn everybody and track it.",
    "owner": "Flight operations director",
    "severity": 4,
    "likelihood": 4,
-   "residual": "Calculated, simple model: 600 dead collectors, followed for 20 years. None hit the Earth. All 300 that tumbled went towards the Sun and stayed more than 1 million km away. Of 300 that kept facing the Sun, about half came closer than 1 million km. The model is flat and leaves out the Moon and the other planets, so a full one must check it."
+   "residual": "Calculated, simple model: 300 dead collectors that tumbled, followed for 20 years. All went towards the Sun and stayed more than 1 million km away. Of 100 that kept facing the Sun, 49 came closer than 1 million km in the first year, and 26 hit the Earth in this flat model. The model leaves out the Moon and the other planets, so a full one must check it."
   },
   {
    "id": "dead-climb",
-   "name": "Dead collector on the way up",
-   "cause": "A collector fails after its release at 2,000 km, or in the 80 days of the climb.",
-   "effect": "It is too high for the air to pull it down. It stays up for thousands of years and other craft must avoid it.",
-   "control": "The big health check happens at 350 km, where the rocket stage can still bring everything down. At 2,000 km the collector is let go only when the small sail is open and every engine pod has pushed.",
+   "name": "Dead collector on the way",
+   "cause": "The film does not open, or the engines stop, after the rocket has thrown the collector away from the Earth.",
+   "effect": "Most dead ones leave and go round the Sun. But some fall back to the Earth, and a craft of 15 t does not burn up fully.",
+   "control": "The big health check happens in the one round at 200 km. There the rocket does not push if something is wrong, and the package falls back within days. The rocket throws a little too weakly on purpose, because then the engines must brake less.",
    "detect": "Radio contact, power and argon pressure, checked before each step.",
-   "respond": "Roll in the small sail. That makes it much harder to hit. Then wait for a tug.",
+   "respond": "Try to open the film again, step by step. Let other engines take over: 22 of 52 are just enough. If it is lost, warn everybody and track it.",
    "owner": "Flight operations director",
    "severity": 4,
    "likelihood": 3,
-   "residual": "No tug exists today. Calculated, simple model: with the small sail open, a dead collector at 2,000 km has a chance of about 1.7% each year of being hit. Rolled in, about 0.04%."
+   "residual": "Calculated, 120 trial flights for each case, 100 years long: 5 of 100 fall to the Earth if the engines never brake, 14 if the film never opens, and 16 if the engines stop half way. 10 of those 16 fall in the first year. Nobody has a plan for this yet."
   },
   {
    "id": "arrival",
    "name": "It arrives too fast, or the film does not open",
-   "cause": "The engines stop at the wrong moment, or a boom or the rolled film sticks.",
-   "effect": "It flies past its place, or it stays there without enough power. It is 1.5 million km away, so nobody can repair it by hand.",
-   "control": "The Earth slows it down on the last part of the trip, and argon is kept back for corrections. The booms stop at 25, 50, 75 and 100% and can go back.",
+   "cause": "The film or a boom sticks in its roll, the engines do not start, or the rocket was too fast or too slow.",
+   "effect": "Without the film there is no power, and nothing can brake. Then the collector flies past its place. It is far away, so nobody can repair it by hand.",
+   "control": "The booms stop at 25, 50, 75 and 100% and can go back. Hard dots keep the layers of film apart. There are 52 engines for 44 places, and more argon than the trip needs. The Earth slows the collector down too.",
    "detect": "Radio tracking of its speed, cameras, and the pull on each boom.",
    "respond": "Correct the path early. If a boom sticks, turn back 2 m, wait for warmth and try again.",
    "owner": "Chief spacecraft engineer",
    "severity": 4,
    "likelihood": 4,
-   "residual": "The path is calculated with the pull of the Earth only. The pull of the Sun and the Moon and the time in shadow are left out. No film of this size has ever opened in space."
+   "residual": "The path was flown in a computer with the pull of the Sun, the Earth and the Moon. The first push must come by about day 11. No film of this size has ever opened in space."
   }
  ],
  "precedents": [

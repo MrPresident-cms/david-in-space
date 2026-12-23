@@ -34,7 +34,28 @@
      "kids": "We do not expect it. The beam is a cousin of Wi-Fi, only stronger. It can make things warm, like sunshine does. So nobody is allowed to stand in it, and there is a big fence all around. Doctors would keep checking, year after year.",
      "see": "Safety",
      "status": "Needs long-term study",
-     "source": [["Review of cancer studies, Karipidis and others, 2024", "https://doaj.org/article/35345ff775044948b211d60149e542a2"], ["Review of animal studies, Mevissen and others, 2025", "https://pubmed.ncbi.nlm.nih.gov/40339346/"], ["Scientists who dispute these reviews, 2025", "https://pubmed.ncbi.nlm.nih.gov/41034851/"], ["IARC on Group 2B, 2011", "https://www.iarc.who.int/pressrelease/iarc-classifies-radiofrequency-electromagnetic-fields-as-possibly-carcinogenic-to-humans"], ["ICNIRP limits, 2020", "https://www.icnirp.org/cms/upload/publications/ICNIRPrfgdl2020.pdf"]]
+     "source": [
+      [
+       "Review of cancer studies, Karipidis and others, 2024",
+       "https://doaj.org/article/35345ff775044948b211d60149e542a2"
+      ],
+      [
+       "Review of animal studies, Mevissen and others, 2025",
+       "https://pubmed.ncbi.nlm.nih.gov/40339346/"
+      ],
+      [
+       "Scientists who dispute these reviews, 2025",
+       "https://pubmed.ncbi.nlm.nih.gov/41034851/"
+      ],
+      [
+       "IARC on Group 2B, 2011",
+       "https://www.iarc.who.int/pressrelease/iarc-classifies-radiofrequency-electromagnetic-fields-as-possibly-carcinogenic-to-humans"
+      ],
+      [
+       "ICNIRP limits, 2020",
+       "https://www.icnirp.org/cms/upload/publications/ICNIRPrfgdl2020.pdf"
+      ]
+     ]
     },
     {
      "q": "What if the beam misses and hits my house?",
@@ -43,16 +64,22 @@
      "kids": "The beam plays “follow my torch”. The station on the ground shines a guide signal. No signal, no beam. It goes off, like a fridge light when you shut the door. We must test this first, many times.",
      "see": "Transmission and storage",
      "status": "Must be tested first",
-     "source": ["JPL, antennas that follow a guide signal, 1978", "https://ssi.org/wp-content/fbs/sps-jpl-lgarray-1978"]
+     "source": [
+      "JPL, antennas that follow a guide signal, 1978",
+      "https://ssi.org/wp-content/fbs/sps-jpl-lgarray-1978"
+     ]
     },
     {
      "q": "Does space radiation come down with the energy?",
      "short": "No.",
-     "adult": "Radiation in space wears out the collectors: they keep about 64% of their power after ten years. The beam carries only light and then microwaves. It cannot carry radioactive particles, and nothing on the ground becomes radioactive.",
+     "adult": "Radiation in space wears out the collectors: they keep about 61% of their power after ten years. The beam carries only light and then microwaves. It cannot carry radioactive particles, and nothing on the ground becomes radioactive.",
      "kids": "No. Space radiation is hard on our robots and panels, so they get old and tired. But it stays up there. Only the energy comes down.",
      "see": "Radiation and durability",
      "status": "Solved in the design",
-     "source": ["US EPA, microwaves are non-ionising", "https://www.epa.gov/radtown/non-ionizing-radiation-used-microwave-ovens"]
+     "source": [
+      "US EPA, microwaves are non-ionising",
+      "https://www.epa.gov/radtown/non-ionizing-radiation-used-microwave-ovens"
+     ]
     }
    ]
   },
@@ -62,20 +89,32 @@
     {
      "q": "Will it make a shadow and block our sunlight?",
      "short": "No. It is far too small and too far away.",
-     "adult": "The first collectors do stand between us and the Sun, 1.5 million km away. One is 245 m wide, and its full shadow is only about 26 km long. After that the Sun shines round its edges. So no shadow reaches us. Even 5,000 collectors together take away only about 2 millionths of our sunlight. Nobody could see or feel that. The relay stations near Earth are about 1 km wide, and their full shadow ends about 110 km behind them, far above the ground.",
+     "adult": "The first collectors do stand between us and the Sun, 1.5 million km away. One is 205 m wide, and its full shadow is only about 22 km long. After that the Sun shines round its edges. So no shadow reaches us. Even 5,000 collectors together take away less than 2 millionths of our sunlight. Nobody could see or feel that. The relay stations near Earth are about 1 km wide, and their full shadow ends about 110 km behind them, far above the ground.",
      "kids": "Hold up a coin and it can hide the Sun. Let a bird carry it very far away, and the coin hides nothing. Our collectors are four times as far away as the Moon. That is much too far for a shadow. Your sunny spot stays sunny!",
      "see": "Why so close to Earth?",
      "status": "Calculated",
-     "source": ["ESA, the balance point L1", "https://www.esa.int/Science_Exploration/Space_Science/L1_the_first_Lagrangian_Point"]
+     "source": [
+      "ESA, the balance point L1",
+      "https://www.esa.int/Science_Exploration/Space_Science/L1_the_first_Lagrangian_Point"
+     ]
     },
     {
      "q": "What if an asteroid smashes into it?",
      "short": "We lose one collector, not the swarm.",
-     "adult": "In the swarm of 110,000 large collectors of our first plan, a rock 10 m wide or more would hit one of them about once in 90,000 years. A small first swarm is hit far more rarely. Dust is the real enemy: grains of 1 mm or more hit each collector of 245 m about 50 times a year, and finer dust makes a huge number of pinholes. The sheet is divided into tiny separate cells, so a hole stays a hole.",
+     "adult": "In the swarm of 110,000 large collectors of our first plan, a rock 10 m wide or more would hit one of them about once in 90,000 years. A small first swarm is hit far more rarely. Dust is the real enemy: grains of 1 mm or more hit each collector of 205 m about 36 times a year, and finer dust makes a huge number of pinholes. The sheet is divided into tiny separate cells, so a hole stays a hole.",
      "kids": "Imagine a giant quilt. If a pebble makes a hole in one patch, all the other patches still keep you warm. And later there will be many quilts, not just one.",
      "see": "Impacts and recovery",
      "status": "Calculated, not tested",
-     "source": [["Number of rocks over 10 m, 2017 paper", "https://arxiv.org/pdf/1707.04066"], ["ECSS, formula for small grains", "https://spenvis.oma.be/ecss/e_st_10_04c/ecss_10_02_04.htm"]]
+     "source": [
+      [
+       "Number of rocks over 10 m, 2017 paper",
+       "https://arxiv.org/pdf/1707.04066"
+      ],
+      [
+       "ECSS, formula for small grains",
+       "https://spenvis.oma.be/ecss/e_st_10_04c/ecss_10_02_04.htm"
+      ]
+     ]
     },
     {
      "q": "Will it make more space junk?",
@@ -84,7 +123,16 @@
      "kids": "It could. So you have to tidy your room before you get new toys. Same rule in space: every spacecraft must bring its own broom.",
      "see": "Impacts and recovery",
      "status": "Needs strict rules",
-     "source": [["ESA, how many pieces of junk there are", "https://sdup.esoc.esa.int/discosweb/statistics/"], ["United Nations rules against space junk", "https://www.unoosa.org/documents/pdf/spacelaw/sd/COPUOS_space_debris_mitigation_guidelines.pdf"]]
+     "source": [
+      [
+       "ESA, how many pieces of junk there are",
+       "https://sdup.esoc.esa.int/discosweb/statistics/"
+      ],
+      [
+       "United Nations rules against space junk",
+       "https://www.unoosa.org/documents/pdf/spacelaw/sd/COPUOS_space_debris_mitigation_guidelines.pdf"
+      ]
+     ]
     }
    ]
   },
@@ -98,7 +146,16 @@
      "kids": "At first we do not. All countries would pay together, into one shared fund, to learn how it works. Think of a lemonade stand on a mountain. First you sell to the climbers right there. Perhaps one day you sell to the town too.",
      "see": "100-year plan",
      "status": "Uncertain",
-     "source": [["NASA, Space-Based Solar Power, 2024 study", "https://www.nasa.gov/wp-content/uploads/2024/01/otps-sbsp-report-final-tagged-approved-1-8-24-tagged-v2.pdf"], ["ESA, the two-week night on the Moon", "https://www.esa.int/Enabling_Support/Space_Engineering_Technology/Surviving_the_long_dark_night_of_the_Moon"]]
+     "source": [
+      [
+       "NASA, Space-Based Solar Power, 2024 study",
+       "https://www.nasa.gov/wp-content/uploads/2024/01/otps-sbsp-report-final-tagged-approved-1-8-24-tagged-v2.pdf"
+      ],
+      [
+       "ESA, the two-week night on the Moon",
+       "https://www.esa.int/Enabling_Support/Space_Engineering_Technology/Surviving_the_long_dark_night_of_the_Moon"
+      ]
+     ]
     },
     {
      "q": "Why not spend the money on schools and hospitals?",
@@ -116,7 +173,20 @@
      "kids": "It is like a playground that belongs to the whole school. Everyone helps to build it, everyone gets one vote, and no one can lock the gate alone.",
      "see": "Politics and law",
      "status": "Not solved yet",
-     "source": [["United Nations, the space treaties", "https://www.unoosa.org/pdf/publications/STSPACE11E.pdf"], ["NASA, limits on work with China", "https://www.nasa.gov/researchsecurity/wolfamendment/"], ["CERN, how its members share the cost", "https://home.cern/about/who-we-are/our-stakeholders/"]]
+     "source": [
+      [
+       "United Nations, the space treaties",
+       "https://www.unoosa.org/pdf/publications/STSPACE11E.pdf"
+      ],
+      [
+       "NASA, limits on work with China",
+       "https://www.nasa.gov/researchsecurity/wolfamendment/"
+      ],
+      [
+       "CERN, how its members share the cost",
+       "https://home.cern/about/who-we-are/our-stakeholders/"
+      ]
+     ]
     },
     {
      "q": "Could somebody use it as a weapon?",
@@ -125,7 +195,10 @@
      "kids": "The beam is made wide and soft, like a garden sprinkler, not like a fire hose. And lots of countries hold the tap together.",
      "see": "Politics and law",
      "status": "Needs a treaty",
-     "source": ["NASA, how strong sunlight is", "https://earthobservatory.nasa.gov/features/EnergyBalance/page2.php"]
+     "source": [
+      "NASA, how strong sunlight is",
+      "https://earthobservatory.nasa.gov/features/EnergyBalance/page2.php"
+     ]
     }
    ]
   },
@@ -139,7 +212,16 @@
      "kids": "For the first few collectors: probably. For many thousands our factories are too small, so we must build more. For the whole giant sphere: no way! You would need more than half a planet.",
      "see": "Bill of materials",
      "status": "Main bottleneck",
-     "source": [["CompositesWorld, carbon fibre report, 2025", "https://www.compositesworld.com/news/ata-2025-global-carbon-fiber-composites-market-report-documents-record-demand"], ["US Geological Survey, world output of raw materials", "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf"]]
+     "source": [
+      [
+       "CompositesWorld, carbon fibre report, 2025",
+       "https://www.compositesworld.com/news/ata-2025-global-carbon-fiber-composites-market-report-documents-record-demand"
+      ],
+      [
+       "US Geological Survey, world output of raw materials",
+       "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf"
+      ]
+     ]
     },
     {
      "q": "How does the energy get to Earth?",
@@ -148,16 +230,34 @@
      "kids": "Sunshine in, invisible beam out. A station near Earth catches it and throws it down to a field. The field turns it into electricity, and your lamp goes on. A lot gets lost on the way, so we need many collectors.",
      "see": "Transmission and storage",
      "status": "Never done at this scale",
-     "source": [["NASA, Space-Based Solar Power, 2024 study", "https://www.nasa.gov/wp-content/uploads/2024/01/otps-sbsp-report-final-tagged-approved-1-8-24-tagged-v2.pdf"], ["Caltech, power sent by radio waves in space", "https://arxiv.org/abs/2401.15267"]]
+     "source": [
+      [
+       "NASA, Space-Based Solar Power, 2024 study",
+       "https://www.nasa.gov/wp-content/uploads/2024/01/otps-sbsp-report-final-tagged-approved-1-8-24-tagged-v2.pdf"
+      ],
+      [
+       "Caltech, power sent by radio waves in space",
+       "https://arxiv.org/abs/2401.15267"
+      ]
+     ]
     },
     {
      "q": "Will all those rockets hurt the air?",
      "short": "They might. It is one of our biggest worries.",
-     "adult": "Our first plan needed up to 40,000 launches a year. That would put exhaust and re-entry particles high in the atmosphere. The effect is poorly understood. So we dropped that plan. Now we count on about 235 launches a year. The 100-year plan keeps a launch limit until scientists know more, and moves some manufacturing off Earth.",
+     "adult": "Our first plan needed up to 40,000 launches a year. That would put exhaust and re-entry particles high in the atmosphere. The effect is poorly understood. So we dropped that plan. Now we allow about 235 launches a year. The 100-year plan keeps a launch limit until scientists know more, and moves some manufacturing off Earth.",
      "kids": "Too many rockets could make the sky dirty. So we go slowly, and scientists check the air first. If it gets bad, we stop.",
      "see": "Overview",
      "status": "Not solved yet",
-     "source": [["NOAA, soot from rockets, 2022", "https://csl.noaa.gov/news/2022/352_0621.html"], ["Rockets and the ozone layer, 2025 paper", "https://pmc.ncbi.nlm.nih.gov/articles/PMC12148926/"]]
+     "source": [
+      [
+       "NOAA, soot from rockets, 2022",
+       "https://csl.noaa.gov/news/2022/352_0621.html"
+      ],
+      [
+       "Rockets and the ozone layer, 2025 paper",
+       "https://pmc.ncbi.nlm.nih.gov/articles/PMC12148926/"
+      ]
+     ]
     },
     {
      "q": "Will it heat up the Earth?",
@@ -166,7 +266,10 @@
      "kids": "A tiny bit, like one candle in a football stadium. Burning less coal and gas helps much, much more.",
      "see": "Data and sources",
      "status": "Calculated",
-     "source": ["NOAA, warming by greenhouse gases", "https://gml.noaa.gov/aggi/aggi.html"]
+     "source": [
+      "NOAA, warming by greenhouse gases",
+      "https://gml.noaa.gov/aggi/aggi.html"
+     ]
     },
     {
      "q": "Will we use up the Sun?",
@@ -175,7 +278,10 @@
      "kids": "No! Holding out a cup does not use up the rain. The Sun will keep shining for about five billion years.",
      "see": "Full sphere",
      "status": "Settled science",
-     "source": ["NASA, how old the Sun is and how long it lasts", "https://spaceplace.nasa.gov/n/aerogel/sun-age"]
+     "source": [
+      "NASA, how old the Sun is and how long it lasts",
+      "https://spaceplace.nasa.gov/n/aerogel/sun-age"
+     ]
     }
    ]
   },
@@ -198,7 +304,10 @@
      "kids": "Yes, do it! Panels on your roof are great, and much cheaper. Our panels are for later, when we need power in the dark, all day and every day.",
      "see": "Business",
      "status": "Agreed",
-     "source": ["Ember, solar with batteries", "https://ember-energy.org/latest-insights/solar-electricity-every-hour-of-every-day-is-here-and-it-changes-everything/"]
+     "source": [
+      "Ember, solar with batteries",
+      "https://ember-energy.org/latest-insights/solar-electricity-every-hour-of-every-day-is-here-and-it-changes-everything/"
+     ]
     },
     {
      "q": "But the Earth is flat. How can this work?",
@@ -207,7 +316,16 @@
      "kids": "Great question to test! Call a friend far away in the south. Ask which stars they see tonight. Theirs are different, because you are standing on different sides of a big ball. Good scientists do not just believe. They check.",
      "see": "",
      "status": "Settled science",
-     "source": [["Arizona State University, how we know the Earth is round", "https://askanexpert.asu.edu/earthspace/top-question/flat-earth"], ["NOAA, how Eratosthenes measured it", "https://oceanservice.noaa.gov/education/tutorial_geodesy/geo02_hist.html"]]
+     "source": [
+      [
+       "Arizona State University, how we know the Earth is round",
+       "https://askanexpert.asu.edu/earthspace/top-question/flat-earth"
+      ],
+      [
+       "NOAA, how Eratosthenes measured it",
+       "https://oceanservice.noaa.gov/education/tutorial_geodesy/geo02_hist.html"
+      ]
+     ]
     },
     {
      "q": "Are these pictures real?",
@@ -225,7 +343,20 @@
      "kids": "Flying was a fairy tale once. So was a trip to the Moon. We do not know if this one will come true. That is why we test it.",
      "see": "History",
      "status": "Partly",
-     "source": [["NASA, laser link over 140 million miles", "https://jpl.nasa.gov/news/nasas-optical-comms-demo-transmits-data-over-140-million-miles"], ["ESA, a craft with an ion engine", "https://www.esa.int/Science_Exploration/Space_Science/SMART-1_overview"], ["Wright, history of the idea since 1960", "https://arxiv.org/abs/2006.16734"]]
+     "source": [
+      [
+       "NASA, laser link over 140 million miles",
+       "https://jpl.nasa.gov/news/nasas-optical-comms-demo-transmits-data-over-140-million-miles"
+      ],
+      [
+       "ESA, a craft with an ion engine",
+       "https://www.esa.int/Science_Exploration/Space_Science/SMART-1_overview"
+      ],
+      [
+       "Wright, history of the idea since 1960",
+       "https://arxiv.org/abs/2006.16734"
+      ]
+     ]
     }
    ]
   },
@@ -235,20 +366,26 @@
     {
      "q": "How do we repair it?",
      "short": "A robot swaps the parts in the middle. Nobody mends the film.",
-     "adult": "The first 24 collectors get no visit in our newest plan: spare parts are built in. For later ones, only plug-in units in the middle would be exchanged, such as laser units, power boxes and computers. One visit is planned at 21 days, because every step waits for checks and approval from Earth. The film is left to fade, and a square that fails is switched off. No robot has yet done this work so far from Earth.",
+     "adult": "The first 24 collectors get no visit in the plan of today: spare parts are built in. For later ones, only plug-in units in the middle would be exchanged, such as laser units, power boxes and computers. One visit is planned at 21 days, because every step waits for checks and approval from Earth. The film is left to fade, and a square that fails is switched off. No robot has yet done this work so far from Earth.",
      "kids": "A robot plugs in new parts, like changing the batteries in a toy. It does not mend the little holes in the big sheet, because there is so much sheet left.",
      "see": "Maintenance",
      "status": "Calculated, not tested",
-     "source": ["NASASpaceflight, a robot changes batteries, 2017", "https://www.nasaspaceflight.com/2017/03/dextre-praised-iss-battery-upgrade/"]
+     "source": [
+      "NASASpaceflight, a robot changes batteries, 2017",
+      "https://www.nasaspaceflight.com/2017/03/dextre-praised-iss-battery-upgrade/"
+     ]
     },
     {
      "q": "How much does a repair cost?",
-     "short": "Nobody knows yet. The first whole collector could cost US$250 million to 1.4 billion.",
-     "adult": "The first collector of 245 m could cost about US$250 million to 1.4 billion with its rocket, by our sum with assumed prices. Design work is not in it. We have no tested price for one robot visit, because no such service exists. That is why the plan swaps small units and replaces a collector only at the end of its life.",
+     "short": "Nobody knows yet. The first whole collector could cost US$230 million to 1.2 billion.",
+     "adult": "The first collector of 205 m could cost about US$230 million to 1.2 billion with its rocket, by our sum with assumed prices. Design work is not in it. We have no tested price for one robot visit, because no such service exists. That is why the plan swaps small units and replaces a collector only at the end of its life.",
      "kids": "Nobody knows the exact price yet. A whole new collector must be built and carried up by a rocket. So it is much cheaper if a robot changes one small part.",
      "see": "Maintenance",
      "status": "Estimate with a wide range",
-     "source": ["NASA, why it stopped its repair robot OSAM-1", "https://www.nasa.gov/missions/update-on-status-of-nasas-osam-1-project"]
+     "source": [
+      "NASA, why it stopped its repair robot OSAM-1",
+      "https://www.nasa.gov/missions/update-on-status-of-nasas-osam-1-project"
+     ]
     },
     {
      "q": "How do we protect it from asteroids?",
@@ -257,34 +394,46 @@
      "kids": "Telescopes look far ahead. If a big rock comes, the collector moves a little to the side. We cannot see the tiny stones, so the sheet is made of billions of little patches.",
      "see": "Impacts and recovery",
      "status": "Calculated, not tested",
-     "source": ["Share of asteroids found so far, 2025 paper", "https://arxiv.org/pdf/2512.17191"]
+     "source": [
+      "Share of asteroids found so far, 2025 paper",
+      "https://arxiv.org/pdf/2512.17191"
+     ]
     },
     {
      "q": "Can a piece fall on Earth?",
      "short": "Hardly from its working place. On the way up, yes.",
-     "adult": "A collector at work is 1.5 million km from Earth. Without engines it slowly drifts away. We let 600 dead ones drift in a simple computer model for 20 years, and none hit the Earth. The bigger risk is the launch and the first hours. Up to 2,000 km the film is still folded. At 350 km, before the last burn, everything can still be brought down over the empty sea.",
+     "adult": "A collector at work is 1.5 million km from Earth. Without engines it slowly drifts away. We let 300 dead ones that tumble drift in a simple computer model for 20 years, and all went away towards the Sun. If a dead film keeps facing the Sun, some come back. So a clock on board should let two corners of the film go. The bigger risk is the way there. During the one round at 200 km everything can still be brought down over the empty sea. If the craft dies after the push away from the Earth, 5 to 16 of 100 fall back within 100 years, by our sums. We have no good answer to that yet.",
      "kids": "Not when it is in its place. That is four times as far away as the Moon. If it breaks there, it drifts away, and we must watch where it goes. But on the way up, close to Earth, something could fall. That is when we must be most careful.",
      "see": "Safety",
      "status": "Calculated, not tested",
-     "source": ["Ways to leave a balance point, 2014 paper", "https://strathprints.strath.ac.uk/47272/1/Vasile_M_et_al_End_of_life_disposal_concepts_for_libration_point_and_highly_elliptical_orbit_missions_Mar_2014.pdf"]
+     "source": [
+      "Ways to leave a balance point, 2014 paper",
+      "https://strathprints.strath.ac.uk/47272/1/Vasile_M_et_al_End_of_life_disposal_concepts_for_libration_point_and_highly_elliptical_orbit_missions_Mar_2014.pdf"
+     ]
     },
     {
      "q": "What happens if a piece does fall?",
      "short": "Most would burn up. Heavy parts could reach the ground.",
-     "adult": "In our first plan a dead collector weighed 73.5 t, and a random fall carried about eight times the risk that the usual rule allows. That rule is one injured person in 10,000 falls. The new collector weighs 12.3 t, and its full risk is not worked out yet. Random falls are not allowed in this plan either way. A tug or the collector itself must steer to an empty ocean. How much really burns up has not been tested.",
-     "kids": "The thin sheet should burn up high in the sky, like a shooting star. Some heavy parts from the middle could reach the ground. So a tug must bring a broken one down over the empty sea.",
+     "adult": "In our first plan a dead collector weighed 73.5 t, and a random fall carried about eight times the risk that the usual rule allows. That rule is one injured person in 10,000 falls. The new collector weighs 12.5 t. Film, booms and wings are thin and should burn. The engines and the gas bottles can reach the ground. By our sum the engines alone carry a risk of about 1 in 1,600, which is too much. So before the push away from the Earth the rocket should steer a broken one down over the empty sea. After that push nobody can steer it. How much really burns up has not been tested.",
+     "kids": "The thin sheet should burn up high in the sky, like a shooting star. Some heavy parts from the middle could reach the ground. So the rocket should bring a broken one down over the empty sea.",
      "see": "Safety",
      "status": "Calculated, not tested",
-     "source": ["NASA, rule for falling craft (standard 8719.14)", "https://s3vi.ndc.nasa.gov/ssri-kb/static/resources/nasa-std-8719.14b.pdf"]
+     "source": [
+      "NASA, rule for falling craft (standard 8719.14)",
+      "https://s3vi.ndc.nasa.gov/ssri-kb/static/resources/nasa-std-8719.14b.pdf"
+     ]
     },
     {
      "q": "Where do old collectors go?",
      "short": "They leave towards the Sun and circle it. Recycling must come later.",
-     "adult": "At the end a collector uses its last argon for a gentle push towards the Sun, 5 to 20 m/s. Then it circles the Sun on its own path. In 900 runs of a simple model over 40 years, none came back closer than 1 million km. The argon for this push is not in our weight table yet. Recycling in space must follow, and nobody knows yet how.",
+     "adult": "At the end a collector uses its last argon for a gentle push towards the Sun, 5 to 10 m/s. Then it circles the Sun on its own path. In 600 runs of a simple model over 40 years, none came back closer than 1 million km. This push needs only 3 to 6 kg of argon. Recycling in space must follow, and nobody knows yet how.",
      "kids": "Old ones give themselves a last small push. Then they circle the Sun, far away from us. But that is only parking, not tidying up. One day somebody must collect them and use them again. We do not know how yet.",
      "see": "Impacts and recovery",
      "status": "Not solved yet",
-     "source": ["ESA, how Gaia was retired in 2025", "https://www.esa.int/Enabling_Support/Operations/Farewell_Gaia!_Spacecraft_operations_come_to_an_end"]
+     "source": [
+      "ESA, how Gaia was retired in 2025",
+      "https://www.esa.int/Enabling_Support/Operations/Farewell_Gaia!_Spacecraft_operations_come_to_an_end"
+     ]
     },
     {
      "q": "What if the robot breaks?",
@@ -302,16 +451,22 @@
      "kids": "A bird that flies through gets a little warm, like in sunshine. But it should not build a nest there. So guards watch the sky and dim the beam. Planes fly around it.",
      "see": "Safety",
      "status": "Calculated, not tested",
-     "source": ["US rules, radio fields that aircraft must stand", "https://www.gpo.gov/fdsys/pkg/CFR-2011-title14-vol1/pdf/CFR-2011-title14-vol1-part25-appL.pdf"]
+     "source": [
+      "US rules, radio fields that aircraft must stand",
+      "https://www.gpo.gov/fdsys/pkg/CFR-2011-title14-vol1/pdf/CFR-2011-title14-vol1-part25-appL.pdf"
+     ]
     },
     {
      "q": "How does it get from the rocket to its place?",
-     "short": "By rocket, then with a small stage, then on a slow spiral of about four months.",
-     "adult": "The rocket leaves the package at 350 km. A bought kick stage lifts it to 2,000 km in about one hour. The engine pods swing out, and a small sail of 49 m opens while the collector is still held. Then it is let go. It has 88 small electric engines. 74 of them work at one time and push with 15 N together for about 80 days. The path is a spiral of about 276 turns, out past the Moon. Then the engines stop, and the Earth slows the collector like a ball thrown up. It arrives on about day 119, almost at rest, 1.5 million km from Earth on the side of the Sun. Only there the whole film opens. This sum leaves out the pull of the Sun and the Moon, and the time in the Earth’s shadow. A newer plan is simpler: the rocket throws the folded collector straight away from the Earth, the engines brake a little, and it arrives after about six weeks. We calculated it, and nobody has checked it yet.",
-     "kids": "First the big rocket lifts it above the air, and the lid opens. A small engine stage carries the package up to 2,000 kilometres. There four engine arms swing out, and a small sail opens. Then the hooks let go, and the collector flies alone. Little engines push it round the Earth in bigger and bigger circles, out past the Moon. After about four months it is 1.5 million kilometres away, between us and the Sun. Now the whole sheet opens, and the work can begin.",
+     "short": "The rocket throws it there. Small engines only brake it. It takes about six weeks.",
+     "adult": "The rocket carries the folded collector to a round orbit 200 km up and flies once round the Earth. Then its upper stage starts again and throws the collector away with 10.99 km/s, just under the speed that leaves the Earth for ever. 24 hooks let go. It crosses the radiation belts folded, in some hours. On day 1 to 3 four booms of 145 m pull the whole film open, about as far away as the Moon. This must work at the first try, because the film gives the engines their power. The craft has 60 small electric engines, and 44 of them brake with 9 N together, from day 3 to day 9. Then it glides, and the Earth slows it down like a ball thrown up. A second push from day 33 to 43 puts it on a loop round the balance point. It arrives on day 36 to 50 and has used 0.26 to 0.42 t of argon. One of our teams flew this in a computer with the Sun, the Earth and the Moon. Nobody outside has checked it. Our earlier plan was a slow spiral of many months with a small first sail. It is now the second choice, because it needs about nine times more argon and stays about 80 days in the radiation belts.",
+     "kids": "First the big rocket lifts it above the air, and the lid opens. It flies once round the Earth. Then the rocket pushes again and throws the folded package far away, out towards the Moon. Now the hooks let go. The collector is alone, and nobody can help it with their hands any more. When it is as far away as the Moon, the big sheet opens. It must work at the first try! Now little engines can brake it softly, because it is a bit too fast. After that it glides, slower and slower, like a ball that you throw up. After about six weeks it is 1.5 million kilometres away, between us and the Sun, and the work can begin.",
      "see": "Why so close to Earth?",
      "status": "Calculated, not tested",
-     "source": ["ESA, a slow spiral to the Moon (SMART-1)", "https://www.esa.int/Science_Exploration/Space_Science/SMART-1/A_spiral_pathway_to_the_Moon"]
+     "source": [
+      "Blue Origin, the New Glenn 9x4 rocket, which is planned",
+      "https://www.blueorigin.com/new-glenn/9x4"
+     ]
     }
    ]
   }

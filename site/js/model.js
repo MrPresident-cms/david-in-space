@@ -12,16 +12,17 @@ export const C = {
   year: 365.25 * 86400,
 };
 
-// The plan of today: one collector of 245 m at the balance point. Numbers from the design book.
+// The plan of today: one collector of 205 m at the balance point. Numbers from the design book, Rev F, and js/sizemodel.js (ride 'direct', body 'wide').
 export const NEAR = {
-  side: 245, area: 245 ** 2, boom: 173.24,    // m, m2, m
-  dry: 12.3e3, massLaunch: 19.4e3, argon: 4.7e3, thrust: 15, engines: 88,   // kg, N
+  side: 205, area: 41881, boom: 144.957,      // m, m2 in the light (the open middle of 12 m is left out), m
+  dry: 12.5e3, massLaunch: 15.0e3, argon: 0.62e3, thrust: 9, engines: 60, atWork: 44,   // kg (at launch with 15% spare weight and argon), N
   dist: 1.5e9,               // m from Earth, towards the Sun
-  sun: 81.7e6, cells: 15.5e6, light: 6.9e6, grid: 0.9e6,                    // W, new film
-  first: 24, cloud: 5000, covers: 26e3,      // collectors; m behind it where it still hides the whole Sun
+  sun: 57.0e6, cells: 10.5e6, used: 9.0e6, light: 3.63e6, grid: 0.5e6,      // W, new film. 85% of the power is used, so that the lasers stay cool enough
+  brake: [8, 13], arrive: [36, 50],           // days of push, day of arrival
+  first: 24, cloud: 5000, covers: 22e3,      // collectors; m behind it where it still hides the whole Sun
 };
 // Sunlight to wall socket for this collector. Same sum as data/laserlink.json.
-export const NEAR_CHAIN = [['Film that makes power', 0.95], ['Solar cells', 0.20], ['Electronics on board', 0.90], ['Small lasers on the film', 0.60], ['Glass fibres to the frame', 0.97], ['19 lasers in the frame', 0.85], ['Light that lands on the relay', 0.70], ['Relay: light to electricity', 0.50], ['Relay: electricity to microwaves', 0.60], ['Way down through the air', 0.82], ['Ground station to the grid', 0.74]];
+export const NEAR_CHAIN = [['Film that makes power', 0.925], ['Solar cells', 0.20], ['Part that works, so that the lasers stay cool', 0.85], ['Electronics on board', 0.90], ['Small lasers on the film', 0.60], ['Glass threads that gather the light', 0.91], ['Glass fibres to the frame', 0.97], ['19 lasers in the frame', 0.85], ['Light that lands on the relay', 0.75], ['Relay: light to electricity', 0.50], ['Relay: electricity to microwaves', 0.60], ['Way down through the air', 0.82], ['Ground station to the grid', 0.74]];
 
 // Our first plan (700 m), kept for the arc and the pages of the first plan. One collector, the "Leaf".
 export const LEAF = {

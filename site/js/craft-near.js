@@ -1,15 +1,15 @@
-// The collector of today (245 m) for the main 3D view. The shape is the one of the flight (flight/craft.js).
+// The collector of today (205 m) for the main 3D view. The shape is the one of the flight (flight/craft.js).
 // Two things change here: the main view has no surroundings to mirror, so metal gets plain colours; and all parts that never move against each other are joined, so the picture costs few draw calls.
 import * as THREE from '../vendor/three.module.min.js';
 import { makeCraft } from '../flight/craft.js';
-const L0 = 34.65, L1 = 173.24, cl = x => Math.min(1, Math.max(0, x)), sm = x => { x = cl(x); return x * x * (3 - 2 * x); };
+const L0 = 2.6, L1 = 144.957, cl = x => Math.min(1, Math.max(0, x)), sm = x => { x = cl(x); return x * x * (3 - 2 * x); };
 
 export function createNearLeaf() {
   const leaf = makeCraft(THREE, new THREE.Vector3(0, -1, 0)).makeLeaf(), g = leaf.g, { lid, pods } = leaf.parts, plain = new Map();
   const matte = m => { if (!plain.has(m)) { const c = m.map || m.color.getHex() !== 0xffffff ? m.color : new THREE.Color(0xe8eaee), film = !!m.iridescence || m.clearcoat > 0 || m.side === THREE.BackSide; plain.set(m, new THREE.MeshStandardMaterial({ color: c.clone(), map: m.map, normalMap: m.normalMap, normalScale: m.normalScale?.clone(), roughness: Math.max(film ? 0.5 : 0.55, m.roughness), metalness: 0.05, side: m.side, emissive: m.emissive, emissiveIntensity: m.emissiveIntensity })); } return plain.get(m); };
-  leaf.set({ L: L1, pod: 0, wing: 1, lid: 0, beam: 0, glow: 0 }); g.updateMatrixWorld(true);
+  leaf.set({ L: L1, wing: 1, lid: 0, beam: 0, glow: 0 }); g.updateMatrixWorld(true);
   // engine lights and the beam are not needed here
-  const drop = []; g.traverse(o => { if (o.isSprite || (o.isMesh && o.material.isMeshBasicMaterial)) drop.push(o); }); drop.forEach(o => { o.visible = false; });
+  const drop = []; g.traverse(o => { if (o.isSprite || (o.isMesh && (o.material.isMeshBasicMaterial || o.material.isShaderMaterial))) drop.push(o); }); drop.forEach(o => { o.visible = false; });
   const moving = new Set(); g.traverse(o => { if (o.isInstancedMesh || o.frustumCulled === false) moving.add(o); });            // booms, wings and film change their shape
   const tips = new Set(leaf.parts.booms.map(b => b[1]));
   const join = root => {                                                      // one mesh for each material below `root`
@@ -24,7 +24,7 @@ export function createNearLeaf() {
   drop.forEach(o => o.removeFromParent());
   const turn = new THREE.Group(), root = new THREE.Group(); turn.rotation.x = -Math.PI / 2; turn.add(g); root.add(turn); root.name = 'leaf';     // in the scenes +Z looks at the Sun; in the model +Y looks away from it
   let deploy = -1;
-  // 0: the small sail of the trip, engines out. 0.7: whole film. 0.85: cooling wings. 1: laser cover open.
-  const api = { object3D: root, film: leaf.film, setDeploy(v) { v = cl(v); if (Math.abs(v - deploy) < 1e-5) return api; deploy = v; leaf.set({ L: L0 + (L1 - L0) * sm(v / 0.7), pod: 95, wing: sm((v - 0.7) / 0.15), lid: sm((v - 0.85) / 0.15), beam: 0, glow: 0 }); return api; } };
+  // 0: folded, as the rocket lets it go. 0.7: whole film. 0.85: cooling wings (in the flight they open six weeks later). 1: laser cover open.
+  const api = { object3D: root, film: leaf.film, setDeploy(v) { v = cl(v); if (Math.abs(v - deploy) < 1e-5) return api; deploy = v; leaf.set({ L: L0 + (L1 - L0) * sm(v / 0.7), wing: sm((v - 0.7) / 0.15), lid: sm((v - 0.85) / 0.15), beam: 0, glow: 0 }); return api; } };
   return api.setDeploy(1);
 }

@@ -4,7 +4,7 @@
   "date": "2026-12-23",
   "scenario": "Our first plan (700 m): crash programme, all collectors on station",
   "status": "Information for public discussion. Not an offer, a forecast or investment advice.",
-  "basis": "All costs are assumptions. They come from the shopping list of the first plan. New collectors together would give 566 GW. Sales are counted after ageing, relay losses and beam stops: 3,090 TWh a year. The cost is for the 700 m design, one in each rocket. The new design is 245 m wide with two in each rocket. For the same area it needs about four times as many flights. If a flight costs the same, the total goes up by about a third. A new cost table for a large swarm is still to be made."
+  "basis": "All costs are assumptions. They come from the shopping list of the first plan. New collectors together would give 566 GW. Sales are counted after ageing, relay losses and beam stops: 3,090 TWh a year. The cost is for the 700 m design, one in each rocket. The design of today is 205 m wide with one in each rocket. For the same area it needs about twelve times as many flights, with smaller rockets. A new cost table for a large swarm is still to be made."
  },
  "headline": {
   "title": "Selling power to Earth does not pay for the swarm",
@@ -341,7 +341,7 @@
   },
   {
    "name": "Power used in space",
-   "text": "On-board power bypasses nearly all conversion losses, so it is cheaper to sell. But all satellites together use only about 100 MW today, by our estimate. That is about seven new collectors of 245 m. A larger market needs computers or factories in orbit that do not exist yet.",
+   "text": "On-board power bypasses nearly all conversion losses, so it is cheaper to sell. But all satellites together use only about 100 MW today, by our estimate. That is about ten collectors of 205 m. A larger market needs computers or factories in orbit that do not exist yet.",
    "valuePerYear": "Not estimated",
    "kind": "assumption"
   },

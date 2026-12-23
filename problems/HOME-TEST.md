@@ -1,6 +1,6 @@
 # Home test: the roll that rolls down a board
 
-**What it answers:** how much does a thin plastic film stick to itself after a warm, tight time in a roll? This belongs to problem [P-05](P-05-the-film-may-stick-after-four-months-in-its-roll.md).
+**What it answers:** how much does a thin plastic film stick to itself after a warm, tight time in a roll? This belongs to problem [P-05](P-05-the-film-may-stick-in-its-roll.md).
 **Cost:** about 35 to 45 (prices are our guess). **Time:** 1 day of work, then 1 week, then 1 month.
 **The trick:** The roll pulls itself open by its own weight. The steeper the board must be, the more the film sticks. No force meter needed.
 
@@ -25,7 +25,7 @@
 ## Count
 stick in J/m2 = 9.81 x M in kg x S / 0.25. Then take off the same value of the loose rolls A. Example: 24 g and a rise of 5 cm on 1 m give 0.047.
 
-From warm 1 day and warm 7 days: m = log(stick 7 / stick 1) / log(7). Stick after four months = stick 7 x 17^m. Pull on a boom = 20 + 166 x stick (even opening), 20 + 475 x stick (bad opening). Put it in G_to_chance.
+From warm 1 day and warm 7 days: m = log(stick 7 / stick 1) / log(7). Stick after about four months = stick 7 x 17^m. Pull on a boom = 20 + 166 x stick (even opening), 20 + 475 x stick (bad opening). These two numbers are for the boom of 173 m of our older drawing. The boom of today has 145 m, so its pull is a little smaller. Put it in G_to_chance.
 
 ## What it can not show
 Vacuum, our real coatings and the shaking of a launch. Folds in the blankets keep the layers apart. So a low number is only a hint. A high number is a clear warning.

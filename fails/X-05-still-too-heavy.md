@@ -6,4 +6,4 @@
 
 **What you can skip.** Weigh the pipes and the cooling first. They grow the most.
 
-**Now.** Solved on paper: 205 m, one on each rocket, with better cooling. The drawings still show 245 m.
+**Now.** Solved on paper: 205 m, one on each rocket, with better cooling. The design book is drawn new with 205 m.

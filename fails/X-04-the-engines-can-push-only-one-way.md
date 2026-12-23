@@ -6,4 +6,4 @@
 
 **What you can skip.** Draw how far each arm can turn before you calculate the trip.
 
-**Now.** Solved on paper in two ways. Lean the craft and push only in the useful part of each turn: about 226 days. Or let the rocket bring it almost to escape speed: about six weeks, but then the engines must sit on the side of the Sun to brake.
+**Now.** Changed. The rocket brings it almost to escape speed. The engines sit on the side of the Sun and only brake, and it takes about six weeks. The slow climb is the second choice: about eight months, with a craft that leans.

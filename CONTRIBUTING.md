@@ -21,15 +21,15 @@ You do not have to be an expert. Most big ideas start with a simple question.
 - **Run the code again.** Run one of our programs and tell us if you get the same numbers. A “no” is worth more than a “yes”.
 - **Search for older work.** Take one finding with the label “maybe new”, and look for somebody who did it before us.
 - **Break the 1,000 missions.** Change our guesses to better ones, with a source, and show what happens.
-- **A lighter cooling system.** Lose 1.1 MW at 120 °C with less than 3 tonnes.
-- **A second chance at the brakes.** The collector flies straight away from the Earth. Find a path that still reaches the balance point when the engines start 20 days late.
+- **A lighter cooling system.** Lose 0.66 MW at 107 °C with less than 2.5 tonnes. Our own sum says 3.5.
+- **A second chance at the brakes.** The collector flies straight away from the Earth. Find a path that still reaches the balance point when the engines start 20 days late. Ours needs the first push by about day 11.
 
 ### A kitchen table
 - **The roll that rolls down a board.** Five rescue blankets, card tubes, a small scale and a board, about €40. It shows how much a rolled film sticks, see F-09. Nothing hot, no chemicals.
 
 ### A small lab
 - **The heat film test.** Nine films with small heaters in a vacuum chamber. Our guess is €500 to €4,000. It checks F-01 and F-02.
-- **A film in a roll.** Leave coated film in a tight roll for one, four and twelve weeks and measure how much it sticks. Nobody could tell us this number, and as drawn it ends about 5 of 100 flights.
+- **A film in a roll.** Leave coated film in a tight roll for one, four and twelve weeks and measure how much it sticks. Nobody could tell us this number, and in our old plan it ended about 5 of 100 flights.
 - **A rolled boom.** Press a thin carbon tube flat, roll it up, wait, and measure how straight it comes out.
 
 ### A real lab

@@ -1,13 +1,13 @@
 {
   "name": "Arc One team",
-  "idea": "53 thin panels and a liquid that boils",
-  "where_do_the_numbers_come_from": "code/heat2.py and code/weight.py",
-  "heat_W": 1100000,
-  "glowing_surface_m2": 2120,
-  "surface_temperature_C": 95,
+  "idea": "Eight wings of 44 thin panels and a liquid that boils",
+  "where_do_the_numbers_come_from": "Design book Rev F, pages 1.5, 7.1 and 7.6",
+  "heat_W": 660000,
+  "glowing_surface_m2": 1760,
+  "surface_temperature_C": 78,
   "emissivity": 0.88,
   "share_of_view_blocked_by_film": 0.35,
-  "film_temperature_C": 60,
-  "total_kg": 4300,
-  "plate_temperature_C": 128
+  "film_temperature_C": 51,
+  "total_kg": 3500,
+  "plate_temperature_C": 107
 }

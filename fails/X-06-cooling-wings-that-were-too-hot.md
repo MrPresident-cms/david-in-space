@@ -6,4 +6,4 @@
 
 **What you can skip.** Count that a wing sees the warm film behind it, and that thin skin does not carry heat well.
 
-**Now.** Larger, thinner wings and a liquid that boils. Not drawn yet.
+**Now.** Larger, thinner wings and a liquid that boils, and only 85% of the light. Now 107 °C on paper (93 to 120). Drawn, not tested.

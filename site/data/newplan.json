@@ -1,56 +1,106 @@
 {
- "about": "The plan today, for the research file. Names and numbers follow review/DECISIONS.md. Numbers of one collector come from the design book (book/*.py). Texts of the first plan (700 m) stay in the other data files.",
+ "about": "The plan today, for the research file. Numbers of one collector come from the design book Rev F (book/, book/model.json) and js/sizemodel.js, ride 'direct', 205 m. Texts of the first plan (700 m) stay in the other data files.",
  "dropped": "We dropped that plan, because the laser beam spreads too much over that distance, the film could not aim it, the air could not take so many launches, and it costs too much.",
  "band": "This page belongs to our first plan (700 m): 110,088 collectors in ten years, 21 to 26 million km away. We dropped that plan, because the laser beam spreads too much over that distance, the film could not aim it, the air could not take so many launches, and it costs too much. We keep the page because it shows what a very big swarm would need.",
- "lead": "Arc One is the name of the project. Leaf is one collector. The first group, 1.5 million km from Earth, is the cloud. The arc is a later step. First we drew 110,088 big collectors in ten years. We tested that plan with numbers and it failed. So now we start small and go up a ladder. After each step people can stop.",
+ "lead": "Arc One is the name of the project. Leaf is one collector. The first group, 1.5 million km from Earth, is the cloud. The arc is a later step. First we drew 110,088 big collectors in ten years. We tested that plan with numbers and it failed. Then we drew one collector of 245 m. That did not fit together either. The plan of today is one collector of 205 m, and a ladder of small steps. After each step people can stop.",
  "newer": {
-  "title": "What the newest sums say",
-  "lead": "In December 2026 we calculated the weakest points again. The drawings, the 3D pictures and most pages still show the older numbers. Where the two differ, trust this table.",
-  "rows": [
+  "title": "How the design changed",
+  "lead": "We drew this collector three times. Each time we checked our own drawing as hard as we could, and twice the sums said no. So we changed it. To us this is the most useful part of the project, because the old versions show what does not work.",
+  "steps": [
    [
-    "Weight of one collector",
-    "12.3 t, or 14.7 t with the reserve",
-    "2.0 to 3.4 t more than the reserve can hold",
-    "Two on one rocket would need a film of about 203 m. One on each rocket works with 205 m and better cooling, also in our bad cases. A film of 205 m catches only 70% of the light"
+    "1. The big one: 700 m",
+    "110,088 collectors along the path of the Earth, 21 to 26 million km away. It failed because of the distance and the number. The laser beam gets too wide on such a long way, a wobbly film cannot aim it, the air could not take 125,100 rocket flights, and stiff booms of 495 m do not fit in a rocket. So we came 16 times closer, made the collector smaller, gave it booms that roll up, and let a stiff frame send the light."
    ],
    [
-    "Cooling of the laser frame",
-    "840 m² of wings, 2.1 t, planned for 79 °C",
-    "The plate under the lasers reaches 158 to 193 °C. We allow 120 to 145 °C",
-    "Larger and thinner wings weigh 4.1 to 5.4 t. With them about 87% of the light can be used in 9 of 10 sums"
+    "2. The first drawing of one collector: 245 m",
+    "This one had a full set of drawings and flew two at a time. Then our teams put all the sums next to each other, and eight things failed at once. The craft was 2.0 to 3.4 t heavier than its own reserve allowed. Two of them in one rocket were too heavy and swayed about 3 times a second, where 6 are needed. The plate under the lasers got 158 to 193 °C. The last argon boiled away before the craft could stop at its place. Each part looked fine alone. Together they did not work."
    ],
    [
-    "Power to the grid",
-    "0.9 MW from one collector, 21 MW from 24",
-    "About 0.8 MW from one, 19 MW from 24",
-    "About 9% of the light is lost when thin glass threads bring it together. The drawings count no loss there"
-   ],
-   [
-    "Trip",
-    "80 days of push, arrival on about day 119",
-    "126 to 156 days of push, and 5.1 to 5.7 t of argon in place of 4.7 t",
-    "The engines can push only one way without hitting the film, so the whole craft must turn. A better sum, with the pull of the Sun and the Moon, is not finished"
-   ],
-   [
-    "Relay near the Earth",
-    "One plate, 1 km wide, no design",
-    "A first concept: nine panels of 245 m, together 735 m wide, about 146 t, five flights",
-    "A smaller relay sends a wider beam. The field on the ground must then be about 5.2 km wide, not 3.6 km"
-   ],
-   [
-    "Repairs of the first 24",
-    "46 robot visits in ten years",
-    "No visit",
-    "Each collector carries 66 kg of spare parts inside. What still breaks stays broken. That costs as much light as 1.3 collectors"
-   ],
-   [
-    "Is the relay the right idea?",
-    "It catches the laser light of 24 collectors",
-    "It stands in sunlight that is 6 to 10 times stronger than that laser light",
-    "The same film near the Earth would give more power. See the page “Are we on the right road?”"
+    "3. The plan of today: 205 m",
+    "We made the film smaller, put one collector on each rocket, made the cooling wings bigger and thinner, and use only 85% of the light. Then we changed the ride. The rocket throws the folded craft straight away from the Earth, and small engines only brake it. So the small sail, the extra rocket stage, the cold argon balls and about 28 engines could go. Now the sums fit together on paper, also in our bad cases. That does not mean that it works. Nothing is built, and new doubts came with the new ride: the film has only one chance to open, and the rocket for it is only planned."
    ]
   ],
-  "note": "All of this is calculated, and nothing is tested. The changes add up: a film of 205 m, with 85% of the light and the loss in the glass threads, gives only about 0.5 MW from one collector."
+  "rows": [
+   [
+    "Film",
+    "700 by 700 m",
+    "245 by 245 m",
+    "205 by 205 m"
+   ],
+   [
+    "Booms",
+    "495 m, stiff lattice",
+    "173 m, rolled",
+    "145 m, rolled"
+   ],
+   [
+    "Place",
+    "21 to 26 million km",
+    "1.5 million km",
+    "1.5 million km"
+   ],
+   [
+    "Weight without argon",
+    "73.5 t",
+    "12.3 t as drawn, really 16.5 to 17.6 t",
+    "12.5 t (11.9 to 13.0)"
+   ],
+   [
+    "Weight at launch, with argon",
+    "107.8 t",
+    "19.4 t as drawn, about 27 t in truth",
+    "15.0 t, spare weight included"
+   ],
+   [
+    "Argon",
+    "31 t",
+    "4.7 t, very cold liquid",
+    "0.62 t, gas in 12 bottles"
+   ],
+   [
+    "Engines",
+    "3 MW of argon engines, 122 N",
+    "88, on arms that swing out",
+    "60, fixed. 44 at work, 9 N"
+   ],
+   [
+    "The ride",
+    "slow climb from a low orbit, then a long drift",
+    "small rocket stage, small sail, then a slow climb of months",
+    "thrown straight away from the Earth, then two brakings"
+   ],
+   [
+    "Arrival",
+    "after about a year",
+    "day 119 as drawn, but it could not stop",
+    "day 36 to 50"
+   ],
+   [
+    "On one rocket",
+    "one, on a giant rocket",
+    "two",
+    "one, on a New Glenn 9x4, which is only planned"
+   ],
+   [
+    "Plate under the lasers",
+    "no plate",
+    "158 to 193 °C",
+    "107 °C (93 to 120)"
+   ],
+   [
+    "Power on the ground from one, new",
+    "about 5 MW on paper",
+    "0.9 MW on paper, nothing in truth",
+    "0.50 MW (0.44 to 0.54)"
+   ],
+   [
+    "Did the sums close?",
+    "No",
+    "No, eight things failed",
+    "Yes, on paper"
+   ]
+  ],
+  "note": "There is a second choice that could fly on a rocket of today: a film of 175 m on a Falcon Heavy, with 0.32 to 0.39 MW on the ground. The package for it must be narrower, and nobody has drawn it. The slow climb is also a second choice now. It takes about eight months and needs 5.5 t of argon."
  },
  "sure": {
   "title": "In 60 seconds",
@@ -68,10 +118,10 @@
    [
     "Calculated by us. Nobody has tested it",
     [
-     "Small engines can bring one collector to the balance point in months. Sent straight away by the rocket, it takes about six weeks.",
-     "73 to 83% of the light lands on a relay of 1 km. This is true only if a small mirror can correct the beam while it is hot.",
-     "About 1% of the sunlight reaches the grid: 0.8 MW from one collector, 19 MW from 24.",
-     "The collector as drawn is too heavy and too hot. In 10,000 test flights on the computer 77 of 100 were lost. With our fixes it is about 12 of 100, but this counts the planned weight."
+     "A rocket and small engines can bring one collector to the balance point in about six weeks. The slow way, with small engines only, takes about eight months.",
+     "70 to 81% of the light lands on a relay of 1 km. This is true only if a small mirror can correct the beam while it is hot.",
+     "A bit less than 1% of the sunlight reaches the grid: 0.5 MW from one collector, about 12 MW from 24.",
+     "Weight, heat, folding, trip and rocket fit together on paper. In 10,000 test flights on the computer about 12 of 100 are still lost."
     ]
    ],
    [
@@ -85,9 +135,10 @@
    [
     "Not solved",
     [
-     "A good reason to send light to a relay that already stands in stronger sunlight.",
+     "Why we should send light to a relay that already stands in stronger sunlight. We have no good reason yet.",
      "The correcting mirror while it is hot.",
-     "A stiff rolled boom of 173 m. The longest ones tested so far are about 30 m long.",
+     "A stiff rolled boom of 145 m. The longest ones tested so far are about 30 m long.",
+     "A film that must open at the first try, far from the Earth, after months in its roll.",
      "Who pays."
     ]
    ]
@@ -115,7 +166,7 @@
   [
    "2",
    "One collector",
-   "245 by 245 m as drawn, about 205 m by our newest sum. It flies to the balance point, 1.5 million km from Earth, and opens there.",
+   "205 by 205 m. A rocket throws it straight away from the Earth. The film opens on day 1 to 3, and about six weeks after the start it is at the balance point, 1.5 million km from Earth.",
    "none for the grid, it is a test",
    "1",
    "Around 2040",
@@ -134,19 +185,19 @@
    "4",
    "The first 24",
    "24 collectors at the balance point, one relay station near Earth and one field on the ground.",
-   "about 19 MW when new, 21 MW as drawn",
-   "14 so far, and about 5 for the relay",
+   "about 12 MW when new",
+   "24, one on each rocket, and about 5 for the relay. With the first steps 26",
    "After 2045",
    "In doubt. Panels near the Earth would give more power. The relay has a first concept, the field has none"
   ],
   [
    "5",
    "A cloud of about 5,000",
-   "300 km² of film. Old collectors are replaced all the time.",
-   "about 4 GW when new (4.4 as drawn), 0.1% of world electricity",
-   "about 235 a year",
+   "210 km² of film. Old collectors are replaced all the time.",
+   "about 2.5 GW when new, 0.07% of world electricity",
+   "about 500 a year, twice our own limit of 235",
    "After 2065, if the air allows it",
-   "Held back by clean air"
+   "Held back by clean air. With 235 flights a year only about 2,350 can work at one time, 1.2 GW"
   ],
   [
    "6",
@@ -180,22 +231,22 @@
  "collector": [
   [
    "Film",
-   "245 by 245 m, 59,987 m², about eight football pitches",
+   "205 by 205 m, 41,881 m² in the light, almost six football pitches",
    "Calculated"
   ],
   [
    "Booms",
-   "Four carbon tubes of 173 m that roll up like a tape measure",
+   "Four carbon tubes of 145 m that roll up like a tape measure",
    "Calculated, never made this long"
   ],
   [
    "Weight",
-   "As drawn 12.3 t without argon, 14.7 t with reserve, 19.4 t at launch with 4.7 t of argon. By our newest sum the real one would be 2.0 to 3.4 t heavier than the 14.7 t",
+   "12.5 t without argon (11.9 to 13.0). We add 15% spare weight, that makes 14.3 t. With 0.62 t of argon it is 15.0 t at launch, and 15.4 t with the ring that holds it on the rocket",
    "Calculated"
   ],
   [
    "Engines",
-   "88 small argon engines of 5 kW. 74 work at one time and push with 15 N together",
+   "60 small argon engines of 5 kW, in fixed places. 52 look at the Sun, and 44 of them brake with 9 N together. 8 sit on the other side",
    "Calculated"
   ],
   [
@@ -205,8 +256,8 @@
   ],
   [
    "Trip",
-   "About four months. As drawn, the engines push for about 80 days, then the Earth slows the collector down, and it arrives on about day 119. The pull of the Sun and the Moon and the shadow of the Earth are left out. A newer sum is simpler: the rocket throws the folded collector straight away from the Earth, and it arrives after about six weeks with 0.6 t of argon",
-   "Calculated, first sum"
+   "36 to 50 days. The rocket throws the folded collector away from the Earth, just under the speed that leaves it for ever. The film opens on day 1 to 3. The engines brake from day 3 to 9 and from day 33 to 43. They use 0.26 to 0.42 t of argon",
+   "Calculated by one team"
   ],
   [
    "Signal",
@@ -215,22 +266,22 @@
   ],
   [
    "Power",
-   "81.7 MW of sunlight in, 15.5 MW of electricity, 6.9 MW of laser light, 0.9 MW to the grid. With the loss in the glass threads it is about 0.8 MW",
+   "57.0 MW of sunlight in, 10.5 MW of electricity, 3.6 MW of laser light, 0.50 MW to the grid (0.44 to 0.54). At the start 85% of the electricity is used, so that the lasers stay cool enough",
    "Calculated from assumed steps"
   ],
   [
    "Life",
-   "Ten years planned. Then about 64% of the power is left",
+   "Ten years planned. Then about 61% of the power is left",
    "Assumed: the new solar cells must age slowly"
   ],
   [
    "Rocket",
-   "One on the first flight, later two together on a rocket for 45 to 70 t",
-   "Bought. We found none that is ready today"
+   "One collector on each rocket. We count on the New Glenn 9x4. Second choice: a Falcon Heavy with a film of 175 m",
+   "Bought. The New Glenn 9x4 is only planned. The Falcon Heavy flies today, but nobody has drawn our package for it"
   ],
   [
    "Price of the first one",
-   "About $250 million to $1.4 billion with the rocket. Design work, trial pieces, the relay and the field on the ground are not in it",
+   "About $230 million to $1.2 billion with the rocket. Design work, trial pieces, the relay and the field on the ground are not in it",
    "Calculated from assumed prices"
   ]
  ],
@@ -238,65 +289,65 @@
   [
    "Film",
    "The thin plastic sheet with solar cells",
-   "2.12",
+   "1.48",
    "Must be invented: the solar layer on a film this thin"
   ],
   [
    "Back of the film",
-   "95 million small lasers, glass threads, power units, graphite discs",
-   "3.00",
+   "67 million small lasers, glass threads, power units, graphite discs",
+   "2.10",
    "Must be invented: lasers and power units this light"
   ],
   [
    "Main cables and glass fibres",
-   "Four bundles of aluminium foil, 9,540 glass fibres",
-   "0.61",
+   "Four bundles of aluminium foil, at least 13,048 glass fibres",
+   "0.69",
    "Made to order"
   ],
   [
    "Four booms",
-   "Rolled carbon tubes of 173 m with drums, motors and guides",
-   "1.10",
+   "Rolled carbon tubes of 145 m with drums, motors and guides",
+   "0.84",
    "Must be invented: no stiff boom this long exists"
   ],
   [
    "Core",
-   "A tube 3 m wide, the release ring with 24 hooks, four film spools",
-   "0.75",
+   "A tube 3 m wide, the release ring, four film rolls, dots and covers",
+   "1.25",
    "Made to order"
   ],
   [
    "Engines",
-   "88 small argon engines with power units, in four pods",
-   "1.38",
+   "60 small argon engines with power units, in fixed boxes",
+   "1.19",
    "Must be invented: engines of this size on argon"
   ],
   [
    "Argon store",
-   "Two aluminium balls of 1.54 m with blankets",
-   "0.20",
-   "Made to order"
+   "12 gas bottles of 300 bar",
+   "0.19",
+   "Can be bought"
   ],
   [
    "Cooling",
-   "Eight wings with 336 panels",
-   "2.11",
-   "Made to order"
+   "Eight wings with 352 thin panels, filled with boiling methanol",
+   "3.50",
+   "Must be invented: a boiling loop of this size"
   ],
   [
    "Laser frame",
    "19 laser units in one stiff frame 4 m wide, with a cover",
-   "0.76",
+   "0.98",
    "Must be invented: lasers that work as one while they are hot"
   ],
   [
    "Control",
-   "Computers, battery, turning wheels, star cameras, radio",
+   "Computers, battery, star cameras, gas jets, radio",
    "0.25",
    "Can be bought"
   ]
  ],
- "partsNote": "Together 12.3 t. We add 20% as a reserve, that makes 14.7 t. With 4.7 t of argon it is 19.4 t at launch. These are the weights as drawn. Our newest sums for cooling, glass and pipes add 4.5 to 5.9 t, and the reserve holds only 2.45 t. So the collector is 2.0 to 3.4 t too heavy. The rocket and the kick stage are bought ready.",
+ "partsNote": "Together 12.5 t. We add 15% as a reserve, that makes 14.3 t. With 0.62 t of argon it is 15.0 t at launch. These are middle values from one model. No part has been weighed, because no part has been made. The cooling is the heaviest part and the least certain. The rocket is bought ready.",
  "build": [
   [
    "Make and test it: about 72 weeks for the first one, our guess",
@@ -304,14 +355,14 @@
     [
      1,
      "Coat the film",
-     "Five thin layers go on a polyester sheet, 53 km long and 1.27 m wide.",
+     "Five thin layers go on a polyester sheet, 37 km long and 1.27 m wide.",
      "Factory",
      "12 weeks"
     ],
     [
      2,
      "Add the small lasers",
-     "95 million small lasers and their glass fibres go on the back. No factory makes a film like this today.",
+     "67 million small lasers and their glass threads go on the back. No factory makes a film like this today.",
      "Factory",
      "14 weeks"
     ],
@@ -325,21 +376,21 @@
     [
      4,
      "Join, fold and roll",
-     "Each quarter of the film is folded like a paper fan, 78 layers thick. Then it is rolled on a spool.",
-     "Folding table, 250 m long",
+     "Each quarter of the film is folded like a paper fan, 77 strips thick. The strips are tied loosely, so that they can slide. Small hard dots keep the layers apart. Then the pack is rolled on a drum.",
+     "Folding table, 210 m long",
      "16 weeks"
     ],
     [
      5,
      "Press the booms",
-     "Two thin carbon shells are glued at the edges. The boom is 173 m long and rolls up like a tape measure. Nobody has made a stiff one this long.",
+     "Two thin carbon shells are glued at the edges. The boom is 145 m long and rolls up like a tape measure. Nobody has made a stiff one this long.",
      "Boom line",
      "20 weeks"
     ],
     [
      6,
      "Put it together",
-     "The core, two balls for argon, 88 engines, the cooling wings and the laser frame. The frame needs the cleanest room and 30 weeks of its own.",
+     "The core, 12 gas bottles, 60 engines, the film rolls, the cooling wings and the laser frame. The frame needs the cleanest room and 30 weeks of its own.",
      "Assembly hall",
      "14 weeks"
     ],
@@ -353,7 +404,7 @@
     [
      8,
      "Travel to the launch site",
-     "The box is 7 by 7 by 6 m, too wide for a normal road. It goes by ship. The argon is filled in at the launch site.",
+     "The box is 7 by 7 by 6 m, too wide for a normal road. It goes by ship. The argon gas is filled into the bottles at the launch site.",
      "Ship and launch site",
      "8 weeks"
     ]
@@ -363,87 +414,94 @@
    "Launch it: a few hours",
    [
     [
-     9,
+     "9",
      "Lift-off",
-     "The rocket carries the folded collector to 350 km. The nose cone falls away after about 4 minutes. The first flight carries one collector.",
-     "From the launch pad to 350 km",
+     "The rocket carries one folded collector into a low orbit. The nose cone falls away after about 4 minutes.",
+     "From the launch pad to about 200 km",
+     "About 9 minutes"
+    ],
+    [
+     "10",
+     "Health check",
+     "It flies once round the Earth, still folded. People check radio, power, heat and gas. This is the last way home: if something is wrong, the rocket does not push, and the package falls back within days.",
+     "200 km",
+     "About 80 minutes"
+    ],
+    [
+     "11",
+     "Away from the Earth",
+     "The upper stage of the rocket starts again. It throws the package away from the Earth with 10.99 km/s. That is just under the speed that leaves the Earth for ever.",
+     "200 km and up",
      "Minutes"
     ],
     [
-     10,
-     "Health check",
-     "Everything is still folded. This is the last place from which all parts can be brought back down.",
-     "350 km",
-     "About an hour"
-    ],
-    [
-     11,
-     "Higher orbit",
-     "A small rocket stage, the kick stage, lifts the package to 2,000 km. Most old satellites and scrap fly below that height. So we cross it folded and fast.",
-     "350 to 2,000 km",
-     "About an hour"
-    ],
-    [
-     12,
-     "Engines out, small sail open",
-     "Four engine pods swing out. A small sail of 49 by 49 m opens and makes power for the engines. The kick stage still holds the collector. If something sticks, people can stop here.",
-     "2,000 km",
-     "23 minutes for the sail"
-    ],
-    [
-     13,
+     "12",
      "Release",
-     "24 hooks, joined by one ring, open at the same moment. Springs push the collector away. The kick stage goes back down and burns up.",
-     "2,000 km",
+     "24 hooks, joined by one ring, open at the same moment. Springs push the collector away.",
+     "Close to the Earth, on the way out",
      "Seconds"
-    ]
-   ]
-  ],
-  [
-   "Climb: about four months",
-   [
-    [
-     14,
-     "The slow climb",
-     "The small argon engines push very gently for about 80 days. The collector circles the Earth about 276 times, wider and wider, and passes the Moon. If the whole craft must turn to point its engines, this takes 126 to 156 days.",
-     "2,000 to about 430,000 km",
-     "About 80 days"
     ],
     [
-     15,
-     "Slowing down",
-     "The engines stop. The Earth slows the collector like a ball that is thrown up. It arrives almost at rest. Our sum leaves out the pull of the Sun and the Moon and the shadow of the Earth.",
-     "Up to the balance point, 1.5 million km",
-     "Until about day 119"
+     "13",
+     "Through the radiation belts",
+     "It crosses the belts and the ring of satellites while it is still folded. A battery and four small solar panels keep it alive. By our sum that is only just enough.",
+     "Up to about 60,000 km",
+     "About 4 to 6 hours"
     ]
    ]
   ],
   [
-   "Open it and switch it on",
+   "The trip: about six weeks",
    [
     [
-     16,
-     "The whole film opens",
-     "The booms roll out to 173 m and pull the whole film flat. Each motor slips at 40 N, so that no boom can bend away. After this step the film stays open for good.",
+     "14",
+     "The film opens",
+     "Four booms roll out to 145 m and pull the whole film flat, with stops to look. Each motor slips at 40 N, so that no boom bends away. There is one chance. Without the film the engines have no power, and then nothing can brake.",
+     "Near the path of the Moon",
+     "Day 1 to 3, about 4 hours with the stops"
+    ],
+    [
+     "15",
+     "First braking",
+     "44 small argon engines push against the flight. The film gives the power. One fortieth of it is enough.",
+     "Up to about 1 million km",
+     "Day 3 to 9"
+    ],
+    [
+     "16",
+     "The long glide",
+     "The engines are off. The Earth pulls the collector back all the time, so it gets slower and slower, like a ball thrown up.",
+     "About 1 to 1.5 million km",
+     "Day 9 to 33"
+    ],
+    [
+     "17",
+     "Second braking",
+     "A second push puts it on a loop round the balance point. In all the engines run for 8 to 13 days and use 0.26 to 0.42 t of argon.",
      "Balance point",
-     "About 1.5 hours"
-    ],
+     "Day 33 to 43"
+    ]
+   ]
+  ],
+  [
+   "Switch it on",
+   [
     [
-     17,
+     "18",
      "The cooling wings open",
-     "The engine pods first turn to 95 degrees, or they would stand in the way. Then the eight wings fold out.",
+     "Eight wings of 55 m fold out and are filled with methanol. The engine boxes are fixed, so nothing has to move out of the way.",
      "Balance point",
      "Hours"
     ],
     [
-     18,
+     "19",
      "The cover comes off",
      "The cover of the laser frame opens. Cameras send the first pictures, and people on Earth check them.",
      "Balance point",
      "Hours"
     ],
     [
-     19,
+     "20",
      "The first beam",
      "The frame looks for the relay near the Earth. Three must say yes: the relay, the timetable and the people. The beam starts weak and then gets stronger. The very first collector has no relay yet, so it only tests the beam.",
      "Balance point",
@@ -455,25 +513,25 @@
    "Work, repair and the end",
    [
     [
-     20,
+     "21",
      "Normal work",
-     "The Sun never sets there. The collector pushes a little all the time to stay in its place. The film fades slowly. After ten years about 64% is left, if the new solar cells age as slowly as we need.",
+     "The Sun never sets there. The collector pushes a little from time to time to stay in its place. The argon that is left should last 11 to 19 years. The film fades slowly. After ten years about 61% of the power is left, if the new solar cells age as slowly as we need.",
      "Balance point",
      "Ten years planned"
     ],
     [
-     21,
+     "22",
      "Repair",
      "A robot, the Steward, could change worn parts in the middle. For the first 24 we now plan no visit: spare parts are built in, and what breaks stays broken. Holes in the film stay.",
      "Balance point",
      "A visit would take about 21 days"
     ],
     [
-     22,
+     "23",
      "The end",
-     "The lasers are switched off for good. The last argon gives a gentle push towards the Sun, about 10 m/s. Then the collector circles the Sun alone. This argon is not in our weight table yet, and nobody knows yet how to recycle a collector there.",
+     "The lasers are switched off for good. A gentle push towards the Sun, about 10 m/s, needs only 6 kg of argon. Then the collector circles the Sun alone. If the craft does not answer for 7 days, a clock should let two corners of the film go, so that it leaves by itself. Nobody knows yet how to recycle a collector there.",
      "Round the Sun",
-     "Not worked out yet"
+     "One day for the push"
     ]
    ]
   ]
@@ -492,7 +550,7 @@
   "Supply chain": [
    [
     "One collector",
-    "The first collector needs only small amounts. In our parts list 20 of 58 kinds of parts can be bought, 29 can be made to order and 9 must still be invented. The hardest are the thin solar film, the small lasers and the boom of 173 m. We have not asked any company yet."
+    "The first collector needs only small amounts. In our parts list 18 of 60 kinds of parts can be bought, 30 can be made to order and 12 must still be invented. The hardest are the thin solar film, the small lasers and the boom of 145 m. We have not asked any company yet."
    ]
   ],
   "Workforce": [
@@ -510,15 +568,15 @@
   "Transmission and storage": [
    [
     "The way of the power",
-    "A collector at the balance point turns sunlight into laser light. After 5 seconds the light lands on a relay station near the Earth, about 1 km wide. The relay makes microwaves from it. A field of antennas on the ground makes electricity again. As drawn, 0.9 MW from one collector reaches the grid, and 21 MW from 24. Our newest sum counts a loss that we had forgotten, and gives about 0.8 and 19 MW."
+    "A collector at the balance point turns sunlight into laser light. After 5 seconds the light lands on a relay station near the Earth, about 1 km wide. The relay makes microwaves from it. A field of antennas on the ground makes electricity again. About 0.5 MW from one collector reaches the grid, and about 12 MW from 24."
    ],
    [
     "The first relay",
-    "One relay must be ready before the 24 collectors can send power to the ground. Robots would put it together in space. Nobody has built one this big. We have a first concept: nine panels of 245 m, side by side, 735 m wide in all. It weighs about 146 t and needs five flights. About 73% of the light lands on it. The smaller relay needs a larger field on the ground, about 5.2 km wide and not 3.6 km. Nothing of this is tested."
+    "One relay must be ready before the 24 collectors can send power to the ground. Robots would put it together in space. Nobody has built one this big. We have a first concept: nine panels of 245 m, side by side, 735 m wide in all, from the time when the collector had that size. It weighs about 146 t and needs five flights. About 73% of the light lands on it. The smaller relay needs a larger field on the ground, about 5.2 km wide and not 3.6 km. Nothing of this is tested."
    ],
    [
     "A fair comparison",
-    "The sunlight on the relay is 6 to 10 times stronger than the laser light of 24 collectors. So solar cells on the relay itself would give more power than all 24. On the ground, 21 MW from a field of 13 km² is only 1.6 W for each m² of land. Solar panels on the same field would give more and cost much less. We do it to learn how to build large things in space."
+    "The sunlight on the relay is more than ten times stronger than the laser light of 24 collectors. So solar cells on the relay itself would give more power than all 24. On the ground, 12 MW from a field of 13 km² is only about 1 W for each m² of land. Solar panels on the same field would give more and cost much less. We do it to learn how to build large things in space."
    ],
    [
     "Storage",
@@ -528,11 +586,11 @@
   "Radiation and durability": [
    [
     "More light on the film",
-    "The new collector faces the Sun. Each m² gets 1,361 W, not 963 W, and also 1.4 times more ultraviolet light. That can age the film faster. We have not worked out the new life yet. We still plan ten years."
+    "The new collector faces the Sun. Each m² gets 1,361 W, not 963 W, and also 1.4 times more ultraviolet light. That can age the film faster. We plan ten years. By our sum about 61% of the power is left then, with the wear of the small lasers counted. This works only if the new cells lose 1.5% a year. If they age like the ones of today, 26% is left."
    ],
    [
     "Heat",
-    "1,600 small lasers on each m² spread the heat. By our sum the hottest points reach about 57 °C. Our limit is 70 °C."
+    "1,600 small lasers on each m² spread the heat. By our sum the film has about 51 °C and the small lasers about 56 °C. Our limit is 70 °C."
    ],
    [
     "A craft that is really there",
@@ -542,19 +600,19 @@
   "Impacts and recovery": [
    [
     "Dust",
-    "Grains of 1 mm or more make about 50 holes a year in a film of 245 m (calculated). A hole stays a hole."
+    "Grains of 1 mm or more hit the film of 205 m about 36 times a year (calculated). A hole stays a hole."
    ],
    [
     "Scrap near the Earth",
-    "The kick stage carries the folded collector through the crowded zone in about an hour. The chance that something larger than 10 cm hits it on the whole climb is about 1 in 21,000 (calculated). If it dies near 2,000 km with the small sail open, it needs a tug. No such tug exists today."
+    "The rocket carries the folded collector through the crowded zone in about 11 minutes. The chance that something larger than 10 cm hits it on the way is about 1 in 110 million (calculated). The film must never open there. If the craft dies after the push away from the Earth, most cases go round the Sun. But 5 to 16 of 100 fall back to the Earth within 100 years. This is a weak side of the new ride, and it is not solved."
    ],
    [
     "If one dies at its place",
-    "The balance point is like the top of a hill. A small error grows 2.7 times every 23 days. We let 600 dead collectors drift in a simple computer model for 20 years. None hit the Earth. Tumbling ones all went away towards the Sun. If a dead film keeps facing the Sun, about half of them pass closer than 1 million km in the first year."
+    "The balance point is like the top of a hill. A small error grows 2.7 times every 23 days. We let dead collectors drift in a simple flat computer model. 300 tumbling ones all went away towards the Sun, and none came back closer than 1 million km in 20 years. If a dead film keeps facing the Sun, 49 of 100 come closer than 1 million km in the first year, and 26 hit the Earth in this flat model. So a clock should let two corners of the film go after 7 silent days. Then it tumbles."
    ],
    [
     "The planned end",
-    "After about ten years a collector uses its last argon for a gentle push of 5 to 20 m/s towards the Sun. In 900 runs over 40 years none came back closer than 1 million km. A hard push is worse: at 50 m/s, 2 of 300 hit the Earth. The argon for this push is not in our weight table yet. The model leaves out the Moon and the other planets."
+    "After about ten years a collector uses its last argon for a gentle push of 5 to 10 m/s towards the Sun. In 600 runs over 40 years none came back closer than 1 million km. A hard push is worse: at 50 m/s, 7 of 300 came back that close. The push needs 3 to 6 kg of argon. The model leaves out the Moon and the other planets."
    ]
   ],
   "Parking spot": [
@@ -566,7 +624,7 @@
  },
  "kids": {
   "Overview": "We wanted to build a whole city of sails at once. Now we build one sail first and see if it works.",
-  "How to build it": "Make it, fold it, lift it, let it climb for four months, open it, switch it on.",
+  "How to build it": "Make it, fold it, throw it away from the Earth, open it, brake, switch it on.",
   "Schedule": "This is a list of what must be ready before the next thing can start. If one thing is late, all are late.",
   "Bill of materials": "Many things can be bought. The thin solar film and the tiny lasers must be invented first.",
   "Supply chain": "No single country can make all of this. Two groups of countries would each build their own.",

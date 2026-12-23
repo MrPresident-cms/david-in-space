@@ -1,7 +1,7 @@
 # P-03. No second chance at the brakes
 
 ## What is broken
-On the straight way the craft must brake in time. If the film opens late or the engines do not start by about day 12, it flies past its place and goes round the Sun.
+On the straight way the craft must brake in time. If the film opens late or the engines do not start by about day 11, it flies past its place and goes round the Sun.
 
 ## What we already tried
 - Argon as gas in closed bottles, so nothing boils away. This solved the old problem of the cold tanks.

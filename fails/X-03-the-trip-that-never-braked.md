@@ -6,4 +6,4 @@
 
 **What you can skip.** Check the speed on arrival, not only the travel time.
 
-**Now.** The engines stop after about 80 days.
+**Now.** The craft of today arrives too fast on purpose, and its engines brake twice, 8 to 13 days in all.

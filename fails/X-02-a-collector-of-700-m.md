@@ -6,4 +6,4 @@
 
 **What you can skip.** A smaller craft that fits in one launch beats a large one that must be joined in space.
 
-**Now.** The film is now 245 m wide.
+**Now.** First we drew 245 m. That did not close either (X-05). The film is now 205 m wide.

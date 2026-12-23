@@ -59,19 +59,19 @@ Start here
 1. Overview
 Arc One starts with one collector
 
-Arc One is the name of the project. Leaf is one collector. The first group, 1.5 million km from Earth, is the cloud. The arc is a later step. First we drew 110,088 big collectors in ten years. We tested that plan with numbers and it failed. So now we start small and go up a ladder. After each step people can stop.
+Arc One is the name of the project. Leaf is one collector. The first group, 1.5 million km from Earth, is the cloud. The arc is a later step. First we drew 110,088 big collectors in ten years. We tested that plan with numbers and it failed. Then we drew one collector of 245 m. That did not fit together either. The plan of today is one collector of 205 m, and a ladder of small steps. After each step people can stop.
 
-245 m
-on each side as drawn: one collector, called Leaf. Our newest sum says about 205 m
+205 m
+on each side: one collector, called Leaf
 1.5 million km
 from Earth, towards the Sun
-4 months
-or more, from the launch pad to its place
-0.8 MW
-to the grid from one collector by our newest sum, when a relay is there
+6 weeks
+from the launch pad to its place, day 36 to 50
+0.5 MW
+to the grid from one collector, when a relay is there
 24
-collectors would come next, about 19 MW when new
-5,000
+collectors would come next, about 12 MW when new
+2,350
 is about as many as clean air allows today
 In 60 seconds
 Known. Others have measured it or flown it
@@ -81,33 +81,52 @@ Small argon engines fly on thousands of satellites. Solar wings that roll out ha
 A laser has sent 800 W over 8.6 km on the ground, for 30 seconds. Nobody has sent much power over a long way in space.
 Solar panels on the ground make cheaper power today.
 Calculated by us. Nobody has tested it
-Small engines can bring one collector to the balance point in four months or more.
-73 to 83% of the light lands on a relay of 1 km. This is true only if a small mirror can correct the beam while it is hot.
-About 1% of the sunlight reaches the grid: 0.8 MW from one collector, 19 MW from 24.
-The collector as drawn is too heavy and too hot. In 10,000 test flights on the computer 77 of 100 were lost. With our fixes it is about 12 of 100, but this counts the planned weight.
+A rocket and small engines can bring one collector to the balance point in about six weeks. The slow way, with small engines only, takes about eight months.
+70 to 81% of the light lands on a relay of 1 km. This is true only if a small mirror can correct the beam while it is hot.
+A bit less than 1% of the sunlight reaches the grid: 0.5 MW from one collector, about 12 MW from 24.
+Weight, heat, folding, trip and rocket fit together on paper. In 10,000 test flights on the computer about 12 of 100 are still lost.
 Guessed
 How fast the new solar cells get old. No film like this has worked in space for years.
 Most of the chances that a part fails.
 All prices and all years. No maker and no country has been asked.
 Not solved
-A good reason to send light to a relay that already stands in stronger sunlight.
+Why we should send light to a relay that already stands in stronger sunlight. We have no good reason yet.
 The correcting mirror while it is hot.
-A stiff rolled boom of 173 m. The longest ones tested so far are about 30 m long.
+A stiff rolled boom of 145 m. The longest ones tested so far are about 30 m long.
+A film that must open at the first try, far from the Earth, after months in its roll.
 Who pays.
-What the newest sums say
+How the design changed
 
-In December 2026 we calculated the weakest points again. The drawings, the 3D pictures and most pages still show the older numbers. Where the two differ, trust this table.
+We drew this collector three times. Each time we checked our own drawing as hard as we could, and twice the sums said no. So we changed it. To us this is the most useful part of the project, because the old versions show what does not work.
 
-What	As drawn	Newest sum	What it means
-Weight of one collector	12.3 t, or 14.7 t with the reserve	2.0 to 3.4 t more than the reserve can hold	Two on one rocket would need a film of about 203 m. One on each rocket works with 205 m and better cooling, also in our bad cases. A film of 205 m catches only 70% of the light
-Cooling of the laser frame	840 m² of wings, 2.1 t, planned for 79 °C	The plate under the lasers reaches 158 to 193 °C. We allow 120 to 145 °C	Larger and thinner wings weigh 4.1 to 5.4 t. With them about 87% of the light can be used in 9 of 10 sums
-Power to the grid	0.9 MW from one collector, 21 MW from 24	About 0.8 MW from one, 19 MW from 24	About 9% of the light is lost when thin glass threads bring it together. The drawings count no loss there
-Trip	80 days of push, arrival on about day 119	126 to 156 days of push, and 5.1 to 5.7 t of argon in place of 4.7 t	The engines can push only one way without hitting the film, so the whole craft must turn. A better sum, with the pull of the Sun and the Moon, is not finished
-Relay near the Earth	One plate, 1 km wide, no design	A first concept: nine panels of 245 m, together 735 m wide, about 146 t, five flights	A smaller relay sends a wider beam. The field on the ground must then be about 5.2 km wide, not 3.6 km
-Repairs of the first 24	46 robot visits in ten years	No visit	Each collector carries 66 kg of spare parts inside. What still breaks stays broken. That costs as much light as 1.3 collectors
-Is the relay the right idea?	It catches the laser light of 24 collectors	It stands in sunlight that is 6 to 10 times stronger than that laser light	The same film near the Earth would give more power. See the page “Are we on the right road?”
+1. The big one: 700 m
 
-All of this is calculated, and nothing is tested. The changes add up: a film of 205 m, with 85% of the light and the loss in the glass threads, gives only about 0.5 MW from one collector.
+110,088 collectors along the path of the Earth, 21 to 26 million km away. It failed because of the distance and the number. The laser beam gets too wide on such a long way, a wobbly film cannot aim it, the air could not take 125,100 rocket flights, and stiff booms of 495 m do not fit in a rocket. So we came 16 times closer, made the collector smaller, gave it booms that roll up, and let a stiff frame send the light.
+
+2. The first drawing of one collector: 245 m
+
+This one had a full set of drawings and flew two at a time. Then our teams put all the sums next to each other, and eight things failed at once. The craft was 2.0 to 3.4 t heavier than its own reserve allowed. Two of them in one rocket were too heavy and swayed about 3 times a second, where 6 are needed. The plate under the lasers got 158 to 193 °C. The last argon boiled away before the craft could stop at its place. Each part looked fine alone. Together they did not work.
+
+3. The plan of today: 205 m
+
+We made the film smaller, put one collector on each rocket, made the cooling wings bigger and thinner, and use only 85% of the light. Then we changed the ride. The rocket throws the folded craft straight away from the Earth, and small engines only brake it. So the small sail, the extra rocket stage, the cold argon balls and about 28 engines could go. Now the sums fit together on paper, also in our bad cases. That does not mean that it works. Nothing is built, and new doubts came with the new ride: the film has only one chance to open, and the rocket for it is only planned.
+
+What	First plan, 700 m	First drawing, 245 m	Plan of today, 205 m
+Film	700 by 700 m	245 by 245 m	205 by 205 m
+Booms	495 m, stiff lattice	173 m, rolled	145 m, rolled
+Place	21 to 26 million km	1.5 million km	1.5 million km
+Weight without argon	73.5 t	12.3 t as drawn, really 16.5 to 17.6 t	12.5 t (11.9 to 13.0)
+Weight at launch, with argon	107.8 t	19.4 t as drawn, about 27 t in truth	15.0 t, spare weight included
+Argon	31 t	4.7 t, very cold liquid	0.62 t, gas in 12 bottles
+Engines	3 MW of argon engines, 122 N	88, on arms that swing out	60, fixed. 44 at work, 9 N
+The ride	slow climb from a low orbit, then a long drift	small rocket stage, small sail, then a slow climb of months	thrown straight away from the Earth, then two brakings
+Arrival	after about a year	day 119 as drawn, but it could not stop	day 36 to 50
+On one rocket	one, on a giant rocket	two	one, on a New Glenn 9x4, which is only planned
+Plate under the lasers	no plate	158 to 193 °C	107 °C (93 to 120)
+Power on the ground from one, new	about 5 MW on paper	0.9 MW on paper, nothing in truth	0.50 MW (0.44 to 0.54)
+Did the sums close?	No	No, eight things failed	Yes, on paper
+
+There is a second choice that could fly on a rocket of today: a film of 175 m on a Falcon Heavy, with 0.32 to 0.39 MW on the ground. The package for it must be narrower, and nobody has drawn it. The slow climb is also a second choice now. It takes about eight months and needs 5.5 t of argon.
 
 Are we on the right road?
 
@@ -120,17 +139,17 @@ A folded plastic film, a few small heaters and a borrowed vacuum chamber. A few 
 A film of 40 by 40 m sends a little laser light to a small craft.
 	none	not worked out yet	2030s	Tested in small parts by others, not by us
 2	One collector
-245 by 245 m as drawn, about 205 m by our newest sum. It flies to the balance point, 1.5 million km from Earth, and opens there.
+205 by 205 m. A rocket throws it straight away from the Earth. The film opens on day 1 to 3, and about six weeks after the start it is at the balance point, 1.5 million km from Earth.
 	none for the grid, it is a test	1	Around 2040	Calculated. The parts are not tested
 3	Light for the Moon
 A small craft with the same laser frame, about 60,000 km from the Moon. It gives a machine there light in the long night. Newest idea: two craft on one rocket, with 100 kW from the start.
 	10 kW, then 100 kW	1	Early 2040s, only with a signed customer	Possible first customer. Nobody has signed
 4	The first 24
 24 collectors at the balance point, one relay station near Earth and one field on the ground.
-	about 19 MW when new, 21 MW as drawn	14 so far, and about 5 for the relay	After 2045	In doubt. Panels near the Earth would give more power. The relay has a first concept, the field has none
+	about 12 MW when new	24, one on each rocket, and about 5 for the relay. With the first steps 26	After 2045	In doubt. Panels near the Earth would give more power. The relay has a first concept, the field has none
 5	A cloud of about 5,000
-300 km² of film. Old collectors are replaced all the time.
-	about 4 GW when new (4.4 as drawn), 0.1% of world electricity	about 235 a year	After 2065, if the air allows it	Held back by clean air
+210 km² of film. Old collectors are replaced all the time.
+	about 2.5 GW when new, 0.07% of world electricity	about 500 a year, twice our own limit of 235	After 2065, if the air allows it	Held back by clean air. With 235 flights a year only about 2,350 can work at one time, 1.2 GW
 6	The arc
 Collectors along the path of the Earth, 21 to 26 million km away. The laser does not reach us from there, so the power would be used on the spot.
 	not worked out yet	needs parts made in space	No date	Not solved
@@ -145,39 +164,39 @@ The years are our guess. Nobody has agreed to pay for any step.
 
 One collector
 What	Our value	How sure
-Film	245 by 245 m, 59,987 m², about eight football pitches	Calculated
-Booms	Four carbon tubes of 173 m that roll up like a tape measure	Calculated, never made this long
-Weight	As drawn 12.3 t without argon, 14.7 t with reserve, 19.4 t at launch with 4.7 t of argon. By our newest sum the real one would be 2.0 to 3.4 t heavier than the 14.7 t	Calculated
-Engines	88 small argon engines of 5 kW. 74 work at one time and push with 15 N together	Calculated
+Film	205 by 205 m, 41,881 m² in the light, almost six football pitches	Calculated
+Booms	Four carbon tubes of 145 m that roll up like a tape measure	Calculated, never made this long
+Weight	12.5 t without argon (11.9 to 13.0). We add 15% spare weight, that makes 14.3 t. With 0.62 t of argon it is 15.0 t at launch, and 15.4 t with the ring that holds it on the rocket	Calculated
+Engines	60 small argon engines of 5 kW, in fixed places. 52 look at the Sun, and 44 of them brake with 9 N together. 8 sit on the other side	Calculated
 Place	The balance point, 1.5 million km from Earth, between us and the Sun	Calculated
-Trip	About four months. As drawn, the engines push for about 80 days, then the Earth slows the collector down, and it arrives on about day 119. If the craft must turn, the push takes 126 to 156 days. The pull of the Sun and the Moon and the shadow of the Earth are left out	Calculated, first sum
+Trip	36 to 50 days. The rocket throws the folded collector away from the Earth, just under the speed that leaves it for ever. The film opens on day 1 to 3. The engines brake from day 3 to 9 and from day 33 to 43. They use 0.26 to 0.42 t of argon	Calculated by one team
 Signal	5 seconds each way	Calculated
-Power	81.7 MW of sunlight in, 15.5 MW of electricity, 6.9 MW of laser light, 0.9 MW to the grid. With the loss in the glass threads it is about 0.8 MW	Calculated from assumed steps
-Life	Ten years planned. Then about 64% of the power is left	Assumed: the new solar cells must age slowly
-Rocket	One on the first flight, later two together on a rocket for 45 to 70 t	Bought. We found none that is ready today
-Price of the first one	About $250 million to $1.4 billion with the rocket. Design work, trial pieces, the relay and the field on the ground are not in it	Calculated from assumed prices
+Power	57.0 MW of sunlight in, 10.5 MW of electricity, 3.6 MW of laser light, 0.50 MW to the grid (0.44 to 0.54). At the start 85% of the electricity is used, so that the lasers stay cool enough	Calculated from assumed steps
+Life	Ten years planned. Then about 61% of the power is left	Assumed: the new solar cells must age slowly
+Rocket	One collector on each rocket. We count on the New Glenn 9x4. Second choice: a Falcon Heavy with a film of 175 m	Bought. The New Glenn 9x4 is only planned. The Falcon Heavy flies today, but nobody has drawn our package for it
+Price of the first one	About $230 million to $1.2 billion with the rocket. Design work, trial pieces, the relay and the field on the ground are not in it	Calculated from assumed prices
 Why 1.5 million km?
 
-First we wanted to put the collectors 21 to 26 million km away. A laser spreads on such a long way, and from there it cannot hit a relay of 1 km. So we looked for a closer place. Between the Earth and the Sun there is a point where their pulls balance. The Sun never sets there. In our simulation about 78% of the light then lands on the relay. Nobody has tested this yet.
+First we wanted to put the collectors 21 to 26 million km away. A laser spreads on such a long way, and from there it cannot hit a relay of 1 km. So we looked for a closer place. Between the Earth and the Sun there is a point where their pulls balance. The Sun never sets there. In our simulation about three quarters of the light then lands on the relay. Nobody has tested this yet.
 
 Read the whole story
 
 What could stop it
 The sunlight near the Earth beats our beam
 
-The relay near the Earth stands in sunlight that is 6 to 10 times stronger than the laser light of the first 24 collectors. So the same film near the Earth would give more power. This is the biggest doubt about the plan. We have not decided yet what to do.
+The relay near the Earth stands in sunlight that is more than ten times stronger than the laser light of the first 24 collectors. So the same film near the Earth would give more power. This is the biggest doubt about the plan. We have not decided yet what to do.
 
 No rocket is ready today
 
-Two collectors together need a rocket that lifts 45 to 70 t. The first flight carries only one. We found no rocket for it that is ready today. New Glenn exploded in May 2026 and badly damaged its only launch pad. The larger rocket is not built. Starship has no wide door, as far as we found.
+One folded collector weighs 15.4 t with its ring, and the rocket must throw it away from the Earth. We count on the New Glenn 9x4, but it is only planned. The smaller New Glenn exploded in May 2026 and badly damaged its only launch pad. Its maker plans the next flight for January 2027. A Falcon Heavy flies today. It could carry a collector with a film of 175 m, but the package must then be narrower, and nobody has drawn that. Starship flies too, but it has no wide door, as far as we found.
 
 The air could not take many launches
 
-Our first plan needed 40,000 rocket flights a year. That is not acceptable. Our own careful limit is about 235 flights a year, until somebody has measured the soot of methane engines high up. Even with clean engines it should never be more than about 4,000. With 235 flights, two collectors in each and ten years of life, about 5,000 collectors can work at one time.
+Our first plan needed 40,000 rocket flights a year. That is not acceptable. Our own careful limit is about 235 flights a year, until somebody has measured the soot of methane engines high up. Even with clean engines it should never be more than about 4,000. With 235 flights, one collector in each and ten years of life, about 2,350 collectors can work at one time. For 5,000 it would take 500 flights a year.
 
 No boom this long has been made
 
-The first design had four stiff booms of 495 m. They did not fit in the rocket. The new collector is 245 m wide and has four booms of 173 m that roll up like a tape measure. On paper they fit. But the longest stiff rolled booms tested so far are about 30 m long.
+The first design had four stiff booms of 495 m. They did not fit in the rocket. The collector of today is 205 m wide and has four booms of 145 m that roll up like a tape measure. On paper they fit. But the longest stiff rolled booms tested so far are about 30 m long.
 
 Nobody has shown the laser link
 
@@ -185,19 +204,19 @@ No published work shows how to send much power over millions of kilometres. In t
 
 It is not the cheapest power for Earth
 
-The first 24 collectors give about 19 to 21 MW and need a field of 13 km² on the ground. Solar panels on the same field would give more and cost much less. We do it to learn how to build large things in space. In our first plan the same solar film in a desert would even have given about 3.8 times more electricity.
+The first 24 collectors give about 12 MW and need a field of 13 km² on the ground. Solar panels on the same field would give more and cost much less. We do it to learn how to build large things in space. In our first plan the same solar film in a desert would even have given about 3.8 times more electricity.
 
-The trip is only a first sum
+The film has only one chance
 
-In our sum the collector needs about four months to its place. If the whole craft must turn to point its engines, it takes one and a half to two and a half months longer. The sum leaves out the pull of the Sun and the Moon and the shadow of the Earth. The argon to stay there for ten years and to leave at the end is not in the weight table yet.
+The rocket throws the collector straight away from the Earth. After about six weeks it is at its place. But the film must open and the engines must brake within about ten days, far from the Earth. If the film sticks in its roll, there is no power, and the collector is lost. The slow way of our older plan left months to repair a fault by radio. A dead collector can also come back: 5 to 16 of 100 fall to the Earth within 100 years, by our sums. Nobody outside has checked this.
 
-It is too heavy
+It fits on paper, and only just
 
-The new collector weighs 205 g for each m², without argon. NASA’s 2024 design is about 2.6 times heavier for each m². Our newest sums for cooling, glass and pipes are 2.0 to 3.4 t more than our reserve of 20% can hold. So the film must shrink from 245 m to about 203 m, or the cooling must get much lighter.
+The collector weighs 298 g for each m², without argon. NASA’s 2024 design is about 1.8 times as heavy for each m². Our drawing of 245 m was 2.0 to 3.4 t too heavy, so we made the film smaller and the cooling better. Now weight, heat and rocket fit together in one model. But no part has been weighed. The lasers must live on a plate of about 107 °C. If a laser maker allows only 100 °C, 68% of the light is left. With 25 °C, as lasers are cooled today, it is 13%.
 
 Hardware wears out
 
-We plan ten years of work. Then about 64% of the power is left, if the new solar cells age as slowly as we need. A cloud of 5,000 needs about 500 new collectors every year. That is 250 flights, a little more than our limit of 235. So the cloud can only reach this size if collectors last longer or if rockets prove cleaner.
+We plan ten years of work. Then about 61% of the power is left, if the new solar cells age as slowly as we need. A cloud of 5,000 needs about 500 new collectors every year. That is 500 flights, twice our limit of 235. So the cloud can only reach this size if collectors last longer or if rockets prove cleaner.
 
 We know too little about the high air
 
@@ -310,26 +329,25 @@ We gave our plan to an AI reviewer who had not worked on it, and then let a seco
 
 The Sun beats our own beam
 
-The relay near the Earth stands in sunlight. That light is 6 to 10 times stronger than the laser light of our first 24 collectors. It depends on the size of the relay. So 16 flat panels near the Earth would give about 3 times more power than all 24.
+The relay near the Earth stands in sunlight. That light is more than ten times stronger than the laser light of our first 24 collectors. So a few flat panels near the Earth would give more power than all 24. We worked this out for 16 films of 245 m, our old size: about 66 MW on the ground.
 
 More collectors do not repair it
 
-One more film near the Earth adds 3.3 to 5.1 MW on the ground. One more collector at the balance point adds 0.8 to 0.9 MW. The far place has only 2% more sunlight.
+One more film near the Earth gives about six times more power on the ground than one more collector of the same size at the balance point, if many fly together. The far place has only 2% more sunlight.
 
 But the machine is still useful
 
-Film, folding, booms, the small sail, engines and the trip are the hard parts of any swarm. All of them stay useful. What becomes doubtful is the last part: the laser frame, the relay and the field on the ground.
+Film, folding, booms, engines and the trip are the hard parts of any swarm. All of them stay useful. What becomes doubtful is the last part: the laser frame, the relay and the field on the ground.
 
 Four roads
 Road	What we would build	What it gives	Good	Bad
-A. The plan of today	24 collectors of 245 m, or smaller, send laser light to a relay near the Earth	About 19 to 21 MW on the ground	The dream as we drew it. Everything on this site shows it	The panels near the Earth would do it better. The laser frame is too heavy and too hot
-B. Panels near the Earth first	The same film without laser, 16 of them, send radio waves to the ground	About 66 MW, by our sum	Simple, and three times more power	It is a power station near the Earth, and not yet a swarm around the Sun. Others already plan such stations
+A. The plan of today	24 collectors of 205 m send laser light to a relay near the Earth	About 12 MW on the ground	The dream as we drew it. Everything on this site shows it	The panels near the Earth would do it better. The laser frame is heavy and hot, and nobody has shown that it works
+B. Panels near the Earth first	The same film without laser, 16 of them (245 m, our old size), send radio waves to the ground	About 66 MW, by our sum	Simple, and much more power	It is a power station near the Earth, and not yet a swarm around the Sun. Others already plan such stations
 C. A storm ring	4 to 6 small craft with a sheet of 10 m, each on its own path around the Sun, 10 to 20 million km away. They warn the Earth of solar storms	2.5 to 3.5 hours of warning, and data on how thin film ages	It is small, and it really is a swarm around the Sun. Each country can own one craft	A European craft of 29 kg flies early in 2027. If it is enough, our sheet is only a guest
 D. Leaves that compute	Later, larger films carry computer chips on their back and send home only answers	1 to 7 MW for the chips in one flight	Data can cross millions of km, power cannot	Chips on a bare film may die from radiation, and it costs several times more than on the ground
 What stays on every road
 Film, folding and spools
 Booms
-The small sail
 Engines and the trip
 The simulator and the tests
 One shared fund of all countries
@@ -354,11 +372,11 @@ What we found, and what failed
 
 Other people work on the same questions. So here is everything that could save them time: what we found, how to check it, and what did not work. Each piece has a number, so that you can point to it.
 
-9
+10
 findings
-4
+3
 of them maybe new
-15
+18
 fails that others can skip
 0
 tested in a real lab so far
@@ -375,11 +393,11 @@ Maybe new
 
 The question. How much extra metal does a thin power antenna need to spread the heat of its chips?
 
-What others know. Caltech built and planned thin antenna tiles for power from space, and saw that smaller chips that stand closer together stay cooler. We found no rule that connects the distance between the antennas with the thickness of the metal.
+What others know. Caltech built and planned thin antenna tiles for power from space, and saw that smaller chips that stand closer together stay cooler. That more small sources spread heat better is textbook knowledge. We searched on two days and found no rule that ties the radio frequency to the thickness of the metal.
 
 What we found. The antennas must stand closer together at a higher frequency anyway. Above a certain frequency that is close enough to spread the heat, so a metal layer of 1 micrometre is enough for 70 °C. For a film that is tilted 45 degrees to the Sun this is about 10.7 GHz. At 5.8 GHz the same film needs 4.4 micrometres, or 11.8 g for each m². A film that faces the Sun is hotter: there it is about 17 GHz, and at 5.8 GHz it needs 14 micrometres, or 38 g.
 
-How we did it. We put the distance between antennas (0.57 wavelengths, to steer 50 degrees) into the full calculation behind F-02 and solved for the metal thickness. The film turns 19% of the sunlight into power. 46% of that becomes heat at the chips. The metal carries 160 W/mK, and each chip warms a spot of 0.5 mm radius. A second program, written without looking at the first one, gave the same numbers.
+How we did it. We put the distance between antennas (0.57 wavelengths, to steer 50 degrees) into the full calculation behind F-02 and solved for the metal thickness. The film turns 19% of the sunlight into power. 46% of that becomes heat at the chips. The metal carries 160 W/mK, and each chip warms a spot of 0.5 mm radius. A second program, written without looking at the first one, gave the same numbers, and a third one, with another method, too.
 
 Limits. It counts one chip for each antenna. If one chip feeds four antennas, the frequency doubles, to about 21 GHz tilted and 35 GHz facing the Sun. Efficiency of the chips is held at 60% for every frequency. Real chips lose efficiency at higher frequency. Rain and permits are not in it.
 
@@ -389,12 +407,12 @@ You need: a small lab. Program: code/novelty_calc.py
 
 Sources. Caltech, light solar power satellite, 2022. Caltech, thin antenna at 9.4 to 10.4 GHz, 2019
 
-F-02 One short formula for heat in thin power films
+F-02 An old formula for wells also works for heat in thin power films
 New use of known science
 
 The question. How many small heat sources does a thin film in space need on each m², so that no point gets too hot?
 
-What others know. How heat spreads from a small source is well known in electronics, and good formulas exist. Caltech solved one space tile by computer. We found no tested chart for a bare film in vacuum that cools only by its own glow.
+What others know. How heat spreads from a small source is well known in electronics, and good formulas exist. Caltech solved one space tile by computer. The formula itself is not ours. Oil and water engineers use the same one for the flow to a well in the middle of a closed circle. We only show when it also holds for a bare film in vacuum that cools by its own glow.
 
 What we found. Rise of the hottest point above the average = q ÷ (2π · N · k · t) × [ln(R ÷ r) − ¼]. Here q is the heat on each m², N the number of heat sources on each m², k how well the metal carries heat, t its thickness, r the radius of a source, and R = 1 ÷ √(π · N) the radius of its share of the film. In 89 cases with rises of 3 to 60 K, it was between 2% too low and 18% too high against the full calculation. There is a simple check: when N · k · t is above 2 W/K for each m², the formula is right within about 7%.
 
@@ -406,26 +424,26 @@ What would prove us wrong. Nine films with small heaters in a vacuum chamber. A 
 
 You need: a small lab. Program: code/novelty_calc.py
 
-Sources. University of Waterloo, spreading of heat, 1998. Caltech, light solar power satellite, 2022
+Sources. PetroWiki, flow through rock to a well (title seen, not opened). University of Waterloo, spreading of heat, 1998. Caltech, light solar power satellite, 2022
 
 F-03 The best size of a solar cell when small stones punch holes
-Maybe new
+New use of known science
 
 The question. If a tiny stone kills one cell, how big should a cell be?
 
-What others know. NASA calculated how much power a solar array loses to small stones. Toyota and others shot particles at new thin cells. We found no rule that gives the best cell size from the number of holes.
+What others know. NASA calculated how much power a solar array loses to small stones. Toyota and others shot particles at new thin cells. The idea is not new: chip makers choose the size of a chip in the same way, from the saw cut and the number of faults. We found nobody who used it for solar cells and small stones.
 
 What we found. If a hit cell is lost but bypassed, the best side of a cell is the cube root of (gap between cells ÷ holes on each m²). With gaps of 0.1 mm and the holes of ten years, 510 on each m², this gives 5.8 mm, and about 5% of the power is lost. Small cells waste area in gaps, large cells lose more with each hole. Also: with 134 cells in a chain, 99.9% of chains contain a hit cell after ten years. So a bypass is not a luxury.
 
 How we did it. We wrote down both losses, gaps and holes, and looked for the size where their sum is smallest.
 
-Limits. It assumes 51 holes on each m² in a year, both faces together, only from grains above 25 micrometres. Smaller grains are more common. The rule needs square cells with the same gap on all sides, and every hole must kill its cell. If only some holes do, count only those. It is right within 3% as long as less than 20% is lost in all. Counted for the most energy over the whole life, and not for the last day, the best cell is about a quarter larger.
+Limits. It assumes 51 holes on each m² in a year, both faces together, only from grains above 25 micrometres. Smaller grains are more common. The rule needs square cells with the same gap on all sides, and every hole must kill its cell. This is the weak point, and nobody has shown it for our cells. If only some holes do, count only those: with 1 of 10 the best cell is 12.5 mm, not 5.8 mm. It is right within 3% as long as less than 20% is lost in all. Counted for the most energy over the whole life, and not for the last day, the best cell is about a quarter larger.
 
 What would prove us wrong. Pierce 60 small cells and leave 60 whole. If pierced cells in dry nitrogen do not fail open, the bypass matters less than we say.
 
 You need: a lab that makes solar cells. Program: code/novelty_calc.py
 
-Sources. NASA, stones and the solar array of a space station, 1989. NASA, chance of open circuits, 1988
+Sources. CATCH, a tool for the cost of split chips, 2025 (title seen, not opened). NASA, stones and the solar array of a space station, 1989. NASA, chance of open circuits, 1988
 
 F-04 A shiny film cannot hold its place with its own beam
 Maybe new
@@ -447,28 +465,28 @@ You need: a university optics lab. Program: code/unique_calc.py
 Sources. Teppei Oyama, Kyoto University, master’s thesis: how the push of sunlight and microwaves changes the path of a power satellite. University of Pisa, wrinkled solar sail, 2021
 
 F-05 Leave heat on the big film, not in the small frame
-New use of known science
+Known, new numbers
 
 The question. Where should a large thin craft lose its waste heat?
 
-What others know. That a large area cools well is school physics. We did not search for this exact comparison yet.
+What others know. That a large area cools well is school physics. This is no discovery, only a sum for our craft.
 
-What we found. On our film of 245 m, 1 MW more heat makes it only 1.3 degrees warmer. The film itself does not get heavier, but graphite must spread the heat, about 0.2 t for each MW. The same 1 MW in the small laser frame needs cooling wings of 4 to 5 tonnes. So every step that makes heat should sit on the film when it can.
+What we found. On our film of 205 m, 1 MW more heat makes it only about 2 degrees warmer. The film itself does not get heavier, but graphite must spread the heat, about 0.2 t for each MW. The same 1 MW in the small laser frame needs cooling wings of 4 to 5 tonnes. So every step that makes heat should sit on the film when it can.
 
 How we did it. We compared the glow of the whole film with eight different ways to cool the frame.
 
-Limits. Both faces of the film must glow well (85% of the best possible), and the heat must be spread evenly over all 59,987 m². Warmer solar cells give a little less power. Not every part can sit on the film. Lasers that must work in step need the stiff frame.
+Limits. Both faces of the film must glow well (85% of the best possible), and the heat must be spread evenly over all 41,881 m². Warmer solar cells give a little less power. Not every part can sit on the film. Lasers that must work in step need the stiff frame.
 
 What would prove us wrong. A design that cools 1 MW in a frame at 120 °C with less than 2 tonnes, parts included.
 
 You need: only a laptop. Program: code/heat2.py
 
-F-06 Argon engines need far more gas flow than the first test suggests
-New use of known science
+F-06 Argon engines need more gas flow
+Known, new numbers
 
 The question. Can the well-known Hall engines run on cheap argon in place of xenon?
 
-What others know. NASA and others have run such engines on argon and measured the results. That argon works worse at low flow is known.
+What others know. NASA and others have run such engines on argon and measured the results. That argon needs more flow is known too, and SpaceX already flies argon engines on its Starlink satellites. So we add only numbers for our own engine.
 
 What we found. With the first settings only 6% of our runs were efficient enough. With 2.4 times the gas flow and 220 V, 94% passed. With 2.1 times the cooling area as well, 91% were efficient and cool enough at the same time. The largest unknown is not the gas. It is the other losses in the engine.
 
@@ -480,12 +498,14 @@ What would prove us wrong. One engine test at the new flow that stays below 50% 
 
 You need: a real space lab. Program: code/simlab.js
 
+Sources. University of Southampton, other gases in Hall engines (title seen, not opened). TechCrunch, new Starlink engines, 2023 (title seen, not opened)
+
 F-07 Two votes are not enough to switch off a power beam
-New use of known science
+Known, new numbers
 
 The question. How many countries should be needed to stop a power beam?
 
-What others know. Voting rules are an old subject. We did not search for this exact case yet.
+What others know. This is known. Factories that switch off by a vote of sensors have the same problem: wrong stops, and faults that hit several sensors at once. There are handbooks for it. We only put countries in the place of sensors.
 
 What we found. If any two countries can stop it, friends act together and stop it far too often. Three votes, or the safety authority alone, give far fewer wrong stops. The automatic safety stop stays separate and never waits for a vote.
 
@@ -497,41 +517,62 @@ What would prove us wrong. Voting records of a real body that show friends vote 
 
 You need: only a laptop. Program: code/supply_business_calc.py
 
+Sources. NTNU, book on safety systems, chapter 12: wrong stops (title seen, not opened). SINTEF, faults with a common cause in safety systems (title seen, not opened)
+
 F-08 Carry the film folded through the crowded part of space
-New use of known science
+Known, new numbers
 
 The question. How does a sheet as large as a stadium get past old satellites and junk?
 
-What others know. That a small area is hit less often is known. We did not search for this exact plan yet.
+What others know. That a small area is hit less often is known. The gain here is only the ratio of the two areas, 25 to 1. So this is a design choice, not a discovery.
 
-What we found. Do not open the film low down. A kick stage carries the folded package from 350 to 2,000 km in under an hour. Then only a small sail opens for the climb, and the large film opens at the end.
+What we found. Do not open the film low down. The rocket throws the folded package straight through the crowded zone in about 11 minutes, and the film opens on day 1 to 3, far away. The chance of being hit by something larger than 10 cm is then about 1 in 110 million. An open film that stayed in the zone would be hit with a chance of 1 in 3 each year, the folded package with 1 in 2,700.
 
-How we did it. We compared the chance of being hit for the open film, the folded package and the small sail.
+How we did it. We compared the chance of being hit for the open film and the folded package, with 54,000 objects spread evenly between 300 and 2,000 km.
 
-Limits. The kick stage can fail too. In our test flights that ends about 2.4% of missions. The hit that it avoids is rarer: about 1 in 1,800 for a slow climb with only the small sail open, and 1 in 73 with the whole film open. So the gain is mostly for others, because a hit makes new junk. There is a second reason to stay folded: at 350 km the thin air can push back an open film with 10 to 80 N when it stands across the path, and our engines give 15 N. Our new sum says that the kick stage makes the stack sway too much when two collectors fly together. One alone is fine.
+Limits. It needs a rocket that can throw the package almost out of the pull of the Earth. For our older plan, a slow climb, the chance was about 1 in 1,800 with only a small sail open and 1 in 73 with the whole film open. The gain is also for others, because a hit makes new junk. The price: the film must then open far from the Earth, at the first try. A dead craft can also fall back later, 5 to 16 of 100 within 100 years.
 
 What would prove us wrong. A junk model from a space agency that gives more hits for the folded path than for the open one.
 
 You need: only a laptop. Program: code/engineering_calc.py
 
-F-09 A folded film must be peeled along a line that is 100 times longer than the roll
+F-09 Each boom peels a line as long as itself
 Maybe new
 
 The question. How hard must a motor pull to open a large film that was folded in many layers and then rolled up?
 
-What others know. The stick between two plastic films has been measured. Roll-out solar wings have flown, but they roll one single blanket. We found no published number for coated plastic that was rolled tight, kept warm for months, in vacuum. We also found no sum for a pack of many layers.
+What others know. The stick between two plastic films has been measured. Roll-out solar wings have flown, but they roll one single blanket. We found no published number for coated plastic that was rolled tight, kept warm for months, in vacuum. That the pull is stick times width is textbook knowledge from tape. We found nobody who used it for a folded pack.
 
-What we found. The roll is only 1.25 m wide, but 78 layers lie on each other inside it, and every square metre must come loose once. So one boom pays for about 166 m of peel line. For clean, smooth plastic that is about 20 N, on top of the normal pull. In our tries 36% of the booms need more than the 40 N where the motor slips. Hard printed dots of 0.02 mm between the layers and a wire against static charge bring that down to a few percent, for about 28 kg.
+What we found. For a square film with four booms from the middle to the corners there is a very short rule: pull on one boom = stick of the film × length of the boom that is out. The number of layers does not matter. That is why small sails did not notice it: a boom of 7 m feels less than 1 N. A boom of 173 m, as in our older drawing of 245 m, pays for about 166 m of peel line, although the roll is only 1.25 m wide. The booms of today have 145 m, so they pay a little less. Long booms also bend more easily, so for the same boom the problem grows with the third power of the length. For clean, smooth plastic that is about 20 N, on top of the normal pull. In our tries for 173 m, 36% of the booms need more than the 40 N where the motor slips. Hard printed dots of 0.02 mm between the layers and a wire against static charge bring that down to about 5 of 100, for about 31 kg on the collector of today.
 
 How we did it. We divided the area that must part by the way that a boom moves, and added random grains, glue and charge. 100,000 tries.
 
-Limits. How much of the film really clings, how much glue is open and how high the charge gets are guesses. One bad spot of glue is not in the sum.
+Limits. How much of the film really clings, how much glue is open and how high the charge gets are guesses. One bad spot of glue is not in the sum. The rule holds if the layers come apart evenly. If the pack opens late and all at once, the pull can be almost three times higher.
 
 What would prove us wrong. Pull a tight, warm, aged pack of coated film open in vacuum. If it needs less than 0.03 J for each m² without dots, the dots are not needed.
 
 You need: a kitchen table, then a small vacuum oven. Program: code/stick.py
 
 Sources. University of Minnesota, the stick between polyester films
+
+F-10 A dead flat sheet seldom lies edge on to the wind
+New use of known science
+
+The question. When a flat sheet dies in a low orbit, how much of it meets the thin air? That decides how many years it stays up.
+
+What others know. Two pulls fight. Air wants to turn the sheet flat to the wind. The pull of the Earth wants to lay it in the plane of its orbit, edge on, and then it would stay up many times longer. That both exist is known, and others proposed sails in the shape of a flat pyramid because of it. Lifetime sums often take the average of a tumbling sheet. We found no check of that average for large dead sheets.
+
+What we found. First we feared the edge. Then we let 1,044 dead sheets turn in the computer, and only 20 settled mostly edge on. Sunlight is the reason: its push keeps disturbing the sheet. A 10 m sheet did it in 2 of 756 runs. A heavy 49 m sheet did it in 18 of 288, most of them when its weight was well centred and something slowed the tumble within 10 days. At 400 km, with the same slowing, most sheets turned flat to the wind and would fall about twice as fast. Without that slowing, or with 30 days, the average of a tumbling sheet was right within about 25% in 61 of 66 groups of runs.
+
+How we did it. A stiff sheet with a heavy middle, 90 days, random starts, 400 to 800 km high, with the pull of the Earth, air, sunlight and shadow. As a check we switched the sunlight off. Then all balanced sheets with quick slowing did turn edge on at 600 and 800 km.
+
+Limits. The weight of the film and how fast a tumble slows down are guesses, and they decide the result. We tried no slowing, 30 days and 10 days. The film does not bend in our sum, the plane of the orbit stays fixed and the air does not change. Longer times were not tried.
+
+What would prove us wrong. Public orbit data of dead sails. If one with a flat sheet falls for months at less than a third of the speed of a tumbling one, we are wrong.
+
+You need: only a laptop. Program: code/jury_edge.c
+
+Sources. Stable motion of flat sails in sunlight and in air, 2019 (title seen, not opened). Georgia Tech, a pyramid sail that keeps itself steady, 2017 (title seen, not opened)
 
 Fails
 
@@ -555,7 +596,7 @@ Why it failed. It is too heavy, its booms do not fit, and it is slow to turn.
 
 What you can skip. A smaller craft that fits in one launch beats a large one that must be joined in space.
 
-Now. The film is now 245 m wide.
+Now. First we drew 245 m. That did not close either (X-05). The film is now 205 m wide.
 
 X-03 The trip that never braked
 
@@ -565,7 +606,7 @@ Why it failed. The craft would pass its place at 1.7 km/s.
 
 What you can skip. Check the speed on arrival, not only the travel time.
 
-Now. The engines stop after about 80 days.
+Now. The craft of today arrives too fast on purpose, and its engines brake twice, 8 to 13 days in all.
 
 X-04 The engines can push only one way
 
@@ -575,7 +616,7 @@ Why it failed. An independent check found that the engine arms cannot point in e
 
 What you can skip. Draw how far each arm can turn before you calculate the trip.
 
-Now. Open. A team is working on it.
+Now. Changed. The rocket brings it almost to escape speed. The engines sit on the side of the Sun and only brake, and it takes about six weeks. The slow climb is the second choice: about eight months, with a craft that leans.
 
 X-05 Still too heavy
 
@@ -585,7 +626,7 @@ Why it failed. Honest weights for cooling, glass and pipes add 4.5 to 5.9 t. The
 
 What you can skip. Weigh the pipes and the cooling first. They grow the most.
 
-Now. Solved on paper: 205 m, one on each rocket, with better cooling. The drawings still show 245 m.
+Now. Solved on paper: 205 m, one on each rocket, with better cooling. The design book is drawn new with 205 m.
 
 X-06 Cooling wings that were too hot
 
@@ -595,7 +636,7 @@ Why it failed. They reach 116 °C, and the lasers stand on a plate of 158 to 193
 
 What you can skip. Count that a wing sees the warm film behind it, and that thin skin does not carry heat well.
 
-Now. Larger, thinner wings and a liquid that boils. Not drawn yet.
+Now. Larger, thinner wings and a liquid that boils, and only 85% of the light. Now 107 °C on paper (93 to 120). Drawn, not tested.
 
 X-07 The converter rule was not new
 
@@ -621,11 +662,11 @@ X-09 The boom motor that was too strong
 
 What we tried. A motor that may pull with 150 N.
 
-Why it failed. The boom of 173 m bends away at 124 N.
+Why it failed. Our boom of 173 m bent away at 124 N.
 
 What you can skip. The motor must slip before the boom bends. The limit must fall as the boom gets longer.
 
-Now. It slips at 40 N. A limit that changes with the length is calculated.
+Now. It slips at 40 N, and the boom of 145 m bends away at 120 N. A limit that changes with the length is calculated.
 
 X-10 Small lasers with too much space between them
 
@@ -671,21 +712,51 @@ X-15 Light from far away for the grid
 
 What we tried. 24 collectors at 1.5 million km that send light to a relay near the Earth.
 
-Why it failed. The relay already stands in sunlight that is 6 to 10 times stronger than all their beams. Panels near the Earth give more power for the same film.
+Why it failed. The relay already stands in sunlight that is more than ten times stronger than all their beams. Panels near the Earth give more power for the same film.
 
 What you can skip. Before you plan a long road for power, look at what the end of the road already has.
 
 Now. Open. See “Are we on the right road?”.
 
+X-16 Three days without power
+
+What we tried. The rocket throws the folded collector straight away from the Earth. We were happy about the short trip.
+
+Why it failed. Nobody had asked where the power comes from before the film is open. The battery lasts about 9 hours, and the film opens on day 1 to 3.
+
+What you can skip. When you change one step, ask again what every part lives on during that step.
+
+Now. Four small solar panels on the body, 1.25 by 2 m each, about 20 to 30 kg. Our sum, not checked.
+
+X-17 Engines that hit the film
+
+What we tried. We turned the engines to the side of the Sun, on arms that fold out.
+
+Why it failed. In the 3D model the arms swing through the full rolls of film. On paper nobody saw it.
+
+What you can skip. Build it in 3D before you believe a drawing.
+
+Now. The engines now sit fixed below the rolls. No hinge, no arm, no order that can go wrong.
+
+X-18 Fewer layers do not help
+
+What we tried. A film rolled in fewer layers should stick less.
+
+Why it failed. Our own second team did the sum again: the pull is the stick times the length of the boom, for any number of layers.
+
+What you can skip. Let somebody who did not have the idea check the idea.
+
+Now. Open. Something must peel the layers apart before the boom has to pull. See F-09.
+
 X-13 1,000 full missions, and none reached the plan
 
-What we tried. The collector as drawn, with random bad luck.
+What we tried. Our old collector of 245 m as drawn, with random bad luck.
 
 Why it failed. About three of four flights are lost, most of them because the argon boils away before the last stop.
 
 What you can skip. Test the whole chain, not only the parts. Every part passed alone.
 
-Now. With the fixes about one in three comes close to the plan, if the collector has the weight we planned. As drawn it is heavier.
+Now. We changed the size, the cooling and the ride. With the plan of today about half of the flights come close to the plan, and about 12 of 100 are lost.
 
 Help us
 
@@ -695,13 +766,13 @@ Only a laptop
 Run the code again. Run one of our programs and tell us if you get the same numbers. A “no” is worth more than a “yes”.
 Search for older work. Take one finding with the label “maybe new”, and look for somebody who did it before us.
 Break the 1,000 missions. Change our guesses to better ones, with a source, and show what happens.
-A lighter cooling system. Lose 1.1 MW at 120 °C with less than 3 tonnes.
-A trip with engines that turn only a little. Find the shortest climb if the engine arms move 45 degrees and the film must face the Sun.
+A lighter cooling system. Lose 0.66 MW at 107 °C with less than 2.5 tonnes. Our own sum says 3.5.
+A second chance at the brakes. The collector flies straight away from the Earth. Find a path that still reaches the balance point when the engines start 20 days late. Ours needs the first push by about day 11.
 A kitchen table
 The roll that rolls down a board. Five rescue blankets, card tubes, a small scale and a board, about €40. It shows how much a rolled film sticks, see F-09. Nothing hot, no chemicals.
 A small lab
 The heat film test. Nine films with small heaters in a vacuum chamber. Our guess is €500 to €4,000. It checks F-01 and F-02.
-A film in a roll. Leave coated film in a tight roll for four months and measure how much it sticks. Nobody could tell us this number, and as drawn it ends about 5 of 100 flights.
+A film in a roll. Leave coated film in a tight roll for one, four and twelve weeks and measure how much it sticks. Nobody could tell us this number, and in our old plan it ended about 5 of 100 flights.
 A rolled boom. Press a thin carbon tube flat, roll it up, wait, and measure how straight it comes out.
 A real lab
 Holes in new solar cells. Pierce 60 cells, keep half in dry nitrogen, and measure every day.
@@ -717,14 +788,14 @@ Start here
 4. Why so close to Earth?
 Why the collectors moved close to Earth
 
-Our first plan put big collectors 21 to 26 million km away, along the path of the Earth. A laser beam spreads on such a long way, and a wobbly film cannot aim it. So we moved the first ones to 1.5 million km and made them smaller. The far place stays in the plan as a later step.
+Our first plan put big collectors 21 to 26 million km away, along the path of the Earth. A laser beam spreads on such a long way, and a wobbly film cannot aim it. So we moved the first ones to 1.5 million km and made them smaller, first 245 m and now 205 m. The far place stays in the plan as a later step.
 
 1.5
 million km, in place of 21 to 26
-245 m
+205 m
 wide, in place of 700 m
-78%
-of the light lands on the relay, in the middle case
+75%
+of the light lands on the relay, in the middle case of our newest sum
 70%
 is what we need
 5
@@ -732,16 +803,16 @@ seconds for a signal, in place of 70 to 87
 What changed
 Question	Our first plan (700 m)	The plan today
 Where do they stand?	Along the path of the Earth, 21 to 26 million km away	At the balance point, 1.5 million km away, between us and the Sun
-How wide is one?	700 m, with stiff booms of 495 m	245 m as drawn, with rolled booms of 173 m. About 205 m by our newest sum, one on each rocket
+How wide is one?	700 m, with stiff booms of 495 m	205 m, with rolled booms of 145 m. In between we drew one of 245 m, but its sums did not fit together
 Who sends the light?	Lasers all over the thin film	One stiff frame, 4 m wide, with 19 lasers that work as one. The film only collects
 How many at first?	110,088 in ten years	One. Then a small craft for the Moon. Then 24
-How many rocket flights?	125,100 in ten years	14 up to the first 24, and about 5 for the relay
-How much power for the grid?	566 GW when new, on paper	About 19 MW from the first 24 when new, by our newest sum. About 4 GW from a cloud of 5,000
+How many rocket flights?	125,100 in ten years	24 for the first 24, one on each rocket, and about 5 for the relay
+How much power for the grid?	566 GW when new, on paper	0.5 MW from one, about 12 MW from the first 24 when new. About 2.5 GW from a cloud of 5,000
 Five reasons, one after the other
 The beam spreads. Every beam of light gets wider on its way. From 23.5 million km only about 11% of the light landed on the relay in our sums, even with a stiff mirror 6.5 m wide.
 The film cannot aim. A thin film always bends and shakes a little. To hit a target of 1 km from so far away it would have to lie almost perfectly still.
 The air has a limit. The first plan needed up to 40,000 rocket launches a year. Our own careful limit is about 235 a year, until somebody has measured the soot of these engines high up.
-The booms did not fit. Four stiff booms of 495 m do not fit into the rocket. Rolled booms of 173 m do, on paper.
+The booms did not fit. Four stiff booms of 495 m do not fit into the rocket. Rolled booms of 145 m do, on paper.
 It cost too much. The big plan had a price of $8.6 to 41 trillion. The first steps can be paid for one at a time, and people can stop after each one.
 What is the balance point?
 
@@ -751,7 +822,7 @@ It is not a calm place. It is like the top of a hill: you can stand there, but y
 
 Will they make a shadow?
 
-No. The first collectors do stand between us and the Sun, 1.5 million km away. But the full shadow of one is only about 26 km long, so no shadow reaches us. Even 5,000 of them take away only about 2 millionths of our sunlight.
+No. The first collectors do stand between us and the Sun, 1.5 million km away. But the full shadow of one is only about 22 km long, so no shadow reaches us. Even 5,000 of them take away less than 2 millionths of our sunlight.
 
 Can the power get there?
 
@@ -769,27 +840,29 @@ The last row is the honest warning. Being as smooth as the best mirror in space 
 
 From sunlight to the socket
 Step	Keeps	Left of the sunlight
-Film that really makes power	95%	95%
+Film that really makes power	92.5%	93%
 Solar cells	20%	19%
-Power electronics	90%	17%
-Small lasers on the film	60%	10%
-Glass fibres to the frame	97%	10.0%
-19 lasers in the frame	85%	8.5%
-Light that lands on the relay	70%	5.9%
-Relay: light back to electricity	50%	3.0%
-Relay: electricity to microwaves	60%	1.8%
-Down through the air	82%	1.5%
-Ground station to the grid	74%	1.1%
+Part that works at the start, so that the lasers stay cool enough	85%	16%
+Power electronics	90%	14%
+Small lasers on the film	60%	8.5%
+Thin glass threads that gather the light	91%	7.7%
+Glass fibres to the frame	97%	7.5%
+19 lasers in the frame	85%	6.4%
+Light that lands on the relay	75%	4.8%
+Relay: light back to electricity	50%	2.4%
+Relay: electricity to microwaves	60%	1.4%
+Down through the air	82%	1.2%
+Ground station to the grid	74%	0.9%
 
-About 1.1% of the sunlight reaches the grid. From one collector that is about 0.9 MW. Most of these steps are assumed, not measured. The table shows the design as drawn. Our newest sum adds one loss: thin glass threads must bring the light together before it enters the fibres, and about 9% is lost there. Then one collector gives about 0.8 MW.
+About 0.9% of the sunlight reaches the grid. From the 57 MW of sunlight on one collector that is about 0.5 MW. Most of these steps are assumed, not measured. The table counts 75% for the light that lands, a little less than the middle case of the simulation above. If between 70 and 81% lands, one collector gives 0.44 to 0.54 MW.
 
 What this does not solve
 The correcting mirror under heat. Nobody has shown it.
-The sunlight on the relay. It is 6 to 10 times stronger than the laser light of 24 collectors. So panels near the Earth would give more power. This is the biggest doubt about the whole plan. Are we on the right road?
+The sunlight on the relay. It is more than ten times stronger than the laser light of 24 collectors. So panels near the Earth would give more power. This is the biggest doubt about the whole plan. Are we on the right road?
 The relay near the Earth and the field on the ground. The relay has a first concept, the field has none.
-The weight. The collector as drawn is 2.0 to 3.4 t too heavy.
-The trip. Our sum leaves out the pull of the Sun and the Moon.
-The argon to stay for ten years and to leave at the end. It is not in the weight table yet.
+The film. It must open at the first try, far from the Earth. If it does not, the engines have no power, and nothing can brake.
+The heat. We count on lasers that work on a plate of 120 °C. No laser maker has been asked.
+The rocket. The New Glenn 9x4 is only planned.
 The price. Solar panels on the ground are cheaper today.
 Is the idea new?
 
@@ -808,7 +881,7 @@ Start here
 5. Step by step
 The plan today, step by step
 
-Arc One is the name of the project. Leaf is one collector. The first group, 1.5 million km from Earth, is the cloud. The arc is a later step. First we drew 110,088 big collectors in ten years. We tested that plan with numbers and it failed. So now we start small and go up a ladder. After each step people can stop.
+Arc One is the name of the project. Leaf is one collector. The first group, 1.5 million km from Earth, is the cloud. The arc is a later step. First we drew 110,088 big collectors in ten years. We tested that plan with numbers and it failed. Then we drew one collector of 245 m. That did not fit together either. The plan of today is one collector of 205 m, and a ladder of small steps. After each step people can stop.
 
 Step	What	Power to the grid	Rocket flights	When, our guess	How sure
 0	On a table
@@ -818,17 +891,17 @@ A folded plastic film, a few small heaters and a borrowed vacuum chamber. A few 
 A film of 40 by 40 m sends a little laser light to a small craft.
 	none	not worked out yet	2030s	Tested in small parts by others, not by us
 2	One collector
-245 by 245 m as drawn, about 205 m by our newest sum. It flies to the balance point, 1.5 million km from Earth, and opens there.
+205 by 205 m. A rocket throws it straight away from the Earth. The film opens on day 1 to 3, and about six weeks after the start it is at the balance point, 1.5 million km from Earth.
 	none for the grid, it is a test	1	Around 2040	Calculated. The parts are not tested
 3	Light for the Moon
 A small craft with the same laser frame, about 60,000 km from the Moon. It gives a machine there light in the long night. Newest idea: two craft on one rocket, with 100 kW from the start.
 	10 kW, then 100 kW	1	Early 2040s, only with a signed customer	Possible first customer. Nobody has signed
 4	The first 24
 24 collectors at the balance point, one relay station near Earth and one field on the ground.
-	about 19 MW when new, 21 MW as drawn	14 so far, and about 5 for the relay	After 2045	In doubt. Panels near the Earth would give more power. The relay has a first concept, the field has none
+	about 12 MW when new	24, one on each rocket, and about 5 for the relay. With the first steps 26	After 2045	In doubt. Panels near the Earth would give more power. The relay has a first concept, the field has none
 5	A cloud of about 5,000
-300 km² of film. Old collectors are replaced all the time.
-	about 4 GW when new (4.4 as drawn), 0.1% of world electricity	about 235 a year	After 2065, if the air allows it	Held back by clean air
+210 km² of film. Old collectors are replaced all the time.
+	about 2.5 GW when new, 0.07% of world electricity	about 500 a year, twice our own limit of 235	After 2065, if the air allows it	Held back by clean air. With 235 flights a year only about 2,350 can work at one time, 1.2 GW
 6	The arc
 Collectors along the path of the Earth, 21 to 26 million km away. The laser does not reach us from there, so the power would be used on the spot.
 	not worked out yet	needs parts made in space	No date	Not solved
@@ -841,34 +914,52 @@ A cloud of collectors on many paths, 2.13 times as far from the Sun as we are.
 
 The years are our guess. Nobody has agreed to pay for any step.
 
-What the newest sums say
+How the design changed
 
-In December 2026 we calculated the weakest points again. The drawings, the 3D pictures and most pages still show the older numbers. Where the two differ, trust this table.
+We drew this collector three times. Each time we checked our own drawing as hard as we could, and twice the sums said no. So we changed it. To us this is the most useful part of the project, because the old versions show what does not work.
 
-What	As drawn	Newest sum	What it means
-Weight of one collector	12.3 t, or 14.7 t with the reserve	2.0 to 3.4 t more than the reserve can hold	Two on one rocket would need a film of about 203 m. One on each rocket works with 205 m and better cooling, also in our bad cases. A film of 205 m catches only 70% of the light
-Cooling of the laser frame	840 m² of wings, 2.1 t, planned for 79 °C	The plate under the lasers reaches 158 to 193 °C. We allow 120 to 145 °C	Larger and thinner wings weigh 4.1 to 5.4 t. With them about 87% of the light can be used in 9 of 10 sums
-Power to the grid	0.9 MW from one collector, 21 MW from 24	About 0.8 MW from one, 19 MW from 24	About 9% of the light is lost when thin glass threads bring it together. The drawings count no loss there
-Trip	80 days of push, arrival on about day 119	126 to 156 days of push, and 5.1 to 5.7 t of argon in place of 4.7 t	The engines can push only one way without hitting the film, so the whole craft must turn. A better sum, with the pull of the Sun and the Moon, is not finished
-Relay near the Earth	One plate, 1 km wide, no design	A first concept: nine panels of 245 m, together 735 m wide, about 146 t, five flights	A smaller relay sends a wider beam. The field on the ground must then be about 5.2 km wide, not 3.6 km
-Repairs of the first 24	46 robot visits in ten years	No visit	Each collector carries 66 kg of spare parts inside. What still breaks stays broken. That costs as much light as 1.3 collectors
-Is the relay the right idea?	It catches the laser light of 24 collectors	It stands in sunlight that is 6 to 10 times stronger than that laser light	The same film near the Earth would give more power. See the page “Are we on the right road?”
+1. The big one: 700 m
 
-All of this is calculated, and nothing is tested. The changes add up: a film of 205 m, with 85% of the light and the loss in the glass threads, gives only about 0.5 MW from one collector.
+110,088 collectors along the path of the Earth, 21 to 26 million km away. It failed because of the distance and the number. The laser beam gets too wide on such a long way, a wobbly film cannot aim it, the air could not take 125,100 rocket flights, and stiff booms of 495 m do not fit in a rocket. So we came 16 times closer, made the collector smaller, gave it booms that roll up, and let a stiff frame send the light.
+
+2. The first drawing of one collector: 245 m
+
+This one had a full set of drawings and flew two at a time. Then our teams put all the sums next to each other, and eight things failed at once. The craft was 2.0 to 3.4 t heavier than its own reserve allowed. Two of them in one rocket were too heavy and swayed about 3 times a second, where 6 are needed. The plate under the lasers got 158 to 193 °C. The last argon boiled away before the craft could stop at its place. Each part looked fine alone. Together they did not work.
+
+3. The plan of today: 205 m
+
+We made the film smaller, put one collector on each rocket, made the cooling wings bigger and thinner, and use only 85% of the light. Then we changed the ride. The rocket throws the folded craft straight away from the Earth, and small engines only brake it. So the small sail, the extra rocket stage, the cold argon balls and about 28 engines could go. Now the sums fit together on paper, also in our bad cases. That does not mean that it works. Nothing is built, and new doubts came with the new ride: the film has only one chance to open, and the rocket for it is only planned.
+
+What	First plan, 700 m	First drawing, 245 m	Plan of today, 205 m
+Film	700 by 700 m	245 by 245 m	205 by 205 m
+Booms	495 m, stiff lattice	173 m, rolled	145 m, rolled
+Place	21 to 26 million km	1.5 million km	1.5 million km
+Weight without argon	73.5 t	12.3 t as drawn, really 16.5 to 17.6 t	12.5 t (11.9 to 13.0)
+Weight at launch, with argon	107.8 t	19.4 t as drawn, about 27 t in truth	15.0 t, spare weight included
+Argon	31 t	4.7 t, very cold liquid	0.62 t, gas in 12 bottles
+Engines	3 MW of argon engines, 122 N	88, on arms that swing out	60, fixed. 44 at work, 9 N
+The ride	slow climb from a low orbit, then a long drift	small rocket stage, small sail, then a slow climb of months	thrown straight away from the Earth, then two brakings
+Arrival	after about a year	day 119 as drawn, but it could not stop	day 36 to 50
+On one rocket	one, on a giant rocket	two	one, on a New Glenn 9x4, which is only planned
+Plate under the lasers	no plate	158 to 193 °C	107 °C (93 to 120)
+Power on the ground from one, new	about 5 MW on paper	0.9 MW on paper, nothing in truth	0.50 MW (0.44 to 0.54)
+Did the sums close?	No	No, eight things failed	Yes, on paper
+
+There is a second choice that could fly on a rocket of today: a film of 175 m on a Falcon Heavy, with 0.32 to 0.39 MW on the ground. The package for it must be narrower, and nobody has drawn it. The slow climb is also a second choice now. It takes about eight months and needs 5.5 t of argon.
 
 The rule that sets the size of any swarm
 
-Collectors at work = launches a year × collectors in each rocket × years of life. With 235 launches a year, two collectors in each rocket and ten years of life that is 4,700, so about 5,000. About as many must then fly up every year as wear out. If collectors last longer, or if the rockets prove cleaner, the cloud can be bigger.
+Collectors at work = launches a year × collectors in each rocket × years of life. With 235 launches a year, one collector in each rocket and ten years of life that is about 2,350. For 5,000 it would take 500 launches a year, twice our own limit. With the old collector of 245 m we counted on two in each rocket. But two together were too heavy. If collectors last longer, or if the rockets prove cleaner, the cloud can be bigger. A smaller rocket also burns less fuel. We have not worked out yet how much that helps.
 
 What small steps do not solve
 
-The price. Solar panels on the ground make cheaper power today. The first steps are research, not a power plant. By our sum the first 24 collectors with their rockets cost about $3.4 to 19 billion. The relay has only a rough price, and the field on the ground has none. The page 100-year plan shows who could pay for each step.
+The price. Solar panels on the ground make cheaper power today. The first steps are research, not a power plant. By our sum the first 24 collectors with their rockets cost about $4 to 20 billion. The relay has only a rough price, and the field on the ground has none. The page 100-year plan shows who could pay for each step.
 
 Plan B: without lasers
 
 If the laser fails, there is another way. These 24 collectors are not the 24 of the plan above.
 
-24 collectors of 700 m, the same film as 196 of the new ones, in high Earth orbit. Thin silicon film, small microwave chips, no lasers, no relay stations. One ground station. 1.0 GW while sending, 0.30 GW on average when new, about 2.1 TWh a year over ten years: 0.007% of world electricity. 27 to 95 flights of a giant rocket. US$21 to 77 billion with research. Power at US$265 to 2,189/MWh. It is a full-size test, not a cheap power plant.
+24 collectors of 700 m, the same film as 281 of the collectors of today, in high Earth orbit. Thin silicon film, small microwave chips, no lasers, no relay stations. One ground station. 1.0 GW while sending, 0.30 GW on average when new, about 2.1 TWh a year over ten years: 0.007% of world electricity. 27 to 95 flights of a giant rocket. US$21 to 77 billion with research. Power at US$265 to 2,189/MWh. It is a full-size test, not a cheap power plant.
 
 What must be true before plan B can pay. To reach US$104/MWh in about half the runs, all of this at once: ground station under US$45/m², every doubling 18% cheaper or better, first unit under US$5,000/kg, sending at least half the day, interest under 5%. Fewer than 1 random run in 100 has all five. Adding mass under 200 g/m², ageing under 4% a year and a cheap cable lifts it to about 8 in 10. Only about a dozen of the 100,000 runs had all of these, so that last figure is rough.
 
@@ -902,6 +993,10 @@ Not expected at the levels allowed for the public.
 The beam to the ground is microwave energy, a relative of Wi-Fi. It cannot break DNA directly, as X-rays can; its proven effect is heat. The centre reaches 230 W/m² under a full station of 450 MW, above the public limit of 10. With the first 24 collectors it would be about 11 W/m², close to the limit. The field is fenced off in any case. The cancer agency IARC lists radio waves in Group 2B, “possibly carcinogenic”. That grade describes how strong the evidence is, not how large a risk is. Reviews commissioned by the WHO found that phones probably do not raise brain cancer risk in people, but that high exposure did cause some tumours in rats. Some scientists dispute both. Nobody has studied people living near a power beam. Long-term monitoring is therefore part of the plan.
 
 Review of cancer studies, Karipidis and others, 2024
+Review of animal studies, Mevissen and others, 2025
+Scientists who dispute these reviews, 2025
+IARC on Group 2B, 2011
+ICNIRP limits, 2020
 
 What if the beam misses and hits my house?
 
@@ -914,6 +1009,8 @@ It is meant to lose its target and shut down. This must be tested first.
 
 Each transmitter follows a guide signal sent up from the receiving station. If the signal is lost, the beam is meant to spread out and switch off. This must be proven at small scale, in front of independent inspectors, before anyone builds more.
 
+JPL, antennas that follow a guide signal, 1978
+
 Does space radiation come down with the energy?
 
 In simple words
@@ -923,7 +1020,9 @@ The scientific answer
 Solved in the design
 No.
 
-Radiation in space wears out the collectors: they keep about 64% of their power after ten years. The beam carries only light and then microwaves. It cannot carry radioactive particles, and nothing on the ground becomes radioactive.
+Radiation in space wears out the collectors: they keep about 61% of their power after ten years. The beam carries only light and then microwaves. It cannot carry radioactive particles, and nothing on the ground becomes radioactive.
+
+US EPA, microwaves are non-ionising
 
 Asteroids, junk and shadows
 Will it make a shadow and block our sunlight?
@@ -935,7 +1034,9 @@ The scientific answer
 Calculated
 No. It is far too small and too far away.
 
-The first collectors do stand between us and the Sun, 1.5 million km away. One is 245 m wide, and its full shadow is only about 26 km long. After that the Sun shines round its edges. So no shadow reaches us. Even 5,000 collectors together take away only about 2 millionths of our sunlight. Nobody could see or feel that. The relay stations near Earth are about 1 km wide, and their full shadow ends about 110 km behind them, far above the ground.
+The first collectors do stand between us and the Sun, 1.5 million km away. One is 205 m wide, and its full shadow is only about 22 km long. After that the Sun shines round its edges. So no shadow reaches us. Even 5,000 collectors together take away less than 2 millionths of our sunlight. Nobody could see or feel that. The relay stations near Earth are about 1 km wide, and their full shadow ends about 110 km behind them, far above the ground.
+
+ESA, the balance point L1
 
 What if an asteroid smashes into it?
 
@@ -946,7 +1047,10 @@ The scientific answer
 Calculated, not tested
 We lose one collector, not the swarm.
 
-In the swarm of 110,000 large collectors of our first plan, a rock 10 m wide or more would hit one of them about once in 90,000 years. A small first swarm is hit far more rarely. Dust is the real enemy: grains of 1 mm or more hit each collector of 245 m about 50 times a year, and finer dust makes a huge number of pinholes. The sheet is divided into tiny separate cells, so a hole stays a hole.
+In the swarm of 110,000 large collectors of our first plan, a rock 10 m wide or more would hit one of them about once in 90,000 years. A small first swarm is hit far more rarely. Dust is the real enemy: grains of 1 mm or more hit each collector of 205 m about 36 times a year, and finer dust makes a huge number of pinholes. The sheet is divided into tiny separate cells, so a hole stays a hole.
+
+Number of rocks over 10 m, 2017 paper
+ECSS, formula for small grains
 
 Will it make more space junk?
 
@@ -959,6 +1063,9 @@ It could, so it must clean up after itself.
 
 The risky part is the way through the crowded orbits near Earth. So the collector crosses them folded, on a small rocket stage, in about an hour. Every spacecraft needs collision avoidance, fuel kept back for disposal, and a launch stop after any crash.
 
+ESA, how many pieces of junk there are
+United Nations rules against space junk
+
 Money and fairness
 How do we make money from it?
 
@@ -970,6 +1077,9 @@ Uncertain
 At first we do not. Space customers come first, Earth later.
 
 Selling power to Earth alone loses money today. Power used in space is far cheaper, because it skips the long way to the ground. So the first steps would be paid by all countries together, from one shared fund. That is our proposal, and no country has agreed yet. The first customer could be a base on the Moon that needs light through a night of two weeks. Nobody has signed yet. Computing and industry in space could come next. Supplying Earth could break even in 2150 at the earliest, and only in the cheapest case. With upkeep it is more like 2180 to 2220. It may never happen.
+
+NASA, Space-Based Solar Power, 2024 study
+ESA, the two-week night on the Moon
 
 Why not spend the money on schools and hospitals?
 
@@ -993,6 +1103,10 @@ No single country.
 
 Our proposal: all countries pay into one shared fund, each by the size of its economy. Each has one vote, and nobody owns the power alone. No country has agreed to this yet. For the budget, the members who pay two thirds of the cost must agree too. Beams need keys held by several members. No treaty like this exists yet, and present rules limit work between some of the countries we would need. It may be harder than the engineering.
 
+United Nations, the space treaties
+NASA, limits on work with China
+CERN, how its members share the cost
+
 Could somebody use it as a weapon?
 
 In simple words
@@ -1003,6 +1117,8 @@ Needs a treaty
 The design keeps the beam weak and spread out, and lets others inspect it.
 
 A power beam at a receiving station is weaker than midday sunlight. Countries would still worry, and rightly. Limits must be built into the hardware, with open inspection. Any member could stop its own beams. Three members together, or the safety authority alone, could stop them all.
+
+NASA, how strong sunlight is
 
 Our planet
 Do we have enough stuff on Earth to build it?
@@ -1016,6 +1132,9 @@ For the first few collectors, probably. For many thousands, not at today’s pro
 
 For one collector, yes, but the solar film and the small lasers must still be invented. Our first big plan was another story. In its busiest year it would need 136% of the heat-shield tiles, 120% of the carbon fibre and about 80% of the strong aramid yarn that the world can make now. Lasers and thin solar film are far worse: more than 200 times today’s output. New factories come first, or the work is spread over decades. A complete sphere would need more than half of the planet Mercury.
 
+CompositesWorld, carbon fibre report, 2025
+US Geological Survey, world output of raw materials
+
 How does the energy get to Earth?
 
 In simple words
@@ -1027,6 +1146,9 @@ As invisible light, then microwaves, then electricity.
 
 Collectors turn sunlight into laser light. Relay stations in orbit catch it and send microwaves to fields of antennas, which feed the grid. About 1% of the sunlight arrives as electricity.
 
+NASA, Space-Based Solar Power, 2024 study
+Caltech, power sent by radio waves in space
+
 Will all those rockets hurt the air?
 
 In simple words
@@ -1036,7 +1158,10 @@ The scientific answer
 Not solved yet
 They might. It is one of our biggest worries.
 
-Our first plan needed up to 40,000 launches a year. That would put exhaust and re-entry particles high in the atmosphere. The effect is poorly understood. So we dropped that plan. Now we count on about 235 launches a year. The 100-year plan keeps a launch limit until scientists know more, and moves some manufacturing off Earth.
+Our first plan needed up to 40,000 launches a year. That would put exhaust and re-entry particles high in the atmosphere. The effect is poorly understood. So we dropped that plan. Now we allow about 235 launches a year. The 100-year plan keeps a launch limit until scientists know more, and moves some manufacturing off Earth.
+
+NOAA, soot from rockets, 2022
+Rockets and the ozone layer, 2025 paper
 
 Will it heat up the Earth?
 
@@ -1049,6 +1174,8 @@ Hardly.
 
 With the 110,000 large collectors of our first plan, the extra heat would average 0.002 watts per square metre, over a thousand times less than the warming effect of greenhouse gases today. If it replaces coal and gas, the net effect should be cooling.
 
+NOAA, warming by greenhouse gases
+
 Will we use up the Sun?
 
 In simple words
@@ -1059,6 +1186,8 @@ Settled science
 No.
 
 The Sun shines whether we catch the light or not. Even the 110,000 large collectors of our first plan would catch less than a trillionth of it.
+
+NASA, how old the Sun is and how long it lasts
 
 Sceptics welcome
 Can we really build it in ten years?
@@ -1083,6 +1212,8 @@ Do that first. It is cheaper.
 
 Solar panels with batteries cost about US$104/MWh in sunny places and work now. The swarm only makes sense later, for steady power where land, sun or storage runs short.
 
+Ember, solar with batteries
+
 But the Earth is flat. How can this work?
 
 In simple words
@@ -1093,6 +1224,9 @@ Settled science
 The Earth is round, and you can check it yourself.
 
 In a lunar eclipse, Earth’s shadow on the Moon is always a round edge. People in Romania and Australia see different stars. Two sticks of the same height, in towns far apart, cast shadows of different lengths at noon. That is how Eratosthenes measured the Earth over 2,200 years ago.
+
+Arizona State University, how we know the Earth is round
+NOAA, how Eratosthenes measured it
 
 Are these pictures real?
 
@@ -1116,6 +1250,10 @@ The full sphere is. The first small steps are not.
 
 Solar panels, ion engines and laser links already work in space. Doing it a hundred thousand times, with robots and at low cost, does not exist. The idea has been discussed by scientists since 1960.
 
+NASA, laser link over 140 million miles
+ESA, a craft with an ion engine
+Wright, history of the idea since 1960
+
 And then what?
 How do we repair it?
 
@@ -1126,7 +1264,9 @@ The scientific answer
 Calculated, not tested
 A robot swaps the parts in the middle. Nobody mends the film.
 
-The first 24 collectors get no visit in our newest plan: spare parts are built in. For later ones, only plug-in units in the middle would be exchanged, such as laser units, power boxes and computers. One visit is planned at 21 days, because every step waits for checks and approval from Earth. The film is left to fade, and a square that fails is switched off. No robot has yet done this work so far from Earth.
+The first 24 collectors get no visit in the plan of today: spare parts are built in. For later ones, only plug-in units in the middle would be exchanged, such as laser units, power boxes and computers. One visit is planned at 21 days, because every step waits for checks and approval from Earth. The film is left to fade, and a square that fails is switched off. No robot has yet done this work so far from Earth.
+
+NASASpaceflight, a robot changes batteries, 2017
 
 How much does a repair cost?
 
@@ -1135,9 +1275,11 @@ Nobody knows the exact price yet. A whole new collector must be built and carrie
 
 The scientific answer
 Estimate with a wide range
-Nobody knows yet. The first whole collector could cost US$250 million to 1.4 billion.
+Nobody knows yet. The first whole collector could cost US$230 million to 1.2 billion.
 
-The first collector of 245 m could cost about US$250 million to 1.4 billion with its rocket, by our sum with assumed prices. Design work is not in it. We have no tested price for one robot visit, because no such service exists. That is why the plan swaps small units and replaces a collector only at the end of its life.
+The first collector of 205 m could cost about US$230 million to 1.2 billion with its rocket, by our sum with assumed prices. Design work is not in it. We have no tested price for one robot visit, because no such service exists. That is why the plan swaps small units and replaces a collector only at the end of its life.
+
+NASA, why it stopped its repair robot OSAM-1
 
 How do we protect it from asteroids?
 
@@ -1150,6 +1292,8 @@ Look ahead, step aside, and make small holes harmless.
 
 In a swarm of 110,000 large collectors, as in our first plan, a rock of 10 m or more would hit one of them about once in 90,000 years. With early warning, a small change of orbit is enough. Most rocks near 100 m have not been found yet, so some hits must be accepted. Small cells, ribs that stop tears and double power lines keep each hole local. Nothing is shot at or pushed away.
 
+Share of asteroids found so far, 2025 paper
+
 Can a piece fall on Earth?
 
 In simple words
@@ -1159,18 +1303,22 @@ The scientific answer
 Calculated, not tested
 Hardly from its working place. On the way up, yes.
 
-A collector at work is 1.5 million km from Earth. Without engines it slowly drifts away. We let 600 dead ones drift in a simple computer model for 20 years, and none hit the Earth. The bigger risk is the launch and the first hours. Up to 2,000 km the film is still folded. At 350 km, before the last burn, everything can still be brought down over the empty sea.
+A collector at work is 1.5 million km from Earth. Without engines it slowly drifts away. We let 300 dead ones that tumble drift in a simple computer model for 20 years, and all went away towards the Sun. If a dead film keeps facing the Sun, some come back. So a clock on board should let two corners of the film go. The bigger risk is the way there. During the one round at 200 km everything can still be brought down over the empty sea. If the craft dies after the push away from the Earth, 5 to 16 of 100 fall back within 100 years, by our sums. We have no good answer to that yet.
+
+Ways to leave a balance point, 2014 paper
 
 What happens if a piece does fall?
 
 In simple words
-The thin sheet should burn up high in the sky, like a shooting star. Some heavy parts from the middle could reach the ground. So a tug must bring a broken one down over the empty sea.
+The thin sheet should burn up high in the sky, like a shooting star. Some heavy parts from the middle could reach the ground. So the rocket should bring a broken one down over the empty sea.
 
 The scientific answer
 Calculated, not tested
 Most would burn up. Heavy parts could reach the ground.
 
-In our first plan a dead collector weighed 73.5 t, and a random fall carried about eight times the risk that the usual rule allows. That rule is one injured person in 10,000 falls. The new collector weighs 12.3 t, and its full risk is not worked out yet. Random falls are not allowed in this plan either way. A tug or the collector itself must steer to an empty ocean. How much really burns up has not been tested.
+In our first plan a dead collector weighed 73.5 t, and a random fall carried about eight times the risk that the usual rule allows. That rule is one injured person in 10,000 falls. The new collector weighs 12.5 t. Film, booms and wings are thin and should burn. The engines and the gas bottles can reach the ground. By our sum the engines alone carry a risk of about 1 in 1,600, which is too much. So before the push away from the Earth the rocket should steer a broken one down over the empty sea. After that push nobody can steer it. How much really burns up has not been tested.
+
+NASA, rule for falling craft (standard 8719.14)
 
 Where do old collectors go?
 
@@ -1181,7 +1329,9 @@ The scientific answer
 Not solved yet
 They leave towards the Sun and circle it. Recycling must come later.
 
-At the end a collector uses its last argon for a gentle push towards the Sun, 5 to 20 m/s. Then it circles the Sun on its own path. In 900 runs of a simple model over 40 years, none came back closer than 1 million km. The argon for this push is not in our weight table yet. Recycling in space must follow, and nobody knows yet how.
+At the end a collector uses its last argon for a gentle push towards the Sun, 5 to 10 m/s. Then it circles the Sun on its own path. In 600 runs of a simple model over 40 years, none came back closer than 1 million km. This push needs only 3 to 6 kg of argon. Recycling in space must follow, and nobody knows yet how.
+
+ESA, how Gaia was retired in 2025
 
 What if the robot breaks?
 
@@ -1205,16 +1355,20 @@ Planes stay out. Birds that fly through get a little warm.
 
 By calculation, a bird that flies straight through warms by less than 1 °C. Birds that circle or nest in the centre are the worry, above all on hot days. The field is about 1.5 times the average level aircraft are certified for, so the airspace would be closed. Nobody has tested this with real birds at this scale.
 
+US rules, radio fields that aircraft must stand
+
 How does it get from the rocket to its place?
 
 In simple words
-First the big rocket lifts it above the air, and the lid opens. A small engine stage carries the package up to 2,000 kilometres. There four engine arms swing out, and a small sail opens. Then the hooks let go, and the collector flies alone. Little engines push it round the Earth in bigger and bigger circles, out past the Moon. After about four months it is 1.5 million kilometres away, between us and the Sun. Now the whole sheet opens, and the work can begin.
+First the big rocket lifts it above the air, and the lid opens. It flies once round the Earth. Then the rocket pushes again and throws the folded package far away, out towards the Moon. Now the hooks let go. The collector is alone, and nobody can help it with their hands any more. When it is as far away as the Moon, the big sheet opens. It must work at the first try! Now little engines can brake it softly, because it is a bit too fast. After that it glides, slower and slower, like a ball that you throw up. After about six weeks it is 1.5 million kilometres away, between us and the Sun, and the work can begin.
 
 The scientific answer
 Calculated, not tested
-By rocket, then with a small stage, then on a slow spiral of about four months.
+The rocket throws it there. Small engines only brake it. It takes about six weeks.
 
-The rocket leaves the package at 350 km. A bought kick stage lifts it to 2,000 km in about one hour. The engine pods swing out, and a small sail of 49 m opens while the collector is still held. Then it is let go. It has 88 small electric engines. 74 of them work at one time and push with 15 N together for about 80 days. The path is a spiral of about 276 turns, out past the Moon. Then the engines stop, and the Earth slows the collector like a ball thrown up. It arrives on about day 119, almost at rest, 1.5 million km from Earth on the side of the Sun. Only there the whole film opens. This sum leaves out the pull of the Sun and the Moon, and the time in the Earth’s shadow.
+The rocket carries the folded collector to a round orbit 200 km up and flies once round the Earth. Then its upper stage starts again and throws the collector away with 10.99 km/s, just under the speed that leaves the Earth for ever. 24 hooks let go. It crosses the radiation belts folded, in some hours. On day 1 to 3 four booms of 145 m pull the whole film open, about as far away as the Moon. This must work at the first try, because the film gives the engines their power. The craft has 60 small electric engines, and 44 of them brake with 9 N together, from day 3 to day 9. Then it glides, and the Earth slows it down like a ball thrown up. A second push from day 33 to 43 puts it on a loop round the balance point. It arrives on day 36 to 50 and has used 0.26 to 0.42 t of argon. One of our teams flew this in a computer with the Sun, the Earth and the Moon. Nobody outside has checked it. Our earlier plan was a slow spiral of many months with a small first sail. It is now the second choice, because it needs about nine times more argon and stays about 80 days in the radiation belts.
+
+Blue Origin, the New Glenn 9x4 rocket, which is planned
 
 Start here
 
@@ -1661,20 +1815,20 @@ All countries pay together, into one fund, each by the size of its economy. Each
 Step	Who pays	What is sold	What it costs	Does it earn?
 0. On a table	Schools, universities, helpers	Nothing	A few hundred to a few thousand euro	No
 1. A small pair in orbit, with a film of 40 m	All countries together, through one shared fund, as research	Nothing. It tests the laser link over 3,300 km	A few hundred million euro, a rough guess	No
-2. One collector of 245 m	All countries together, through one shared fund, as research	Nothing. It sends no power to the grid	US$0.25 to 1.4 billion with its rocket, without the research before it	No
+2. One collector of 205 m	All countries together, through one shared fund, as research	Nothing. It sends no power to the grid	US$0.23 to 1.2 billion with its rocket, without the research before it	No
 3. Light for the Moon	First the shared fund. Then a Moon base or a space agency, with a signed contract. Nobody has signed	Light in the Moon night: first 10 kW, then 100 kW	Not worked out well enough yet	Perhaps. This is the first step that could earn
-4. The first 24 collectors, with one relay and one field on the ground	All countries together, through one shared fund, once, to learn	As drawn about 21 MW when new. That sells for about US$8 to 16 million a year	US$3.4 to 19 billion for the collectors and their rockets. The relay and the field are not worked out yet	No. In ten years it sells for about US$60 to 125 million
-5. A cloud of about 5,000	All countries together, after a new vote	As drawn about 4.4 GW when new. That sells for about US$1.7 to 3.3 billion a year	US$33 to 140 billion a year, only to replace old collectors. Relays and fields come on top	No. It costs at least ten times what it earns
+4. The first 24 collectors, with one relay and one field on the ground	All countries together, through one shared fund, once, to learn	About 12 MW when new. That sells for about US$4.5 to 9 million a year	US$4 to 20 billion for the collectors and their rockets. The relay and the field are not worked out yet	No. In ten years it sells for about US$36 to 71 million
+5. A cloud of about 5,000	All countries together, after a new vote	About 2.5 GW when new. That sells for about US$0.9 to 1.9 billion a year	US$51 to 175 billion a year, only to replace old collectors. Relays and fields come on top	No. It costs at least 25 times what it earns
 6 to 8. The arc, a ring, the sphere	Nobody	Power, mostly used in space	Not worked out	No date. Selling to Earth probably never pays for it
 Who pays: the whole Earth together
 
-What does it mean for one person? If all people on Earth shared step 4, it would be about US$0.4 to 2.3 for each person, once, without the relay and the field. The cloud of 5,000 would be about US$4 to 17 for each person every year. That is 0.03 to 0.11% of what the whole world earns in a year. We used 8.2 billion people and US$128 trillion. Rich countries would pay more and poor countries less.
+What does it mean for one person? If all people on Earth shared step 4, it would be about US$0.5 to 2.4 for each person, once, without the relay and the field. The cloud of 5,000 would be about US$6 to 21 for each person every year. That is 0.04 to 0.14% of what the whole world earns in a year. We used 8.2 billion people and US$128 trillion. Rich countries would pay more and poor countries less.
 
 Why should all countries pay, and not one company? A company needs a profit, and this makes none for a very long time. Together the bill is small for each country, and nobody owns the power alone. It is not done for the power: solar panels on the ground give more for less money. The reason is to learn how to build and run very large things in space. People may decide that this is not worth it.
 
-How we got the sales: 0.88 MW from each collector to the grid as drawn, 90% of the hours, US$48 to 95 for each MWh. Our newest sum gives only 0.8 MW, so the first 24 would sell for US$7 to 14 million a year, not 8 to 16. The film gets old, so over ten years the average is about a fifth less. The collector prices come from page 14.8 of our design book: each time the number built doubles, the price of the craft falls by 15%. For the cloud we counted about 470 new collectors a year. People, spares, insurance and interest are not in these prices. For the relay there is only a first rough sum: a station of sixteen panels near the Earth would cost US$2.8 to 9.9 billion. The field on the ground has no price yet.
+How we got the sales: 0.50 MW from each collector to the grid, 90% of the hours, US$48 to 95 for each MWh. The film gets old, so over ten years the average is about a fifth less. The collector prices come from page 14.8 of our design book: each time the number built doubles, the price of the craft falls by 15%. For the cloud we counted about 500 new collectors a year. People, spares, insurance and interest are not in these prices. For the relay there is only a first rough sum: a station of sixteen panels near the Earth would cost US$2.8 to 9.9 billion. The field on the ground has no price yet.
 
-What if a step fails? If the laser test of the small pair fails, we do not build step 2 as drawn. We stop, or we take plan B: collectors in Earth orbit that send microwaves straight down. These need another back side of the film. The money already spent is then the price of the lesson.
+What if a step fails? If the laser test of the small pair fails, we do not build step 2. We stop, or we take plan B: collectors in Earth orbit that send microwaves straight down. These need another back side of the film. The money already spent is then the price of the lesson.
 
 The first possible customer: a night on the Moon
 
@@ -1691,7 +1845,7 @@ Equipment lasts 30 years instead of 10	218–1,050	Panels keep ageing, so the av
 Conversion chain doubles from 1.1% to 2.4%	137–697	Solar film 30% instead of 20%, lasers 60% instead of 50%, laser converters 60% instead of 50%. Relays, receiving stations and grid links still cost money for every watt, so the cost falls by a third, not by half.
 Power used in orbit: a small market for now
 
-Power used on the collector itself skips the lasers, the relay and the field on the ground. These lose about 94% of it. So power is much cheaper to sell in space than on Earth. But the market is small. All satellites together use about 100 MW today, by our estimate. One new collector makes 15.5 MW on board. So this market can feed a handful of collectors, not hundreds. It grows only if large computers or factories in orbit are really built.
+Power used on the collector itself skips the lasers, the relay and the field on the ground. These lose about 95% of it. So power is much cheaper to sell in space than on Earth. But the market is small. All satellites together use about 100 MW today, by our estimate. One collector makes 10.5 MW on board. So this market can feed a handful of collectors, not hundreds. It grows only if large computers or factories in orbit are really built.
 
 Four phases, each with a test to pass
 
@@ -1702,13 +1856,13 @@ Years	Phase	Go ahead only if
 Tests on a table, a small pair in orbit, one collector, and light for the Moon if somebody signs for it. At the same time countries work on a treaty. Paid as public research. No profit is expected.
 	The laser link of the small pair works, one collector has opened, and independent inspectors have seen the beam switch off.
 2045–2065	The first 24
-24 collectors at the balance point, 1.5 million km away, with one relay near Earth and one field on the ground. About 19 to 21 MW when new. Governments pay once, to learn. Customers in space can buy from it first.
+24 collectors at the balance point, 1.5 million km away, with one relay near Earth and one field on the ground. About 12 MW when new. Governments pay once, to learn. Customers in space can buy from it first.
 	The real cost is measured and published, and a new vote says yes.
 2065–2095	A cloud, if the air allows it
-Up to about 5,000 collectors. That needs about 235 rocket flights a year for as long as the cloud exists. This happens only if somebody pays the gap between cost and sales. If nobody does, the swarm stays small. Nobody is promised their money back.
+Up to about 5,000 collectors. That needs about 500 rocket flights a year, twice what we allow today, for as long as the cloud exists. This happens only if somebody pays the gap between cost and sales. If nobody does, the swarm stays small. Nobody is promised their money back.
 	Rocket smoke has been measured high in the air, and power costs less than clean power on the ground.
 2095–2127	Decide about the arc
-The arc on Earth’s orbit in our pictures has the area of about 900,000 small collectors. Rockets from Earth cannot carry that. It needs parts made in space, and a laser link that does not exist. If this is not solved, the swarm stays a cloud near Earth. If there is ever a surplus, it is shared.
+The arc on Earth’s orbit in our pictures has the area of about 1.3 million small collectors. Rockets from Earth cannot carry that. It needs parts made in space, and a laser link that does not exist. If this is not solved, the swarm stays a cloud near Earth. If there is ever a surplus, it is shared.
 	Each new part needs a fresh vote.
 What the energy is for
 People without electricity
@@ -1840,9 +1994,9 @@ A calculation is only a promise. These are the first things to build, cheapest f
 Step	When	What is built	Rough cost
 On a desk	Now	Open simulator, public error hunt, folding a 70 cm model	€0 to 500
 In a laboratory	The first year	Film heat, film shine, pinholes, lasers wired straight to cells	€500 to 6,000 each
-Large ground test	About 2 to 4 years	One film square of 5 × 5 m in a vacuum chamber. A rolled boom of 30 m, then 100 m, then the full 173 m on a long bench. The whole film cannot be opened on Earth, because it is too thin and too big	Millions
+Large ground test	About 2 to 4 years	One film square of 5 × 5 m in a vacuum chamber. A rolled boom of 30 m, then 100 m, then the full 145 m on a long bench. The whole film cannot be opened on Earth, because it is too thin and too big	Millions
 A small pair in orbit	About 5 to 8 years	A film of 40 × 40 m sends 100 W of laser light to a small craft with a receiver of 1 m, up to about 3,300 km away. At about 1,500 km the light from a frame of 4 m spreads as much, compared with the receiver, as on the full way from the balance point. Calculated, not designed in detail yet	A few hundred million
-One collector	Only if all of the above pass	245 m across. It opens a small sail near the Earth, so that we can look at it. Then it flies about four months to its place, 1.5 million km away, and opens fully. It sends no power to the grid	About $250 million to $1.4 billion with the rocket, by our sum. Design work and trial pieces are not in it
+One collector	Only if all of the above pass	205 m across. The rocket throws it away from the Earth. On day 1 to 3 the whole film opens, with one chance. After about six weeks it is at its place, 1.5 million km away. It sends no power to the grid	About $250 million to $1.4 billion with the rocket, by our sum. Design work and trial pieces are not in it
 
 Vacuum chambers, lasers, lead-based solar cells and heaters can injure people. Do these in a university or company laboratory, with its staff and safety rules. Costs are estimates made for this study.
 
@@ -1924,45 +2078,47 @@ Fly the whole mission 1,000 times
 Each dot is one full mission, from the launch pad to the end of the first year. Bad luck strikes in every flight, and never in the same way twice. Many flights fail. That is the point of this test.
 
 What we learned
-As drawn, no flight reaches the plan. In our recorded test, 76.9% of the flights were lost and 23.1% worked, but weaker. The most common end is “arrival”, with 56.7% of all flights.
-With the fixes, 25.7% come close to the plan, but only if the collector had the weight we planned. As drawn it is 2.0 to 3.4 t heavier. 62.8% work, but weaker, and 11.5% are still lost. The most common end is then “rocket”, with 3.3%.
+The old plan of 245 m never worked. In our recorded test, 76.9% of its flights were lost, 23.1% worked, but weaker, and none reached the plan. The most common end was “arrival”, with 56.5% of all flights: the argon had boiled away. This test was one of the reasons to change the design.
+With the plan of today, 53.3% come close to what we planned. 34.6% work, but weaker, and 12.1% are lost. The most common end is “rocket”, with 4.2%, then “arrival”, with 2.8%.
+The new ride is not luckier, only quicker. 12.1% are lost, against 11.6% for the old plan with all fixes and the slow climb. The extra rocket stage and the small sail can no longer fail, but there is only one chance to brake.
 One collector is never enough. We must build several, and expect to lose some of them.
 The recorded test
 
-We flew each line 10,000 times and wrote down what came out. “Close to the plan” means at least 0.72 MW on the ground after one year. The plan is 0.9 MW. That plan did not count the loss in the glass threads, about 9%. The flights do.
+We flew each line 10,000 times and wrote down what came out. “Close to the plan” means at least 80% of the planned power on the ground after one year. That is 0.40 of 0.50 MW today, and 0.72 of 0.9 MW in the old plan.
 
 Setting	Close to the plan	Works, but weaker	Lost	Power on the ground, average
-As drawn, rocket that has flown often	0%	23.1%	76.9%	0.05 MW
-As drawn, first flight of a new rocket	0%	19.1%	80.9%	0.04 MW
-With the fixes, rocket that has flown often	25.7%	62.8%	11.5%	0.55 MW
-With the fixes, first flight of a new rocket	21.2%	51.5%	27.2%	0.45 MW
-With the fixes, three times more bad luck	19.4%	58.1%	22.5%	0.47 MW
-With the fixes, three times less bad luck	28.4%	63.9%	7.6%	0.58 MW
+Plan of today (205 m), rocket that has flown often	53.3%	34.6%	12.1%	0.38 MW
+Plan of today, first flight of a new rocket	43.6%	28.5%	27.8%	0.31 MW
+Plan of today, three times more bad luck	45%	30.8%	24.2%	0.32 MW
+Plan of today, three times less bad luck	56.3%	35.8%	7.9%	0.40 MW
+Old plan as drawn (245 m, slow climb), rocket that has flown often	0%	23.1%	76.9%	0.05 MW
+Old plan with the fixes, rocket that has flown often	25.6%	62.7%	11.6%	0.55 MW
+Old plan with the fixes, first flight of a new rocket	21.2%	51.5%	27.4%	0.45 MW
 Where flights end
 
 Share of all flights that end at each step, with a rocket that has flown often.
 
-Step	As drawn	With the fixes
-Rocket	3.3%	3.3%
-Nose cone	0.3%	0.3%
-Hooks	0.3%	0.3%
-Kick stage	2.7%	2.7%
-Engine pods	0%	0%
-Small sail	0.7%	0.7%
-Climb	0.3%	0.3%
-Arrival	56.7%	0.1%
-Whole film	5.3%	1.7%
-Cooling	3%	0.8%
-Laser cover	0.1%	0.3%
+Step	Plan of today	Old plan, 245 m
+Rocket	4.2%	3.3%
+Nose cone	0.5%	0.5%
+Hooks	0.2%	0.3%
+Kick stage	not needed	2.6%
+Engine pods	not needed	0%
+Small sail	not needed	0.7%
+Climb	not needed	0.3%
+Arrival	2.8%	56.5%
+Whole film	2.3%	5.3%
+Cooling	0.9%	3%
+Laser cover	0.3%	0.1%
 Beam	0%	0%
-First year	4.2%	0.9%
-What the fixes are
-The argon tanks are kept cold, so that almost nothing boils away before the last stop.
+First year	0.9%	4.3%
+What we changed after the first test
+The rocket does most of the work. The craft carries only 0.62 t of argon, as gas in bottles. Nothing can boil away.
 Hard dots of 0.02 mm lie between the layers of the film, and a wire takes the static charge away. So the film sticks less in its roll.
 The cooling wings get bigger and thinner, and the pipes fly empty and are filled at the place.
 A thin sheet stands in front of the cooling pipes, so that small stones break up before they reach them.
 
-The fixes are calculated. They are not in all drawings yet, and nobody has built them.
+These changes are in the design book. They are calculated, and nobody has built them.
 
 Every number that we put in
 
@@ -1974,27 +2130,29 @@ Rocket	The first flight of a new rocket type fails in 20 of 100. An older count 
 Nose cone	The two halves get a push of 1.8 m/s and turn at 7 degrees a second, but every push is a little different (spread 14% and 28%). We calculate if they touch the collector	Calculated
 Nose cone	A lock stays shut: 4 in 1,000	Our guess
 Hooks	The ring that opens 24 hooks sticks: 3 in 1,000. Hooks open up to 0.03 s apart. 0.071 s would give half a degree a second	Calculated
-Kick stage	Each of its two burns fails in 12 of 1,000	Our guess
-Engine pods	Each of the four hinges sticks in 8 of 1,000	Our guess
-Small sail	The film pulls on each boom with about 15 N, sometimes 37 or more. The motor slips at 40 N. Two new tries are allowed	Calculated
-Climb	The sail gives 543 kW when new, the engines want 443. The radiation belts take 6 to 30% of it	Calculated
-Climb	Engines run about 1,600 hours. Half of them would last 9,000 hours, some much less	Our guess
-Climb	A piece of space junk or a stone hits the hub: about 4 in 1,000	Our guess
-Arrival	About 0.44 t of argon is left, give or take 0.12. As drawn it boils away in 28 to 57 days, and the last drift takes 39	Calculated
-Whole film	After four months in its roll the film sticks. Each boom must peel about 166 m of film edge. We calculate 31 N in the middle, and 1 in 3 is above 40 N. With hard dots between the layers and a wire against static charge: 21 N, and 1 in 20 is above. How much of the film really clings is our guess	Calculated
-Whole film	The boom itself can have a weak place: it bends at 35 to 100% of the 124 N we calculated	Our guess
-Cooling	336 hinges, and each sticks in 25 of 100,000. At full light the plate under the lasers gets 158 to 193 °C as drawn. 120 to 145 °C is allowed	Calculated
-Cooling	The liquid freezes on the way: 10 in 100 as drawn, 1 in 100 if the pipes fly empty	Our guess
+Kick stage	Only in the old plan of 245 m. Each of its two burns fails in 12 of 1,000	Our guess
+Engine pods	Only in the old plan. Each of the four hinges sticks in 8 of 1,000. In the plan of today the engines are fixed	Our guess
+Small sail	Only in the old plan. The film pulls on each boom with about 15 N, sometimes 37 or more. The motor slips at 40 N. Two new tries are allowed	Calculated
+Climb	Only in the old plan. The sail gives 543 kW when new, the engines want 443. The radiation belts take 6 to 30% of it	Calculated
+Climb	Only in the old plan. Engines run about 1,600 hours. Half of them would last 9,000 hours, some much less	Our guess
+Climb	Only in the old plan. A piece of space junk or a stone hits the hub: about 4 in 1,000	Our guess
+Arrival	Old plan: about 0.44 t of argon is left, give or take 0.12. As drawn it boils away in 28 to 57 days, and the last drift takes 39	Calculated
+Arrival	Plan of today: braking takes 0.40 to 0.48 km/s, and 0.7 are on board. An error of the rocket of 5 m/s costs about 60 more. Each day that the film opens late costs about 14	Calculated
+Arrival	Plan of today: a fault in the engines or computers that nobody can repair within two weeks: 3 in 100. The second burn of the rocket fails: 1 in 100	Our guess
+Whole film	After months in its roll the film sticks. In the old plan we calculate a pull of 31 N on each boom in the middle, and 1 in 3 is above 40 N, where the motor slips. Today, with hard dots between the layers and a wire against static charge: 21 N, and 1 in 20 is above. How much of the film really clings is our guess	Calculated
+Whole film	The boom itself can have a weak place: it bends at 35 to 100% of the pull we calculated, 120 N today and 124 N in the old plan	Our guess
+Cooling	More than 300 hinges, and each sticks in 25 of 100,000. With all of the light the plate under the lasers gets 104 to 136 °C today, and 158 to 193 °C in the old plan. We let the limit be 120 to 145 °C. Today the lasers never run above 85%	Calculated
+Cooling	The liquid freezes on the way: 10 in 100 in the old plan, 1 in 100 if the pipes fly empty, as today	Our guess
 Laser cover	It stays shut: 3 in 1,000	Our guess
 Beam	The correcting mirror works while it is hot: we give it 50 in 100, because nobody has shown it. If it fails, the light wave is wrong by 80 to 140 nm in place of 30 to 60	Our guess
 Beam	Gathering the light in thin glass threads loses 6 to 13%	Calculated
-First year	Small stones make 2 to 16 holes a year in the bare pipes as drawn. With a thin sheet in front of the pipes: 0 to 0.3	Calculated
+First year	Small stones make 2 to 16 holes a year in the bare pipes of the old plan. With a thin sheet in front of the pipes, as today: 0 to 0.3	Calculated
 First year	The centre laser dies: 3 in 100. The computers stop for good: 1 in 100	Our guess
 What this test cannot show
 It only knows the bad luck that we thought of. Real flights also fail in ways that nobody had on the list.
-Most of the chances are guesses, because nobody has flown a machine like this. So do not read 11.5% as a promise. Read it as a list of what to test first.
-It assumes that the collector has the weight we planned. Today’s drawings are 2.0 to 3.4 tonnes too heavy for the rocket we chose. Our newest sum says that a film of 205 m, one on each rocket, with better cooling, fits. See “Design your own”.
-It counts 80 days of push. If the whole craft must turn to point its engines, it takes 126 to 156 days.
+Most of the chances are guesses, because nobody has flown a machine like this. So do not read 12.1% as a promise. Read it as a list of what to test first.
+It takes for granted that the collector has its planned weight, and that the rocket is built.
+The battery must last until the film opens, one to three days after the start. By our sum it lasts only about nine hours, so small solar panels must help. That danger is not in the test.
 Each step uses short formulas. It does not bend every film and boom in detail, as the single tests do.
 Strikes, late money and human mistakes in the factory are not in it.
 
@@ -2008,15 +2166,18 @@ Design your own collector
 Weight, heat, trip, folding, sway and power must fit together. When you change one, the others move. Try to make all red flags go away.
 
 What we found
-As drawn, it does not close. It is too heavy for two on one rocket, the lasers get too hot, and the last argon boils away.
-A film of about 205 m closes on paper. It flies alone, sends 85% of its light, and leaves room for mistakes. It gives about 0.5 MW on the ground.
-245 m can close too, but only just. It needs six changes, and its trip and its argon tanks are outside of what we have checked.
+Our old drawing of 245 m did not close. It was too heavy for two on one rocket, the lasers got too hot, and the last argon boiled away. So we changed it.
+The ride changed everything. If the rocket sends the folded craft straight away from the Earth, it arrives after about six weeks and not eight months. It needs 0.6 t of argon and not 5 t. The extra rocket stage, the first sail and the cold tanks disappear.
+The plan of today closes on paper. 205 m, one on each New Glenn 9x4, 0.5 MW on the ground. That rocket is only planned.
+A film of 175 m closes too. It could ride on a Falcon Heavy, a rocket that flies today, if the folded package gets narrower. Nobody has drawn that package yet. It gives 0.32 to 0.39 MW on the ground.
+The slow climb is our second choice. 205 m closes with it as well, but it takes about eight months and needs a much heavier package.
 Closing is not the same as being useful. By our sums, a flat panel of the same size near the Earth gives about six times more power to the ground, if many fly together.
 What the model knows
 
 It joins the sums of our teams for weight, cooling, trip, sway and sticking film. For the collectors that the teams worked out, it gives back their numbers, most of them within 5%.
 
 What it does not know
+How much a rocket really lifts away from the Earth. We use a NASA table for the Falcon Heavy (14.9 tonnes) and the maker’s number for the planned New Glenn 9x4 (20 tonnes to the Moon).
 If the film, the small lasers and the light threads can be built this light. Nobody has built them.
 If a laser can live on a plate of 120 °C. The ones sold today are cooled to about 25 °C, as far as we know.
 How things behave far away from the sizes we worked out. Below 49 m and above 245 m it is a rough guess.
@@ -2046,7 +2207,7 @@ No. It can make the real test smaller, cheaper and better aimed. A simulation is
 
 Made for the old collector
 
-These simulations were made for the collector of 700 m. The new one is 245 m wide. Its motors slip at 40 N, because its booms bend away at 124 N. Its engines push for about 80 days, or about 1,900 hours in all and 1,600 for each engine, and then hold the place. We must run the simulations again with these numbers.
+These simulations were made for the collector of 700 m. The one of today is 205 m wide. Its motors slip at 40 N, because its booms bend away at 120 N. Its engines brake for only 8 to 13 days, about 190 to 320 hours, and then hold the place. We must run the simulations again with these numbers.
 
 The results
 
@@ -2058,7 +2219,7 @@ Is argon efficient enough?	5.6%	94.4%	Passes the simulation	2.4 times the gas cu
 Will the engines live through a 1,748 hour climb?	82.9%	95.3%	Passes the simulation	Expect twice the wear, because more gas flows, and carry 41 spare engines for every 250.
 Will the power switches survive the worst solar storm?	86.4%	99.6%	Passes the simulation	Run every switch at 40% of its rated voltage, not 50%.
 Can the beam disturb a pacemaker?	100%	no change	Passes the simulation	No change needed for implants. Keep homes where the beam is below 0.27 W/m², for devices worn on the body.
-Does the folded film open without breaking?	87.6%	99.8%	Passes the simulation	For the old collector of 700 m: let the motors slip at 150 N, not 250 N. For the new one of 245 m: 40 N, not simulated yet.
+Does the folded film open without breaking?	87.6%	99.8%	Passes the simulation	For the old collector of 700 m: let the motors slip at 150 N, not 250 N. For the one of today, 205 m: 40 N, not simulated yet.
 
 The engine must stay cool and be efficient at the same time. With the changed design, both pass together in 91.3% of runs. The first design was cool enough, but it almost always wasted too much argon.
 
@@ -2137,7 +2298,7 @@ How well the model fits it. Weak. The model agrees that such a sail does not tea
 Pass mark. Over 95% of the tiles work, and no tear runs past 1 m.
 
 First design: 87.6% of runs pass.
-Changed design: 99.8% of runs pass. For the old collector of 700 m: let the motors slip at 150 N, not 250 N. For the new one of 245 m: 40 N, not simulated yet.
+Changed design: 99.8% of runs pass. For the old collector of 700 m: let the motors slip at 150 N, not 250 N. For the one of today, 205 m: 40 N, not simulated yet.
 Measure this first: spread in metal fatigue. It causes about 75% of the spread in the results.
 What only a real test can show: Static, pinching and clumsy handling caused the real faults, and no model here covers them. This one still needs a real sheet, folded and opened.
 What went wrong on the way
@@ -2170,23 +2331,23 @@ more found in the second round
 10
 important ones found in December 2026, at the top of the list
 Mistake	What was wrong	Who found it	What changed
-Our beam is weaker than the sunlight	We planned a relay near the Earth that catches laser light from 24 collectors. The relay itself stands in sunlight that is 6 to 10 times stronger than that laser light. Nobody had compared the two numbers.	Found by the team that designed the relay, and then by an AI reviewer who had not worked on the plan	A new page asks if we are on the right road. Nothing is decided yet
-The engines cannot point where we need	Our trip of 80 days counted on engines that can push in any direction. They can push only one way without hitting the film. So the whole craft must turn, and the push takes 126 to 156 days.	Found by an independent check of the design book	Open. A better sum of the trip is not finished
-2.0 to 3.4 t too heavy	We wrote that the structure is 1.0 t over its budget and that the reserve can pay for it. Honest weights for cooling, glass and pipes add 4.5 to 5.9 t. The reserve holds 2.45 t. The main cooling pipes were even drawn 2 mm thick but weighed as 1 mm.	Found when the weights were added up again	A film of 205 m, one on each rocket, closes on paper. The drawings still show 245 m
-Cooling wings that are too hot	The wings were planned for 79 °C. The plate under the lasers would reach 158 to 193 °C, and 120 to 145 °C is allowed. We had left out the warm film next to the wings and the thin skin that carries heat badly.	Found when the heat was calculated again	Larger, thinner wings are calculated, but not drawn yet
-The argon boils away before the last stop	We had tested parts one by one. Then we flew the whole mission 10,000 times on the computer. In 57 of 100 flights the collector could not stop at its place, because its last argon had boiled away.	Found by flying the whole mission and not only the parts	The tanks must be kept cold until the end. In the simulation this almost removes the problem
-Light that got lost on the way	9,984 thin glass threads must bring their light into one fibre, in every strip of the film. We had counted no loss for this. It is about 9%.	Found when the heat was calculated again	One collector gives about 0.8 MW, not 0.9. The drawings still show 0.9
-46 visits a year were 46 in ten years	This site said that the first 24 collectors need 46 repair visits a year. Our own book says 46 in ten years. We had also written that the robots work 69% of the time. It is 15%.	Found by an AI reviewer who read this whole site from top to bottom	Corrected. The newest plan needs no visit for the first 24
+Our beam is weaker than the sunlight	We planned a relay near the Earth that catches laser light from 24 collectors. The relay itself stands in sunlight that is more than ten times stronger than that laser light. Nobody had compared the two numbers.	Found by the team that designed the relay, and then by an AI reviewer who had not worked on the plan	A new page asks if we are on the right road. Nothing is decided yet
+The engines cannot point where we need	Our trip of 80 days counted on engines that can push in any direction. They can push only one way without hitting the film. So the whole craft must turn, and the push takes 126 to 156 days.	Found by an independent check of the design book	We changed the ride. The rocket throws the craft away from the Earth, and the engines sit on the side of the Sun and only brake
+2.0 to 3.4 t too heavy	We wrote that the structure is 1.0 t over its budget and that the reserve can pay for it. Honest weights for cooling, glass and pipes add 4.5 to 5.9 t. The reserve holds 2.45 t. The main cooling pipes were even drawn 2 mm thick but weighed as 1 mm.	Found when the weights were added up again	We changed the design: a film of 205 m, one on each rocket. The design book is drawn new
+Cooling wings that are too hot	The wings were planned for 79 °C. The plate under the lasers would reach 158 to 193 °C, and 120 to 145 °C is allowed. We had left out the warm film next to the wings and the thin skin that carries heat badly.	Found when the heat was calculated again	Larger, thinner wings with a boiling liquid, and only 85% of the light. Now 107 °C on paper
+The argon boils away before the last stop	We had tested parts one by one. Then we flew the whole mission 10,000 times on the computer. In 57 of 100 flights the collector could not stop at its place, because its last argon had boiled away.	Found by flying the whole mission and not only the parts	The plan of today has no cold argon. It carries 0.62 t as gas in bottles, and nothing can boil away
+Light that got lost on the way	9,984 thin glass threads must bring their light into one fibre, in every strip of the film. We had counted no loss for this. It is about 9%.	Found when the heat was calculated again	It is counted now. With the smaller film, one collector gives 0.50 MW
+46 visits a year were 46 in ten years	This site said that the first 24 collectors need 46 repair visits a year. Our own book says 46 in ten years. We had also written that the robots work 69% of the time. It is 15%.	Found by an AI reviewer who read this whole site from top to bottom	Corrected. The plan of today needs no visit for the first 24
 Junk counted in the wrong place	We said that 54,000 large pieces of junk fly in low orbit. The report from ESA gives this number for all orbits. So some of our old numbers for hits were too high.	Found by opening the source again	The labels are corrected. The old sum for hits was not done again, because it belongs to the first plan
 A test that a correct formula would fail	Our first experiment had one pass mark for nine films. But the short formula is not made for films with little metal. On six of the nine it would miss, although nothing is wrong.	Found when the formula was calculated again for all nine films	All nine films are now compared with the full calculation. The short formula counts on three
 A guess with the wrong label	We wrote that it is documented that a new rocket fails in 20 of 100 first flights. The source does not say that. It was our guess. An older count found 3 failures in 10.	Found by opening the source again	It now says “our guess”
 The missing trip	The launch ended close to the Earth. The next picture showed an open collector millions of km away. Nothing showed how it got there. The first steps from 1 to 24 collectors were missing too.	Found by David, by watching the launch and asking how it gets there	Launch and deployment are now one flight without a cut, and there is a new place called First steps
 A review that did not follow the story	The earlier review checked numbers, one page after the other. Nobody checked whether the story makes sense from the first page to the last.	Found by David, when we told him about the hole	The whole site was checked again as one story, from the launch pad to the last day of a collector
-A trip that never braked	In our first sum the engines pushed for 88 days without a stop. The collector would have flown past its place at 1.7 km/s.	Found when the whole story was checked	The engines now stop after about 80 days. The Earth slows the collector, and it arrives almost at rest on about day 119
+A trip that never braked	In our first sum the engines pushed for 88 days without a stop. The collector would have flown past its place at 1.7 km/s.	Found when the whole story was checked	Today the engines only brake, twice, and the Earth slows the collector too. It arrives almost at rest on day 36 to 50
 A place that was too far	We wanted to send laser light from 21 to 26 million km. From there the beam cannot hit the relay.	Found while we worked on the laser	The first collectors now stand 1.5 million km away. The arc is a later step
-Eight collectors in one Starship	We said that eight collectors of 245 m fit in one Starship. Eight weigh 155 t, more than the 150 t that we counted on. They also need a wide door, and we found no such door on it.	Found when the new collector was weighed	Now two in one rocket, and only one on the first flight
-Engine arms in the way	At their working angle of 45 degrees, the engine arms stand where the cooling wings must open. They would hit each other.	Found while drawing how the parts move	The arms first turn to 95 degrees, then the wings open, then the arms turn back
-A motor that was too strong	The motors that push out the booms were allowed to pull with 150 N. The new boom of 173 m already bends away at 124 N.	Found when the new boom was calculated	The motor now slips at 40 N
+Eight collectors in one Starship	We said that eight collectors of 245 m fit in one Starship. Eight weigh 155 t, more than the 150 t that we counted on. They also need a wide door, and we found no such door on it.	Found when the new collector was weighed	Now one in each rocket. Two together were too heavy as well
+Engine arms in the way	At their working angle of 45 degrees, the engine arms stand where the cooling wings must open. They would hit each other.	Found while drawing how the parts move	Today the engines are fixed. There are no arms
+A motor that was too strong	The motors that push out the booms were allowed to pull with 150 N. Our boom of 173 m already bent away at 124 N.	Found when the new boom was calculated	The motor now slips at 40 N. The boom of today, 145 m, bends away at 120 N
 Too few small lasers	We planned 400 small lasers on each m². That was right for a tilted film. At the new place the film faces the Sun, and the hottest points would reach about 82 °C. Our limit is 70 °C.	Found when the heat was calculated for the new place	Now 1,600 on each m². The hottest points reach about 57 °C by our sum
 Four hooks were not enough	Four hooks held the collector on its stage. The thin wall next to them would have been crushed. And one hook that opens a moment too late would make the collector turn.	Found while drawing how the parts move	Now 24 hooks. One ring joins them all, so they open together
 The film faced the wrong way	An early version showed the collector turned away from the Sun.	Found by David, by looking at it	Turned round, and every view checked again
@@ -2346,147 +2507,152 @@ This is a plan. Nothing here has been built. The weeks in the factory are our gu
 1. Make and test it: about 72 weeks for the first one, our guess
 Step	What happens	Where	How long
 1	Coat the film
-Five thin layers go on a polyester sheet, 53 km long and 1.27 m wide.
+Five thin layers go on a polyester sheet, 37 km long and 1.27 m wide.
 	Factory	12 weeks
 2	Add the small lasers
-95 million small lasers and their glass fibres go on the back. No factory makes a film like this today.
+67 million small lasers and their glass threads go on the back. No factory makes a film like this today.
 	Factory	14 weeks
 3	Test it with light
 Every square metre is tested and then sealed.
 	Factory	14 weeks
 4	Join, fold and roll
-Each quarter of the film is folded like a paper fan, 78 layers thick. Then it is rolled on a spool.
-	Folding table, 250 m long	16 weeks
+Each quarter of the film is folded like a paper fan, 77 strips thick. The strips are tied loosely, so that they can slide. Small hard dots keep the layers apart. Then the pack is rolled on a drum.
+	Folding table, 210 m long	16 weeks
 5	Press the booms
-Two thin carbon shells are glued at the edges. The boom is 173 m long and rolls up like a tape measure. Nobody has made a stiff one this long.
+Two thin carbon shells are glued at the edges. The boom is 145 m long and rolls up like a tape measure. Nobody has made a stiff one this long.
 	Boom line	20 weeks
 6	Put it together
-The core, two balls for argon, 88 engines, the cooling wings and the laser frame. The frame needs the cleanest room and 30 weeks of its own.
+The core, 12 gas bottles, 60 engines, the film rolls, the cooling wings and the laser frame. The frame needs the cleanest room and 30 weeks of its own.
 	Assembly hall	14 weeks
 7	Test the folded craft
 Shaking, sound, heat, cold and vacuum. Each boom rolls out once on a long bench. The whole film cannot be opened on Earth. It is too thin, and no vacuum chamber is big enough. So the first full opening happens in space.
 	Test centre	14 weeks, and 6 for repairs
 8	Travel to the launch site
-The box is 7 by 7 by 6 m, too wide for a normal road. It goes by ship. The argon is filled in at the launch site.
+The box is 7 by 7 by 6 m, too wide for a normal road. It goes by ship. The argon gas is filled into the bottles at the launch site.
 	Ship and launch site	8 weeks
 2. Launch it: a few hours
 Step	What happens	Where	How long
 9	Lift-off
-The rocket carries the folded collector to 350 km. The nose cone falls away after about 4 minutes. The first flight carries one collector.
-	From the launch pad to 350 km	Minutes
+The rocket carries one folded collector into a low orbit. The nose cone falls away after about 4 minutes.
+	From the launch pad to about 200 km	About 9 minutes
 10	Health check
-Everything is still folded. This is the last place from which all parts can be brought back down.
-	350 km	About an hour
-11	Higher orbit
-A small rocket stage, the kick stage, lifts the package to 2,000 km. Most old satellites and scrap fly below that height. So we cross it folded and fast.
-	350 to 2,000 km	About an hour
-12	Engines out, small sail open
-Four engine pods swing out. A small sail of 49 by 49 m opens and makes power for the engines. The kick stage still holds the collector. If something sticks, people can stop here.
-	2,000 km	23 minutes for the sail
-13	Release
-24 hooks, joined by one ring, open at the same moment. Springs push the collector away. The kick stage goes back down and burns up.
-	2,000 km	Seconds
-3. Climb: about four months
+It flies once round the Earth, still folded. People check radio, power, heat and gas. This is the last way home: if something is wrong, the rocket does not push, and the package falls back within days.
+	200 km	About 80 minutes
+11	Away from the Earth
+The upper stage of the rocket starts again. It throws the package away from the Earth with 10.99 km/s. That is just under the speed that leaves the Earth for ever.
+	200 km and up	Minutes
+12	Release
+24 hooks, joined by one ring, open at the same moment. Springs push the collector away.
+	Close to the Earth, on the way out	Seconds
+13	Through the radiation belts
+It crosses the belts and the ring of satellites while it is still folded. A battery and four small solar panels keep it alive. By our sum that is only just enough.
+	Up to about 60,000 km	About 4 to 6 hours
+3. The trip: about six weeks
 Step	What happens	Where	How long
-14	The slow climb
-The small argon engines push very gently for about 80 days. The collector circles the Earth about 276 times, wider and wider, and passes the Moon. If the whole craft must turn to point its engines, this takes 126 to 156 days.
-	2,000 to about 430,000 km	About 80 days
-15	Slowing down
-The engines stop. The Earth slows the collector like a ball that is thrown up. It arrives almost at rest. Our sum leaves out the pull of the Sun and the Moon and the shadow of the Earth.
-	Up to the balance point, 1.5 million km	Until about day 119
-4. Open it and switch it on
+14	The film opens
+Four booms roll out to 145 m and pull the whole film flat, with stops to look. Each motor slips at 40 N, so that no boom bends away. There is one chance. Without the film the engines have no power, and then nothing can brake.
+	Near the path of the Moon	Day 1 to 3, about 4 hours with the stops
+15	First braking
+44 small argon engines push against the flight. The film gives the power. One fortieth of it is enough.
+	Up to about 1 million km	Day 3 to 9
+16	The long glide
+The engines are off. The Earth pulls the collector back all the time, so it gets slower and slower, like a ball thrown up.
+	About 1 to 1.5 million km	Day 9 to 33
+17	Second braking
+A second push puts it on a loop round the balance point. In all the engines run for 8 to 13 days and use 0.26 to 0.42 t of argon.
+	Balance point	Day 33 to 43
+4. Switch it on
 Step	What happens	Where	How long
-16	The whole film opens
-The booms roll out to 173 m and pull the whole film flat. Each motor slips at 40 N, so that no boom can bend away. After this step the film stays open for good.
-	Balance point	About 1.5 hours
-17	The cooling wings open
-The engine pods first turn to 95 degrees, or they would stand in the way. Then the eight wings fold out.
+18	The cooling wings open
+Eight wings of 55 m fold out and are filled with methanol. The engine boxes are fixed, so nothing has to move out of the way.
 	Balance point	Hours
-18	The cover comes off
+19	The cover comes off
 The cover of the laser frame opens. Cameras send the first pictures, and people on Earth check them.
 	Balance point	Hours
-19	The first beam
+20	The first beam
 The frame looks for the relay near the Earth. Three must say yes: the relay, the timetable and the people. The beam starts weak and then gets stronger. The very first collector has no relay yet, so it only tests the beam.
 	Balance point	Days
 5. Work, repair and the end
 Step	What happens	Where	How long
-20	Normal work
-The Sun never sets there. The collector pushes a little all the time to stay in its place. The film fades slowly. After ten years about 64% is left, if the new solar cells age as slowly as we need.
+21	Normal work
+The Sun never sets there. The collector pushes a little from time to time to stay in its place. The argon that is left should last 11 to 19 years. The film fades slowly. After ten years about 61% of the power is left, if the new solar cells age as slowly as we need.
 	Balance point	Ten years planned
-21	Repair
+22	Repair
 A robot, the Steward, could change worn parts in the middle. For the first 24 we now plan no visit: spare parts are built in, and what breaks stays broken. Holes in the film stay.
 	Balance point	A visit would take about 21 days
-22	The end
-The lasers are switched off for good. The last argon gives a gentle push towards the Sun, about 10 m/s. Then the collector circles the Sun alone. This argon is not in our weight table yet, and nobody knows yet how to recycle a collector there.
-	Round the Sun	Not worked out yet
+23	The end
+The lasers are switched off for good. A gentle push towards the Sun, about 10 m/s, needs only 6 kg of argon. Then the collector circles the Sun alone. If the craft does not answer for 7 days, a clock should let two corners of the film go, so that it leaves by itself. Nobody knows yet how to recycle a collector there.
+	Round the Sun	One day for the push
 
 The factory jobs run side by side, so the weeks do not add up. How repair works How it ends
 
 What one collector is made of
 Part	Weight, t
-Film	2.12
-Back of the film	3.00
-Main cables and glass fibres	0.61
-Four booms	1.10
-Core	0.75
-Engines	1.38
-Argon store	0.20
-Cooling	2.11
-Laser frame	0.76
+Film	1.48
+Back of the film	2.10
+Main cables and glass fibres	0.69
+Four booms	0.84
+Core	1.25
+Engines	1.19
+Argon store	0.19
+Cooling	3.50
+Laser frame	0.98
 Control	0.25
-Without argon	12.3
+Without argon	12.5
 
-Together 12.3 t. We add 20% as a reserve, that makes 14.7 t. With 4.7 t of argon it is 19.4 t at launch. These are the weights as drawn. Our newest sums for cooling, glass and pipes add 4.5 to 5.9 t, and the reserve holds only 2.45 t. So the collector is 2.0 to 3.4 t too heavy. The rocket and the kick stage are bought ready.
+Together 12.5 t. We add 15% as a reserve, that makes 14.3 t. With 0.62 t of argon it is 15.0 t at launch. These are middle values from one model. No part has been weighed, because no part has been made. The cooling is the heaviest part and the least certain. The rocket is bought ready.
 
 Build your own at 1:1,000
 
 A classroom model at true scale. An adult should do the cutting. Do not look at the Sun, and do not use the shiny sheet to reflect sunlight at anyone.
 
 Real part	Model	Use
-Film, 245 m	24.5 cm square	A sheet cut from an emergency blanket
-Booms, 173 m	Four arms, 17.3 cm each	Paper straws
+Film, 205 m	20.5 cm square	A sheet cut from an emergency blanket
+Booms, 145 m	Four arms, 14.5 cm each	Paper straws
 The middle, a few metres	A few millimetres	A bead, or a coin so that you can see it
 The Steward, 2.8 m	3 mm	A grain of rice, cut in half
 David, 1.75 m	1.75 mm	A dot made with a pen
 The Earth, 1.5 million km away	1,500 km away	A ball 13 km wide, about as wide as a city
 The Sun, 1.39 million km	1,390 km wide	About as wide as the road from Paris to Rome is long
-Join the straws into two arms of 34.6 cm and tape them in a cross.
-Cut the 24.5 cm square and tape its corners to the tips. The diagonal of the square is 34.6 cm, so it fits exactly.
+Join the straws into two arms of 29 cm and tape them in a cross.
+Cut the 20.5 cm square and tape its corners to the tips. The diagonal of the square is 29 cm, so it fits exactly.
 Fix the middle part.
-Fold it as small as you can. That is the real engineering problem: 245 m must fit into a package 6.2 m wide.
+Fold it as small as you can. That is the real engineering problem: 205 m must fit into a package 6.2 m wide.
 
 Build it
 
 17. Shopping list
-Shopping list for one collector of 245 m
+Shopping list for one collector of 205 m
 
-The groups of parts from the design book. Of 58 kinds of parts, 20 can be bought, 29 can be made to order and 9 must still be invented. The weights are those of the drawings.
+The groups of parts from the design book. Of 60 kinds of parts, 18 can be bought, 30 can be made to order and 12 must still be invented. The weights are middle values from one model.
 
 Part	What is in it	Weight, t	Can you get it?
-Film	The thin plastic sheet with solar cells	2.12	Must be invented
+Film	The thin plastic sheet with solar cells	1.48	Must be invented
 the solar layer on a film this thin
 
-Back of the film	95 million small lasers, glass threads, power units, graphite discs	3.00	Must be invented
+Back of the film	67 million small lasers, glass threads, power units, graphite discs	2.10	Must be invented
 lasers and power units this light
 
-Main cables and glass fibres	Four bundles of aluminium foil, 9,540 glass fibres	0.61	Made to order
-Four booms	Rolled carbon tubes of 173 m with drums, motors and guides	1.10	Must be invented
+Main cables and glass fibres	Four bundles of aluminium foil, at least 13,048 glass fibres	0.69	Made to order
+Four booms	Rolled carbon tubes of 145 m with drums, motors and guides	0.84	Must be invented
 no stiff boom this long exists
 
-Core	A tube 3 m wide, the release ring with 24 hooks, four film spools	0.75	Made to order
-Engines	88 small argon engines with power units, in four pods	1.38	Must be invented
+Core	A tube 3 m wide, the release ring, four film rolls, dots and covers	1.25	Made to order
+Engines	60 small argon engines with power units, in fixed boxes	1.19	Must be invented
 engines of this size on argon
 
-Argon store	Two aluminium balls of 1.54 m with blankets	0.20	Made to order
-Cooling	Eight wings with 336 panels	2.11	Made to order
-Laser frame	19 laser units in one stiff frame 4 m wide, with a cover	0.76	Must be invented
+Argon store	12 gas bottles of 300 bar	0.19	Can be bought
+Cooling	Eight wings with 352 thin panels, filled with boiling methanol	3.50	Must be invented
+a boiling loop of this size
+
+Laser frame	19 laser units in one stiff frame 4 m wide, with a cover	0.98	Must be invented
 lasers that work as one while they are hot
 
-Control	Computers, battery, turning wheels, star cameras, radio	0.25	Can be bought
+Control	Computers, battery, star cameras, gas jets, radio	0.25	Can be bought
 
-Together 12.3 t. We add 20% as a reserve, that makes 14.7 t. With 4.7 t of argon it is 19.4 t at launch. These are the weights as drawn. Our newest sums for cooling, glass and pipes add 4.5 to 5.9 t, and the reserve holds only 2.45 t. So the collector is 2.0 to 3.4 t too heavy. The rocket and the kick stage are bought ready.
+Together 12.5 t. We add 15% as a reserve, that makes 14.3 t. With 0.62 t of argon it is 15.0 t at launch. These are middle values from one model. No part has been weighed, because no part has been made. The cooling is the heaviest part and the least certain. The rocket is bought ready.
 
-Price of the first one: About $250 million to $1.4 billion with the rocket. Design work, trial pieces, the relay and the field on the ground are not in it. All prices in it are assumed.
+Price of the first one: About $230 million to $1.2 billion with the rocket. Design work, trial pieces, the relay and the field on the ground are not in it. All prices in it are assumed.
 
 Our first plan (700 m): one collector and its robot
 
@@ -2876,7 +3042,7 @@ Six build steps that had no answer
 
 Folding, hinges, tank pressure, welds, film and tensioner were marked “open” on the drawings. Each one now has a worked answer with sizes, loads and safety factors. All of it is calculation: no part has been made or tested, and a licensed engineer must check it before anybody builds.
 
-The biggest change: collectors of 245 m in place of 700 m, with booms that roll up like a tape measure. The first flight carries one. Later two fit together in a rocket that lifts 45 to 70 t. We worked these steps out before the design book. Where the two differ, the book counts.
+These steps were worked out for the collector of 245 m, which was our plan before today’s 205 m. The way of folding, joining and pulling stays the same, but the sizes and loads change. Where a number here differs from the design book, the book counts.
 
 1. Folding for launch
 
@@ -2884,7 +3050,7 @@ What was open. Pods folded to radius 4,050 mm and radiators to 4,104 mm, against
 
 The answer
 
-First answer, dropped later: eight flat discs in one rocket. They would weigh 155 t, and the engines, the cooling wings and the laser frame had no place. The answer today: each collector is a package 6.2 m across and 4.9 m high. The first flight carries one, later flights two on a kick stage. The old sum was: eight collectors of 245 m, each packed as a disc 7.9 m across and 1.45 m high. In the middle: a 3.0 m core with four argon balls of 1.14 m inside diameter. Around it, in one ring: four film spools 1.32 m across and 1.35 m high, and four boom coils 0.79 m across and 0.75 m wide. Eight discs are 11.6 m high in a 17 m bay, which leaves 5.4 m. If 700 m is kept: rolled 1.2 m tubes, pods in a ring under the hub, half the radiator panels, 12.5 m in all.
+First answer, dropped later: eight flat discs in one rocket. They would weigh 155 t, and the engines, the cooling wings and the laser frame had no place. The answer today: a collector with a film of 205 m. Folded it is a package 6.2 m across and 4.9 m high, and each rocket carries one. The old sum was: eight collectors of 245 m, each packed as a disc 7.9 m across and 1.45 m high. In the middle: a 3.0 m core with four argon balls of 1.14 m inside diameter. Around it, in one ring: four film spools 1.32 m across and 1.35 m high, and four boom coils 0.79 m across and 0.75 m wide. Eight discs are 11.6 m high in a 17 m bay, which leaves 5.4 m. If 700 m is kept: rolled 1.2 m tubes, pods in a ring under the hub, half the radiator panels, 12.5 m in all.
 
 The sums
 8 checks
@@ -2997,16 +3163,16 @@ The full film never enters shadow on station. This case matters only near Earth,
 
 Still open. Spring and bearing life in vacuum. Expansion of the real coated film (20 millionths per degree is assumed). Whether the film flutters while it shrinks at this speed.
 
-The nine old drawing sheets show the 700 m design. The design book shows the 245 m version.
+The nine old drawing sheets show the 700 m design. The design book shows the collector of today, 205 m wide.
 
 Build it
 
 19. Maintenance
 How the swarm is kept working
 
-Nobody goes up there to repair it. The film is left to age. A robot, 2.8 m high, could swap the parts that wear out in the middle. The robot is a first draft. The newest idea: the first 24 collectors get no visit at all. Each one carries 66 kg of spare parts inside, and what still breaks stays broken.
+Nobody goes up there to repair it. The film is left to age. A robot, 2.8 m high, could swap the parts that wear out in the middle. The robot is a first draft. In the plan of today the first 24 collectors get no visit at all. Each one carries 66 kg of spare parts inside, and what still breaks stays broken.
 
-64%
+61%
 of its power left after 10 years
 21 days
 planned for one repair visit
@@ -3016,9 +3182,9 @@ visits planned for the first 24 collectors
 people in space
 What the things are called
 Name	What it is
-Collector, called “Leaf”	The whole spacecraft: a square of solar film, 245 m wide, on four rolled booms, with a core in the middle. In engineering words it is a photovoltaic power-transmission spacecraft.
+Collector, called “Leaf”	The whole spacecraft: a square of solar film, 205 m wide, on four rolled booms, with a core in the middle. In engineering words it is a photovoltaic power-transmission spacecraft.
 Film, or membrane	The thin blue sheet that makes the electricity.
-Film square	One 5 × 5 m piece of film with its own small lasers and power control. A Leaf has about 2,400.
+Film square	One 5 × 5 m piece of film with its own small lasers and power control. A Leaf has about 1,630.
 Core	The tube in the middle, 3 m wide, with the argon, the computers and the engines.
 Servicing vehicle, called “Steward”	The repair robot: 1.6 m wide, 2.8 m high, 1.1 t. It holds on to the ring where the rocket held the collector, on the side of the Sun.
 ORU, orbital replacement unit	A part built to be unplugged and changed, such as a pump or a computer box.
@@ -3028,9 +3194,9 @@ The film fades slowly. It is planned for ten years. This only works if the solar
 
 Years on station	Power left, target cells	Power left, today’s cells
 0	99%	99%
-5	78%	–
-10	64% (47 to 76)	27%
-15	52% (33 to 67)	15%
+5	77%	–
+10	61%	26%
+15	49%	14%
 How a repair works
 The collector reports a fault. It switches off the bad square or engine by itself and keeps working.
 People on Earth approve a plan. A message takes 5 seconds each way. That is too slow to steer a robot arm by hand. But people can stop the robot and help it after each small step.
@@ -3044,7 +3210,7 @@ The first plan said 6 days for one visit. No robot has worked that fast without 
 Job	Time	Basis
 Swap one part, planned	21 days	Estimate. Includes checks and waiting for approval
 Travel to the next collector, 1,000 km away	About 3 days	Calculated
-Repairs for the first 24 collectors	About 46 visits in ten years with the old rule, 6 with a better rule, none in the newest plan	Calculated with guessed failure rates. The old rule sent a robot when two outer lasers were dead. But then 90% of the light still lands. With no visit at all, the 24 lose as much light as 1.3 collectors give
+Repairs for the first 24 collectors	About 46 visits in ten years with the old rule, 6 with a better rule, none in the plan of today	Calculated with guessed failure rates. The old rule sent a robot when two outer lasers were dead. But then 90% of the light still lands. With no visit at all, the 24 lose as much light as 1.3 collectors give
 Take a dead collector away	Not planned	A collector must leave with its own last argon. One that is dead drifts away, see Impacts and recovery
 Replace worn collectors in a cloud of 5,000	About 500 new ones a year	Calculated, with ten years of life
 Patch the film	Not done	It would gain nothing
@@ -3076,17 +3242,17 @@ A folded plastic film, a few small heaters and a borrowed vacuum chamber. A few 
 A film of 40 by 40 m sends a little laser light to a small craft.
 	none	not worked out yet	2030s	Tested in small parts by others, not by us
 2	One collector
-245 by 245 m as drawn, about 205 m by our newest sum. It flies to the balance point, 1.5 million km from Earth, and opens there.
+205 by 205 m. A rocket throws it straight away from the Earth. The film opens on day 1 to 3, and about six weeks after the start it is at the balance point, 1.5 million km from Earth.
 	none for the grid, it is a test	1	Around 2040	Calculated. The parts are not tested
 3	Light for the Moon
 A small craft with the same laser frame, about 60,000 km from the Moon. It gives a machine there light in the long night. Newest idea: two craft on one rocket, with 100 kW from the start.
 	10 kW, then 100 kW	1	Early 2040s, only with a signed customer	Possible first customer. Nobody has signed
 4	The first 24
 24 collectors at the balance point, one relay station near Earth and one field on the ground.
-	about 19 MW when new, 21 MW as drawn	14 so far, and about 5 for the relay	After 2045	In doubt. Panels near the Earth would give more power. The relay has a first concept, the field has none
+	about 12 MW when new	24, one on each rocket, and about 5 for the relay. With the first steps 26	After 2045	In doubt. Panels near the Earth would give more power. The relay has a first concept, the field has none
 5	A cloud of about 5,000
-300 km² of film. Old collectors are replaced all the time.
-	about 4 GW when new (4.4 as drawn), 0.1% of world electricity	about 235 a year	After 2065, if the air allows it	Held back by clean air
+210 km² of film. Old collectors are replaced all the time.
+	about 2.5 GW when new, 0.07% of world electricity	about 500 a year, twice our own limit of 235	After 2065, if the air allows it	Held back by clean air. With 235 flights a year only about 2,350 can work at one time, 1.2 GW
 6	The arc
 Collectors along the path of the Earth, 21 to 26 million km away. The laser does not reach us from there, so the power would be used on the spot.
 	not worked out yet	needs parts made in space	No date	Not solved
@@ -4908,8 +5074,8 @@ collector area
 if each m² weighs only 150 g, the goal of our first plan. This is the lowest value
 58%
 of the mass of Mercury
-2.13 × 10¹⁹
-collectors of 245 m, about 20 billion billion
+3.05 × 10¹⁹
+collectors of 205 m, about 30 billion billion
 52
 doublings from a cloud of 5,000
 Coverage of our first plan
@@ -5035,7 +5201,7 @@ No added shielding is indicated. The folded stack is about 36 mm thick, and its 
 
 How much power remains after 10 and 15 years?
 
-About 64% after 10 years and 52% after 15, if perovskite ageing is held to 1.5% a year. The 80% ranges are 47 to 76% and 33 to 67%. At an assumed present-day ageing rate of 10% a year, 27% and 15% remain.
+For the solar cells alone, about 64% after 10 years and 52% after 15, if perovskite ageing is held to 1.5% a year. The 80% ranges are 47 to 76% and 33 to 67%. At an assumed present-day ageing rate of 10% a year, 27% and 15% remain.
 
 Does a flight record at this distance exist?
 
@@ -5485,20 +5651,20 @@ All countries pay together, into one fund, each by the size of its economy. Each
 Step	Who pays	What is sold	What it costs	Does it earn?
 0. On a table	Schools, universities, helpers	Nothing	A few hundred to a few thousand euro	No
 1. A small pair in orbit, with a film of 40 m	All countries together, through one shared fund, as research	Nothing. It tests the laser link over 3,300 km	A few hundred million euro, a rough guess	No
-2. One collector of 245 m	All countries together, through one shared fund, as research	Nothing. It sends no power to the grid	US$0.25 to 1.4 billion with its rocket, without the research before it	No
+2. One collector of 205 m	All countries together, through one shared fund, as research	Nothing. It sends no power to the grid	US$0.23 to 1.2 billion with its rocket, without the research before it	No
 3. Light for the Moon	First the shared fund. Then a Moon base or a space agency, with a signed contract. Nobody has signed	Light in the Moon night: first 10 kW, then 100 kW	Not worked out well enough yet	Perhaps. This is the first step that could earn
-4. The first 24 collectors, with one relay and one field on the ground	All countries together, through one shared fund, once, to learn	As drawn about 21 MW when new. That sells for about US$8 to 16 million a year	US$3.4 to 19 billion for the collectors and their rockets. The relay and the field are not worked out yet	No. In ten years it sells for about US$60 to 125 million
-5. A cloud of about 5,000	All countries together, after a new vote	As drawn about 4.4 GW when new. That sells for about US$1.7 to 3.3 billion a year	US$33 to 140 billion a year, only to replace old collectors. Relays and fields come on top	No. It costs at least ten times what it earns
+4. The first 24 collectors, with one relay and one field on the ground	All countries together, through one shared fund, once, to learn	About 12 MW when new. That sells for about US$4.5 to 9 million a year	US$4 to 20 billion for the collectors and their rockets. The relay and the field are not worked out yet	No. In ten years it sells for about US$36 to 71 million
+5. A cloud of about 5,000	All countries together, after a new vote	About 2.5 GW when new. That sells for about US$0.9 to 1.9 billion a year	US$51 to 175 billion a year, only to replace old collectors. Relays and fields come on top	No. It costs at least 25 times what it earns
 6 to 8. The arc, a ring, the sphere	Nobody	Power, mostly used in space	Not worked out	No date. Selling to Earth probably never pays for it
 Who pays: the whole Earth together
 
-What does it mean for one person? If all people on Earth shared step 4, it would be about US$0.4 to 2.3 for each person, once, without the relay and the field. The cloud of 5,000 would be about US$4 to 17 for each person every year. That is 0.03 to 0.11% of what the whole world earns in a year. We used 8.2 billion people and US$128 trillion. Rich countries would pay more and poor countries less.
+What does it mean for one person? If all people on Earth shared step 4, it would be about US$0.5 to 2.4 for each person, once, without the relay and the field. The cloud of 5,000 would be about US$6 to 21 for each person every year. That is 0.04 to 0.14% of what the whole world earns in a year. We used 8.2 billion people and US$128 trillion. Rich countries would pay more and poor countries less.
 
 Why should all countries pay, and not one company? A company needs a profit, and this makes none for a very long time. Together the bill is small for each country, and nobody owns the power alone. It is not done for the power: solar panels on the ground give more for less money. The reason is to learn how to build and run very large things in space. People may decide that this is not worth it.
 
-How we got the sales: 0.88 MW from each collector to the grid as drawn, 90% of the hours, US$48 to 95 for each MWh. Our newest sum gives only 0.8 MW, so the first 24 would sell for US$7 to 14 million a year, not 8 to 16. The film gets old, so over ten years the average is about a fifth less. The collector prices come from page 14.8 of our design book: each time the number built doubles, the price of the craft falls by 15%. For the cloud we counted about 470 new collectors a year. People, spares, insurance and interest are not in these prices. For the relay there is only a first rough sum: a station of sixteen panels near the Earth would cost US$2.8 to 9.9 billion. The field on the ground has no price yet.
+How we got the sales: 0.50 MW from each collector to the grid, 90% of the hours, US$48 to 95 for each MWh. The film gets old, so over ten years the average is about a fifth less. The collector prices come from page 14.8 of our design book: each time the number built doubles, the price of the craft falls by 15%. For the cloud we counted about 500 new collectors a year. People, spares, insurance and interest are not in these prices. For the relay there is only a first rough sum: a station of sixteen panels near the Earth would cost US$2.8 to 9.9 billion. The field on the ground has no price yet.
 
-What if a step fails? If the laser test of the small pair fails, we do not build step 2 as drawn. We stop, or we take plan B: collectors in Earth orbit that send microwaves straight down. These need another back side of the film. The money already spent is then the price of the lesson.
+What if a step fails? If the laser test of the small pair fails, we do not build step 2. We stop, or we take plan B: collectors in Earth orbit that send microwaves straight down. These need another back side of the film. The money already spent is then the price of the lesson.
 
 See the 100-year plan
 
@@ -5506,7 +5672,7 @@ Our first plan (700 m): the big sum
 
 The numbers below belong to our first plan (700 m): 110,088 collectors in ten years. We do not want to build it any more. The laser beam spreads too much over that distance, the film could not aim it, the air could not take so many launches, and it costs too much. We keep the sum because it shows that sales to Earth cannot pay for a rush.
 
-All costs are assumptions. They come from the shopping list of the first plan. New collectors together would give 566 GW. Sales are counted after ageing, relay losses and beam stops: 3,090 TWh a year. The cost is for the 700 m design, one in each rocket. The new design is 245 m wide with two in each rocket. For the same area it needs about four times as many flights. If a flight costs the same, the total goes up by about a third. A new cost table for a large swarm is still to be made.
+All costs are assumptions. They come from the shopping list of the first plan. New collectors together would give 566 GW. Sales are counted after ageing, relay losses and beam stops: 3,090 TWh a year. The cost is for the 700 m design, one in each rocket. The design of today is 205 m wide with one in each rocket. For the same area it needs about twelve times as many flights, with smaller rockets. A new cost table for a large swarm is still to be made.
 
 Figure	Value	Status	Source and note
 First plan: electricity in a year, all collectors new	4,460 TWh	Calculated	Our own calculation
@@ -5612,7 +5778,7 @@ Sale of delivered power at current prices. Near-constant supply may earn more th
 
 Power used in space
 
-On-board power bypasses nearly all conversion losses, so it is cheaper to sell. But all satellites together use only about 100 MW today, by our estimate. That is about seven new collectors of 245 m. A larger market needs computers or factories in orbit that do not exist yet. Not estimated
+On-board power bypasses nearly all conversion losses, so it is cheaper to sell. But all satellites together use only about 100 MW today, by our estimate. That is about ten collectors of 205 m. A larger market needs computers or factories in orbit that do not exist yet. Not estimated
 
 Capacity and grid services
 
@@ -5780,7 +5946,7 @@ text consulted
 
 Registration Convention
 1976
-	Each space object enters a national register, with orbital and functional details supplied to the United Nations.	Every collector, relay and kick stage needs its own entry. States must decide who registers craft that they launch together, because the register decides whose law applies.	UN Office for Outer Space Affairs, International Space Law (ST/SPACE/11)
+	Each space object enters a national register, with orbital and functional details supplied to the United Nations.	Every collector, relay and upper stage needs its own entry. States must decide who registers craft that they launch together, because the register decides whose law applies.	UN Office for Outer Space Affairs, International Space Law (ST/SPACE/11)
 text consulted
 
 ITU Constitution and Radio Regulations
@@ -5794,7 +5960,7 @@ text consulted
 
 UN space debris mitigation guidelines
 2007
-	Seven voluntary guidelines. They ask states to limit loose parts, break-ups and collisions, and not to leave old craft for long in low orbit or in the ring of TV satellites.	Collectors and kick stages need fuel kept back for the end, proof of how they leave, and a launch stop after any collision.	UN Committee on the Peaceful Uses of Outer Space (COPUOS)
+	Seven voluntary guidelines. They ask states to limit loose parts, break-ups and collisions, and not to leave old craft for long in low orbit or in the ring of TV satellites.	Collectors and upper stages need fuel kept back for the end, proof of how they leave, and a launch stop after any collision.	UN Committee on the Peaceful Uses of Outer Space (COPUOS)
 text consulted
 
 Environmental Modification Convention (ENMOD)
@@ -5965,7 +6131,7 @@ Chief launch vehicle engineer
 Loss of vehicle and pad; debris along the ground track.
 	Offshore or remote pads, uncrewed flights and an autonomous flight termination system.	Vehicle health monitoring and range tracking.
 Ground the vehicle type, clear the hazard area and complete an investigation before return to flight.
-	All steps up to the first 24 collectors need about 14 flights, and the relay about 5 more, and even a good rocket can fail. In our first plan, with 40,000 flights a year and one failure in 1,000, about 40 rockets would be lost each year.
+	All steps up to the first 24 collectors need about 26 flights, and the relay about 5 more, and even a good rocket can fail. In our first plan, with 40,000 flights a year and one failure in 1,000, about 40 rockets would be lost each year.
 2. Propellant fire, explosion or cryogenic exposure
 Chief launch vehicle engineer
 	Methane leak, oxygen-enriched combustion or valve failure.
@@ -5984,9 +6150,9 @@ Electrical systems enter a protected state at constant attitude; ground grids ac
 Flight operations director
 	The rocket and the collector cross heights that are full of satellites and old scrap.
 Loss of a collector, damage to other spacecraft and further fragmentation debris.
-	The collector crosses the zone below 2,000 km folded, in about an hour. Only a small sail of 49 m opens near Earth. It steps aside for known objects.	Conjunction assessment using shared radar and optical tracking.
+	The collector crosses the zone below 2,000 km folded, in about 11 minutes. The film opens only far away from the Earth, on day 1 to 3.	Conjunction assessment using shared radar and optical tracking.
 Manoeuvre early. Suspend launches after any collision.
-	Calculated, simple model: about 1 chance in 20,000 for each trip of hitting something larger than 10 cm. Pieces of 1 to 10 cm are about 20 times more common and nobody can see them coming. Our first plan had 73 to 134 hits a year before avoidance.
+	Calculated, simple model: about 1 chance in 110 million for each trip of hitting something larger than 10 cm. Pieces of 1 to 10 cm are about 22 times more common and nobody can see them coming. Our first plan had 73 to 134 hits a year before avoidance.
 5. Collision between collectors
 Flight operations director
 	A failed collector drifts through neighbouring slots.
@@ -6042,7 +6208,7 @@ Chief spacecraft engineer
 Loss of power and displacement of the beam.
 	Triple-redundant attitude sensing and phase control that loses coherence without a pilot signal.	Onboard fault detection and relay power measurement.
 Terminate the link first, then recover attitude in safe mode.
-	Control of a flexible film 245 m wide to the required accuracy has not been demonstrated.
+	Control of a flexible film 205 m wide to the required accuracy has not been demonstrated.
 13. Thermal control failure
 Chief spacecraft engineer
 	Radiator fault, solar heating, off-nominal attitude or interrupted power export.
@@ -6052,18 +6218,18 @@ Shed electrical load and turn to at most 75 degrees incidence. A fully edge-on m
 	Relays are calculated at 93 °C with coatings whose performance is assumed, and at 140 °C after an attitude fault.
 14. Membrane and boom structural dynamics
 Chief spacecraft engineer
-	Solar radiation pressure and thruster transients excite a very light film 245 m wide.
+	Solar radiation pressure and thruster transients excite a very light film 205 m wide.
 Low-frequency oscillation, boom buckling or a propagating tear.
 	Rip-stop seams, thrust ramp limits, boom damping and releasable membrane quadrants.	Photogrammetry and boom strain gauges.
 Stop thrusting, allow oscillation to decay, then inspect.
 	No structure of this size has flown. Gravity and air prevent full-scale ground verification.
 15. Sky brightness and astronomy
 Chief scientist
-	Large shiny craft near Earth: small sails on the way up, and relays that stay.
-Spoiled pictures for astronomers and a changed night sky. Calculated: in its first weeks one small sail is about as bright as the brightest stars. After about day 56 no eye can see it. The relays stay. With a pale coating each would shine at about magnitude -1.6, close to the brightest star. Our first plan had 1,250 of them.
-	Dark coatings, only a small sail open near Earth, and its flat side turned a few degrees away from the Earth.	Photometry by independent observatories.
+	Large shiny craft near Earth: collectors in their first days, and relays that stay.
+Spoiled pictures for astronomers and a changed night sky. Calculated: when the film opens on day 1, the collector is so far away that it looks like a very faint star, magnitude 6.4. After some days no eye can see it. Sometimes it could flash like a mirror over a small part of the Earth. The relays stay. With a pale coating each would shine at about magnitude -1.6, close to the brightest star. Our first plan had 1,250 of them.
+	Dark coatings, the film opens only far from the Earth, and its flat side is turned a few degrees away from the Earth in the first days.	Photometry by independent observatories.
 Change attitude or coating. Suspend launches if agreed limits are exceeded.
-	One relay and a few sails can still be seen. For thousands of collectors and many relays, harm to astronomy is close to certain.
+	One relay can still be seen. For thousands of collectors and many relays, harm to astronomy is close to certain.
 16. Stratospheric ozone and upper atmosphere
 Chief safety engineer
 	Exhaust water vapour, black carbon and nitric oxide from re-entry of stages.
@@ -6111,29 +6277,29 @@ Chief safety engineer
 	Collectors degrade, fail or are abandoned.
 Old collectors that nobody steers, near the balance point and on paths round the Sun.
 	Fuel kept back for a last gentle push towards the Sun, and a design that can be taken apart in space one day.	A yearly health check of each collector.
-At the end the beam goes dark and the collector pushes itself towards the Sun, at 5 to 20 m/s. Then it circles the Sun.
-	Calculated, simple model: after such a push none of 900 runs came back closer than 1 million km in 40 years. A harder push is not better: at 50 m/s, 2 of 300 runs hit the Earth. This is parking, not cleaning. The argon for the push is not in our weight table yet, and recycling in space does not exist.
+At the end the beam goes dark and the collector pushes itself towards the Sun, at 5 to 10 m/s. Then it circles the Sun.
+	Calculated, simple model: after such a push none of 600 runs came back closer than 1 million km in 40 years. A harder push is not better: at 50 m/s, 7 of 300 runs came back that close. The push needs 3 to 6 kg of argon. This is parking, not cleaning. Recycling in space does not exist.
 23. Dead collector at the balance point
 Flight operations director
 	A collector fails 1.5 million km from Earth. The place is like the top of a hill: nothing holds a craft there.
 It drifts away. Its distance from the point doubles about every 16 days. Most likely it goes towards the Sun, but it may first swing back near the Earth.
 	Everything that moves gets two motors and a sensor. The engines can push the collector away while it still answers.	Radio tracking every day, and its own health report.
-Push it gently towards the Sun while it still answers. If it is silent, warn everybody and track it.
-	Calculated, simple model: 600 dead collectors, followed for 20 years. None hit the Earth. All 300 that tumbled went towards the Sun and stayed more than 1 million km away. Of 300 that kept facing the Sun, about half came closer than 1 million km. The model is flat and leaves out the Moon and the other planets, so a full one must check it.
-24. Dead collector on the way up
+Push it gently towards the Sun while it still answers. If it is silent for 7 days, a clock on board should let two corners of the film go, so that it tumbles and drifts away. Warn everybody and track it.
+	Calculated, simple model: 300 dead collectors that tumbled, followed for 20 years. All went towards the Sun and stayed more than 1 million km away. Of 100 that kept facing the Sun, 49 came closer than 1 million km in the first year, and 26 hit the Earth in this flat model. The model leaves out the Moon and the other planets, so a full one must check it.
+24. Dead collector on the way
 Flight operations director
-	A collector fails after its release at 2,000 km, or in the 80 days of the climb.
-It is too high for the air to pull it down. It stays up for thousands of years and other craft must avoid it.
-	The big health check happens at 350 km, where the rocket stage can still bring everything down. At 2,000 km the collector is let go only when the small sail is open and every engine pod has pushed.	Radio contact, power and argon pressure, checked before each step.
-Roll in the small sail. That makes it much harder to hit. Then wait for a tug.
-	No tug exists today. Calculated, simple model: with the small sail open, a dead collector at 2,000 km has a chance of about 1.7% each year of being hit. Rolled in, about 0.04%.
+	The film does not open, or the engines stop, after the rocket has thrown the collector away from the Earth.
+Most dead ones leave and go round the Sun. But some fall back to the Earth, and a craft of 15 t does not burn up fully.
+	The big health check happens in the one round at 200 km. There the rocket does not push if something is wrong, and the package falls back within days. The rocket throws a little too weakly on purpose, because then the engines must brake less.	Radio contact, power and argon pressure, checked before each step.
+Try to open the film again, step by step. Let other engines take over: 22 of 52 are just enough. If it is lost, warn everybody and track it.
+	Calculated, 120 trial flights for each case, 100 years long: 5 of 100 fall to the Earth if the engines never brake, 14 if the film never opens, and 16 if the engines stop half way. 10 of those 16 fall in the first year. Nobody has a plan for this yet.
 25. It arrives too fast, or the film does not open
 Chief spacecraft engineer
-	The engines stop at the wrong moment, or a boom or the rolled film sticks.
-It flies past its place, or it stays there without enough power. It is 1.5 million km away, so nobody can repair it by hand.
-	The Earth slows it down on the last part of the trip, and argon is kept back for corrections. The booms stop at 25, 50, 75 and 100% and can go back.	Radio tracking of its speed, cameras, and the pull on each boom.
+	The film or a boom sticks in its roll, the engines do not start, or the rocket was too fast or too slow.
+Without the film there is no power, and nothing can brake. Then the collector flies past its place. It is far away, so nobody can repair it by hand.
+	The booms stop at 25, 50, 75 and 100% and can go back. Hard dots keep the layers of film apart. There are 52 engines for 44 places, and more argon than the trip needs. The Earth slows the collector down too.	Radio tracking of its speed, cameras, and the pull on each boom.
 Correct the path early. If a boom sticks, turn back 2 m, wait for warmth and try again.
-	The path is calculated with the pull of the Earth only. The pull of the Sun and the Moon and the time in shadow are left out. No film of this size has ever opened in space.
+	The path was flown in a computer with the pull of the Sun, the Earth and the Moon. The first push must come by about day 11. No film of this size has ever opened in space.
 
 Safety
 
@@ -6142,7 +6308,7 @@ Independent design review board
 
 AI reviewers who had no part in the design. They ask the difficult questions, answer them, and may overturn a decision.
 
-The board judged our first plan, the 700 m design in the arc. The new 245 m design has not been through the board yet. Some changes are made, some wait and some are still open. The list is at the end of this page.
+The board judged our first plan, the 700 m design in the arc. The designs of 245 m and 205 m have not been through the board. Some changes are made, some wait and some are still open. The list is at the end of this page.
 
 Propulsion specialist; Launch systems specialist; Astrodynamicist; Robotics and autonomy specialist; Human spaceflight specialist (devil's advocate); Systems engineer; Safety engineer; Energy economist; Sceptical member of the public.
 
@@ -6667,7 +6833,7 @@ Do not take our word for it
 
 Every figure in the tables carries a label that says where it comes from. A careful reader should doubt the assumptions first.
 
-207
+227
 separate sources
 126
 figures from a source
@@ -6686,11 +6852,12 @@ Sunlight at Earth’s distance	L / (4π r²) with L = 3.828 × 10²⁶ W and r =
 Speed on Earth’s orbit	√(GM / r) with GM = 1.327 × 10²⁰ m³/s²	29.8 km/s
 Escape speed at the Sun’s surface	√(2GM / R) with R = 6.957 × 10⁸ m	618 km/s
 Mass the Sun turns into light	L / c²	4.26 × 10⁹ kg/s
-Sunlight on one new collector	flux × 59,987 m², a film of 245 by 245 m that faces the Sun	81.7 MW
-Length of its full shadow	245 m × r / Sun’s diameter	26 km
-Sunlight that 5,000 of them take from us	5,000 × 59,987 m² / (π × (R × 1.5 million km / r)²)	2 millionths
-Power from the first 24 as drawn, when new	24 × 0.88 MW	21 MW
-The same, with 9% of the light lost in the glass threads	24 × 0.88 MW × 0.91	19 MW
+Sunlight on one new collector	flux × 41,881 m², a film of 205 by 205 m that faces the Sun	57 MW
+Length of its full shadow	205 m × r / Sun’s diameter	22 km
+Sunlight that 5,000 of them take from us	5,000 × 41,881 m² / (π × (R × 1.5 million km / r)²)	1.4 millionths
+Losses from sunlight to socket, plan of today	0.925 × 0.2 × 0.85 × 0.9 × 0.6 × 0.91 × 0.97 × 0.85 × 0.75 × 0.5 × 0.6 × 0.82 × 0.74	0.87%
+Power from one collector to the grid, when new	57.0 MW × 0.87%	0.50 MW
+Power from the first 24, when new	24 × 0.50 MW	12 MW
 First plan (700 m): sunlight reaching one tilted collector	flux × 490,000 m² × cos 45°	472 MW
 First plan: losses from sunlight to socket	0.95 × 0.2 × 0.9 × 0.5 × 0.7 × 0.5 × 0.6 × 0.82 × 0.74	1.09%
 First plan: power to the grid from one collector	the two lines above, multiplied	5.14 MW
@@ -6701,7 +6868,7 @@ Area of a full sphere at 2.13 au	4π r²	1.28 × 10¹⁸ km²
 Its mass at 150 g/m²	area × 0.15 kg, compared with Mercury’s 3.301 × 10²³ kg	0.58 Mercury masses
 All sources, by topic
 
-Some sources were read in full, others through a summary. Tables in each section say which.
+Some sources were read in full, others through a summary. Of some we saw only the title. Tables in each section say which.
 
 Sun and physics (7)
 IAU 2015 Resolution B3: Nominal solar radius arxiv.org
@@ -6744,7 +6911,7 @@ Launch (11)
 BryceTech, Orbital Launches 2025: Orbital launches worldwide, 2025 brycetech.com
 Seradata, launch failures in 2024: Orbital launches worldwide, 2024 seradata.com
 BryceTech, Q2 2026 briefing: Orbital launches worldwide, Q2 2026 brycetech.com
-TechSpot on Flight 14; New Space Economy on Flight 15: Orbital flights of the current Starship version (V3) newspaceeconomy.ca
+TechSpot on Flight 14; New Space Economy on Flight 15; Scientific American on Flight 16: Orbital flights of the current Starship version (V3) scientificamerican.com
 26 satellites at about 2 t each, TechSpot: Payload mass delivered to orbit on Flight 14 techspot.com
 New Space Economy review, reporting the company claim: Claimed payload to low Earth orbit, both stages reused newspaceeconomy.ca
 University of Michigan, SciTech 2023: Highest-power krypton operating point, H9 MUSCLE Hall thruster pepl.engin.umich.edu
@@ -6887,8 +7054,28 @@ GDPof: GDP at market prices and world output of US$128 trillion in 2026, quoting
 ITER: Members and contributions iter.org
 CERN: Stakeholders and voting home.cern
 Stony Brook University: Published information and export rules stonybrook.edu
-Big questions (1)
+Big questions (21)
 Review of cancer studies, Karipidis and others, 2024 doaj.org
+Review of animal studies, Mevissen and others, 2025 pubmed.ncbi.nlm.nih.gov
+Scientists who dispute these reviews, 2025 pubmed.ncbi.nlm.nih.gov
+IARC on Group 2B, 2011 iarc.who.int
+JPL, antennas that follow a guide signal, 1978 ssi.org
+US EPA, microwaves are non-ionising epa.gov
+ESA, the balance point L1 esa.int
+ESA, the two-week night on the Moon esa.int
+NASA, how strong sunlight is earthobservatory.nasa.gov
+NOAA, soot from rockets, 2022 csl.noaa.gov
+NOAA, warming by greenhouse gases gml.noaa.gov
+NASA, how old the Sun is and how long it lasts spaceplace.nasa.gov
+Arizona State University, how we know the Earth is round askanexpert.asu.edu
+NOAA, how Eratosthenes measured it oceanservice.noaa.gov
+NASA, laser link over 140 million miles jpl.nasa.gov
+ESA, a craft with an ion engine esa.int
+Ways to leave a balance point, 2014 paper strathprints.strath.ac.uk
+NASA, rule for falling craft (standard 8719.14) s3vi.ndc.nasa.gov
+ESA, how Gaia was retired in 2025 esa.int
+US rules, radio fields that aircraft must stand gpo.gov
+Blue Origin, the New Glenn 9x4 rocket, which is planned blueorigin.com
 What is new (11)
 Rockwell solar power satellite study, section 2.4.2, Stationkeeping (page scan; year taken from the web address) ssi.org
 Collinear artificial equilibrium point maintenance with a wrinkled solar sail (Bianchi, Niccolai, Mengali, Quarta) arpi.unipi.it
@@ -7075,8 +7262,8 @@ Spacecraft upmass worldwide, Q2 2026	733 t	Sourced	BryceTech, Q2 2026 briefing
 Annualised world upmass, 2026	2,930 t/year	Calculated	Q2 2026 multiplied by four
 Q2 2026 extrapolated to a full year. Equivalent to about 29 launches of 100 t.
 
-Orbital flights of the current Starship version (V3)	2 flights	Sourced	TechSpot on Flight 14; New Space Economy on Flight 15
-28 September and 13 November 2026, planned for an altitude of about 275 km.
+Orbital flights of the current Starship version (V3)	3 flights	Sourced	TechSpot on Flight 14; New Space Economy on Flight 15; Scientific American on Flight 16
+28 September, 13 November and 21 December 2026. Flights 14 and 15 were planned for an altitude of about 275 km. For Flight 16 we saw only headlines.
 
 Payload mass delivered to orbit on Flight 14	52 t	Calculated	26 satellites at about 2 t each, TechSpot
 Not a demonstrated maximum: the vehicle was not flown at full payload capacity, and no demonstrated maximum has been published.
@@ -7087,8 +7274,8 @@ Stated as more than 100 t. A manufacturer claim, not a demonstrated value.
 Payload carried by the previous version (V2)	35 t	Sourced	New Space Economy review
 Demonstrated on suborbital trajectories only.
 
-Second stages (ships) recovered by tower catch after orbital flight	1 stages	Sourced	New Space Economy on Flight 15
-The first stage (booster) on that flight was lost. No reflight of a V3 stage was found in the accessed sources.
+Second stages (ships) recovered by tower catch after orbital flight	2 stages	Sourced	New Space Economy on Flight 15; Scientific American on Flight 16
+On Flight 15 the first stage (booster) was lost. On Flight 16 both stages were caught, for the first time. For Flight 16 we saw only headlines. No reflight of a V3 stage was found in the accessed sources.
 
 Raptor 3 sea-level thrust	280 tf	Sourced	New Space Economy review
 33 engines on the first stage, 6 on the second stage.
@@ -7445,7 +7632,7 @@ If collectors arrive at a limited rate and have a limited life, how large can th
 
 Result
 
-The swarm stops growing at arrival rate times mean life, whatever the distribution of failures. At 35,200 collectors a year the ceiling is 352,000 for a 10-year life, delivering 1.43 TW. Longer building does not raise it. This needs about 40,000 large rockets a year, and the air cannot take that. With 4,000 flights a year the ceiling is about 35,000 collectors of 700 m for a 10-year life. With 235 flights it is about 2,000. For the new plan the same rule gives: 235 flights, two collectors of 245 m in each, ten years of life, so about 4,700.
+The swarm stops growing at arrival rate times mean life, whatever the distribution of failures. At 35,200 collectors a year the ceiling is 352,000 for a 10-year life, delivering 1.43 TW. Longer building does not raise it. This needs about 40,000 large rockets a year, and the air cannot take that. With 4,000 flights a year the ceiling is about 35,000 collectors of 700 m for a 10-year life. With 235 flights it is about 2,000. For the new plan the same rule gives: 235 flights, one collector of 205 m in each, ten years of life, so about 2,350.
 
 N_max = R τ; P = R p₀ ∫₀^∞ S(t)D(t) dt; Φ_max = Ṁ τ/(4π r² σ) ≤ Q τ/(4π r² σ e)
 
@@ -7916,10 +8103,10 @@ Spacecraft systems
 	Mass per unit area of a surface or structure. State whether structure, bus and propellant are included.	Dry value of the collector, including structure and bus, excluding argon.	Abiri et al. (Caltech), arXiv 2206.08373
 Argon
 Words on this site
-	A gas from the air we breathe. It does not burn.	The engines shoot it out to move. Each collector carries 4.7 t.	Our own words
+	A gas from the air we breathe. It does not burn.	The engines shoot it out to move. Each collector carries 0.62 t, as gas in 12 bottles.	Our own words
 Argon engine
 Words on this site
-	A small electric engine. It makes argon gas electric and shoots it out very fast. The push is tiny but lasts for months.	Each collector has 88 of them. 74 work at one time, together 15 N. That is like the weight of 1.5 litres of water.	Our own words
+	A small electric engine. It makes argon gas electric and shoots it out very fast. The push is tiny but lasts for days or months.	Each collector has 60 of them. 44 brake at one time, together 9 N. That is like the weight of 0.9 litres of water.	Our own words
 Astronomical unit
 au, m
 Astrodynamics
@@ -7933,7 +8120,7 @@ Space power
 	Fraction of radiated beam power that falls on the receiving aperture, set by diffraction, aperture taper, pointing and receiver size.	Optical link and microwave path steps, before absorption losses.	Mankins, SPS-ALPHA, NASA NIAC 2011 Phase I report
 Boom
 Words on this site
-	A long, light arm that pulls the film open.	Four for each collector, 173 m long. They roll up flat like a tape measure.	Our own words
+	A long, light arm that pulls the film open.	Four for each collector, 145 m long. They roll up flat like a tape measure.	Our own words
 Break even
 Words on this site
 	When all the income is as large as all the cost.	By our sums not before 2150, and probably never from sales to Earth.	Our own words
@@ -7963,7 +8150,7 @@ Heliophysics
 	Outer part of the solar interior, in which rising and sinking plasma carries most of the energy.	Interior cutaway, above about 0.71 solar radii.	NASA Marshall, The Solar Interior
 Cooling wing
 Words on this site
-	A flat panel that gives heat away into space. There is no air, so heat can leave only as invisible light.	Eight on each collector. They open after the large film and cool the laser.	Arc One design book
+	A flat panel that gives heat away into space. There is no air, so heat can leave only as invisible light.	Eight on each collector. They open at the balance point and cool the lasers.	Arc One design book
 Coronal hole
 Heliophysics
 	Region of low coronal density and open magnetic field, dark in extreme ultraviolet and X-rays, from which fast solar wind escapes.	Corona rendering and solar wind sources.	NOAA SWPC, Space Weather Glossary
@@ -8005,13 +8192,13 @@ Spacecraft systems
 Escape velocity
 v_esc, m/s
 Astrodynamics
-	Least speed at a given distance for an unpowered body to recede without limit from one attracting mass, ignoring other forces.	Readout of escape speed from the Sun at the camera distance.	Wikipedia, Spacecraft flight dynamics
+	Least speed at a given distance for an unpowered body to recede without limit from one attracting mass, ignoring other forces.	The rocket throws the collector away with 10.99 km/s, just under this speed (11.01 km/s at 200 km). It is also the readout of escape speed from the Sun.	Wikipedia, Spacecraft flight dynamics
 Facula
 Heliophysics
 	Small bright area of the photosphere above concentrated magnetic field, most visible in white light near the limb. Plural: faculae.	Bright patches near the limb around active regions.	NOAA SWPC, Space Weather Glossary
 Film
 Words on this site
-	The thin sheet that turns sunlight into electricity.	59,987 m² on each collector.	Our own words
+	The thin sheet that turns sunlight into electricity.	41,881 m² in the light on each collector.	Our own words
 First-null beam diameter
 d, m
 Space power
@@ -8050,7 +8237,7 @@ Propulsion
 	Stage separation in which upper-stage engines ignite before the lower stage has fully separated, avoiding a coast without thrust.	Separation event in the launch sequence.	Common textbook meaning, no page checked
 Hub
 Words on this site
-	The middle of the collector, with engines, tanks and computers.	The booms start here.	Our own words
+	The middle of the collector, with engines, gas bottles and computers.	The booms start here.	Our own words
 Hyperbolic excess velocity
 v_∞, m/s
 Astrodynamics
@@ -8068,7 +8255,7 @@ Programme and safety
 	Formal event at which the decision authority judges whether a programme may enter its next life-cycle phase.	The vote before each new step.	NASA Systems Engineering Handbook, Appendix B
 Kick stage
 Words on this site
-	A small rocket stage that carries the package from the first orbit to a higher one.	From 350 km to 2,000 km in about an hour. We would buy it.	Our own words
+	A small rocket stage that carries the package from the first orbit to a higher one.	Our older plan needed one, from 350 km to 2,000 km. The plan of today does not.	Our own words
 Laser link
 Words on this site
 	A narrow beam of invisible light that carries power from the collector to the relay.	1.5 million km long. Nobody has done this yet.	Our own words
@@ -8082,7 +8269,7 @@ Space power
 	Optical output power divided by electrical input power, including driver losses when stated.	Electricity-to-light step on the collector spacecraft.	Common textbook meaning, no page checked
 Leaf
 Words on this site
-	Our name for one collector: a film of 245 by 245 m with a hub in the middle.	As big as eight football pitches, 12.3 t without argon as drawn. Our newest sum says that it must be smaller or lighter.	Our own words
+	Our name for one collector: a film of 205 by 205 m with a hub in the middle.	As big as almost six football pitches, 12.5 t without argon.	Our own words
 Lightness number
 β
 Spacecraft systems
@@ -8099,10 +8286,10 @@ Gravitation
 	Acceleration that gravity would give an unsupported test body at a stated point: gravitational parameter divided by distance squared.	Readout at the camera, for the Sun's gravity only.	Common textbook meaning, no page checked
 Low Earth orbit
 Words on this site
-	Orbits up to about 2,000 km high. Most satellites and old scrap are there.	We cross it folded, in about an hour.	Our own words
+	Orbits up to about 2,000 km high. Most satellites and old scrap are there.	We cross it folded, in about 11 minutes.	Our own words
 Low-thrust spiral
 Astrodynamics
-	Gradual orbit raising by continuous small thrust, so the path is a slowly widening spiral and not an impulsive transfer ellipse.	About 80 days of gentle push from 2,000 km up, about 276 turns round the Earth.	University of Michigan and NASA, IEPC-2017-228
+	Gradual orbit raising by continuous small thrust, so the path is a slowly widening spiral and not an impulsive transfer ellipse.	The slow climb, our second choice now. In our older plan the engines pushed for months, round and round the Earth.	University of Michigan and NASA, IEPC-2017-228
 Main engine cut-off
 MECO
 Propulsion
@@ -8149,7 +8336,7 @@ Heliophysics
 	Mean shape of the interplanetary magnetic field, wound into a spiral as the rotating Sun releases a radial solar wind.	Magnetic field overlay beyond the corona.	NASA, The Heliopedia
 Parking orbit
 Astrodynamics
-	Temporary orbit in which a spacecraft waits, is checked out or is deployed before the next manoeuvre.	The round orbit at 350 km, where the rocket lets the package go and we check it.	Wikipedia, Spacecraft flight dynamics
+	Temporary orbit in which a spacecraft waits, is checked out or is deployed before the next manoeuvre.	The round orbit at 200 km. The package flies once round the Earth and we check it. Then the rocket pushes again.	Wikipedia, Spacecraft flight dynamics
 Perovskite
 Words on this site
 	A material for very thin and cheap solar cells. It still ages too fast.	A possible layer on our film. Thin silicon is the other way.	Our own words
@@ -8188,7 +8375,7 @@ Words on this site
 	A station near Earth that catches the laser light and sends the power down as microwaves.	The first 24 collectors need one. It has a first concept: nine panels, 735 m wide in all.	Our own words
 Release ring
 Words on this site
-	The ring that holds the collector to the kick stage. One ring moves all the hooks together, so that the collector does not start to turn.	24 hooks and 12 push springs in our design. Not built or tested.	Arc One design book
+	The ring that holds the collector to the rocket. One ring moves all the hooks together, so that the collector does not start to turn.	24 hooks and 12 push springs in our design. Not built or tested.	Arc One design book
 Residual risk
 Programme and safety
 	Risk that remains after reduction measures have been applied, and that the responsible authority must formally accept.	Final column of the risk register.	ECSS-S-ST-00-01C Rev.1, Glossary of terms
@@ -8201,7 +8388,7 @@ Spacecraft systems
 	Compressive stress in a thin, static, self-supporting spherical shell under the Sun's gravity: density times gravitational parameter over twice the radius.	Demonstrates that a rigid Dyson sphere is not feasible.	Our own calculation
 Rocket
 Words on this site
-	The machine that carries the package from the ground to 350 km.	We would buy it. No rocket for two collectors is ready today.	Our own words
+	The machine that carries the package from the ground to 200 km and then throws it away from the Earth.	We would buy it. We count on the New Glenn 9x4, which is only planned.	Our own words
 Rocket equation
 Propulsion
 	Tsiolkovsky relation: ideal velocity increment equals effective exhaust velocity times the natural logarithm of initial over final mass.	Computes the argon load of each collector.	NASA Glenn, Guide to Rockets
@@ -8217,7 +8404,7 @@ Programme and safety
 	Failure of one item that alone causes unrecoverable loss of the function or product.	Design reviews of deployment, pointing and relay equipment.	ECSS-S-ST-00-01C Rev.1, Glossary of terms
 Small sail
 Words on this site
-	A small piece of film, 49 by 49 m, that opens first.	It makes the power for the argon engines on the way up. The large film stays rolled.	Our own words
+	A small piece of film that opens first and makes power for a slow climb.	Our older plan had one of 49 m. The plan of today does not need it: the whole film opens on day 1 to 3.	Our own words
 Solar flare
 Heliophysics
 	Sudden release of magnetic energy in the solar atmosphere, emitting radiation across the spectrum for minutes to hours.	Space weather alerts; not a synonym for coronal mass ejection.	NOAA SWPC, Space Weather Glossary
@@ -8247,7 +8434,7 @@ Heliophysics
 	Narrow, short-lived jet of chromospheric plasma that rises to about 10,000 km and lasts several minutes.	Fringe at the solar limb.	ESA/NASA SOHO, Glossary
 Spiral
 Words on this site
-	A path that goes round and round and gets a little wider each time.	The engines push for about 80 days, about 276 turns round the Earth.	Calculated: pull of the Earth only
+	A path that goes round and round and gets a little wider each time.	The way of our older plan: about 276 turns round the Earth. Today the rocket throws the collector straight away.	Calculated: pull of the Earth only
 Spool
 Words on this site
 	A drum with film or cord rolled on it.	The film flies rolled on spools and is pulled out by the booms.	Our own words
@@ -8308,10 +8495,10 @@ Spacecraft systems
 Velocity increment (delta-v)
 Δv, m/s
 Astrodynamics
-	Total change of velocity that propulsion must supply for a manoeuvre or mission, including losses. It measures propulsive effort, not the speed finally reached.	Argon needed for the trip from 2,000 km to the balance point.	Wikipedia, Spacecraft flight dynamics
+	Total change of velocity that propulsion must supply for a manoeuvre or mission, including losses. It measures propulsive effort, not the speed finally reached.	How much our engines must brake: 0.40 to 0.48 km/s in the middle, up to 0.61.	Wikipedia, Spacecraft flight dynamics
 Watt, kW, MW, GW
 Words on this site
-	A watt measures power, how fast energy flows. 1 kW is 1,000 watts, about half a kettle. 1 MW is 1,000 kW. 1 GW is 1,000 MW, like a large power plant.	One collector gives about 0.8 to 0.9 MW to the grid when new.	Our own words
+	A watt measures power, how fast energy flows. 1 kW is 1,000 watts, about half a kettle. 1 MW is 1,000 kW. 1 GW is 1,000 MW, like a large power plant.	One collector gives about 0.5 MW to the grid when new.	Our own words
 Wholesale price
 Words on this site
 	What power companies pay for electricity, before wires and taxes.	We use US$48 to 95 for each MWh.	IEA, Electricity 2026
