@@ -67,6 +67,9 @@ What did not work, so that you can skip it.
 | X-12 | [68% that was really 60%](fails/X-12-68-that-was-really-60.md) | A result without losses is not a result. |
 | X-14 | [A number we did not have](fails/X-14-a-number-we-did-not-have.md) | When a guess decides something, calculate it before you go on. |
 | X-15 | [Light from far away for the grid](fails/X-15-light-from-far-away-for-the-grid.md) | Before you plan a long road for power, look at what the end of the road already has. |
+| X-16 | [Three days without power](fails/X-16-three-days-without-power.md) | When you change one step, ask again what every part lives on during that step. |
+| X-17 | [Engines that hit the film](fails/X-17-engines-that-hit-the-film.md) | Build it in 3D before you believe a drawing. |
+| X-18 | [Fewer layers do not help](fails/X-18-fewer-layers-do-not-help.md) | Let somebody who did not have the idea check the idea. |
 | X-13 | [1,000 full missions, and none reached the plan](fails/X-13-1-000-full-missions-and-none-reached-the-plan.md) | Test the whole chain, not only the parts. Every part passed alone. |
 
 ## Run it yourself

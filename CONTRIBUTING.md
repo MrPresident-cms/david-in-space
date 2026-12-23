@@ -22,14 +22,14 @@ You do not have to be an expert. Most big ideas start with a simple question.
 - **Search for older work.** Take one finding with the label “maybe new”, and look for somebody who did it before us.
 - **Break the 1,000 missions.** Change our guesses to better ones, with a source, and show what happens.
 - **A lighter cooling system.** Lose 1.1 MW at 120 °C with less than 3 tonnes.
-- **A trip with engines that turn only a little.** Find the shortest climb if the engine arms move 45 degrees and the film must face the Sun.
+- **A second chance at the brakes.** The collector flies straight away from the Earth. Find a path that still reaches the balance point when the engines start 20 days late.
 
 ### A kitchen table
 - **The roll that rolls down a board.** Five rescue blankets, card tubes, a small scale and a board, about €40. It shows how much a rolled film sticks, see F-09. Nothing hot, no chemicals.
 
 ### A small lab
 - **The heat film test.** Nine films with small heaters in a vacuum chamber. Our guess is €500 to €4,000. It checks F-01 and F-02.
-- **A film in a roll.** Leave coated film in a tight roll for four months and measure how much it sticks. Nobody could tell us this number, and as drawn it ends about 5 of 100 flights.
+- **A film in a roll.** Leave coated film in a tight roll for one, four and twelve weeks and measure how much it sticks. Nobody could tell us this number, and as drawn it ends about 5 of 100 flights.
 - **A rolled boom.** Press a thin carbon tube flat, roll it up, wait, and measure how straight it comes out.
 
 ### A real lab
