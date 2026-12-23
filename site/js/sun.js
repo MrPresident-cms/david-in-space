@@ -63,6 +63,17 @@ export function createSun(THREE, renderer) {
   };
   const pass = new THREE.Mesh(tri, material(0, 1, false)); pass.frustumCulled = false; pass.renderOrder = -100; pass.name = 'Sun disc and corona'; object3D.add(pass);
 
+  // The Sun is by far the most expensive thing on the screen, and mostly soft light. On slow devices it is drawn in a smaller picture first and then laid behind everything else.
+  let now = pass.material, small = null, room = null; const back = new THREE.ShaderMaterial({ vertexShader: VERT, toneMapped: false, depthFunc: THREE.AlwaysDepth, depthWrite: true, blending: THREE.NoBlending, uniforms: { t: { value: null } },
+    fragmentShader: 'varying vec2 vNdc; uniform sampler2D t; void main(){ vec2 u = vNdc*0.5 + 0.5; gl_FragColor = vec4(texture2D(t, u).rgb, 1.0); gl_FragDepth = texelFetch(t, ivec2(u*vec2(textureSize(t, 0))), 0).a; }' });
+  function draw(camera, w, h, share) {
+    if (!(share < 1)) { pass.material = now; if (small) { small.dispose(); small = null; } return; }
+    const W = Math.max(2, Math.round(w * share)), H = Math.max(2, Math.round(h * share)), old = renderer.getRenderTarget();
+    if (!small) small = new THREE.WebGLRenderTarget(W, H, { type: THREE.HalfFloatType, depthBuffer: false, minFilter: THREE.LinearFilter, magFilter: THREE.LinearFilter }); else if (small.width !== W || small.height !== H) small.setSize(W, H);
+    if (!room) { room = new THREE.Scene(); const m = new THREE.Mesh(tri, now); m.frustumCulled = false; m.onBeforeRender = pass.onBeforeRender; room.add(m); }
+    room.children[0].material = now; renderer.setRenderTarget(small); renderer.render(room, camera); renderer.setRenderTarget(old); back.uniforms.t.value = small.texture; pass.material = back;
+  }
+
   // Textures are painted one layer per frame. Until they are ready the disc shows its limb darkening without detail.
   const blank = new THREE.DataTexture(new Uint8Array([115, 88, 115, 128]), 1, 1), blank3 = new THREE.DataArrayTexture(new Uint8Array([104, 0, 0, 0]), 1, 1, 1), face = new THREE.DataTexture(new Uint8Array([128, 128, 128, 128]), 1, 1), blankC = new THREE.CubeTexture([face, face, face, face, face, face]);
   [blank, blank3, face, blankC].forEach(t => { t.needsUpdate = true; });
@@ -110,7 +121,7 @@ export function createSun(THREE, renderer) {
     uniforms.uM.value.set(dot(AX.X, rr), dot(AX.X, uu), dot(AX.X, ff), dot(AX.Y, rr), dot(AX.Y, uu), dot(AX.Y, ff), dot(AX.Z, rr), dot(AX.Z, uu), dot(AX.Z, ff));
     uniforms.uPix.value = 2 / P[5] / (rt ? rt.height : r.domElement.height);
     uniforms.uLogFC.value = 2 / Math.log2(camera.far + 1);
-    pass.material.uniformsNeedUpdate = true;
+    now.uniformsNeedUpdate = true;
   };
 
   const plasma = createPlasma(THREE, { R, AX, toWorld, dot }); object3D.add(plasma.object3D);
@@ -120,7 +131,7 @@ export function createSun(THREE, renderer) {
     if (texQ !== q) paint(q);
     clocks(ctx); cam[0] = ctx.cam[0]; cam[1] = ctx.cam[1]; cam[2] = ctx.cam[2];
     const u = uniforms, cut = Math.max(0, Math.min(1, o.cutaway)); setCut(cam, cut);
-    pass.material = material(mode, q, cut > 0);
+    pass.material = now = material(mode, q, cut > 0);
     u.uSunGain.value = o.sunGain; u.uCoronaGain.value = o.coronaGain; u.uFlat.value = o.coronaFlatten;
     u.uGranK.value = 900 * o.granuleContrast;
     const rate = REF * Math.PI / 180 / DAY, seed = k => mod(k, 997) * 13;
@@ -137,7 +148,7 @@ export function createSun(THREE, renderer) {
   }
 
   const state = { progress: 0, slowed: false, regions, modeLabel: MODE_LABEL.white, clocks: S };
-  return { object3D, update, layers, uniforms, state, axes: AX, targets: () => tex?.targets ?? [], paint,
+  return { object3D, update, layers, uniforms, state, axes: AX, targets: () => tex?.targets ?? [], paint, draw,
     /** Compile a mode ahead of time to avoid a pause when switching. */
     prewarm(mode, quality = 1, camera) { const keep = pass.material; pass.material = material(MODES.indexOf(mode), quality, false); const s = new THREE.Scene(); s.add(new THREE.Mesh(tri, pass.material)); renderer.compile(s, camera || new THREE.PerspectiveCamera()); pass.material = keep; },
     /** Repaint the textures, for use after a lost WebGL context. */

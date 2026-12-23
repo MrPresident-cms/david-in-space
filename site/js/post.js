@@ -9,7 +9,7 @@ export function createPost(renderer) {
   const tri = new THREE.BufferGeometry(); tri.setAttribute('position', new THREE.BufferAttribute(new Float32Array([-1, -1, 0, 3, -1, 0, -1, 3, 0]), 3));
   const quad = new THREE.Mesh(tri); quad.frustumCulled = false; scene.add(quad);
   const opt = { type: THREE.HalfFloatType, format: THREE.RGBAFormat, minFilter: THREE.LinearFilter, magFilter: THREE.LinearFilter, depthBuffer: false };
-  let main, chain = [], up = [];
+  let main, chain = [], up = [], n = 6;
   const down = pass(`varying vec2 u; uniform sampler2D t; uniform vec2 s; uniform float first, ex;
     vec3 ok(vec3 c){ return vec3(c.r >= 0.0 && c.r < 6.6e4 ? c.r : 0.0, c.g >= 0.0 && c.g < 6.6e4 ? c.g : 0.0, c.b >= 0.0 && c.b < 6.6e4 ? c.b : 0.0); }
     vec3 f(vec2 o){ vec3 c = ok(texture2D(t, u + o*s).rgb); if(first > 0.5){ c = min(c*ex, vec3(400.0)); float l = max(c.r, max(c.g, c.b)); c *= smoothstep(0.75, 2.2, l); c /= 1.0 + l*0.02; } return c; }
@@ -35,18 +35,18 @@ export function createPost(renderer) {
   const draw = (m, target) => { quad.material = m; renderer.setRenderTarget(target); renderer.render(scene, cam); };
   return {
     out,
-    size(w, h, samples) {
+    size(w, h, samples, lean) {                  // lean: the glow starts at a quarter of the size, for slow devices
       [main, ...chain, ...up].forEach(r => r?.dispose()); chain = []; up = [];
       main = new THREE.WebGLRenderTarget(w, h, { ...opt, depthBuffer: true, samples });
-      let a = w, b = h;
-      for (let i = 0; i < 6; i++) { a = Math.max(2, a >> 1); b = Math.max(2, b >> 1); chain.push(new THREE.WebGLRenderTarget(a, b, opt)); if (i < 5) up.push(new THREE.WebGLRenderTarget(a, b, opt)); }
+      let a = lean ? w >> 1 : w, b = lean ? h >> 1 : h; n = lean ? 5 : 6;
+      for (let i = 0; i < n; i++) { a = Math.max(2, a >> 1); b = Math.max(2, b >> 1); chain.push(new THREE.WebGLRenderTarget(a, b, opt)); if (i < n - 1) up.push(new THREE.WebGLRenderTarget(a, b, opt)); }
       out.uniforms.ar.value = w / h;
     },
     render(sceneMain, camera, exposure, seed) {
       renderer.setRenderTarget(main); renderer.clear(); renderer.render(sceneMain, camera);
       let src = main;
       chain.forEach((r, i) => { down.uniforms.t.value = src.texture; down.uniforms.s.value.set(1 / src.width, 1 / src.height); down.uniforms.first.value = i ? 0 : 1; down.uniforms.ex.value = exposure; draw(down, r); src = r; });
-      for (let i = 4; i >= 0; i--) { upm.uniforms.t.value = src.texture; upm.uniforms.b.value = chain[i].texture; upm.uniforms.s.value.set(1 / src.width, 1 / src.height); draw(upm, up[i]); src = up[i]; }
+      for (let i = n - 2; i >= 0; i--) { upm.uniforms.t.value = src.texture; upm.uniforms.b.value = chain[i].texture; upm.uniforms.s.value.set(1 / src.width, 1 / src.height); draw(upm, up[i]); src = up[i]; }
       out.uniforms.t.value = main.texture; out.uniforms.b.value = src.texture; out.uniforms.ex.value = exposure; out.uniforms.seed.value = seed;
       draw(out, null);
     },

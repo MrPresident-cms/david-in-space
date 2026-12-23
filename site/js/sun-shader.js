@@ -204,11 +204,11 @@ vec3 inside(float r, float ang0){
   return c*g*(1.0 - 0.22*exp(-sq((r - 0.25)/0.0035))); }
 #endif
 
-void writeDepth(float w){
+float depthOf(float w){
   #ifdef USE_LOGARITHMIC_DEPTH_BUFFER
-  gl_FragDepth = w > 0.0 ? min(log2(1.0 + w)*uLogFC*0.5, 1.0) : 1.0;
+  return w > 0.0 ? min(log2(1.0 + w)*uLogFC*0.5, 1.0) : 1.0;
   #else
-  gl_FragDepth = 1.0;
+  return 1.0;
   #endif
 }
 
@@ -309,7 +309,7 @@ void main(){
   }
   vec3 col = mix(sky, surf*uSunGain, cov);
   if (cov > 0.5) w = max(tHit, 1e-6)/vl*RSUN;
-  writeDepth(w);
+  float deep = depthOf(w); gl_FragDepth = deep;                     // the depth also goes into the alpha channel, for the small picture of the Sun on slow devices
   if (!(col.r >= 0.0 && col.g >= 0.0 && col.b >= 0.0)) col = vec3(0.0);
-  gl_FragColor = vec4(min(col, vec3(6.0e4)), 1.0);
+  gl_FragColor = vec4(min(col, vec3(6.0e4)), deep);
 }`;

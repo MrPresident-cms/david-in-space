@@ -147,7 +147,14 @@ function stepCamera(rdt) {
 // ---------- modules, loaded in order of what the visitor sees first ----------
 const place = (o, p) => { const d = V.sub(p, cam.pos); o.position.set(...d); return V.len(d); };
 const phone = Math.min(innerWidth, innerHeight) < 600 || innerWidth < 760;                     // also a phone turned sideways
-let quality = phone ? 0 : 1, px = 1, focal = 1000, frameMs = 16;
+let px = 1, focal = 1000;
+// Six levels, from a fast computer (0) to one without a graphics card (5): size of the Sun's own picture, most megapixels, smooth edges, milliseconds between two pictures.
+const LEVEL = [[1, 5, 4, 0], [0.7, 3.5, 4, 16], [0.5, 2.2, 4, 16], [0.42, 1.4, 0, 33], [0.33, 0.9, 0, 33], [0.25, 0.5, 0, 33]], want = new URLSearchParams(location.search).get('level');
+// A short sum on the graphics card, before anything heavy is made: about half a millisecond on a good card, ten on an old laptop, a hundred without a card.
+const power = window.__manual ? 0 : (() => { try { const s = new THREE.Scene(), c = new THREE.OrthographicCamera(-1, 1, 1, -1, 0, 1), t = new THREE.WebGLRenderTarget(512, 512, { depthBuffer: false }), dot = new Uint8Array(4), g = new THREE.PlaneGeometry(2, 2), old = renderer.getRenderTarget();
+  const m = new THREE.ShaderMaterial({ uniforms: { n: { value: 1 } }, depthTest: false, vertexShader: 'varying vec2 v; void main(){ v = uv; gl_Position = vec4(position.xy, 0.0, 1.0); }', fragmentShader: 'varying vec2 v; uniform int n; void main(){ vec4 a = vec4(v, v.yx + 0.3); for (int i = 0; i < n; i++) { a = fract(a*a.yzwx*1.37 + a.zwxy*0.71 + 0.113); a += a.wxyz*0.21; } gl_FragColor = a; }' }); s.add(new THREE.Mesh(g, m));
+  const run = n => { m.uniforms.n.value = n; const t0 = performance.now(); renderer.setRenderTarget(t); renderer.render(s, c); renderer.readRenderTargetPixels(t, 0, 0, 1, 1, dot); return performance.now() - t0; }; run(1); const none = Math.min(run(1), run(1)); let ms = run(400); if (ms < 60) ms = Math.min(ms, run(400), run(400)); renderer.setRenderTarget(old); t.dispose(); m.dispose(); g.dispose(); return Math.max(0, ms - none); } catch (e) { console.warn(e); return 0; } })();
+let level = want ? clamp(+want | 0, 0, 5) : power > 60 ? 5 : power > 25 ? 4 : power > 12 ? 3 : power > 6 ? 2 : power > 3 ? 1 : 0, quality = phone || level > 2 ? 0 : 1; const share = L => pixels(L) * (0.9 * LEVEL[L][0] ** 2 + 0.1), pixels = L => { const a = innerWidth * innerHeight; return Math.min(a * Math.min(devicePixelRatio || 1, quality ? 1.75 : 1.5) ** 2, LEVEL[L][1] * 1e6); };
 // The opening screen (js/loader.js) stays until all parts are made, or until the visitor presses "Start now". While it is there, nothing waits for a calm moment.
 const boot = $('boot'), LD = window.__load, count = {}, PIECES = { basic: 10, earth: 10, craft: 38, launch: 4 }, timing = window.__parts = {}; let loading = !window.__manual && !!LD;
 function letIn(quick) { if (!loading) return; LD.finish(quick, () => { loading = false; }); }
@@ -159,7 +166,7 @@ const made = new Set(), needOf = sc => ['sun', ...(NEED[sc?.id] ?? [])], missing
 let working = true, stirred = -1e9, matched = false; const stir = () => { stirred = performance.now(); };
 for (const n of ['wheel', 'pointerdown', 'keydown', 'touchmove']) addEventListener(n, stir, { passive: true, capture: true }); document.addEventListener('scroll', stir, { passive: true, capture: true });
 // Between two pieces: the next one waits while somebody scrolls, turns the picture or watches a film, but not if the place on the screen needs it.
-async function piece(name) { if (MANUAL) return; count[name] = (count[name] ?? 0) + 1; if (name !== 'sun') LD?.at(name, Math.min(0.97, count[name] / PIECES[name])); await breathe(); const calm = () => loading || performance.now() - stirred > 400 && !story && !tour?.on && !ptr.size && !flightBusy; while (!calm() && !(!flightAt && !story && missing(cur).includes(name))) await nap(120); }
+async function piece(name) { if (MANUAL) return; count[name] = (count[name] ?? 0) + 1; if (name !== 'sun') LD?.at(name, Math.min(0.97, count[name] / PIECES[name])); await breathe(); const calm = () => loading || performance.now() - stirred > (level > 2 ? 2000 : 400) && !story && !tour?.on && !ptr.size && !flightBusy; while (!calm() && !(!flightAt && !story && missing(cur).includes(name))) await nap(120); }
 const compiled = o => MANUAL ? null : Promise.race([renderer.compileAsync(o, camera, scene), nap(15000)]).catch(console.warn);
 // Draws new things once, a few at a time, into a picture that nobody sees. So their textures and shapes are on the graphics card before they are needed.
 let dark = null; const eye = new THREE.PerspectiveCamera(60, 1, 0.05, 1e13); eye.layers.set(5);
@@ -179,7 +186,7 @@ const MAKE = {
     const o = { sunGain: 1, coronaGain: 1, wind: 1, loops: 1, photons: 0 }; ctx.exposure = 1; for (const [mode, cutaway] of [['euv304', 0], ['white', 0], ['euv304', 1]]) { await piece('sun'); W.sun.update(ctx, { ...o, mode, cutaway }); await compiled(W.sun.object3D); if (mode === 'euv304' && !cutaway) made.add('sun'); }
   },
   async basic() { for (const o of [W.gravity, W.template, W.beams, W.balance, W.swarm]) await rehearse('basic', o.object3D); for (const o of [W.template.orbit, W.swarm.stream]) await rehearse('basic', o); },
-  async earth() { const m = await import('./earth.js'); await piece('earth'); const e = m.createEarth(THREE, { base: './img/', cloudSize: phone ? 2048 : 4096 }); const moon = m.createMoon?.(THREE); while (nearHold.children.length) e.object3D.add(nearHold.children[0]);
+  async earth() { const m = await import('./earth.js'); await piece('earth'); const e = m.createEarth(THREE, { base: './img/', cloudSize: quality ? 4096 : 2048 }); const moon = m.createMoon?.(THREE); while (nearHold.children.length) e.object3D.add(nearHold.children[0]);
     if (!MANUAL) { await Promise.race([e.ready, nap(20000)]); await piece('earth'); e.prepare(renderer); await rehearse('earth', e.object3D); if (moon) await rehearse('earth', moon.object3D); } W.earth = e; scene.add(e.object3D); if (moon) { W.moon = moon; scene.add(moon.object3D); } },
   async craft() {
     const m = await import('./craft.js'), near = await import('./craft-near.js'), q = { quality }, rest = () => piece('craft'); await rest();
@@ -198,13 +205,14 @@ const MAKE = {
 let nearPics = null; const nearHold = new THREE.Group(), LAST = ['basic', 'earth', 'craft', 'launch'];            // things that belong beside the Earth wait here until the Earth is made
 async function make(name) { if (made.has(name)) return; const t0 = performance.now(); LD?.at(name, 0.01); if (name === 'launch') await make('earth'); try { await MAKE[name](); } catch (e) { console.error(name, e); } made.add(name); LD?.done(name); timing[name] = [Math.round(performance.now() - t0), count[name] ?? 0]; }
 const nextPart = () => (flightAt ? null : missing(cur).find(n => n !== 'sun')) ?? LAST.find(n => !made.has(n));
-async function makeAll() { await make('sun'); for (let n; (n = nextPart());) await make(n); if (loading) { await Promise.race([Promise.all([import('../flight/launch.js'), import('./story.js'), import('./story-ask.js')]), nap(8000)]).catch(console.warn); for (let i = 0; i < 40 && !matched && !document.hidden; i++) await nap(100); letIn(); } working = false; window.__ready = true; wantField(); }
+async function enter() { for (let i = 0; i < 40 && !matched && !document.hidden; i++) await nap(100); letIn(); }     // a slow device lets the visitor in before the craft is made; the craft follows while nobody scrolls
+async function makeAll() { await make('sun'); for (let n; (n = nextPart());) { if (loading && level > 2 && n === 'craft' && made.has('earth')) await enter(); await make(n); } if (loading) { await Promise.race([Promise.all([import('../flight/launch.js'), import('./story.js'), import('./story-ask.js')]), nap(8000)]).catch(console.warn); await enter(); } working = false; window.__ready = true; wantField(); }
 async function wantField() { while (!made.has('field')) { const n = missing(cur)[0]; if (n) { working = true; await make(n); working = false; } await nap(200); } }      // the ground station is large and few people go there: it is made on request
 // Measure this device once, on the first real picture, so that the first seconds are already smooth.
 async function match() {
   matched = true; const gl = renderer.getContext(), dot = new Uint8Array(4), ms = []; stepCamera(0.016); frameSubject(0);
   for (let i = 0; i < 4; i++) { const t = performance.now(); update(2 + i * 0.016, 0.016); render(i); gl.readPixels(0, 0, 1, 1, gl.RGBA, gl.UNSIGNED_BYTE, dot); ms.push(performance.now() - t); await breathe(); }
-  const t = Math.min(...ms.slice(1)); if (t > 11) resize(clamp(Math.sqrt(11 / t), 0.5, 1));
+  const t = Math.min(...ms.slice(1)), a = share(level); if (want) return; let L = level; while (L < 5 && t * share(L) / a > (L > 2 ? 22 : 12)) L++; if (L !== level) setLevel(L);
 }
 // Shows the picture when the place has its parts, and one line of text when it has not.
 const hold = Object.assign(document.createElement('p'), { id: 'hold', hidden: true, textContent: 'Getting this place ready' }); hold.setAttribute('role', 'status'); document.body.append(hold); let held = !MANUAL, heldAt = 0, matching = false; if (held) canvas.style.visibility = 'hidden';
@@ -317,10 +325,11 @@ const ui = {
 };
 world.travelling = () => !!travel; world.ui = ui; world.cam = cam; world.go = go; world.setDist = (d, w = 2.4) => { aim.dist = clamp(d, cam.min, cam.max); aim.w = w; if (reduced) cam.dist = aim.dist; }; world.putDist = d => { cam.dist = aim.dist = clamp(d, cam.min, cam.max); aim.v = 0; }; world.aimDist = () => aim.dist;
 
-function resize(scale) {
-  const w = innerWidth, h = innerHeight; px = Math.min(devicePixelRatio || 1, quality ? 1.75 : 1.5) * (scale ?? resize.k ?? 1); resize.k = scale ?? resize.k ?? 1;
+function setLevel(L) { level = L; window.__level = L; resize(); }
+function resize() {
+  const w = innerWidth, h = innerHeight; px = window.__manual ? Math.min(devicePixelRatio || 1, quality ? 1.75 : 1.5) : Math.sqrt(pixels(level) / (w * h)); window.__level = level;
   renderer.setPixelRatio(1); renderer.setSize(Math.round(w * px), Math.round(h * px), false); camera.aspect = w / h; ctx.width = Math.round(w * px); ctx.height = Math.round(h * px);
-  post.size(ctx.width, ctx.height, quality ? 4 : 0);
+  post.size(ctx.width, ctx.height, quality ? LEVEL[level][2] : 0, level > 2);
 }
 // Keep the subject in the part of the window that the panel leaves free.
 const off = { x: 0, y: 0, top: 1e9, right: 0 };
@@ -330,7 +339,7 @@ function frameSubject(rdt) {
   off.top = r.height ? r.top : 1e9; off.right = r.right; off.x = mix(off.x, tx, k); off.y = mix(off.y, ty, k);
   camera.setViewOffset(ctx.width, ctx.height, off.x * ctx.width, off.y * ctx.height, ctx.width, ctx.height);
 }
-function render(seed) { camera.updateProjectionMatrix(); focal = ctx.height / 2 / Math.tan(camera.fov * Math.PI / 360); renderer.info.reset(); post.render(scene, camera, cam.ex, seed % 64); }
+function render(seed) { camera.updateProjectionMatrix(); focal = ctx.height / 2 / Math.tan(camera.fov * Math.PI / 360); renderer.info.reset(); W.sun?.draw(camera, ctx.width, ctx.height, LEVEL[level][0]); post.render(scene, camera, cam.ex, seed % 64); }
 
 let pinch = 0;
 const zoom = f => { if (!travel) { aim.dist = clamp(aim.dist * f, cam.min, cam.max); aim.w = 9; aim.rest = 0; } };
@@ -347,17 +356,17 @@ addEventListener('resize', () => scenes.length && resize());
 // A step is { n, place, plan, story, view }. place is null on the start page and 'tour' in the presentation. If a frame blocks the history, everything else still works.
 let step0 = null, popping = false, coming = 0;
 const nowAt = () => ({ place: !intro.hidden ? null : tour?.on ? 'tour' : wanted, plan: !$('plan').hidden, story: !$('story').hidden, view: views().some(v => v.isOpen) }), views = () => [...globalThis.__arcViews ?? []], same = (a, b) => !!a && !!b && a.place === b.place && !a.plan === !b.plan && !a.story === !b.story && !a.view === !b.view;
-const hashOf = a => '#' + (a.place === null ? 'introduction' : a.place === 'tour' ? 'introduction' : a.place), write = (how, a) => { try { history[how](a, '', hashOf(a)); } catch {} };
+let filmAt = 'story'; const hashOf = a => a.story ? '#introduction/video' + (filmAt === 'story' ? '' : '/' + filmAt) : '#' + (a.place === null ? 'introduction' : a.place === 'tour' ? 'introduction' : a.place), write = (how, a) => { try { history[how](a, '', hashOf(a)); } catch {} };
 function keep() { if (booting || !step0 || popping || coming) return; coming = 1; queueMicrotask(() => { coming = 0; const a = nowAt(), b = step0; if (popping || same(a, b)) return;
   const shut = a.place === b.place && (a.plan < b.plan || a.story < b.story || !a.view && b.view) && !(a.plan > b.plan || a.story > b.story || a.view && !b.view) || b.place === 'tour' && a.place === null;
   if (shut && b.n > 0) { step0 = { ...a, n: b.n - 1 }; popping = true; setTimeout(settle, 700); try { history.back(); } catch { settle(); } return; }     // closed with its own button: go back one step, so that no empty steps stay behind
   if (shut) { step0 = { ...a, n: b.n }; write('replaceState', step0); return; }
   if (!same(history.state, b)) write('replaceState', b); step0 = { ...a, n: b.n + 1 }; write('pushState', step0); }); }
 function settle() { if (!popping) return; popping = false; const a = nowAt(); step0 = { ...a, n: history.state?.n ?? step0.n }; if (!same(history.state, a)) write('replaceState', step0); }
-addEventListener('popstate', e => { if (booting || !step0) return; if (popping) return settle(); let t = e.state; if (!t || !('place' in t)) { const h = location.hash.slice(1); t = h === 'introduction' || !h ? { place: null } : scenes.some(s => s.id === h) ? { place: h } : h === 'simple' ? { ...nowAt(), story: true } : null; if (!t) return; }
+addEventListener('popstate', e => { if (booting || !step0) return; if (popping) return settle(); let t = e.state; if (!t || !('place' in t)) { const h = location.hash.slice(1); t = h === 'introduction' || !h ? { place: null } : scenes.some(s => s.id === h) ? { place: h } : FILM.test(h) ? { ...nowAt(), story: true } : null; if (!t) return; }
   popping = true; if (!t.view) views().forEach(v => v.isOpen && v.close()); if (!t.story) asked = 0; if (!t.story && story) $('story').querySelector('[data-a=close]')?.click(); if (!t.plan && !$('plan').hidden) $('closePlan').click();
   if (t.place === null || t.place === 'tour') { if (tour?.on) tour.stop(); else if (intro.hidden) openIntro(); } else { if (tour?.on) tour.stop(); if (!intro.hidden) closeIntro(); if (wanted !== t.place) goId(t.place); }
-  if (t.plan && $('plan').hidden) openPlan(); if (t.story && !story) openSimple().catch(console.error); step0 = { ...nowAt(), plan: !!t.plan, story: !!t.story, view: !!t.view, n: t.n ?? step0.n + 1 }; setTimeout(settle, 60); });
+  if (t.plan && $('plan').hidden) openPlan(); if (t.story && !story) openSimple(FILM.exec(location.hash)?.[1]).catch(console.error); step0 = { ...nowAt(), plan: !!t.plan, story: !!t.story, view: !!t.view, n: t.n ?? step0.n + 1 }; setTimeout(settle, 60); });
 canvas.addEventListener('webglcontextlost', e => { e.preventDefault(); fail('The graphics context was lost. Reload the page to continue.'); });
 
 // The simple version is an animated picture book that covers the scene; the 3D view rests meanwhile.
@@ -380,19 +389,21 @@ const goId = id => { const i = scenes.findIndex(s => s.id === id); if (i >= 0) g
 $('home').onclick = openIntro; nameInputs($('sheet')); nameInputs(intro);
 let asked = 0;                                                            // a second press while the film still loads must not open two films; Back while it loads cancels it
 async function openSimple(which) {
-  if (story || asked) return; const me = asked = ++openSimple.n; try { const json = n => fetch(new URL(`../data/${n}.json`, import.meta.url)).then(r => r.ok ? r.json() : {}).catch(() => ({})); const [m, ask, data, voice] = await Promise.all([import('./story.js'), import('./story-ask.js'), json('questions'), json('voice')]); if (asked !== me) return; const id = /^(money|all|\d+)$/.test(which) ? which : 'story', film = id === 'money' ? { ...(await import('./story-money.js')).default } : id === 'story' ? undefined : ask.askFilm(data, id), list = data.groups.flatMap(g => g.items), next = ask.NEXT[id].map(n => ({ id: String(n), title: n === 'story' ? 'The simple story: what is Arc One?' : n === 'money' ? 'Who pays for it?' : list[n].q }));
-  if (asked !== me) return; $('story').hidden = false; document.body.classList.add('reading'); story = m.openStory($('story'), { film, next, thumb: ask.thumb, voice, onPick: n => openSimple(n).catch(console.error), reduced, onClose: () => { story = null; $('story').hidden = true; $('story').replaceChildren(); document.body.classList.remove('reading'); keep(); $('openStory').focus(); } }); keep(); } finally { if (asked === me) asked = 0; }
-} openSimple.n = 0;
+  if (story || asked) return; const me = asked = ++openSimple.n; try { const f = await import('./film.js'); if (asked !== me) return; const s = await f.openFilm($('story'), which, { ready: () => asked === me && (filmAt = f.filmId(which), true), reduced, onPick: n => openSimple(n).catch(console.error), onClose: () => { story = null; $('story').hidden = true; $('story').replaceChildren(); document.body.classList.remove('reading'); keep(); $('openStory').focus(); } });
+    if (s) { story = s; document.body.classList.add('reading'); keep(); } } finally { if (asked === me) asked = 0; }
+} openSimple.n = 0; const FILM = /^#?(?:simple|introduction\/video)(?:\/(\w+))?$/;
 world.openSimple = w => openSimple(w).catch(console.error);
 $('openStory').onclick = () => openSimple().catch(e => { console.error(e); fail('The simple story could not be loaded.'); });
-if (location.hash === '#simple') openSimple().catch(console.error);
-let slow = 0, pace = 0.016, tries = [], fixed = false;
+if (FILM.test(location.hash)) openSimple(FILM.exec(location.hash)[1]).catch(console.error);
+let pace = 0.016, tries = [], fixed = !!want, due = 0, owed = 0, seen = 0, since = 0, late = 0, rest = 0;
+// Every second: are the pictures late? Then go down one level or more. If two steps down did not help, the picture was not the reason: take it back and draw 30 a second, evenly.
+function judge(ms) {
+  if (document.hidden || travel || fixed || booting || working || ms - due > 3000) { seen = 0; since = ms; return; } seen++; if (ms - since < 900) return; const mean = (ms - since) / seen, most = LEVEL[level][3] > 20 ? 42 : 22; seen = 0; since = ms;
+  if (mean < most) { late = 0; return; } if (++late < 2 && mean < most * 2.5) return; late = 0; tries.push([level, mean]); const was = tries.at(-3);
+  if (was && mean > was[1] * 0.93) { fixed = true; if (mean > 28) rest = 33; setLevel(was[0]); } else if (level < 5) setLevel(Math.min(5, level + (mean > most * 3 ? 3 : mean > most * 1.8 ? 2 : 1))); else fixed = true; }
 function frame(ms) {
-  const raw = Math.min(0.1, (ms - last) / 1000 || 0.016); last = ms; pace = mix(pace, raw, raw > 0.09 ? 1 : 0.22); const rdt = pace; frameMs = mix(frameMs, raw * 1000, 0.06);   // even steps: one late frame must not make the motion lurch
-  if (!document.hidden && !travel && !fixed && !booting && !working) { if (frameMs > 20.5) { if (++slow > 50 && resize.k > 0.5) { slow = 0; tries.push([resize.k, frameMs]);
-      if (tries.length > 2 && frameMs > tries.at(-3)[1] * 0.93) { fixed = true; resize(tries.at(-3)[0]); }     // fewer pixels did not help: the display itself is slower, so keep the sharp picture
-      else resize(resize.k * 0.86); } } else slow = 0; }
-  syncFlight(); if (!intro.hidden) tour?.scroll(rdt); else tour?.tick(rdt); const wait = holding(); if (!covered() && !wait) { frameSubject(rdt); update(ms / 1000, rdt); render(ms); } requestAnimationFrame(frame);
+  const raw = Math.min(0.1, (ms - last) / 1000 || 0.016); last = ms; pace = mix(pace, raw, raw > 0.09 ? 1 : 0.22); const rdt = pace; owed = Math.min(0.1, owed + rdt);   // even steps: one late frame must not make the motion lurch
+  syncFlight(); if (!intro.hidden) tour?.scroll(rdt); else tour?.tick(rdt); const wait = holding(); if (!covered() && !wait && ms - due >= Math.max(rest, LEVEL[level][3]) - 5) { judge(ms); due = ms; const d = owed; owed = 0; frameSubject(d); update(ms / 1000, d); render(ms); } requestAnimationFrame(frame);
 }
 function start() {
   $('rail').replaceChildren(...bar().map((s, i) => { const b = Object.assign(document.createElement('button'), { type: 'button', textContent: s.short }); b.onclick = () => { if (s === cur && s.flight) flightAt = flightWas = undefined; go(i); }; return b; })); dragbar($('rail'), { cls: 'dbrail' });
@@ -401,6 +412,6 @@ function start() {
   if (!window.__manual) requestAnimationFrame(frame);
 }
 // Used by the project's own render tests: draws a chosen scene at a chosen time without the animation loop.
-window.__sim = { syncFlight, get flight() { return flight; }, film(sec, dt = 1 / 30) { this.clock ??= 100; for (let k = 0, n = Math.round(sec / dt); k < n; k++) { this.clock += dt; tour?.on && tour.tick(dt); frameSubject(dt); update(this.clock, dt); } render(Math.round(this.clock * 60)); renderer.getContext().finish(); }, step(n) { for (let k = 0; k < n; k++) { tour?.scroll(0.1); travel && (travel.k = Math.min(1, travel.k + 0.2)); stepCamera(0.1); } hudT = 0; frameSubject(0); update(performance.now() / 1000, 0.05); render(1); renderer.getContext().finish(); }, closeIntro, openIntro, get tour() { return tour; }, S, W, M, world, cam, go, get scenes() { return scenes; }, get travel() { return travel; }, shot(i, set = {}, n = 2) { W.sun?.finish?.(quality); go(i, true); travel = null; for (const k in glide) { S[k] = glide[k].b; delete glide[k]; } Object.assign(S, set.S ?? {}); if (set.dist) world.putDist(set.dist); if (set.drag) { drag = set.drag; aim.az = drag.az; aim.el = drag.el; } for (let k = 0; k < n; k++) { cam.ex = typeof cur.exposure === 'function' ? cur.exposure(cam.dist, S) : cur.exposure; cam.sunGain = typeof cur.sunGain === 'function' ? cur.sunGain(cam.dist, S) : cur.sunGain; cam.coronaGain = cur.coronaGain ?? 1; hudT = 0; frameSubject(0); update(10 + k * 0.016, 0.016); render(k); } renderer.getContext().finish(); return renderer.info.render; }, renderer, camera };
+window.__sim = { get level() { return [level, quality, +power.toFixed(1)]; }, setLevel, syncFlight, get flight() { return flight; }, film(sec, dt = 1 / 30) { this.clock ??= 100; for (let k = 0, n = Math.round(sec / dt); k < n; k++) { this.clock += dt; tour?.on && tour.tick(dt); frameSubject(dt); update(this.clock, dt); } render(Math.round(this.clock * 60)); renderer.getContext().finish(); }, step(n) { for (let k = 0; k < n; k++) { tour?.scroll(0.1); travel && (travel.k = Math.min(1, travel.k + 0.2)); stepCamera(0.1); } hudT = 0; frameSubject(0); update(performance.now() / 1000, 0.05); render(1); renderer.getContext().finish(); }, closeIntro, openIntro, get tour() { return tour; }, S, W, M, world, cam, go, get scenes() { return scenes; }, get travel() { return travel; }, shot(i, set = {}, n = 2) { W.sun?.finish?.(quality); go(i, true); travel = null; for (const k in glide) { S[k] = glide[k].b; delete glide[k]; } Object.assign(S, set.S ?? {}); if (set.dist) world.putDist(set.dist); if (set.drag) { drag = set.drag; aim.az = drag.az; aim.el = drag.el; } for (let k = 0; k < n; k++) { cam.ex = typeof cur.exposure === 'function' ? cur.exposure(cam.dist, S) : cur.exposure; cam.sunGain = typeof cur.sunGain === 'function' ? cur.sunGain(cam.dist, S) : cur.sunGain; cam.coronaGain = cur.coronaGain ?? 1; hudT = 0; frameSubject(0); update(10 + k * 0.016, 0.016); render(k); } renderer.getContext().finish(); return renderer.info.render; }, renderer, camera };
 const openPlan = initPlan(world, await isTeam()); $('openAsk').onclick = () => openPlan('Big questions');
 load().then(() => MANUAL ? window.__ready = true : makeAll()).catch(e => { console.error(e); document.body.classList.remove('booting'); LD?.finish(true, () => { loading = false; }); fail('The simulator could not start: ' + e.message); window.__ready = 'error'; });

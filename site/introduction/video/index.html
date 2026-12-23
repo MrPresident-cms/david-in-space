@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>What is a Dyson swarm? The film in 2 minutes</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="A drawn film of 2 minutes, with voice: why one giant shell around the Sun would fall apart, and how we would start with one piece.">
+<link rel="canonical" href="https://davidinspace.com/introduction/video">
+<meta property="og:type" content="video.other">
+<meta property="og:url" content="https://davidinspace.com/introduction/video">
+<meta property="og:title" content="What is a Dyson swarm? The film in 2 minutes">
+<meta property="og:description" content="Why one giant shell around the Sun would fall apart, and how we would start with one piece.">
+<meta property="og:image" content="https://davidinspace.com/img/film-preview.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://davidinspace.com/img/film-preview.jpg">
+<link rel="icon" href="../../img/icon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600&family=Saira+Semi+Condensed:wght@500;600&display=swap">
+<link rel="modulepreload" href="../../js/film.js"><link rel="modulepreload" href="../../js/story.js"><link rel="modulepreload" href="../../js/story-ask.js"><link rel="modulepreload" href="../../js/story-money.js"><link rel="modulepreload" href="../../js/model.js">
+<style>html,body{margin:0;height:100%;background:#0c0a2c;color:#fff6df;font:500 18px/1.5 "Saira Semi Condensed","Arial Narrow",sans-serif}#film{position:fixed;inset:0}#wait{position:fixed;inset:0;display:grid;place-content:center;text-align:center;margin:0;padding:24px}#wait a{color:inherit}</style>
+</head>
+<body>
+<p id="wait" role="status">Loading the film</p>
+<main id="film"></main>
+<noscript><p>The film needs JavaScript. <a href="../../">Go to Arc One</a></p></noscript>
+<script type="module">
+const host = document.getElementById('film'), wait = document.getElementById('wait'), site = new URL('../../', location.href).href; let picked = 0;
+async function play(id) {
+  try { const { openFilm } = await import('../../js/film.js'); window.__film = await openFilm(host, id, { site, onPick: n => { picked++; history.replaceState(null, '', n === 'story' ? location.pathname : '#' + n); play(n); }, onClose: () => { const at = picked; setTimeout(() => { if (picked === at) location.href = site; }); } }); wait.hidden = true; wait.style.display = 'none'; }
+  catch (e) { console.error(e); wait.innerHTML = `The film could not be loaded. <a href="${site}">Go to Arc One</a>`; }
+}
+play(location.hash.slice(1));
+</script>
+</body>
+</html>
