@@ -1,12 +1,13 @@
 name: I have an idea
 description: One sentence is enough. Strange ideas are welcome.
+labels: [idea]
 body:
   - type: input
     id: f0
     attributes:
-      label: "Which problem? For example P-04"
+      label: "What is it about? A topic, or a problem number like P-04"
     validations:
-      required: true
+      required: false
   - type: textarea
     id: f1
     attributes:

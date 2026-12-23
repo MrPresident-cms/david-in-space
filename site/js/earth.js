@@ -262,7 +262,7 @@ export function createEarth(THREE, { base = './img/', steps = 16, cloudSize = 40
   const mk = (frag, extra) => { const m = new THREE.Mesh(geo, new THREE.ShaderMaterial({ uniforms: U, vertexShader: VERT, fragmentShader: frag, defines: { STEPS: steps }, side: THREE.BackSide, toneMapped: false, ...extra })); m.frustumCulled = false; object3D.add(m); return m; };
   const ground = mk(GROUND); ground.name = 'earth-ground';
   // The beach around the launch pad is only calculated while the rocket stands there. It makes the program much longer.
-  const plain = ground.material, beach = plain.clone(); beach.uniforms = U; beach.defines = { ...plain.defines, SITE: 1 };
+  const plain = ground.material, beach = new THREE.ShaderMaterial({ uniforms: U, vertexShader: VERT, fragmentShader: GROUND, defines: { STEPS: steps, SITE: 1 }, side: THREE.BackSide, toneMapped: false });
   const site2 = on => { ground.material = on ? beach : plain; }, beachMesh = () => { const m = new THREE.Mesh(geo, beach); m.frustumCulled = false; return m; };
   const sky = mk(SKY, { transparent: true, depthWrite: false, blending: THREE.CustomBlending, blendSrc: THREE.OneFactor, blendDst: THREE.OneMinusSrcAlphaFactor }); sky.renderOrder = 50; sky.name = 'earth-sky';
 
