@@ -120,6 +120,7 @@ float occlude(vec3 g){ float sh=1.; for(int i=0;i<4 + ZERO;i++){ if(uOccB[i].w<=
 
 const GROUND = HEAD + /* glsl */`
 float D_GGX(float nh,float a){ float k=nh*nh*(a*a-1.)+1.; return a*a/(3.14159265*k*k); }
+#ifdef SITE
 // the few kilometres around the pad: x east, y north, z up, metres
 vec3 siteGround(vec3 g,float px,out float sea,out float rough,out float e){
   vec2 p=g.xy; float w=px; rough=1.;
@@ -153,6 +154,7 @@ vec3 siteGround(vec3 g,float px,out float sea,out float rough,out float e){
 vec3 waves(vec2 p,float w){ // ripples from three noise bands, in metres
   vec2 g=vec2(0.); float a=1.,l=38.; vec2 dir=vec2(1.,.45); for(int i=0;i<6 + ZERO;i++){ float k=1.-smoothstep(.2,.6,w/l); if(k<=0.)break; vec3 q=vec3((p-dir*uTime*sqrt(1.56*l)*.5)/l*vec2(1.,.55),uTime*.22+float(i)*7.); float e=.12;
     float c=gnoise(q); g+=a*k*vec2(gnoise(q+vec3(e,0,0))-c,gnoise(q+vec3(0,e,0))-c)/e; l*=.46; a*=.92; dir=vec2(dir.x*.8-dir.y*.6,dir.x*.6+dir.y*.8); } return vec3(-g*.085,1.); }
+#endif
 
 void main(){
   Ray r=setup(); float s=shell(r,0.,false); vec3 n=normalize(r.o+r.d*(s==NONE?0.:s)); vec3 g=normalize(vec3(n.xy,n.z*AB));
@@ -173,12 +175,14 @@ void main(){
   // open sea: deep water is nearly black-blue, shelves a little lighter
   float shelf=smoothstep(.02,.16,day.b); vec3 water=mix(vec3(.003,.010,.024),vec3(.007,.034,.058),shelf*.8);
   vec3 alb=mix(land,water,sea); float a=.24; vec3 Ng=g; float occ=1., near=0.; vec3 glow=vec3(0.);
+#ifdef SITE
   if(uSite>.5 && t<4.5e5){ vec3 e=uCamSite+uToSite*(r.dW*t); float R=length(e.xy); near=1.-smoothstep(9000.,26000.,R);
     if(near>0.){ float sz,rg,ed; vec3 col=siteGround(e,px,sz,rg,ed); alb=mix(alb,mix(col,vec3(.010,.032,.040),sz),near); sea=mix(sea,sz,near); a=mix(a,.11,near); rough=mix(1.,rg,near);
       if(sz>0.){ vec3 wv=waves(e.xy,px); vec3 ns=normalize(wv); vec3 east=normalize(vec3(-g.y,g.x,0.)), nor=cross(g,east); Ng=normalize(east*ns.x+nor*ns.y+g*ns.z);
         float br=smoothstep(-20.,10.,ed)*smoothstep(150.,30.,ed), fo=smoothstep(.12,.42,fbmF(vec3((e.xy-vec2(uTime*1.6,0.))/vec2(16.,60.),uTime*.05),px/16.,6)+.22*br*sin(ed*.11+uTime*.5)-.02)*br; alb=mix(alb,vec3(.7),fo*near*.85); }
       if(R<6000.) occ=occlude(vec3(e.xy,0.));
       if(uGlow.w>0.){ vec3 L=uGlow.xyz-vec3(e.xy,0.); float d2=dot(L,L)+uGlow.w*uGlow.w; glow=uGlowCol*max(0.,L.z/sqrt(d2))/d2*alb; } } }
+#endif
   // cloud shadow
   float hs=HC/max(.12,c0); vec3 ns=normalize(n+uSun*hs/RE*smoothstep(-.02,.1,c0)); float ksh=cloudMap(ns,dx,dy,max(px,2500.)), shade=(1.-.78*smoothstep(.08,.8,ksh))*occ;
   float nl=max(0.,dot(N,uSun)), nlg=max(0.,c0); float term=smoothstep(-.006,.012,c0);
@@ -257,6 +261,9 @@ export function createEarth(THREE, { base = './img/', steps = 16, cloudSize = 40
   const geo = new THREE.SphereGeometry((WGS.a + 1e5) * 1.006, 64, 40);
   const mk = (frag, extra) => { const m = new THREE.Mesh(geo, new THREE.ShaderMaterial({ uniforms: U, vertexShader: VERT, fragmentShader: frag, defines: { STEPS: steps }, side: THREE.BackSide, toneMapped: false, ...extra })); m.frustumCulled = false; object3D.add(m); return m; };
   const ground = mk(GROUND); ground.name = 'earth-ground';
+  // The beach around the launch pad is only calculated while the rocket stands there. It makes the program much longer.
+  const plain = ground.material, beach = plain.clone(); beach.uniforms = U; beach.defines = { ...plain.defines, SITE: 1 };
+  const site2 = on => { ground.material = on ? beach : plain; }, beachMesh = () => { const m = new THREE.Mesh(geo, beach); m.frustumCulled = false; return m; };
   const sky = mk(SKY, { transparent: true, depthWrite: false, blending: THREE.CustomBlending, blendSrc: THREE.OneFactor, blendDst: THREE.OneMinusSrcAlphaFactor }); sky.renderOrder = 50; sky.name = 'earth-sky';
 
   // The cloud map was painted once with the code above (CLOUD_BAKE) and is kept as a picture. Painting it on every visitor's computer took 13 seconds. If the picture is missing, it is painted after all.
@@ -279,7 +286,7 @@ export function createEarth(THREE, { base = './img/', steps = 16, cloudSize = 40
   const m4 = new THREE.Matrix4();
 
   const api = {
-    object3D, ground, sky, uniforms: U, prepare, siteFrame, ecefToLocal, localToEcef, solarHour, cloudTexture: cloudRT.texture, sunDir: [1, 0, 0],
+    object3D, ground, sky, uniforms: U, prepare, showSite: site2, beachMesh, siteFrame, ecefToLocal, localToEcef, solarHour, cloudTexture: cloudRT.texture, sunDir: [1, 0, 0],
     ready: Promise.all(waits).then(r => r.every(Boolean)),
     // shadows of tall things at the launch site: up to 4 capsules {base:[e,n,u], axis:[e,n,u], length, radius}
     setSiteShadows(list) { for (let i = 0; i < 4; i++) { const o = list[i]; if (o) { U.uOccA.value[i].set(...o.base, o.length); U.uOccB.value[i].set(...o.axis, o.radius); } else U.uOccB.value[i].w = 0; } },

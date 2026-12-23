@@ -158,7 +158,7 @@ let level = want ? clamp(+want | 0, 0, 5) : power > 60 ? 5 : power > 25 ? 4 : po
 // The opening screen (js/loader.js) stays until all parts are made, or until the visitor presses "Start now". While it is there, nothing waits for a calm moment.
 const boot = $('boot'), LD = window.__load, count = {}, PIECES = { basic: 10, earth: 10, craft: 38, launch: 4 }, timing = window.__parts = {}; let loading = !window.__manual && !!LD;
 function letIn(quick) { if (!loading) return; LD.finish(quick, () => { loading = false; }); }
-const breathe = () => new Promise(r => document.hidden ? setTimeout(r, 4) : requestAnimationFrame(() => r()));
+const breathe = () => new Promise(r => { if (document.hidden) return setTimeout(r, 4); requestAnimationFrame(() => r()); setTimeout(r, 60); });     // a covered window gets one picture a second: do not wait for it
 // The visitor may start as soon as the page itself is there (window.__open). The 3D parts are made afterwards, one small piece at a time, the ones that are needed first come first.
 // A place whose parts are missing says so, and only that place. When all parts are there, window.__ready is true.
 const MANUAL = !!window.__manual, nap = ms => new Promise(r => setTimeout(r, ms)), NEED = { launch: ['launch', 'earth'], deployment: ['craft'], power: ['earth', 'craft'], control: ['craft'], steward: ['craft', 'earth'], flight: ['craft'], first: ['earth'], arc: ['earth'], sphere: ['earth'], balance: ['earth'], field: ['earth', 'craft', 'field'] };
@@ -201,7 +201,7 @@ const MAKE = {
       room.object3D.add(adam.object3D); room.setDelay?.(world.delay()); await rest(); await rehearse('craft', room.object3D); Object.assign(W, { room, adam }); room.object3D.visible = false; scene.add(room.object3D); await rest(); }
     const relay = m.createRelay?.(THREE); if (relay) { relay.object3D.scale.setScalar(1 / 3); await rehearse('craft', relay.object3D); relay.object3D.visible = false; W.relay = relay; scene.add(relay.object3D); }      // the model of the relay is 3 km wide, the relay of today 1 km
   },
-  async launch() { const m = await import('./launch.js'); await piece('launch'); const l = m.createLaunchAsync ? await m.createLaunchAsync(THREE, { earth: W.earth }) : m.createLaunch(THREE, { earth: W.earth }); await rehearse('launch', l.object3D); l.object3D.visible = false; W.launch = l; scene.add(l.object3D); scenes.forEach(s => s.ready?.(world)); },
+  async launch() { const m = await import('./launch.js'), beach = compiled(W.earth.beachMesh()); await piece('launch'); const l = m.createLaunchAsync ? await m.createLaunchAsync(THREE, { earth: W.earth }) : m.createLaunch(THREE, { earth: W.earth }); await rehearse('launch', l.object3D); await beach; l.object3D.visible = false; W.launch = l; scene.add(l.object3D); scenes.forEach(s => s.ready?.(world)); },
   async field() { const m = await import('./craft.js'); await piece('field'); const f = m.createRectenna(THREE, { quality }); f.object3D.scale.setScalar(3.6 / 6.4); await rehearse('field', f.object3D); f.object3D.visible = false; W.field = f; scene.add(f.object3D); },
 };
 let nearPics = null; const nearHold = new THREE.Group(), LAST = ['basic', 'earth', 'craft', 'launch'];            // things that belong beside the Earth wait here until the Earth is made
@@ -214,7 +214,7 @@ async function wantField() { while (!made.has('field')) { const n = missing(cur)
 async function match() {
   matched = true; const gl = renderer.getContext(), dot = new Uint8Array(4), ms = []; stepCamera(0.016); frameSubject(0);
   for (let i = 0; i < 4; i++) { const t = performance.now(); update(2 + i * 0.016, 0.016); render(i); gl.readPixels(0, 0, 1, 1, gl.RGBA, gl.UNSIGNED_BYTE, dot); ms.push(performance.now() - t); await breathe(); }
-  const t = Math.min(...ms.slice(1)), a = share(level); if (want) return; let L = level; while (L < 5 && t * share(L) / a > (L > 2 ? 22 : 12)) L++; if (L !== level) setLevel(L);
+  const t = Math.min(...ms.slice(1)), a = share(level); if (want) return; let L = 0; while (L < 5 && t * share(L) / a > (L > 2 ? 22 : 12)) L++; if (L !== level) setLevel(L);
 }
 // Shows the picture when the place has its parts, and one line of text when it has not.
 const hold = Object.assign(document.createElement('p'), { id: 'hold', hidden: true, textContent: 'Getting this place ready' }); hold.setAttribute('role', 'status'); document.body.append(hold); let held = !MANUAL, heldAt = 0, matching = false; if (held) canvas.style.visibility = 'hidden';
@@ -253,7 +253,7 @@ function update(now, rdt) {
   if (W.earth) { W.earth.object3D.visible = dEarth < 2e11; if (W.earth.object3D.visible) { place(W.earth.object3D, E); W.earth.update(ctx, E); } }
   if (W.moon) { const on = dEarth < 6e10; W.moon.object3D.visible = on; if (on) { const p = world.moon(); place(W.moon.object3D, p); W.moon.update?.(ctx, p); } }
   const show = cur.show ?? {};
-  if (W.launch) { const on = !!show.launch || !!(travel?.from?.show?.launch && travel.k < 0.4); W.launch.object3D.visible = on; if (on) W.launch.update(ctx, S.launchT, E); }
+  if (W.launch) { const on = !!show.launch || !!(travel?.from?.show?.launch && travel.k < 0.4); W.launch.object3D.visible = on; W.earth?.showSite?.(on); if (on) W.launch.update(ctx, S.launchT, E); }
   if (W.craft) { const leo = !!show.deploying, p = world.hero(), on = V.len(V.sub(p, cam.pos)) < 3e6; W.craft.visible = on;
     if (on) { place(W.craft, p); W.craft.quaternion.copy(world.heroQuat()); if (W.rig) W.rig.visible = !leo && !!show.figure; W.leaf.setDeploy(leo ? S.deploy : 1); 
       const eye = V.norm(V.sub(cam.pos, cam.look)), out = V.norm(p); const shade = V.dot(eye, out) > -0.15; lamp.position.set(...V.norm(V.add(shade ? out : [0, 0, 0], V.add(V.mul(eye, 0.8), [0.1, 0.5, 0])))); lamp.intensity = shade ? 0.6 : 0.5; if (cam.dist < 1e4) fill.intensity = shade ? 0.05 : 0.3;
