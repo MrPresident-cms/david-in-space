@@ -638,21 +638,21 @@ const CSS = `
 .sv button:focus-visible{outline:3px solid #c2321c;outline-offset:3px}
 .sv-dots{display:flex;flex-wrap:wrap;justify-content:center;max-width:340px}
 .sv .sv-dots button{width:26px;height:28px}
-.sv-dots i{display:block;width:11px;height:11px;border-radius:50%;border:2px solid ${INK};transition:background .2s,transform .2s}
-.sv-dots .was i{background:#a8703c;border-color:#a8703c}
-.sv-dots [aria-current] i{background:${INK};transform:scale(1.35)}
+.sv-dots i{display:block;width:20px;height:6px;border-radius:3px;overflow:hidden;background:#1c165033;transition:height .15s}.sv-dots i::after{content:'';display:block;height:100%;background:${INK};transform:scaleX(var(--p,0));transform-origin:left}.sv .sv-dots button:hover i{height:10px}
+.sv-dots .was i::after{transform:none;background:#a8703c}
+.sv-dots [aria-current] i{height:10px}
 .sv-top{position:absolute;z-index:4;top:max(12px,env(safe-area-inset-top));right:max(12px,env(safe-area-inset-right));display:flex;gap:8px}
 .sv .sv-top button{height:44px;padding:0 16px;gap:8px;background:${PAPER}}
 .sv .sv-top button:hover{background:#fff0c4}
 .sv .sv-top button:focus-visible{outline-color:#fff}
-.sv .sv-top [aria-pressed=true]{background:${CORAL}}
+.sv .sv-top .sv-full{width:44px;padding:0}.sv .sv-say.off{background:none;box-shadow:inset 0 0 0 2px ${INK}8c}.sv .sv-say.off:hover{background:#f3bf6266}
+.sv-flash{position:absolute!important;z-index:5;left:50%;top:38%;translate:-50% -50%;display:flex;align-items:center;gap:10px;height:56px;padding:0 24px 0 18px;border-radius:28px;background:#0c0a2ce0;color:#fff6df;font:600 20px/1 "Saira Semi Condensed","Arial Narrow",sans-serif;opacity:0;pointer-events:none;transition:opacity .35s}.sv-flash.on{opacity:1;transition:none}.sv-flash svg{fill:currentColor}
 .sv [hidden]{display:none!important}
 .sv .sv-start{position:absolute;z-index:4;left:50%;top:50%;translate:-50% -50%;height:64px;padding:0 26px 0 20px;gap:10px;background:${PAPER};font-size:20px;white-space:nowrap}.sv .sv-start:active{translate:-50% -50%}
-.sv.touch .sv-page{touch-action:pan-y pinch-zoom}.sv.touch .sv-caps p{-webkit-user-select:none;user-select:none}.sv.touch .sv-dots{pointer-events:none;max-width:min(330px,100%)}.sv.touch .sv-dots button,.sv.touch.tall .sv-dots button{width:18px;height:18px}.sv.touch .sv-dots i{width:9px;height:9px}
+.sv.touch .sv-page{touch-action:pan-y pinch-zoom}.sv.touch .sv-caps p{-webkit-user-select:none;user-select:none}.sv.touch .sv-dots{pointer-events:none;max-width:min(330px,100%)}.sv.touch .sv-dots button,.sv.touch.tall .sv-dots button{width:18px;height:18px}.sv.touch .sv-dots i{width:14px;height:6px}
 .sv-live{position:absolute!important;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
 .sv.tall .sv-page{padding-top:6px}.sv.tall .sv-meta{display:block}.sv.tall .sv-meta p{margin:0;white-space:normal}
-.sv.tall .sv-meta span,.sv.tall .sv-say span{display:none}
-.sv.tall .sv-top .sv-say{width:44px;padding:0}
+.sv.tall .sv-meta span{display:none}@media(max-width:379px){.sv.tall .sv-rnd{width:44px;height:44px}.sv.tall .sv-play{width:60px;height:60px}.sv.tall .sv-btns{gap:7px}}
 .sv.tall .sv-row{grid-template-columns:minmax(0,1fr)}
 .sv.tall .sv-caps p{font-size:22px}
 .sv.tall .sv-dots button{width:28px}
@@ -665,11 +665,12 @@ const CSS = `
 .sv .sv-cards canvas{position:static;inset:auto;width:100%;height:auto;aspect-ratio:8/5;cursor:pointer}.sv-cards span{padding:10px 14px 13px;font:600 18px/1.25 "Saira Semi Condensed","Arial Narrow",sans-serif}
 .sv-src{margin:0;max-width:62ch;text-align:center;color:#fff6df;font:500 15px/1.5 "Saira Semi Condensed","Arial Narrow",sans-serif}.sv-src a{color:#fff6df}
 .sv .sv-again{height:44px;padding:0 18px;color:#fff6df;box-shadow:inset 0 0 0 1.5px #fff6df}
-.sv.tall .sv-next{align-content:start}.sv.tall .sv-cards{grid-template-columns:1fr;gap:10px}.sv.tall .sv-cards button{flex-direction:row;align-items:center}.sv.tall .sv-cards canvas{width:38%;flex:none}.sv.tall .sv-cards span{font-size:17px}.sv.low .sv-again,.sv.low .sv-say span{display:none}.sv.low .sv-top .sv-say{width:44px;padding:0}.sv.low .sv-next{gap:8px;padding:58px max(14px,env(safe-area-inset-right)) 10px max(14px,env(safe-area-inset-left))}.sv.low .sv-cards{grid-template-columns:repeat(3,minmax(0,200px))}.sv.low .sv-cards span{font-size:15px;line-height:1.15;padding:5px 10px 7px}.sv.low .sv-cards canvas{aspect-ratio:2/1;object-fit:cover}.sv.low .sv-next h2{font-size:20px}
+.sv.tall .sv-next{align-content:start}.sv.tall .sv-cards{grid-template-columns:1fr;gap:10px}.sv.tall .sv-cards button{flex-direction:row;align-items:center}.sv.tall .sv-cards canvas{width:38%;flex:none}.sv.tall .sv-cards span{font-size:17px}.sv.low .sv-again{display:none}.sv.low .sv-next{gap:8px;padding:58px max(14px,env(safe-area-inset-right)) 10px max(14px,env(safe-area-inset-left))}.sv.low .sv-cards{grid-template-columns:repeat(3,minmax(0,200px))}.sv.low .sv-cards span{font-size:15px;line-height:1.15;padding:5px 10px 7px}.sv.low .sv-cards canvas{aspect-ratio:2/1;object-fit:cover}.sv.low .sv-next h2{font-size:20px}
 @media (prefers-reduced-motion:reduce){.sv *{transition:none!important}}`;
-const ICON = { play: 'M7 4.5v15a1 1 0 0 0 1.5.9l12.6-7.5a1 1 0 0 0 0-1.8L8.500 3.600A1 1 0 0 0 7 4.500z', pause: 'M6 4h4.500v16H6zM13.500 4H18v16h-4.500z', back: 'M15.500 4.500 7 12l8.500 7.500 2-2.200L11.500 12l6-5.300z', next: 'M8.500 4.500 17 12l-8.500 7.500-2-2.200L12.500 12l-6-5.300z', replay: 'M12 5a7.500 7.500 0 1 1-7.200 5.400l2.600.8A4.800 4.800 0 1 0 12 7.700V11L5.800 6 12 1z', say: 'M3 9v6h4l6 5V4L7 9zM15.500 8a5 5 0 0 1 0 8v-2.500a2.600 2.600 0 0 0 0-3zM15.500 3.800a9 9 0 0 1 0 16.400v-2.300a6.900 6.900 0 0 0 0-11.800z' };
+const ICON = { play: 'M7 4.5v15a1 1 0 0 0 1.5.9l12.6-7.5a1 1 0 0 0 0-1.8L8.500 3.600A1 1 0 0 0 7 4.500z', pause: 'M6 4h4.500v16H6zM13.500 4H18v16h-4.500z', back: 'M15.500 4.500 7 12l8.500 7.500 2-2.200L11.500 12l6-5.300z', next: 'M8.500 4.500 17 12l-8.500 7.500-2-2.200L12.500 12l-6-5.300z', replay: 'M12 5a7.500 7.500 0 1 1-7.200 5.400l2.600.8A4.800 4.800 0 1 0 12 7.700V11L5.800 6 12 1z', mute: 'M3 9v6h4l6 5V4L7 9zM15.200 9.600l1.700-1.700 2.100 2.100 2.100-2.100 1.700 1.700-2.100 2.100 2.100 2.100-1.700 1.700-2.100-2.100-2.100 2.100-1.700-1.700 2.100-2.100z', full: 'M4 4h6v2.500H6.500V10H4zM14 4h6v6h-2.500V6.500H14zM4 14h2.500v3.500H10V20H4zM17.500 14H20v6h-6v-2.500h3.500z', shut: 'M6.200 4.400 12 10.200l5.800-5.800 1.800 1.800-5.800 5.800 5.800 5.800-1.800 1.800-5.800-5.800-5.800 5.800-1.800-1.800 5.800-5.800-5.800-5.800z', say: 'M3 9v6h4l6 5V4L7 9zM15.500 8a5 5 0 0 1 0 8v-2.500a2.600 2.600 0 0 0 0-3zM15.500 3.800a9 9 0 0 1 0 16.400v-2.300a6.900 6.900 0 0 0 0-11.800z' };
 const icon = (n, s) => `<svg width="${s}" height="${s}" viewBox="0 0 24 24" aria-hidden="true"><path d="${ICON[n]}"/></svg>`;
 
+let quiet = false;                                                         // the visitor turned the voice off. It stays off for the next film, until the page is loaded again
 export function openStory(container, { onClose, onPick, voice = {}, reduced = matchMedia('(prefers-reduced-motion: reduce)').matches, film, next = film?.next ?? [], thumb = film?.thumb } = {}) {
   const SC = film?.scenes ?? SCENES, PT = film?.parts ?? PART, HEAD = SC.flatMap((s, i) => s.sub ? [] : [i]);
   const el = document.createElement('div'), before = document.activeElement, last = SC.length - 1;
@@ -679,14 +680,14 @@ export function openStory(container, { onClose, onPick, voice = {}, reduced = ma
 <div class="sv-page"><svg viewBox="0 0 1000 14" preserveAspectRatio="none" aria-hidden="true"><path fill="${PAPER}" d="${edge}"/></svg>
 <div class="sv-meta"><p class="sv-part"></p><p class="sv-note"></p></div>
 <div class="sv-row"><div class="sv-caps">${SC.map(s => `<p aria-hidden="true">${s.text}</p>`).join('')}</div>
-<div class="sv-ctl"><div class="sv-btns"><button type="button" class="sv-rnd" data-a="replay" aria-label="Start again" title="Start again">${icon('replay', 24)}</button><button type="button" class="sv-rnd" data-a="back" aria-label="Back" title="Back">${icon('back', 26)}</button><button type="button" class="sv-play" data-a="play"></button><button type="button" class="sv-rnd" data-a="next" aria-label="Next" title="Next">${icon('next', 26)}</button></div>
+<div class="sv-ctl"><div class="sv-btns"><button type="button" class="sv-rnd" data-a="replay" aria-label="Start again" title="Start again">${icon('replay', 24)}</button><button type="button" class="sv-rnd" data-a="back" aria-label="Back" title="Back">${icon('back', 26)}</button><button type="button" class="sv-play" data-a="play"></button><button type="button" class="sv-rnd" data-a="next" aria-label="Next" title="Next">${icon('next', 26)}</button><button type="button" class="sv-rnd sv-say" data-a="say" hidden></button></div>
 <div class="sv-dots" role="group" aria-label="Scenes">${HEAD.map((i, k) => `<button type="button" data-i="${i}" aria-label="Scene ${k + 1} of ${HEAD.length}"><i></i></button>`).join('')}</div></div></div></div>
 <canvas class="sv-grain" aria-hidden="true"></canvas>
-<div class="sv-top"><button type="button" class="sv-say" data-a="say" aria-label="Read aloud" title="Read aloud" aria-pressed="false" hidden>${icon('say', 22)}<span>Read aloud</span></button><button type="button" data-a="close">Close</button></div><div class="sv-live" aria-live="polite"></div>`;
+<div class="sv-top"><button type="button" class="sv-full" data-a="full" aria-label="Full screen" title="Full screen" hidden>${icon('full', 20)}</button><button type="button" data-a="close">${icon('shut', 16)}<span>Close</span></button></div><div class="sv-flash" aria-hidden="true"></div><div class="sv-live" aria-live="polite"></div>`;
   container.appendChild(el);
   const $ = s => el.querySelector(s), cv = $('.sv-paint'), g = cv.getContext('2d', { alpha: false }), btn = a => $(`[data-a=${a}]`), caps = [...el.querySelectorAll('.sv-caps p')], dots = [...el.querySelectorAll('.sv-dots button')];
   const isReduced = () => typeof reduced === 'function' ? reduced() : !!reduced, still = isReduced(), touch = matchMedia('(pointer: coarse)').matches;
-  let i = 0, t = 0, clock = 40, playing = !still && !touch, started = !touch, muted = false, ended = false, closed = false, raf = 0, prev = 0, scale = 1, A, B, paint, slow = 0, frames = 0;
+  let i = 0, t = 0, clock = 40, free = !touch && (navigator.userActivation?.hasBeenActive ?? true), playing = !still && free, started = free || still, ended = false, closed = false, raf = 0, prev = 0, scale = 1, A, B, paint, slow = 0, frames = 0;
 
   function layout() {
     const w = el.clientWidth, h = el.clientHeight; if (!w || !h) return; el.classList.toggle('tall', w < 760 && h > w * .9); el.classList.toggle('low', h < 520);
@@ -699,16 +700,19 @@ export function openStory(container, { onClose, onPick, voice = {}, reduced = ma
   function draw() { if (!B || closed) return; g.setTransform(B.d * scale, 0, 0, B.d * scale, 0, 0); paint(i, still || !started ? SC[i].still : min(t, SC[i].dur), clock); }
 
   // Read aloud: a recorded voice when there is one, otherwise the most natural voice this browser has.
-  const synth = window.speechSynthesis; let aloud = false, talking = false, talkEnd = 0, ac = null, node = null; const tape = {}; // sound is decoded here, so it also plays where a page may not use <audio>
+  const synth = window.speechSynthesis; let aloud = true, talking = false, talkEnd = 0, holdEnd = 0, ac = null, node = null, vol = null; const tape = {}; // sound is decoded here, so it also plays where a page may not use <audio>
   const clip = k => { const v = SC[k].voice ?? [film?.id ?? 'story', k], r = voice[v[0]]; return r?.cues?.[v[1]] ? { id: v[0], src: r.src, from: r.cues[v[1]][0], to: r.cues[v[1]][1] } : null; };
   const best = () => { const en = synth.getVoices().filter(v => /^en/i.test(v.lang)), rank = v => (/natural|neural|premium|enhanced|online/i.test(v.name) ? 8 : 0) + (/google/i.test(v.name) ? 5 : 0) + (/samantha|serena|daniel|karen|moira|ava|allison/i.test(v.name) ? 4 : 0) + (/GB|AU|IE/i.test(v.lang) ? 1 : 0) - (/microsoft (david|zira|mark|hazel|george|susan)(?!.*natural)/i.test(v.name) ? 2 : 0); return en.sort((a, b) => rank(b) - rank(a))[0]; };
-  const voices = () => { try { if (clip(0) || synth && synth.getVoices().length) btn('say').hidden = false; } catch {} };
+  const voices = () => { try { if (clip(0) || synth && synth.getVoices().length) btn('say').hidden = false; sound(); } catch {} };
   const hush = () => { try { synth?.cancel(); } catch {} if (node) { node.onended = null; try { node.stop(); } catch {} node = null; } talking = false; };
   const load = c => tape[c.id] ??= fetch(new URL('.' + c.src, import.meta.url)).then(r => { if (!r.ok) throw Error(r.status); return r.arrayBuffer(); }).then(b => ac.decodeAudioData(b));
   function speak() {
-    hush(); if (!aloud) return; const c = clip(i), at = i; talking = true; talkEnd = performance.now() + 25000;
-    if (c) { ac ??= new (window.AudioContext || window.webkitAudioContext)(); if (playing || !raf) ac.resume(); load(c).then(buf => { if (at !== i || !aloud || closed || node) return; node = ac.createBufferSource(); node.buffer = buf; node.connect(ac.destination); node.onended = () => { node = null; if (at === i) talking = false; }; node.start(0, c.from, c.to - c.from); talkEnd = performance.now() + (c.to - c.from) * 1000 + 4000; }).catch(e => { console.error(e); talking = false; }); return; }
-    if (!synth) { talking = false; return; } const u = new SpeechSynthesisUtterance(SC[i].text), v = best(); if (v) u.voice = v; u.lang = v ? v.lang : 'en-GB'; u.rate = .95; u.pitch = 1.03; u.onend = u.onerror = () => { if (at === i) talking = false; }; synth.speak(u); }
+    hush(); const c = clip(i), at = i; if (!aloud || !started || !c && quiet) return; talking = true; talkEnd = performance.now() + 25000; holdEnd = performance.now() + 2500;
+    if (c) { ac ??= new (window.AudioContext || window.webkitAudioContext)(); if (!vol) { vol = ac.createGain(); vol.connect(ac.destination); vol.gain.value = quiet ? 0 : 1; } if (playing || !raf) ac.resume(); load(c).then(buf => { if (at !== i || !aloud || closed || node) return; node = ac.createBufferSource(); node.buffer = buf; node.connect(vol); node.onended = () => { node = null; if (at === i) talking = false; }; holdEnd = 0; node.start(0, c.from, c.to - c.from); talkEnd = performance.now() + (c.to - c.from) * 1000 + 4000; }).catch(e => { console.error(e); talking = false; holdEnd = 0; }); return; }
+    holdEnd = 0; if (!synth) { talking = false; return; } const u = new SpeechSynthesisUtterance(SC[i].text), v = best(); if (v) u.voice = v; u.lang = v ? v.lang : 'en-GB'; u.rate = .95; u.pitch = 1.03; u.onend = u.onerror = () => { if (at === i) talking = false; }; synth.speak(u); }
+  // The voice goes on in silence when it is turned off, so it is at the right word when it comes back.
+  function sound() { const b = btn('say'), l = quiet ? 'Turn the voice on' : 'Turn the voice off'; b.innerHTML = icon(quiet ? 'mute' : 'say', 24); b.classList.toggle('off', quiet); b.setAttribute('aria-label', l); b.title = l + ' (M)'; }
+  let ft = 0; function flash(n, text) { const f = $('.sv-flash'); f.innerHTML = icon(n, 26) + text; f.classList.add('on'); clearTimeout(ft); ft = setTimeout(() => f.classList.remove('on'), 700); }
   // The end: three films that answer the next question.
   let stops = [], sheet = null;
   function more(on) {
@@ -720,18 +724,19 @@ export function openStory(container, { onClose, onPick, voice = {}, reduced = ma
 
   function ui() {
     const s = SC[i]; caps.forEach((p, k) => { p.classList.toggle('on', k === i); p.setAttribute('aria-hidden', k !== i); }); $('.sv-live').textContent = s.text; $('.sv-part').textContent = PT[s.part]; $('.sv-note').innerHTML = s.note + (s.more ? `<span>: ${s.more}</span>` : '');
-    const at = HEAD.findLastIndex(h => h <= i); dots.forEach((d, k) => { k === at ? d.setAttribute('aria-current', 'step') : d.removeAttribute('aria-current'); d.classList.toggle('was', k < at); }); btn('back').disabled = i === 0; btn('next').disabled = i === last; btns();
+    const at = HEAD.findLastIndex(h => h <= i); dots.forEach((d, k) => { k === at ? d.setAttribute('aria-current', 'step') : d.removeAttribute('aria-current'); d.classList.toggle('was', k < at); if (k > at) d.style.setProperty('--p', 0); }); btn('back').disabled = i === 0; btn('next').disabled = i === last; btns();
   }
   function btns() { const b = btn('play'), n = ended ? 'replay' : playing ? 'pause' : 'play', l = ended ? 'Play again' : playing ? 'Pause' : 'Play'; b.hidden = still; btn('start').hidden = still || started; if (b.dataset.n !== n) { b.dataset.n = n; b.innerHTML = icon(n, 34); } b.setAttribute('aria-label', l); b.title = l; }
   function go(k, from = 0) { more(false); i = clamp(k, 0, last); t = from; ended = false; ui(); speak(); if (still || !raf) draw(); wake(); }
   // On a phone nothing starts by itself. The first tap on Play starts the picture and the voice together, because a phone only allows sound after a tap.
-  function begin() { started = playing = true; if (touch && !muted && !btn('say').hidden) { aloud = true; btn('say').setAttribute('aria-pressed', true); try { navigator.audioSession.type = 'playback'; } catch {} } go(i); btns(); btn('play').focus({ preventScroll: true, focusVisible: !touch }); }
+  function begin() { started = playing = true; try { navigator.audioSession.type = 'playback'; } catch {} go(i); btns(); btn('play').focus({ preventScroll: true, focusVisible: !touch }); }
   function setPlay(p) { if (still) return; if (p && !started) return begin(); if (p && ended) { playing = true; go(0); return; } playing = p; if (aloud) { if (clip(i)) { p ? ac?.resume() : ac?.suspend(); } else try { p ? synth.resume() : synth.pause(); } catch {} } btns(); wake(); }
-  const act = { start: () => setPlay(true), play: () => setPlay(!playing || ended), back: () => go(i - 1, still ? 0 : 0), next: () => go(i + 1), replay: () => { if (!still && !started) { i = 0; return begin(); } if (!still) playing = true; go(0); btns(); if (aloud) ac?.resume(); }, close, say: () => { if (!still && !started) { muted = false; return begin(); } aloud = !aloud; muted = !aloud; btn('say').setAttribute('aria-pressed', aloud); speak(); } };
+  const act = { start: () => setPlay(true), play: () => setPlay(!playing || ended), back: () => go(i - 1, still ? 0 : 0), next: () => go(i + 1), replay: () => { if (!still && !started) { i = 0; return begin(); } if (!still) playing = true; go(0); btns(); if (aloud) ac?.resume(); }, close, full: () => { document.fullscreenElement ? document.exitFullscreen() : el.requestFullscreen?.().catch(() => {}); },
+    say: () => { quiet = !quiet; sound(); flash(quiet ? 'mute' : 'say', quiet ? 'Voice off' : 'Voice on'); if (!still && !started) { if (!quiet) begin(); return; } if (vol) vol.gain.setTargetAtTime(quiet ? 0 : 1, ac.currentTime, .03); else if (quiet) hush(); else speak(); if (!quiet && playing) ac?.resume(); } };
 
   function frame(ms) {
     raf = 0; if (closed) return; const dt = min(.05, max(0, (ms - (prev || ms)) / 1000)); const raw = ms - prev; prev = ms;
-    if (playing && !ended) { t += dt; clock += dt; if (t >= SC[i].dur && !(aloud && talking && performance.now() < talkEnd)) { if (i < last) { i++; t = 0; ui(); speak(); } else { ended = true; playing = false; btns(); more(true); } } }
+    if (playing && !ended) { if (!(aloud && talking && !node && performance.now() < holdEnd)) t += dt; clock += dt; dots[HEAD.findLastIndex(h => h <= i)]?.style.setProperty('--p', min(1, t / SC[i].dur).toFixed(3)); if (t >= SC[i].dur && !(aloud && talking && performance.now() < talkEnd)) { if (i < last) { i++; t = 0; ui(); speak(); } else { ended = true; playing = false; btns(); more(true); } } }
     else if (ended) clock += dt;                                       // the last picture stays alive
     draw();
     if (raw < 200 && ++frames > 20) { slow = mix(slow, raw, .05); if (slow > 24 && scale > .55) { scale *= .8; slow = 0; frames = 0; size(); draw(); } } // drop resolution on slow devices
@@ -742,10 +747,10 @@ export function openStory(container, { onClose, onPick, voice = {}, reduced = ma
   function key(e) {
     if (e.ctrlKey || e.metaKey || e.altKey) return; const k = e.key, onBtn = e.target.closest?.('button');
     if (k === 'Tab') { const f = [...el.querySelectorAll('button,.sv-src a')].filter(b => !b.disabled && b.offsetParent !== null); if (!f.length) return; const n = f.indexOf(document.activeElement); if (e.shiftKey ? n <= 0 : n === f.length - 1) { e.preventDefault(); f[e.shiftKey ? f.length - 1 : 0].focus(); } e.stopPropagation(); return; }
-    const m = { ArrowRight: 'next', ArrowLeft: 'back', PageDown: 'next', PageUp: 'back', Escape: 'close', Home: 'replay', k: 'play', r: 'say' }[k] || (k === ' ' && !onBtn ? 'play' : null);
+    const m = { ArrowRight: 'next', ArrowLeft: 'back', PageDown: 'next', PageUp: 'back', Escape: 'close', Home: 'replay', k: 'play', r: 'say', m: 'say', M: 'say', f: 'full' }[k] || (k === ' ' && !onBtn ? 'play' : null);
     e.stopPropagation(); if (!m) return; e.preventDefault(); if (m === 'next' && i === last || m === 'back' && i === 0 || m === 'say' && btn('say').hidden) return; act[m]();
   }
-  function click(e) { const b = e.target.closest('button'); if (!b) { if (e.target !== cv || swiped) return; const x = (e.clientX - el.getBoundingClientRect().left) / el.clientWidth; if (finger && (started || still) && (x < .22 || x > .78)) return turn(x < .5 ? -1 : 1); if (!still) act.play(); return; } if (b.dataset.next) { const id = b.dataset.next; close(); onPick(id); return; } if (b.dataset.i) go(+b.dataset.i); else act[b.dataset.a]?.(); if (b.disabled) (still ? btn('replay') : btn('play')).focus(); }
+  function click(e) { const b = e.target.closest('button'); if (!b) { if (e.target !== cv || swiped) return; const x = (e.clientX - el.getBoundingClientRect().left) / el.clientWidth; if (finger && (started || still) && (x < .22 || x > .78)) return turn(x < .5 ? -1 : 1); if (!still) { act.play(); if (!ended) flash(playing ? 'play' : 'pause', playing ? 'Play' : 'Pause'); } return; } if (b.dataset.next) { const id = b.dataset.next; close(); onPick(id); return; } if (b.dataset.i) go(+b.dataset.i); else act[b.dataset.a]?.(); if (b.disabled) (still ? btn('replay') : btn('play')).focus(); }
   function vis() { if (document.hidden) { if (playing) setPlay(false); else if (aloud) hush(); if (raf) cancelAnimationFrame(raf); raf = 0; } else wake(); } // stops, and waits for a new tap on Play
   const gone = () => { if (playing) setPlay(false); };
   // Touch: swipe for the next or the last scene. A tap on the right or left edge does the same, a tap in the middle is play or pause.
@@ -755,11 +760,11 @@ export function openStory(container, { onClose, onPick, voice = {}, reduced = ma
   const turn = d => { if (d > 0 ? i < last : i > 0) { d > 0 ? act.next() : act.back(); if (aloud && playing) ac?.resume(); } };
 
   let rt = 0; const ro = new ResizeObserver(() => { clearTimeout(rt); rt = setTimeout(layout, B ? 120 : 0); }); ro.observe($('.sv-art'));
-  btn('start').innerHTML = `${icon('play', 26)}Play with sound`; el.classList.toggle('touch', touch); el.addEventListener('pointerdown', press); el.addEventListener('pointerup', lift); el.addEventListener('pointercancel', () => { down = null; }); window.addEventListener('pagehide', gone);
+  btn('start').innerHTML = `${icon('play', 26)}Play with sound`; btn('full').hidden = !document.fullscreenEnabled || touch; el.classList.toggle('touch', touch); el.addEventListener('pointerdown', press); el.addEventListener('pointerup', lift); el.addEventListener('pointercancel', () => { down = null; }); window.addEventListener('pagehide', gone);
   el.addEventListener('click', click); window.addEventListener('keydown', key, true); document.addEventListener('visibilitychange', vis); voices(); synth?.addEventListener?.('voiceschanged', voices);
-  ui(); layout(); document.fonts?.ready.then(() => { if (!closed) layout(); }); (still ? btn('next') : started ? btn('play') : btn('start')).focus({ preventScroll: true, focusVisible: !touch }); wake();
+  ui(); layout(); document.fonts?.ready.then(() => { if (!closed) layout(); }); (still ? btn('next') : started ? btn('play') : btn('start')).focus({ preventScroll: true, focusVisible: !touch }); if (started) speak(); wake();
 
-  function close() { if (closed) return; closed = true; if (raf) cancelAnimationFrame(raf); clearTimeout(rt); ro.disconnect(); window.removeEventListener('keydown', key, true); document.removeEventListener('visibilitychange', vis); window.removeEventListener('pagehide', gone); synth?.removeEventListener?.('voiceschanged', voices); hush(); ac?.close(); more(false); el.remove(); before?.focus?.({ preventScroll: true }); onClose?.(); }
+  function close() { if (closed) return; closed = true; if (document.fullscreenElement === el) document.exitFullscreen().catch(() => {}); if (raf) cancelAnimationFrame(raf); clearTimeout(rt); ro.disconnect(); window.removeEventListener('keydown', key, true); document.removeEventListener('visibilitychange', vis); window.removeEventListener('pagehide', gone); synth?.removeEventListener?.('voiceschanged', voices); hush(); ac?.close(); more(false); el.remove(); before?.focus?.({ preventScroll: true }); onClose?.(); }
   // seek() is for tests: show scene k at time s and hold it.
   return { close, more, seek(k, s, c = 40) { playing = false; ended = false; i = k; t = s; clock = c + s; ui(); btns(); draw(); }, get state() { return { scene: i, t, playing, ended }; } };
 }
