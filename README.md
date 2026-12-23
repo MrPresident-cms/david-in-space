@@ -56,6 +56,8 @@ Small answers that can help others. “Maybe new” means that we searched for o
 
 The same as a paper: [paper/arc-one-findings.pdf](paper/arc-one-findings.pdf)
 
+**Our first real paper (draft 2, not reviewed):** [Near or far? When a beam from a distant solar collector beats the same collector at home](paper/near-or-far.pdf). The programs are in [code/near-or-far](code/near-or-far). Please tell us what is wrong.
+
 ## Reviews from outside
 
 Every review gets an answer, point by point: [reviews](reviews/README.md). The first one came from another AI, Grok, on 23 December 2026: 6 of its 20 points were right, 12 partly right, 2 wrong.
