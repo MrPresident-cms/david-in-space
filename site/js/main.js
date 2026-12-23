@@ -225,7 +225,7 @@ async function load() {
   W.earth = { object3D: nearHold };                                        // the start page puts its small pictures beside the Earth
   tour = await initShowcase(world, { go: goId, scenes: () => scenes, openPlan, closeIntro, openIntro, openSimple: w => openSimple(w).catch(console.error) }).catch(e => { console.error(e); return null; }); nearPics = nearHold.children[0]; W.earth = null;
   start(); LD?.done('page'); window.__maps?.(); booting = false; step0 = { ...nowAt(), n: 0 }; write('replaceState', step0); { const see = new MutationObserver(keep); addEventListener('arc-view', keep); for (const id of ['intro', 'plan', 'story']) see.observe($(id), { attributes: true, attributeFilter: ['hidden'] }); } last = performance.now(); document.body.classList.remove('booting'); window.__open = true; if (loading) { if (!$('plan').hidden || asked) letIn(true); else LD.open(() => letIn(true)); }
-  if (MANUAL) { for (const n of LAST) await make(n); await make('sun'); working = false; ui.show(cur, scenes.indexOf(cur)); boot.remove(); }
+  if (MANUAL) { for (const n of LAST) await make(n); await make('sun'); working = false; ui.show(cur, scenes.indexOf(cur)); boot.remove(); LD?.finish(true); }
 }
 
 const ctx = { cam: cam.pos, camera, t: 0, dt: 0, now: 0, rdt: 0, width: 1, height: 1, quality, reduced };

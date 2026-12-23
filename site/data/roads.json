@@ -4,11 +4,11 @@
  "why": [
   [
    "The Sun beats our own beam",
-   "The relay near the Earth stands in sunlight. That light is more than ten times stronger than the laser light of our first 24 collectors. So a few flat panels near the Earth would give more power than all 24. We worked this out for 16 films of 245 m, our old size: about 66 MW on the ground."
+   "The relay near the Earth stands in sunlight. That light is about 16 times stronger than the laser light of 24 collectors. So a flat panel at the place of the relay does more than all 24."
   ],
   [
    "More collectors do not repair it",
-   "One more film near the Earth gives about six times more power on the ground than one more collector of the same size at the balance point, if many fly together. The far place has only 2% more sunlight."
+   "The same 24 films near the Earth give about five times more power on the ground, by our sum 4 to 6 times. The far place has only 2% more sunlight."
   ],
   [
    "But the machine is still useful",
@@ -25,10 +25,10 @@
   ],
   [
    "B. Panels near the Earth first",
-   "The same film without laser, 16 of them (245 m, our old size), send radio waves to the ground",
-   "About 66 MW, by our sum",
-   "Simple, and much more power",
-   "It is a power station near the Earth, and not yet a swarm around the Sun. Others already plan such stations"
+   "The same 24 films, 36,000 km high, with a radio antenna on the back. They fly together as one plate of 1 km and send radio waves to the ground",
+   "About 58 MW, by our sum 48 to 72",
+   "Five times more power, and no laser",
+   "The antenna makes each film much heavier. It needs all 24 at once, because a small antenna cannot aim. Others already work on it, and it is not a swarm around the Sun"
   ],
   [
    "C. A storm ring",
@@ -70,6 +70,92 @@
   {
    "source": "IEEE Spectrum: the cost of computers in space",
    "url": "https://spectrum.ieee.org/orbital-data-centers"
+  },
+  {
+   "source": "NASA, Space-Based Solar Power, January 2024",
+   "url": "https://www.nasa.gov/wp-content/uploads/2024/01/otps-sbsp-report-final-tagged-approved-1-8-24-tagged-v2.pdf"
+  },
+  {
+   "source": "Caltech: a light panel with solar cells and antenna, 1.5 kg for each m² (abstract read)",
+   "url": "https://core.ac.uk/download/225541202.pdf"
+  },
+  {
+   "source": "Blue Origin: New Glenn 9x4, planned",
+   "url": "https://www.blueorigin.com/new-glenn/9x4"
+  },
+  {
+   "source": "Star Catcher: first flight in October 2026 (text of a search result read)",
+   "url": "https://www.worldfund.vc/knowledge/a-new-source-of-power-solar-from-space"
   }
- ]
+ ],
+ "compare": {
+  "title": "Near or far? The same 24 films, compared",
+  "lead": "We gave both roads the same film, 205 by 205 m, and the same planned rocket. Each number is the middle of 20,000 tries, with the range that holds 8 of 10 tries.",
+  "bars": [
+   [
+    "Far: 24 collectors and a relay",
+    11.9,
+    "11 to 12 MW"
+   ],
+   [
+    "Near: 24 films with an antenna",
+    58.3,
+    "48 to 72 MW"
+   ],
+   [
+    "Usual solar panels on the ground field that the near road needs",
+    91.6,
+    "75 to 108 MW"
+   ]
+  ],
+  "rows": [
+   [
+    "Power on the ground",
+    "12 MW",
+    "58 MW"
+   ],
+   [
+    "Weight in space",
+    "about 650 t, with the relay",
+    "about 760 t (500 to 1,180)"
+   ],
+   [
+    "Flights",
+    "about 45",
+    "about 56 (37 to 88)"
+   ],
+   [
+    "Power for each tonne",
+    "1",
+    "about 4 times more"
+   ],
+   [
+    "The first flight alone",
+    "tests film, booms and trip, sends no power",
+    "tests film and booms, sends no power"
+   ],
+   [
+    "Does it lead to a Dyson swarm?",
+    "yes",
+    "no, it stays near the Earth"
+   ],
+   [
+    "Who else does it?",
+    "nobody we know of",
+    "Star Catcher, Aetherflux, Caltech and NASA studies"
+   ],
+   [
+    "Biggest question",
+    "19 lasers in step, a hot mirror, one try to open",
+    "a light antenna: laboratory tiles weigh 1.5 kg for each m², our film weighs 0.04"
+   ]
+  ],
+  "result": [
+   "For power on the ground, near wins. By film and by weight.",
+   "But both lose against usual solar panels. The near road needs a ground field of about 10 km². Panels on that same field would give more power, without any rocket. NASA found the same direction in 2024: its two designs of 2,000 MW cost $0.61 and $1.59 for each kWh.",
+   "So power for the Earth is a weak reason for a small first swarm, on both roads.",
+   "The far road has one thing that the near road does not have: it can become a swarm around the Sun. Then its power must be used out there, for example to warn of solar storms or to compute."
+  ],
+  "proposal": "Our proposal, not decided: the first flights are the same on both roads. First a sheet of 10 m, at most 500 km high, so that it falls by itself when it dies. Then a larger one. Only after that we choose. And the far collector gets a job in space, not a beam to the Earth."
+ }
 }
