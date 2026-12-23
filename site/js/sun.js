@@ -6,6 +6,7 @@ import { R, ROT, CORONA_LIMB, blackbodyRGB, discRGB, interiorT, solarAxes, layer
 import { regionsAt } from './sun-field.js';
 import { bakeSteps } from './sun-bake.js';
 import { VERT, FRAG } from './sun-shader.js';
+import { loops } from './loops.js';
 import { createPlasma } from './sun-plasma.js';
 
 export const MODES = ['white', 'halpha', 'euv171', 'euv304'];
@@ -54,7 +55,7 @@ export function createSun(THREE, renderer) {
     const key = `${mode}|${q}|${cut}`; let m = mats.get(key);
     if (!m) {
       const f = x => x.toFixed(6), b0 = blackbodyRGB(C.sun.Teff);
-      m = new THREE.ShaderMaterial({ uniforms, vertexShader: VERT, fragmentShader: FRAG, toneMapped: false, depthTest: true, depthFunc: THREE.AlwaysDepth, depthWrite: true, blending: THREE.NoBlending, transparent: false,
+      m = new THREE.ShaderMaterial({ uniforms, vertexShader: VERT, fragmentShader: loops(FRAG), toneMapped: false, depthTest: true, depthFunc: THREE.AlwaysDepth, depthWrite: true, blending: THREE.NoBlending, transparent: false,
         defines: { MODE: mode, QUALITY: q, CUTAWAY: cut ? 1 : 0, NREG: q ? NR : 6, CSTEPS: [9, 15, 26][q], ESTEPS: [7, 11, 18][q], SPIC: [2, 3, 4][q],
           GMEAN: '0.425', RSUN: R.toFixed(1), CLIMB: f(CORONA_LIMB), BODY0: `vec3(${b0.map(f).join(', ')})` } });
       mats.set(key, m);

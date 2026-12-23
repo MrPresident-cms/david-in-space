@@ -12,6 +12,7 @@
 //  - hills are shaded about 6 times steeper than they are (uRelief)
 //  - clouds are generated, not today's weather, and the sky is kept mostly clear around the launch site
 import { C } from './model.js';
+import { loops } from './loops.js';
 import { WGS, OMEGA, geodetic, enu, spin, vec } from './ascent.js';
 const { add, mul, dot, len, unit, cross } = vec;
 const rad = Math.PI / 180, cosE = Math.cos(C.earth.tilt * rad), sinE = Math.sin(C.earth.tilt * rad);
@@ -259,10 +260,10 @@ export function createEarth(THREE, { base = './img/', steps = 16, cloudSize = 40
     uOccA: { value: v4s() }, uOccB: { value: v4s() }, uGlow: { value: new THREE.Vector4() }, uGlowCol: { value: new THREE.Color(0, 0, 0) },
   };
   const geo = new THREE.SphereGeometry((WGS.a + 1e5) * 1.006, 64, 40);
-  const mk = (frag, extra) => { const m = new THREE.Mesh(geo, new THREE.ShaderMaterial({ uniforms: U, vertexShader: VERT, fragmentShader: frag, defines: { STEPS: steps }, side: THREE.BackSide, toneMapped: false, ...extra })); m.frustumCulled = false; object3D.add(m); return m; };
+  const mk = (frag, extra) => { const m = new THREE.Mesh(geo, new THREE.ShaderMaterial({ uniforms: U, vertexShader: VERT, fragmentShader: loops(frag), defines: { STEPS: steps }, side: THREE.BackSide, toneMapped: false, ...extra })); m.frustumCulled = false; object3D.add(m); return m; };
   const ground = mk(GROUND); ground.name = 'earth-ground';
   // The beach around the launch pad is only calculated while the rocket stands there. It makes the program much longer.
-  const plain = ground.material, beach = new THREE.ShaderMaterial({ uniforms: U, vertexShader: VERT, fragmentShader: GROUND, defines: { STEPS: steps, SITE: 1 }, side: THREE.BackSide, toneMapped: false });
+  const plain = ground.material, beach = new THREE.ShaderMaterial({ uniforms: U, vertexShader: VERT, fragmentShader: loops(GROUND), defines: { STEPS: steps, SITE: 1 }, side: THREE.BackSide, toneMapped: false });
   const site2 = on => { ground.material = on ? beach : plain; }, beachMesh = () => { const m = new THREE.Mesh(geo, beach); m.frustumCulled = false; return m; };
   const sky = mk(SKY, { transparent: true, depthWrite: false, blending: THREE.CustomBlending, blendSrc: THREE.OneFactor, blendDst: THREE.OneMinusSrcAlphaFactor }); sky.renderOrder = 50; sky.name = 'earth-sky';
 
@@ -270,7 +271,7 @@ export function createEarth(THREE, { base = './img/', steps = 16, cloudSize = 40
   let baked = false, map = null, there = null; waits.push(new Promise(ok => { map = loader.load(base + (cloudSize > 2048 ? 'clouds.webp' : 'clouds-small.webp'), () => { there = true; ok(true); }, undefined, () => { there = false; ok(true); }); map.colorSpace = THREE.NoColorSpace; map.generateMipmaps = false; map.minFilter = THREE.LinearFilter; }));
   function prepare(renderer) {                 // runs by itself on the first frame if not called
     if (baked || there === null) return; baked = true;
-    const sc = new THREE.Scene(), cam = new THREE.OrthographicCamera(-1, 1, 1, -1, 0, 1), q = new THREE.Mesh(new THREE.PlaneGeometry(2, 2), new THREE.ShaderMaterial({ vertexShader: 'varying vec2 vUv; void main(){ vUv=uv; gl_Position=vec4(position.xy,0.,1.); }', fragmentShader: there ? 'varying vec2 vUv; uniform sampler2D t; void main(){ gl_FragColor=vec4(texture2D(t,vUv).r,0.,0.,1.); }' : CLOUD_BAKE, uniforms: { t: { value: map } }, depthTest: false, depthWrite: false, toneMapped: false }));
+    const sc = new THREE.Scene(), cam = new THREE.OrthographicCamera(-1, 1, 1, -1, 0, 1), q = new THREE.Mesh(new THREE.PlaneGeometry(2, 2), new THREE.ShaderMaterial({ vertexShader: 'varying vec2 vUv; void main(){ vUv=uv; gl_Position=vec4(position.xy,0.,1.); }', fragmentShader: there ? 'varying vec2 vUv; uniform sampler2D t; void main(){ gl_FragColor=vec4(texture2D(t,vUv).r,0.,0.,1.); }' : loops(CLOUD_BAKE), uniforms: { t: { value: map } }, depthTest: false, depthWrite: false, toneMapped: false }));
     q.frustumCulled = false; sc.add(q); const old = renderer.getRenderTarget(), ac = renderer.autoClear; renderer.autoClear = true; renderer.setRenderTarget(cloudRT); renderer.render(sc, cam); renderer.setRenderTarget(old); renderer.autoClear = ac; q.geometry.dispose(); q.material.dispose(); map.dispose();
   }
   ground.onBeforeRender = renderer => prepare(renderer);
@@ -339,7 +340,7 @@ void main(){ float fwd; vec3 dW=rayWorld(fwd), d=normalize(uToFixed*dW), o=uO; f
   float nl=max(0.,dot(N,uSun))*smoothstep(-.02,.03,dot(n,uSun)), nvv=max(.05,dot(N,-d)); float ph=dot(-d,uSun), opp=1.+.6*exp(-acos(clamp(ph,-1.,1.))*9.);
   float ls=2.*nl/(nl+nvv+1e-3); vec3 col=vec3(1.04,1.,.93)*alb*mix(nl,ls*.62,.7)*1.25*opp;     // Moon dust: flat disc, no limb darkening
   col+=vec3(.75,.9,1.15)*alb*uShine*max(0.,dot(N,uEarth)); gl_FragColor=vec4(col,1.); }`;
-  const mesh = new THREE.Mesh(new THREE.SphereGeometry(R * 1.012, 48, 32), new THREE.ShaderMaterial({ uniforms: U, vertexShader: VERT, fragmentShader: frag, side: THREE.BackSide, toneMapped: false })); mesh.frustumCulled = false; mesh.name = 'moon';
+  const mesh = new THREE.Mesh(new THREE.SphereGeometry(R * 1.012, 48, 32), new THREE.ShaderMaterial({ uniforms: U, vertexShader: VERT, fragmentShader: loops(frag), side: THREE.BackSide, toneMapped: false })); mesh.frustumCulled = false; mesh.name = 'moon';
   const object3D = new THREE.Group(); object3D.add(mesh); const m4 = new THREE.Matrix4();
   // circular orbit about Earth, 5.145 deg to the ecliptic; starting longitudes are the J2000 values
   const relPos = t => { const L = 218.316 * rad + 2 * Math.PI * t / period, node = 125.08 * rad - 2 * Math.PI * t / (6798.38 * 86400), u = L - node, a = C.moon.a, x = Math.cos(u), y = Math.sin(u) * Math.cos(inc), z = Math.sin(u) * Math.sin(inc), X = x * Math.cos(node) - y * Math.sin(node), Y = x * Math.sin(node) + y * Math.cos(node); return [a * X, a * z, -a * Y]; };

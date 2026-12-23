@@ -5,6 +5,7 @@
 //  field  : surroundings of a spot group, 300,000 km square: fibrils, plage, coverage, hot moss
 //  cube   : smooth noise over all directions, for large structure and the corona
 import { VARIANTS } from './sun-field.js';
+import { loops } from './loops.js';
 
 export const GRAN_TILE = 32e6, CHROMO_TILE = 240e6, SPOT_W = 120e6, SPOT_H = 60e6, FIELD_W = 300e6, GRAN_DT = 90;
 
@@ -151,7 +152,7 @@ export function* bakeSteps(THREE, renderer, quality) {
   const tri = new THREE.BufferGeometry().setAttribute('position', new THREE.BufferAttribute(new Float32Array([-1, -1, 0, 3, -1, 0, -1, 3, 0]), 3));
   const mesh = new THREE.Mesh(tri); mesh.frustumCulled = false; scene.add(mesh);
   const mk = (frag, uniforms = {}) => new THREE.ShaderMaterial({ depthTest: false, depthWrite: false, toneMapped: false, blending: THREE.NoBlending, uniforms,
-    vertexShader: 'varying vec2 vUv; void main(){ vUv = position.xy*0.5 + 0.5; gl_Position = vec4(position.xy, 0.0, 1.0); }', fragmentShader: frag });
+    vertexShader: 'varying vec2 vUv; void main(){ vUv = position.xy*0.5 + 0.5; gl_Position = vec4(position.xy, 0.0, 1.0); }', fragmentShader: loops(frag) });
   const aniso = Math.min(renderer.capabilities.getMaxAnisotropy(), quality ? 8 : 4), Rep = THREE.RepeatWrapping, Cl = THREE.ClampToEdgeWrapping;
   const opt = (format, wrap) => ({ format, type: THREE.UnsignedByteType, minFilter: THREE.LinearMipmapLinearFilter, magFilter: THREE.LinearFilter, wrapS: wrap, wrapT: wrap, depthBuffer: false, generateMipmaps: false, anisotropy: aniso });
   const arr = (w, h, n, format, wrap) => { const t = new THREE.WebGLArrayRenderTarget(w, h, n, opt(format, wrap)); Object.assign(t.texture, opt(format, wrap)); return t; };

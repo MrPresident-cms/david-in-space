@@ -1,4 +1,5 @@
 // Engine: floating origin, scene switching, light, exposure, input, interface.
+import { setLoops } from './loops.js';
 import * as THREE from '../vendor/three.module.min.js';
 import * as M from './model.js';
 import { V, slerp, zoomPath, dirFrom } from './camera.js';
@@ -26,7 +27,7 @@ let renderer;
 try {
   renderer = new THREE.WebGLRenderer({ canvas, antialias: false, logarithmicDepthBuffer: true, powerPreference: 'high-performance', preserveDrawingBuffer: false });
 } catch (e) { fail('This simulator requires WebGL 2, which this browser does not provide.'); throw e; }
-renderer.debug.checkShaderErrors = !!window.__manual;      /* asking for errors makes the page wait for the graphics card; the render tests still ask */ renderer.autoClear = false; renderer.info.autoReset = false; renderer.outputColorSpace = THREE.LinearSRGBColorSpace; renderer.toneMapping = THREE.NoToneMapping;
+setLoops(renderer.getContext()); renderer.debug.checkShaderErrors = !!window.__manual;      /* asking for errors makes the page wait for the graphics card; the render tests still ask */ renderer.autoClear = false; renderer.info.autoReset = false; renderer.outputColorSpace = THREE.LinearSRGBColorSpace; renderer.toneMapping = THREE.NoToneMapping;
 
 const scene = new THREE.Scene(), camera = new THREE.PerspectiveCamera(40, 1, 0.05, 1e13);
 const sunLight = new THREE.DirectionalLight(0xffffff, Math.PI), fill = new THREE.HemisphereLight(0x8fb3ff, 0x223044, 0.02);
