@@ -2,7 +2,7 @@ Arc One
 
 The whole research file in one document
 
-42 chapters. 23 December 2026.
+44 chapters. 23 December 2026.
 
 Please read this first. This is a concept study made with AI specialists. Nothing in it has been built or tested, and no engineer has checked it. The drawings are in a second document, the design book.
 
@@ -40,23 +40,25 @@ People
 Power and space
 27. Relay station
 28. Ground station
-29. Transmission and storage
-30. Full sphere
-31. Radiation and durability
-32. Impacts and recovery
+29. Four ways home
+30. Rocks, dust and junk
+31. Transmission and storage
+32. Full sphere
+33. Radiation and durability
+34. Impacts and recovery
 Money and law
-33. Business
-34. Politics and law
+35. Business
+36. Politics and law
 Safety
-35. Safety
-36. AI review board
+37. Safety
+38. AI review board
 Research
-37. Sources
-38. All data
-39. Original analysis
-40. Knowledge library
-41. History
-42. Glossary
+39. Sources
+40. All data
+41. Original analysis
+42. Knowledge library
+43. History
+44. Glossary
 
 Start here
 
@@ -5526,9 +5528,9 @@ Power and space
 28. Ground station
 Ground station
 
-A wide, light net catches the weak beam and turns it into electricity. Grass and sheep can stay below it.
+A wide, light net in the desert catches the weak beam and turns it into electricity. Our example place is an empty plateau in Saudi Arabia. Nobody there has been asked.
 
-3.2 x 5.2 km
+3.1 x 3.5 km
 half of the beam, it keeps 72% of the power
 9 MW
 on average over a year
@@ -5543,17 +5545,49 @@ How it works
 A net catches the wave. Small aluminium antennas on thin film, 13 mm in front of a wire mat.
 A diode turns it into direct current. 16 antennas feed one diode.
 Rows feed inverters. As in a solar park, up to the 110 kV grid.
-Light and rain fall through. Grass and sheep below. About 80% of the light in June.
+Light falls through. About 80% of the light in June reaches the ground.
+Why a desert?
+
+It needs 35% less land than a field in Europe, and it takes no farmland.
+
+What	Europe, 45° north	Saudi desert, 24.5° north
+Size	3.2 x 5.2 km	3.1 x 3.5 km
+Land	16.4 km²	10.7 km²
+Average power	8.7 MW	8.6 MW
+Price	316 million euro	329 million euro
+Worst enemy	ice and wind	wind, dew with dust, strong sunlight
+
+The relay stands higher in the sky there, so the beam falls steeper and makes a rounder spot. The nets need stronger steel, because the wind has free run.
+
+And a sandstorm?
+
+The beam goes through dust that stops half of the sunlight.
+
+In a storm with 600 m of sight the beam loses 0.5 to 6%. The two ways to calculate it do not agree yet.
+In a wall of dust with 50 m of sight it loses 3 to 36%, for minutes to hours.
+Dry dust on the net does almost nothing. Dust with dew makes a crust, and nobody has measured that.
+Would Saudi Arabia want it?
+
+They have talked about space solar power before, but not with us.
+
+In January 2023 a British minister and the head of the Saudi space commission talked about paying for it together. The new city NEOM and the firm Space Solar were named. We found no result after that.
+The hard part: solar power by day costs only 10 to 13 euro for each MWh there. Ours would cost 430, without the relay and the rockets.
+As a test place it is good. As a power plant it can not win today.
+
+British government, January 2023
+Saudi solar prices of 2025, TaiyangNews
+Our sums: relay/desert.py
+
 Is it better than solar panels?
 
-No. Panels make the same energy on 26 times less land.
+No. Panels make the same energy on 31 times less land.
 
 What	Average power	Land	Price
-Our half field with its relay	8.7 MW	16.4 km²	US$2.8 to 19 billion
-Solar panels that make the same in a year	8.7 MW	0.63 km²	about US$53 million
-The same land full of solar panels	225 MW	16.4 km²	about US$1.4 billion
+Our half field with its relay	8.6 MW	10.7 km²	US$2.8 to 19 billion
+Solar panels that make the same in a year	8.6 MW	0.34 km²	about US$20 million (guess)
+The same land full of solar panels	269 MW	10.7 km²	about US$0.6 billion (guess)
 
-The beam also comes at night and in winter. Panels need a battery for that.
+The beam also comes at night and in winter. Panels need a battery for that: 49 to 54 euro for each MWh, day and night.
 
 Shopping list
 
@@ -5649,7 +5683,115 @@ Thin film that lives through 25 years of sun and hail.
 
 Power and space
 
-29. Transmission and storage
+29. Four ways home
+Four ways to bring the light home
+
+Every collector has its own beam. The question is where 5,000 of them should go. David drew three ways and asked for a fourth.
+
+A
+one relay: burns at 460 °C
+B
+halfway station: 0.12 GW
+C
+209 relays: 1.8 GW
+D
+ring of panels: 5.3 GW
+
+Try all four in 3D
+
+Way	Power on the ground, average	Why
+A. All on one relay	none	5,000 beams are 23 times as strong as sunlight. The film dies above 125 °C
+B. A station halfway	0.12 GW	The beams hit better, 1.5 times. But light to electricity and back to light keeps only 22%. And nothing can stand still there: it goes round the Earth in 75 days
+C. Many relays round the Earth	1.8 GW	24 collectors for each relay. Four fifths come from the relays’ own cells
+D. Only relay panels, a ring near the Earth	5.3 GW	The same 6,900 rocket flights as C. No laser at all
+What we learn
+
+One rocket with a relay panel brings 11 times more power to the ground than one rocket with a far collector.
+
+For power on the Earth: build D.
+Far collectors should use their light where they are. On board they have 125 times more power than what reaches a socket. Computers can work there and send home only answers.
+If light must come home from far away, C is right and B is not.
+Storing the light on the way?
+
+It does not help. The Sun never sets at the balance point, so there is nothing to wait for. Batteries belong on the ground, where the beam pauses twice a day.
+
+What we left out
+D needs 764 relays and as many fields. There may not be enough room in the ring or on the ground.
+All relays have parts that must still be invented.
+A mirror halfway, without turning light into electricity, would lose less. It would have to be hundreds of metres wide and almost perfectly flat. We do not plan it.
+
+Our sums: relay/cloud.py
+
+Power and space
+
+30. Rocks, dust and junk
+Rocks, dust and junk
+
+Small hits come every day, and the design lives with them. Large ones are very rare, because space is empty and the film is thin.
+
+12
+grains of sand size cross each laser beam every second
+1 in 1.3 billion
+parts of the light is lost to dust
+35
+hits of 1 mm or more on one collector each year
+1.2 million
+pieces of junk above 1 cm fly round the Earth
+
+See a rock cross the beam
+
+Who gets hit, and how often?
+
+A hole stays a hole, and the rest goes on working.
+
+What	1 mm or more	1 cm or more	10 cm or more	What happens
+One collector
+205 m, 1.5 million km away
+	35 a year	once in 240 years	almost never	A small hole. The cells around it are cut off, the others work on
+Relay
+616 m, 36,000 km up
+	320 a year	once in 27 years	almost never by rocks. Junk: see below	Two hits a year go through a boom. Nobody has tested if it holds
+All 24 collectors	850 a year	once in 10 years	almost never	We lose a little film, not a collector
+Does it stop the laser?
+
+No, not in a way that you could measure.
+
+Dust: all grains on the whole way take less than a billionth of the light.
+A stone of 1 cm close to the laser frame: a shade of 6 millionths, for 0.2 thousandths of a second. It gets 0.004 °C warmer.
+A rock of 10 m in front of the relay: 0.03% of the light, for 0.03 seconds.
+The guide signal has the same short gaps. The computer must not switch off for a gap of less than a tenth of a second. That is a new rule for the software.
+Another collector or a satellite in the beam is worse. Right at the frame the light is 200 times as strong as sunlight. So no collector may fly in front of another one.
+Junk around the Earth
+
+It matters for the ride and for the relay, not for the collectors.
+
+The ride up: a folded collector crosses the crowded zone in 11 minutes. A hit by something above 10 cm: 1 in 110 million. The film must never open there.
+The relay: dead satellites drift through its ring. We count about 1,500, a guess. If the plate stood still, one would hit it about once in 60 years. It swings up and down by 1,440 km each day, so it is out of the crowded lane most of the time: about once in 3,000 years.
+But it crosses the lane twice a day. There it needs a timetable with the owners of all working satellites. Nobody has agreed to that.
+Where the collectors stand there is no junk, only dust and stones.
+Do we make junk ourselves?
+
+Yes, if something dies in the wrong place. This is the larger danger.
+
+A dead relay crosses the lane of others twice a day for 40 years and more. It carries 80 kg of argon to leave.
+If a collector dies just after the push away from the Earth, 5 to 16 of 100 fall back within 100 years. Not solved.
+Dead collectors at the balance point drift away towards the Sun, if they tumble.
+What we do not know
+What a stone does to a boom under load.
+If a tear in the film really stops at the next rib.
+Rocks between 1 cm and 10 m: our numbers can be wrong by a factor of 3.
+Streams of dust from comets are not counted.
+Sources
+
+Dust and stones: European standard ECSS-E-ST-10-04C, section 10.2.4
+Junk above 1 cm: ESA Space Environment Report 2025
+Our sums: relay/cloud.py
+
+The long study of our first plan
+
+Power and space
+
+31. Transmission and storage
 The plan today
 The way of the power
 
@@ -5881,7 +6023,7 @@ In simple wordsLight goes to a station near the Earth. The station sends radio w
 
 Power and space
 
-30. Full sphere
+32. Full sphere
 What the full sphere would need, 2.13 times as far from the Sun as we are
 
 This is the last step of the ladder. Nobody plans it now.
@@ -5997,7 +6139,7 @@ In simple wordsWe can try to make one leaf. The whole tree is far, far away.
 
 Power and space
 
-31. Radiation and durability
+33. Radiation and durability
 The plan today
 More light on the film
 
@@ -6216,7 +6358,7 @@ In simple wordsSunlight makes the power, and it also slowly wears the film out.
 
 Power and space
 
-32. Impacts and recovery
+34. Impacts and recovery
 The plan today
 Dust
 
@@ -6505,7 +6647,7 @@ In simple wordsSmall stones will make holes. That is fine, if a hole stays a hol
 
 Money and law
 
-33. Business
+35. Business
 Selling power to Earth does not pay for the swarm
 
 We did this sum for our first plan: 110,088 large collectors in ten years. Sales would cover at most about a third of the cost, before interest. Solar with batteries on the ground is cheaper. The new small steps do not earn much either: the first 24 collectors would sell power for about US$8 to 16 million a year. So the first steps are research. The public pays for them, or they do not happen.
@@ -6776,7 +6918,7 @@ This is information for discussion, not investment advice.
 
 Money and law
 
-34. Politics and law
+36. Politics and law
 Permission is as hard as engineering
 
 Space law does not forbid a solar power swarm, but no office can approve the whole thing. It needs a state that watches over it, a permit for radio waves, a shared duty to pay for damage, and a new agreement on who controls the beams. Nobody can promise when that agreement comes.
@@ -6967,7 +7109,7 @@ Launches, sky brightness and atmospheric change affect people whose governments 
 
 Safety
 
-35. Safety
+37. Safety
 What could go wrong
 
 25 things that could go wrong, and what we would do. Each number in the grid is one row of the table below. Higher up means worse. Further right means more likely. Red boxes are the worst. We gave the scores ourselves, before any protection. The small names, such as “Chief safety engineer”, are roles. AI specialists filled them, no real people. Nobody has tested the protections yet.
@@ -7172,7 +7314,7 @@ Correct the path early. If a boom sticks, turn back 2 m, wait for warmth and try
 
 Safety
 
-36. AI review board
+38. AI review board
 Design review board, made of AI reviewers
 
 No human expert sat on this board. Its members are AI reviewers who had no part in the design. They ask the difficult questions, answer them, and may overturn a decision.
@@ -7697,7 +7839,7 @@ Microwave rear face developed in parallel	Made	It is the only fallback if the op
 
 Research
 
-37. Sources
+39. Sources
 Do not take our word for it
 
 Every figure in the tables carries a label that says where it comes from. A careful reader should doubt the assumptions first.
@@ -8033,7 +8175,7 @@ Star Catcher: first flight in October 2026 (text of a search result read) worldf
 
 Research
 
-38. All data
+40. All data
 Engineering data
 
 Every figure is marked as sourced, calculated, assumed or unverified. Figures about collectors, rockets and power belong to our first plan (700 m). The new collector is in the design book. Figures about the Sun do not change.
@@ -8466,7 +8608,7 @@ Equatorial relay orbit, around 90 days a year (calculation of the AI review boar
 
 Research
 
-39. Original analysis
+41. Original analysis
 What we worked out ourselves
 
 14 small results. Each one starts with a question and one answer. Move the sliders and see what changes. The formula comes last, and every word in it is explained. No human expert has checked them yet, so each card also says how to prove us wrong.
@@ -8546,11 +8688,10 @@ Think of a motorway that ends in one narrow bridge. More lanes before the bridge
 
 Try it
 Lasers in the frameSolar cellsHeat the cooling can carry, today = 100
-Power on the ground from one new collector (MW)
+Power on the ground (%, a new collector of today = 100)
 0
-0.2
-0.4
-0.6
+50
+100
 75
 80
 85
@@ -8821,10 +8962,10 @@ A new collector is like a car that is never driven at full speed. At the start 1
 
 Try it
 Age of the collectorDay of the yearRain on the ground field
-Power on the ground from one collector (MW)
+Power on the ground (%, a new collector of today = 100)
 0
-0.2
-0.4
+50
+100
 0
 5
 10
@@ -9230,7 +9371,7 @@ Solar sail orbits at artificial Sun-Earth libration points. Sunlight moves the b
 
 Research
 
-40. Knowledge library
+42. Knowledge library
 What the literature says, and what this design takes from it
 What the literature agrees on
 
@@ -9337,7 +9478,7 @@ Alex Ayling; Austin Fikes; Oren S. Mizrahi; Ailec Wu; Raha Riazati; Jesse Brunet
 
 Research
 
-41. History
+43. History
 Where the idea comes from
 
 The Dyson sphere began in fiction, not engineering. Olaf Stapledon imagined enclosed stars in 1937, and Freeman Dyson turned the idea into a testable astronomical prediction in 1960. He described a swarm of independent objects, not a solid shell. The name, later novels and television made the shell the familiar image. This study returns to the swarm and adds the engineering tradition of solar power satellites.
@@ -9548,7 +9689,7 @@ Jason T. Wright
 
 Research
 
-42. Glossary
+44. Glossary
 Glossary
 
 Choose “Words on this site” for the words of the flight and the money pages. The other groups are technical.

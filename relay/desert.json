@@ -1,0 +1,449 @@
+{
+ "place": {
+  "value": {
+   "north": 24.5,
+   "east": 48.5,
+   "km_to": {
+    "Riyadh": 185.5,
+    "Al Kharj": 126.7,
+    "Haradh": 64.57,
+    "Hofuf": 147.1,
+    "Medina": 899.5,
+    "Mecca": 951.2
+   }
+  },
+  "unit": "",
+  "label": "G place; town positions H; distances C. No map service could be opened: check on a satellite picture"
+ },
+ "beam": {
+  "value": {
+   "45": {
+    "el": 38.17,
+    "tilt": 51.83,
+    "R": 37920.0,
+    "width": 6375.0,
+    "length": 10310.0,
+    "land": 65.75,
+    "ant": 40.64,
+    "mid": 3.744
+   },
+   "24.5": {
+    "el": 61.34,
+    "tilt": 28.66,
+    "R": 36460.0,
+    "width": 6128.0,
+    "length": 6984.0,
+    "land": 42.8,
+    "ant": 37.55,
+    "mid": 4.051
+   }
+  },
+  "unit": "",
+  "label": "C"
+ },
+ "frame 45 N / desert": {
+  "value": {
+   "tilt": [
+    51.83,
+    28.66
+   ],
+   "lower": [
+    2.0,
+    2.0
+   ],
+   "upper": [
+    4.377,
+    3.45
+   ],
+   "row_step": [
+    4.893,
+    3.446
+   ],
+   "row_depth": [
+    1.869,
+    2.653
+   ],
+   "lane": [
+    3.024,
+    0.7928
+   ],
+   "qp": [
+    0.7409,
+    1.063
+   ],
+   "wind_net": [
+    0.3129,
+    0.4489
+   ],
+   "wind_iced": [
+    0.5186,
+    0.8529
+   ],
+   "design": [
+    0.7779,
+    1.279
+   ],
+   "push_module_kN": [
+    4.742,
+    7.799
+   ],
+   "post_pull_kN": [
+    25.6,
+    23.07
+   ],
+   "back_post_can_carry_kN": [
+    31.43,
+    47.57
+   ],
+   "ground_grip_needed_kPa": [
+    35.56,
+    32.04
+   ],
+   "snow_net": [
+    0.3268,
+    0.0
+   ],
+   "purlin_middle_MPa": [
+    293.3,
+    482.4
+   ],
+   "steel": [
+    7.085,
+    6.865
+   ]
+  },
+  "unit": "",
+  "label": "C; desert wind 28 m/s (10 minutes, 10 m up) H/G against 25.3 at Cluj; open flat ground; worst case: mat half closed by caked dust (G), no ice, no snow"
+ },
+ "lower edge at 1.2 m instead of 2.0: steel kg/m2, post pull kN": {
+  "value": [
+   6.411,
+   18.06
+  ],
+  "unit": "",
+  "label": "C"
+ },
+ "purlins: old stress MPa middle/edge, new thickness mm, new stress, limit, more steel kg/m2": {
+  "value": [
+   482.4,
+   456.5,
+   2.2,
+   1.5,
+   328.9,
+   304.3,
+   350,
+   1.104
+  ],
+  "unit": "",
+  "label": "C"
+ },
+ "steel with these purlins, 45 N / desert, kg/m2": {
+  "value": [
+   7.085,
+   7.969
+  ],
+  "unit": "",
+  "label": "C"
+ },
+ "sand blowing: height that holds most of the jumping grains, m": {
+  "value": 1.0,
+  "unit": "",
+  "label": "H"
+ },
+ "full field, desert": {
+  "value": {
+   "width_km": 6.128,
+   "length_km": 6.984,
+   "land_km2": 42.8,
+   "net_km2": 37.55,
+   "best_MW": 15.47,
+   "mean_MW": 11.86,
+   "modules": 4107000.0,
+   "blocks": 712.9,
+   "dipoles_1e9": 28.98,
+   "tonnes": 304800.0,
+   "price_same_rules_MEUR": 1180.0,
+   "price_MEUR": 1253.0,
+   "eur_per_mean_W": 105.6,
+   "edge_W_m2": 6.156e-33,
+   "GWh_year": 104.0
+  },
+  "unit": "",
+  "label": "C, prices G"
+ },
+ "full field, 45 N": {
+  "value": {
+   "width_km": 6.375,
+   "length_km": 10.31,
+   "land_km2": 65.75,
+   "net_km2": 40.64,
+   "best_MW": 15.64,
+   "mean_MW": 11.98,
+   "tonnes": 293800.0,
+   "price_MEUR": 1231.0,
+   "eur_per_mean_W": 102.7
+  },
+  "unit": "",
+  "label": "C, ground.py"
+ },
+ "half field, desert": {
+  "value": {
+   "width_km": 3.064,
+   "length_km": 3.492,
+   "land_km2": 10.7,
+   "net_km2": 9.388,
+   "best_MW": 11.44,
+   "mean_MW": 8.563,
+   "modules": 1027000.0,
+   "blocks": 178.2,
+   "dipoles_1e9": 7.244,
+   "tonnes": 76190.0,
+   "price_same_rules_MEUR": 302.9,
+   "price_MEUR": 328.8,
+   "eur_per_mean_W": 38.39,
+   "edge_W_m2": 1.642,
+   "GWh_year": 75.07
+  },
+  "unit": "",
+  "label": "C, prices G"
+ },
+ "half field, 45 N": {
+  "value": {
+   "width_km": 3.187,
+   "length_km": 5.157,
+   "land_km2": 16.44,
+   "net_km2": 10.16,
+   "best_MW": 11.59,
+   "mean_MW": 8.668,
+   "tonnes": 73460.0,
+   "price_MEUR": 315.7,
+   "eur_per_mean_W": 36.42
+  },
+  "unit": "",
+  "label": "C, ground.py"
+ },
+ "half field as an ellipse: best, mean MW": {
+  "value": [
+   10.06,
+   7.529
+  ],
+  "unit": "",
+  "label": "C"
+ },
+ "block in the middle: kW direct current / size m": {
+  "value": [
+   111.3,
+   290.3,
+   206.8
+  ],
+  "unit": "",
+  "label": "C"
+ },
+ "module in the middle W": {
+  "value": 21.67,
+  "unit": "",
+  "label": "C"
+ },
+ "middle W/m2; volt a metre; side beam outside": {
+  "value": [
+   4.051,
+   39.07,
+   0.1912
+  ],
+  "unit": "",
+  "label": "C"
+ },
+ "stop signal to dark ground s": {
+  "value": 0.2432,
+  "unit": "",
+  "label": "C"
+ },
+ "share of the sand seen from above that is covered by nets": {
+  "value": 0.77,
+  "unit": "",
+  "label": "C"
+ },
+ "dust, sight 600 m, layer 3 km thick (G): radio dB a km own / published; loss on the whole way %": {
+  "value": [
+   0.005931,
+   0.07823,
+   0.4658,
+   5.972
+  ],
+  "unit": "",
+  "label": "C / D dust_radio scaled"
+ },
+ "wall of dust, sight 50 m, 1.5 km thick: radio loss %, own / published scaled up": {
+  "value": [
+   3.279,
+   35.58
+  ],
+  "unit": "",
+  "label": "C, far outside what was measured"
+ },
+ "same dust: optical depth / straight sunlight lost % / all sunlight lost % / radio lost % own / radio lost % published": {
+  "value": [
+   [
+    0.5,
+    46.47,
+    17.33,
+    0.01193,
+    0.1573
+   ],
+   [
+    1,
+    71.35,
+    30.74,
+    0.02387,
+    0.3143
+   ],
+   [
+    2,
+    91.79,
+    50.13,
+    0.04773,
+    0.6277
+   ],
+   [
+    4,
+    99.33,
+    72.81,
+    0.09543,
+    1.251
+   ]
+  ],
+  "unit": "",
+  "label": "C; optical depth of a strong storm 1 to 4 H"
+ },
+ "load on the antennas, (e-1) x mm: film 0.125 mm / dry dust 5 g/m2 / dry dust 150 g/m2 / dew 0.02 mm": {
+  "value": [
+   0.275,
+   0.005769,
+   0.1731,
+   1.38
+  ],
+  "unit": "",
+  "label": "C, constants H. Dry dust does little; dew is five times the film"
+ },
+ "film strip 5 mm in full Sun, warmer than the air by K": {
+  "value": 5.682,
+  "unit": "",
+  "label": "C, soaks up 25%, 22 W/m2K each face (G)"
+ },
+ "sunlight in a year kWh/m2, desert / Cluj": {
+  "value": [
+   2250,
+   1300
+  ],
+  "unit": "",
+  "label": "H"
+ },
+ "lightning strikes a year, half field": {
+  "value": 10.7,
+  "unit": "",
+  "label": "G 1 each km2"
+ },
+ "solar tariffs euro/MWh, Najran / Sufun": {
+  "value": [
+   9.652,
+   13.26
+  ],
+  "unit": "",
+  "label": "D tariffs_round6, 0.88 euro a dollar G"
+ },
+ "battery: whole project euro/kWh; euro/MWh taken out": {
+  "value": [
+   127.6,
+   52.99
+  ],
+  "unit": "",
+  "label": "D battery_award / C, 6%, 15 years, 350 days"
+ },
+ "solar day and night euro/MWh; the same with half as many panels again for dusty days": {
+  "value": [
+   [
+    43.32,
+    47.23
+   ],
+   [
+    48.56,
+    54.43
+   ]
+  ],
+  "unit": "",
+  "label": "C"
+ },
+ "beam, field only, euro/MWh, half / full, 6% and 25 years, upkeep 2%": {
+  "value": [
+   430.2,
+   1184.0
+  ],
+  "unit": "",
+  "label": "C, prices G. Relay and rockets not counted"
+ },
+ "beam 45 N half, same rule, upkeep 1.5%": {
+  "value": 387.3,
+  "unit": "",
+  "label": "C"
+ },
+ "Abu Dhabi, 1 GW day and night from 5.2 GW panels and 19 GWh battery: euro for each W / ours, field only": {
+  "value": [
+   5.368,
+   38.39
+  ],
+  "unit": "",
+  "label": "D masdar / C"
+ },
+ "times dearer than solar day and night": {
+  "value": 8.355,
+  "unit": "",
+  "label": "C"
+ },
+ "same land full of panels: MW peak, MW mean, times more than the beam": {
+  "value": [
+   1070.0,
+   268.5,
+   31.36
+  ],
+  "unit": "",
+  "label": "C; 2,200 kWh each kW H/G"
+ },
+ "same energy from panels: MW peak, hectares, share of the Najran park %": {
+  "value": [
+   34.12,
+   34.12,
+   2.437
+  ],
+  "unit": "",
+  "label": "C, 1 MW a hectare"
+ },
+ "battery for one night, 14 h: MWh, million euro": {
+  "value": [
+   133.2,
+   17.0
+  ],
+  "unit": "",
+  "label": "C"
+ },
+ "net alone euro for each W of mean power, at 4.3 / 10 W/m2": {
+  "value": [
+   19.51,
+   9.204
+  ],
+  "unit": "",
+  "label": "C"
+ },
+ "sources": {
+  "masdar": "https://masdar.ae/en/news/newsroom/masdar-reaches-financial-close-world-first-gigascale-clean-energy-project (title: 6.1 billion US dollars; seen in the search list, page not opened)",
+  "tariffs_round6": "https://taiyangnews.info/markets/saudi-arabia-concludes-nrep-round-6",
+  "battery_award": "https://taiyangnews.info/storage/saudi-arabia-awards-8-gwh-battery-storage-projects",
+  "dust_radio": "https://distantreader.org/stacks/journals/etasr/etasr-2972.pdf",
+  "soiling": "https://www.mdpi.com/1996-1073/15/21/8033",
+  "kaust_dust": "https://www.kaust.edu.sa/news/kaust-researchers-find-dust-clouds-are-three-times-larger-than-previously-thought",
+  "uk_2023": "https://www.gov.uk/government/news/business-secretary-in-talks-with-saudi-arabia-to-advance-commercial-collaboration-in-uk-space-based-solar",
+  "neom_2023": "https://www.arabianbusiness.com/gcc/saudi-arabia/saudi-arabias-neom-plans-solar-power-station-in-space",
+  "space_solar_now": "https://www.spacefrontier.org/sbsp-company-reports/space-solar-",
+  "plateau": "https://en.wikipedia.org/wiki/Geography_of_Saudi_Arabia",
+  "dahna": "https://saudipedia.com/en/article/986/geography/deserts/deserts-of-saudi-arabia"
+ }
+}

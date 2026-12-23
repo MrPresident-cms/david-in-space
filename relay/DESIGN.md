@@ -22,6 +22,10 @@ Nine square sheets fly side by side 35,786 km up and work as one plate, 616 m wi
 - The beam: 5.8 GHz, wave 52 mm.
 - Ground net: dipole or patch every 30 to 36 mm, tilted towards the relay.
 
+## The field stands in a desert (David, 23 December)
+- Example place: 24.5 north, 48.5 east, As Summan plateau, Saudi Arabia. Nobody has been asked. desert.md.
+- Half field 3.1 x 3.5 km, 10.7 km2, best 11.4, mean 8.6 MW, relay 61 degrees high, tilt 29 degrees, row step 3.4 m. Purlins 2.2 mm (middle) and 1.5 mm (edge).
+
 ## Decided after assembly.md
 - Orbit tilted by 3 degrees: 78 shadows a year, not 90. 40 kg of argon a panel each year.
 - Sunlight swings the plate 3.9 degrees east and west every day. We let it swing (holding it costs 2.1 t of argon a year). Needs a permit nobody has.
