@@ -1,0 +1,80 @@
+{
+ "A": {
+  "light_on_relay_W_m2": 30864.52634485454,
+  "suns": 22.677829790488275,
+  "film_C": 457.12419637323353,
+  "verdict": "film burns, limit about 125 C"
+ },
+ "collectors_per_relay": 24,
+ "B": {
+  "turns_round_the_Earth_in_days": 74.8151194699349,
+  "push_to_stand_still_km_s_a_year": 19.549163249821,
+  "light_to_power_and_back_to_light": 0.22283761500000004,
+  "more_light_lands": 1.4889922480620152,
+  "together": 0.33180348131162796,
+  "mean_MW": 118.70582566075672
+ },
+ "C": {
+  "relays": 209,
+  "relay_flights": 1881,
+  "mean_MW_from_collectors": 357.75943396226415,
+  "mean_MW_own_cells": 1452.7077358490565,
+  "mean_MW": 1810.4671698113207,
+  "flights": 6881
+ },
+ "D": {
+  "flights": 6881,
+  "relays": 764,
+  "mean_MW": 5310.376603773584
+ },
+ "per_flight_mean_MW": {
+  "far_collector": 0.07155188679245283,
+  "relay_panel": 0.7723060796645701,
+  "ratio": 10.79365079365079
+ },
+ "same_5000_flights": {
+  "far_collectors_mean_MW": 357.75943396226415,
+  "panels_near_Earth_mean_MW": 3861.5303983228505
+ },
+ "used_on_board": {
+  "collector_MW": 8.924999999999999,
+  "times_more_than_at_the_socket": 124.7346562067374
+ },
+ "stones": {
+  "1 mm": {
+   "collector_a_year": 35.497277318557835,
+   "relay_a_year": 320.5739527186919,
+   "through_one_beam_a_year": 394122250.0209974
+  },
+  "10 mm": {
+   "collector_a_year": 0.004109441810567361,
+   "relay_a_year": 0.03711214223160479,
+   "through_one_beam_a_year": 45626.66703072569
+  },
+  "100 mm": {
+   "collector_a_year": 4.012205544457853e-07,
+   "relay_a_year": 3.6234006877881887e-06,
+   "through_one_beam_a_year": 4.454706378006498
+  }
+ },
+ "dust_share_of_light": 7.692087030881307e-10,
+ "crossing": {
+  "beam_600_m_at_20_km_s_seconds": 0.03,
+  "rock_1_m_blocks_at_relay": 2.6353516613256876e-06,
+  "rock_10_m_blocks_at_relay": 0.00026353516613256866,
+  "stone_1_cm_blocks_at_frame": 6.25e-06,
+  "seconds_at_frame": 0.0002
+ },
+ "light": {
+  "at_frame_W_m2": 288989.0969454104,
+  "suns_at_frame": 212.33585374387246,
+  "one_beam_at_relay_W_m2": 6.172905268970909,
+  "warming_of_1_cm_stone_crossing_at_frame_K": 0.0039013528087630408
+ },
+ "junk_36000km": {
+  "objects": 1500,
+  "hits_a_year_plate_stands_still": 0.015938501642676243,
+  "once_in_years": 62.74115487257869,
+  "plate_swings_1440km_up_and_down_once_in_years": 2838.3429776462303
+ }
+}

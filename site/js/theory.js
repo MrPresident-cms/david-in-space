@@ -1,7 +1,7 @@
 // "Theories you can touch": one famous idea at a time, calculated live. Each idea is a file theory-*.js that gives an object, buttons, sliders and one line that says what happens now.
 import * as THREE from '../vendor/three.module.min.js';
 import { dragbar } from './dragbar.js';
-const LIST = [['bubble', 'Dyson bubble', () => import('./theory-bubble.js').then(m => m.bubble)], ['ring', 'Ringworld', () => import('./theory-ring.js').then(m => m.ring)], ['alone', 'A swarm left alone', () => import('./theory-alone.js').then(m => m.alone)]];
+const LIST = [['ways', 'Four ways home', () => import('./theory-ways.js').then(m => m.ways)], ['bubble', 'Dyson bubble', () => import('./theory-bubble.js').then(m => m.bubble)], ['ring', 'Ringworld', () => import('./theory-ring.js').then(m => m.ring)], ['alone', 'A swarm left alone', () => import('./theory-alone.js').then(m => m.alone)]];
 const { PI, sin, cos, min, max, exp, hypot } = Math, cl = (x, a, b) => min(b, max(a, x)), $ = s => host.querySelector(s), reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
 const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/"/g, '&quot;');
 let host, R, scene, cam, T, M, id = null, raf = 0, last = 0, now, want, token = 0, opts = {}, back = null, play = true, told = '';

@@ -51,3 +51,5 @@ Large agencies and companies also have closed tools. We do not need them now.
 - Join it to the table model: the LoRa receiver of step A1 sends its real numbers to Yamcs.
 
 **Do first:** steps 1 to 3, one day. Do not open the control room to the internet.
+
+- **New rule (23 December):** short gaps in the guide signal under 0.1 s must not switch the beam off. About 12 grains of 1 mm cross each beam every second, and a rock of 10 m shades the relay for 0.03 s (`cloud.py`).
