@@ -15,7 +15,7 @@ const PART = ['Part 1: the idea', 'Part 2: our plan'];
 export const SCENES = [
   { part: 0, dur: 7, still: 5, text: 'The Sun shines all the time. Its light flies out in every direction.', note: 'Not to scale' },
   { part: 0, dur: 8, still: 6, text: 'Earth is small and far away. Out of every two billion bits of sunlight, it catches about one.', note: 'Not to scale', more: 'the real Earth would be too small to see here' },
-  { part: 0, dur: 9.6, still: 7.4, text: 'That light is energy we could use. What if one giant shell caught it all? It would crack, and nothing would hold it in place.', note: 'Not to scale' },
+  { part: 0, dur: 11.4, still: 9.2, text: 'That light is energy we could use. What if one giant shell caught it all? It would crack, and nothing would hold it in place.', note: 'Not to scale' },
   { part: 0, dur: 9.6, still: 7, text: 'So picture a swarm: lots of thin sheets that catch sunlight, each circling the Sun. We call them collectors. Together they are a Dyson swarm.', note: 'Not to scale', more: 'the collectors are drawn much too big' },
   { part: 1, dur: 10.6, still: 4.9, text: 'Here is our plan. It is called Arc One, and nothing is built yet. A factory folds up one collector, and a rocket carries it to space.', note: 'Not to scale' },
   { part: 1, dur: 11.6, still: 8.7, text: 'Up there the lid opens. The rocket flies once round the Earth. Then it pushes again, throws the folded package far away, and lets go.', note: 'Not to scale' },
@@ -371,6 +371,7 @@ function makePainter(g, A, getB) {
   const shellAt = t => { const jit = seg(t, 4.7, 5.4) * (1 - seg(t, 5.6, 7)) * S * .006; return { dx: E(t, 5.2, 8.6) * S * L(.07, .13) + sin(now * 47) * jit, dy: E(t, 5.6, 9) * S * -.02 + cos(now * 39) * jit, R: S * L(.33, .36), yaw: now * .05 }; };
   function plateColor(n, front) { const lit = clamp(.5 - n[0] * .35 - n[1] * .45); return front ? `rgb(${mix(38, 128, lit) | 0},${mix(34, 104, lit) | 0},${mix(92, 184, lit) | 0})` : `rgb(${mix(170, 255, 1 - abs(n[1])) | 0},${mix(70, 150, 1 - abs(n[1])) | 0},66)`; }
   function shell(t, st) {
+    t = t < 4.4 ? t : max(4.4, t - 1.8);          // the finished shell stands still for two seconds, between the question and the answer
     const h = shellAt(t), cx = st.x + h.dx, cy = st.y + h.dy, P = B.plates.map(p => ({ ...plateGeom(p, h.yaw, cx, cy, h.R, t) })); g.lineWidth = 1.2; g.lineJoin = 'round';
     for (const p of P) if (p.z < 0) quad(p.q, plateColor(p.n, false), '#7a2c4a', p.a * .9); g.globalAlpha = 1; sun(st.x, st.y, st.R, 1, 1);
     for (const p of P) if (p.z >= 0) quad(p.q, plateColor(p.n, true), 'rgba(255,190,96,.75)', p.a); g.globalAlpha = 1;

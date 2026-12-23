@@ -91,7 +91,6 @@ button:active{transform:scale(.98)}
 
 #boot{position:fixed;inset:0;z-index:2;background:#000;transition:opacity 1.5s ease}#boot canvas{position:absolute;inset:0;width:100%;height:100%}#boot.gone{opacity:0;pointer-events:none}body:not(.booting) #boot{z-index:0}
 #hold{position:fixed;left:50%;top:38%;transform:translateX(-50%);margin:0;padding:10px 16px;font-size:16px;background:#05070ddb;border-radius:4px;pointer-events:none;text-align:center}#hold[hidden]{display:none}.intro #hold{top:auto;bottom:max(20px,var(--sb));left:auto;right:20px;transform:none}@media(max-width:760px){#hold{top:22%;width:max-content}}
-#wait{display:flex;align-items:baseline;gap:14px;min-height:48px}#wait b{font:600 40px/1 "Saira Semi Condensed",sans-serif;color:var(--ha);min-width:2.2em}#wait span{color:var(--dim);font-size:17px}
 .booting #intro{overflow:hidden;pointer-events:none}.booting header,.booting #card,.booting #rail{visibility:hidden}
 /* topics in the research file */
 #groups{display:flex;flex-wrap:wrap;gap:6px;padding:6px 28px 4px}#groups button{padding:0 14px;min-height:44px;border-radius:4px;background:var(--wash);font-weight:600;font-size:15px}#groups button[aria-pressed=true]{background:var(--ink);color:#fff}
@@ -161,3 +160,15 @@ header{padding-left:max(20px,var(--sl));padding-right:max(20px,var(--sr));paddin
 @media(max-width:760px){#sheet .mwhere button{grid-template-columns:104px 1fr 36px;min-height:44px}}
 /* findings */
 .ftag{font-style:normal;color:#a3230f;margin-right:8px;white-space:nowrap}#sheet a.gbtn{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;background:var(--ink);color:#fff;border-radius:4px;font-weight:600;text-decoration:none}
+
+/* opening screen */
+#loader{position:fixed;inset:0;z-index:30;display:flex;align-items:center;padding:0 max(24px,calc((100% - 1160px)/2));color:#fff;transition:opacity .7s ease}#loader.gone{opacity:0;pointer-events:none}
+#loader{background:linear-gradient(90deg,#000c,#0008 34%,#0000 58%)}#loader>div{width:min(100%,520px)}@media(min-width:761px) and (max-width:1500px){#loader>div{width:min(36vw,440px)}}#loader h1{font:600 clamp(56px,8.5vw,112px)/.95 "Saira Semi Condensed","Arial Narrow",sans-serif;margin:0 0 26px;letter-spacing:-.01em}
+.lnow{display:flex;align-items:baseline;gap:16px;margin:0 0 12px}.lnum{font:600 44px/1 "Saira Semi Condensed","Arial Narrow",sans-serif;color:var(--ha);min-width:2.35em;font-variant-numeric:tabular-nums}.lwhat{font-size:18px}
+.lbar{display:flex;gap:4px;height:6px}.lbar i{display:block;background:#ffffff2e;overflow:hidden}.lbar b{display:block;height:100%;background:var(--ha);transform:scaleX(0);transform-origin:left;transition:transform .25s linear}
+.lfact{font-size:18px;line-height:1.5;margin:26px 0 0;min-height:3em;transition:opacity .35s}.lfact.off{opacity:0}.lfirst{color:var(--dim);font-size:15px;line-height:1.5;margin:10px 0 0}
+.lgo{margin-top:22px;min-height:44px;padding:0 18px;background:none;border:1px solid #ffffff8c;color:#fff;border-radius:4px;font:500 16px/1 "Hanken Grotesk",sans-serif;cursor:pointer}.lgo:hover{background:#ffffff1f}.lgo:focus-visible{outline:3px solid #ffc861;outline-offset:3px}
+body.loading #intro,body.loading header,body.loading #card,body.loading #rail,body.loading #labels,body.loading #flight,body.loading #hold{visibility:hidden!important}body.loading{overflow:hidden}body.loading #boot{z-index:2}
+@media(max-width:760px){#loader{background:linear-gradient(0deg,#000c,#0008 40%,#0000 62%);align-items:flex-end;padding:0 20px max(34px,env(safe-area-inset-bottom,0px))}#loader h1{margin-bottom:16px}.lnum{font-size:36px}.lfact{margin-top:18px;font-size:17px}}
+@media(max-height:520px){#loader{align-items:center}#loader h1{font-size:44px;margin-bottom:10px}.lfact{margin-top:12px;min-height:0}.lfirst{display:none}.lgo{margin-top:12px}}
+@media(prefers-reduced-motion:reduce){.lfact,.lbar b,#loader{transition:none}}

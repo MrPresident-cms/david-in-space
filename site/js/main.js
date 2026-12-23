@@ -148,7 +148,9 @@ function stepCamera(rdt) {
 const place = (o, p) => { const d = V.sub(p, cam.pos); o.position.set(...d); return V.len(d); };
 const phone = Math.min(innerWidth, innerHeight) < 600 || innerWidth < 760;                     // also a phone turned sideways
 let quality = phone ? 0 : 1, px = 1, focal = 1000, frameMs = 16;
-const boot = $('boot'), stage = (k, text) => { window.__boot?.({ k: clamp(k, 0.02, 1) }); const n = $('bootNum'), t = $('bootText'); if (n) n.textContent = Math.round(clamp(k, 0, 1) * 100) + '%'; if (text && t) t.textContent = text; };
+// The opening screen (js/loader.js) stays until all parts are made, or until the visitor presses "Start now". While it is there, nothing waits for a calm moment.
+const boot = $('boot'), LD = window.__load, count = {}, PIECES = { basic: 10, earth: 10, craft: 38, launch: 4 }, timing = window.__parts = {}; let loading = !window.__manual && !!LD;
+function letIn(quick) { if (!loading) return; LD.finish(quick, () => { loading = false; }); }
 const breathe = () => new Promise(r => document.hidden ? setTimeout(r, 4) : requestAnimationFrame(() => r()));
 // The visitor may start as soon as the page itself is there (window.__open). The 3D parts are made afterwards, one small piece at a time, the ones that are needed first come first.
 // A place whose parts are missing says so, and only that place. When all parts are there, window.__ready is true.
@@ -157,7 +159,7 @@ const made = new Set(), needOf = sc => ['sun', ...(NEED[sc?.id] ?? [])], missing
 let working = true, stirred = -1e9, matched = false; const stir = () => { stirred = performance.now(); };
 for (const n of ['wheel', 'pointerdown', 'keydown', 'touchmove']) addEventListener(n, stir, { passive: true, capture: true }); document.addEventListener('scroll', stir, { passive: true, capture: true });
 // Between two pieces: the next one waits while somebody scrolls, turns the picture or watches a film, but not if the place on the screen needs it.
-async function piece(name) { if (MANUAL) return; await breathe(); const calm = () => performance.now() - stirred > 400 && !story && !tour?.on && !ptr.size && !flightBusy; while (!calm() && !(!flightAt && !story && missing(cur).includes(name))) await nap(120); }
+async function piece(name) { if (MANUAL) return; count[name] = (count[name] ?? 0) + 1; if (name !== 'sun') LD?.at(name, Math.min(0.97, count[name] / PIECES[name])); await breathe(); const calm = () => loading || performance.now() - stirred > 400 && !story && !tour?.on && !ptr.size && !flightBusy; while (!calm() && !(!flightAt && !story && missing(cur).includes(name))) await nap(120); }
 const compiled = o => MANUAL ? null : Promise.race([renderer.compileAsync(o, camera, scene), nap(15000)]).catch(console.warn);
 // Draws new things once, a few at a time, into a picture that nobody sees. So their textures and shapes are on the graphics card before they are needed.
 let dark = null; const eye = new THREE.PerspectiveCamera(60, 1, 0.05, 1e13); eye.layers.set(5);
@@ -173,7 +175,7 @@ async function rehearse(name, root) {
 }
 const MAKE = {
   async sun() {
-    if (MANUAL) return; while (!W.sun.paint(quality)) { stage(0.30 + 0.65 * (W.sun.state.progress || 0)); await piece('sun'); } await compiled(W.sun.object3D);
+    if (MANUAL) return; while (!W.sun.paint(quality)) { LD?.at('sun', 0.9 * (W.sun.state.progress || 0)); await piece('sun'); } await compiled(W.sun.object3D);
     const o = { sunGain: 1, coronaGain: 1, wind: 1, loops: 1, photons: 0 }; ctx.exposure = 1; for (const [mode, cutaway] of [['euv304', 0], ['white', 0], ['euv304', 1]]) { await piece('sun'); W.sun.update(ctx, { ...o, mode, cutaway }); await compiled(W.sun.object3D); if (mode === 'euv304' && !cutaway) made.add('sun'); }
   },
   async basic() { for (const o of [W.gravity, W.template, W.beams, W.balance, W.swarm]) await rehearse('basic', o.object3D); for (const o of [W.template.orbit, W.swarm.stream]) await rehearse('basic', o); },
@@ -194,9 +196,9 @@ const MAKE = {
   async field() { const m = await import('./craft.js'); await piece('field'); const f = m.createRectenna(THREE, { quality }); f.object3D.scale.setScalar(3.6 / 6.4); await rehearse('field', f.object3D); f.object3D.visible = false; W.field = f; scene.add(f.object3D); },
 };
 let nearPics = null; const nearHold = new THREE.Group(), LAST = ['basic', 'earth', 'craft', 'launch'];            // things that belong beside the Earth wait here until the Earth is made
-async function make(name) { if (made.has(name)) return; if (name === 'launch') await make('earth'); try { await MAKE[name](); } catch (e) { console.error(name, e); } made.add(name); }
+async function make(name) { if (made.has(name)) return; const t0 = performance.now(); LD?.at(name, 0.01); if (name === 'launch') await make('earth'); try { await MAKE[name](); } catch (e) { console.error(name, e); } made.add(name); LD?.done(name); timing[name] = [Math.round(performance.now() - t0), count[name] ?? 0]; }
 const nextPart = () => (flightAt ? null : missing(cur).find(n => n !== 'sun')) ?? LAST.find(n => !made.has(n));
-async function makeAll() { await make('sun'); for (let n; (n = nextPart());) await make(n); working = false; window.__ready = true; wantField(); }
+async function makeAll() { await make('sun'); for (let n; (n = nextPart());) await make(n); if (loading) { await Promise.race([Promise.all([import('../flight/launch.js'), import('./story.js'), import('./story-ask.js')]), nap(8000)]).catch(console.warn); for (let i = 0; i < 40 && !matched && !document.hidden; i++) await nap(100); letIn(); } working = false; window.__ready = true; wantField(); }
 async function wantField() { while (!made.has('field')) { const n = missing(cur)[0]; if (n) { working = true; await make(n); working = false; } await nap(200); } }      // the ground station is large and few people go there: it is made on request
 // Measure this device once, on the first real picture, so that the first seconds are already smooth.
 async function match() {
@@ -207,22 +209,22 @@ async function match() {
 // Shows the picture when the place has its parts, and one line of text when it has not.
 const hold = Object.assign(document.createElement('p'), { id: 'hold', hidden: true, textContent: 'Getting this place ready' }); hold.setAttribute('role', 'status'); document.body.append(hold); let held = !MANUAL, heldAt = 0, matching = false; if (held) canvas.style.visibility = 'hidden';
 function holding() {
-  if (MANUAL) return false; const h = missing(cur).length > 0; if (!h && !matched && !covered()) { if (!matching) { matching = true; match().finally(() => { matching = false; }); } return true; } if (matching) return true;
+  if (MANUAL) return false; const h = missing(cur).length > 0; if (!h && !matched && (loading || !covered())) { if (!matching) { matching = true; match().finally(() => { matching = false; }); } return true; } if (matching || loading) return true;
   if (h !== held) { held = h; heldAt = performance.now(); canvas.style.visibility = $('labels').style.visibility = h ? 'hidden' : ''; if (!h) { cur.enter?.(world); ui.show(cur, scenes.indexOf(cur));      /* the place starts now, with all its parts */ canvas.animate?.([{ opacity: 0 }, { opacity: 1 }], { duration: reduced ? 1 : bootGone ? 700 : 1500, easing: 'ease-out' }); endBoot(); } }
   const say = h && !flightAt && !story && !tour?.covered && performance.now() - heldAt > 350 && !(!intro.hidden && cur.id === 'sun'); if (hold.hidden === say) hold.hidden = !say; return h;
 }
 let bootGone = false; function endBoot() { if (bootGone) return; bootGone = true; window.__boot?.({ done: true }); boot.classList.add('gone'); setTimeout(() => { window.__boot?.({ stop: true }); window.__bootEnd?.(); boot.remove(); }, 2600); }
 async function load() {
-  stage(0.06, 'Placing the collectors');
+  LD?.done('files'); LD?.at('page', 0.1);
   W.swarm = createSwarm(M.peakLeaves ? M.peakLeaves() : M.programme().at(-1).leaves, ...M.PLAN.arc); scene.add(W.swarm.object3D, W.swarm.stream);
   W.template = createTemplate(); scene.add(W.template.object3D, W.template.orbit);
   W.gravity = createGravity(quality ? 1500 : 700); scene.add(W.gravity.object3D);
   W.beams = createBeams(); scene.add(W.beams.object3D); W.balance = createBalance(); W.balance.object3D.visible = false; scene.add(W.balance.object3D);
-  scenes = createScenes(world, ui); stage(0.12, 'Building the page');
+  scenes = createScenes(world, ui); LD?.at('page', 0.4);
   const sun = await import('./sun.js'); W.sun = sun.createSun(THREE, renderer, { quality }); W.sun.layers ??= sun.layers; scene.add(W.sun.object3D); resize();
   W.earth = { object3D: nearHold };                                        // the start page puts its small pictures beside the Earth
   tour = await initShowcase(world, { go: goId, scenes: () => scenes, openPlan, closeIntro, openIntro, openSimple: w => openSimple(w).catch(console.error) }).catch(e => { console.error(e); return null; }); nearPics = nearHold.children[0]; W.earth = null;
-  start(); stage(0.25, 'Ready'); booting = false; step0 = { ...nowAt(), n: 0 }; write('replaceState', step0); { const see = new MutationObserver(keep); addEventListener('arc-view', keep); for (const id of ['intro', 'plan', 'story']) see.observe($(id), { attributes: true, attributeFilter: ['hidden'] }); } last = performance.now(); document.body.classList.remove('booting'); window.__open = true;
+  start(); LD?.done('page'); window.__maps?.(); booting = false; step0 = { ...nowAt(), n: 0 }; write('replaceState', step0); { const see = new MutationObserver(keep); addEventListener('arc-view', keep); for (const id of ['intro', 'plan', 'story']) see.observe($(id), { attributes: true, attributeFilter: ['hidden'] }); } last = performance.now(); document.body.classList.remove('booting'); window.__open = true; if (loading) { if (!$('plan').hidden || asked) letIn(true); else LD.open(() => letIn(true)); }
   if (MANUAL) { for (const n of LAST) await make(n); await make('sun'); working = false; ui.show(cur, scenes.indexOf(cur)); boot.remove(); }
 }
 
@@ -363,7 +365,7 @@ let story = null;
 const intro = $('intro'); let tour = null;
 /* Launch, Deployment and First steps are one flight with its own picture. It lies over the 3D view, below the bar. */
 let flight = null, flightAt = null, flightWas = null, flightBusy = false;
-function syncFlight() { const f = !booting && intro.hidden && !tour?.on && !story ? cur?.flight : null; if (flight && f && f === flightAt) { if (!$('plan').hidden && innerWidth < 1100) flight.hide(); else flight.resume(); } /* under the research file on a small screen the flight waits */ if (f === flightAt || flightBusy) return; const host = $('flight'); flightAt = f ?? null; host.hidden = !f; canvas.tabIndex = f ? -1 : 0; document.body.classList.toggle('flying', !!f); if (!f) { flight?.hide(); return; }
+function syncFlight() { const f = !booting && !loading && intro.hidden && !tour?.on && !story ? cur?.flight : null; if (flight && f && f === flightAt) { if (!$('plan').hidden && innerWidth < 1100) flight.hide(); else flight.resume(); } /* under the research file on a small screen the flight waits */ if (f === flightAt || flightBusy) return; const host = $('flight'); flightAt = f ?? null; host.hidden = !f; canvas.tabIndex = f ? -1 : 0; document.body.classList.toggle('flying', !!f); if (!f) { flight?.hide(); return; }
   host.style.bottom = Math.round(innerHeight - $('rail').getBoundingClientRect().top) + 'px'; if (flight) { if (f === flightWas) flight.resume(); else flight.open(f); flightWas = f; return; } flightBusy = true; const say = host.appendChild(Object.assign(document.createElement('p'), { textContent: 'Rolling the rocket to the pad' }));
   setTimeout(() => import('../flight/launch.js').then(m => { say.remove(); const box = host.appendChild(document.createElement('div')); box.style.cssText = 'position:absolute;inset:0'; flight = m.mountFlight(box, { site: true, base: './', onStep: k => { if (cur?.flight && !cur.flight.mode) [...$('rail').children].forEach((b, j) => b.setAttribute('aria-current', scenes[j].id === (k < 5 ? 'launch' : 'deployment'))); } }); world.flight = flight; flightBusy = false; if (flightAt) { flight.open(flightAt); flightWas = flightAt; } else flight.hide(); }).catch(e => { console.error(e); flightBusy = false; say.textContent = 'The flight could not be loaded. Reload the page to try again.'; }), 30); }
 new ResizeObserver(() => { const h = innerHeight - $('rail').getBoundingClientRect().top; if (h > 0 && h < 200) document.documentElement.style.setProperty('--bar', h + 'px'); }).observe($('rail'));
@@ -401,4 +403,4 @@ function start() {
 // Used by the project's own render tests: draws a chosen scene at a chosen time without the animation loop.
 window.__sim = { syncFlight, get flight() { return flight; }, film(sec, dt = 1 / 30) { this.clock ??= 100; for (let k = 0, n = Math.round(sec / dt); k < n; k++) { this.clock += dt; tour?.on && tour.tick(dt); frameSubject(dt); update(this.clock, dt); } render(Math.round(this.clock * 60)); renderer.getContext().finish(); }, step(n) { for (let k = 0; k < n; k++) { tour?.scroll(0.1); travel && (travel.k = Math.min(1, travel.k + 0.2)); stepCamera(0.1); } hudT = 0; frameSubject(0); update(performance.now() / 1000, 0.05); render(1); renderer.getContext().finish(); }, closeIntro, openIntro, get tour() { return tour; }, S, W, M, world, cam, go, get scenes() { return scenes; }, get travel() { return travel; }, shot(i, set = {}, n = 2) { W.sun?.finish?.(quality); go(i, true); travel = null; for (const k in glide) { S[k] = glide[k].b; delete glide[k]; } Object.assign(S, set.S ?? {}); if (set.dist) world.putDist(set.dist); if (set.drag) { drag = set.drag; aim.az = drag.az; aim.el = drag.el; } for (let k = 0; k < n; k++) { cam.ex = typeof cur.exposure === 'function' ? cur.exposure(cam.dist, S) : cur.exposure; cam.sunGain = typeof cur.sunGain === 'function' ? cur.sunGain(cam.dist, S) : cur.sunGain; cam.coronaGain = cur.coronaGain ?? 1; hudT = 0; frameSubject(0); update(10 + k * 0.016, 0.016); render(k); } renderer.getContext().finish(); return renderer.info.render; }, renderer, camera };
 const openPlan = initPlan(world, await isTeam()); $('openAsk').onclick = () => openPlan('Big questions');
-load().then(() => MANUAL ? window.__ready = true : makeAll()).catch(e => { console.error(e); document.body.classList.remove('booting'); fail('The simulator could not start: ' + e.message); window.__ready = 'error'; });
+load().then(() => MANUAL ? window.__ready = true : makeAll()).catch(e => { console.error(e); document.body.classList.remove('booting'); LD?.finish(true, () => { loading = false; }); fail('The simulator could not start: ' + e.message); window.__ready = 'error'; });

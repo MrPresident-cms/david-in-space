@@ -41,7 +41,7 @@
 #intro .asks h3{font-size:26px;margin:34px 0 4px}#intro .asks details{border-bottom:1px solid var(--rule)}#intro .asks button.go{background:none;color:#a3230f;font-weight:500;margin:0;padding:0}#intro .asks p{max-width:68ch}
 @media(max-width:760px){#intro .why>img{height:46vh;object-fit:cover}#intro .why{padding-top:46vh}#intro .why::after{background:linear-gradient(to bottom,#0000 20%,#000 46vh)!important}}
 
-body.booting .acts,body.booting .cover .more{opacity:0;visibility:hidden}.acts,.cover .more{transition:opacity .4s ease}body:not(.booting) #wait{display:none}body.booting .acts{display:none}
+body.booting .acts,body.booting .cover .more{opacity:0;visibility:hidden}.acts,.cover .more{transition:opacity .4s ease}body.booting .acts{display:none}
 
 #intro .dark{background:#05070d;color:#eef2ff}#intro .main{background:#fff;color:#0c1a4a}#intro .qa h4{font-family:inherit}#intro .qa p{font-size:17px}
 #simEmbed{height:min(78vh,760px);min-height:480px;margin:18px 0 26px}#simEmbed[hidden]{display:none}#simBox{display:grid;place-content:center;justify-items:center;height:min(46vh,420px);margin:18px 0 26px;border-radius:8px;background:#0b1026 url(../img/shots/open4.jpg) center/cover;text-align:center}#simBox[hidden]{display:none}#simBox p{margin:10px 0 0;background:#05070dcc;padding:4px 12px;border-radius:4px;opacity:1}
