@@ -8,6 +8,8 @@ export const LIMIT = { plate: 120, film: 70, roll: 1.32, clutch: 40, sway: 6, ri
 const SB = 5.670374e-8, K = 273.15, VE = 2500 * 9.80665, ONE = .2039;            // N of push of one engine, 5 kW, 2,500 s (B)
 const T4 = x => (max(x, 1) / SB) ** .25 - K, up4 = c => SB * (c + K) ** 4, clamp = (x, a, b) => min(b, max(a, x));
 const Phi = z => { const t = 1 / (1 + .2316419 * Math.abs(z)), d = .3989423 * exp(-z * z / 2) * t * (.3193815 + t * (-.3565638 + t * (1.781478 + t * (-1.821256 + t * 1.330274)))); return z > 0 ? 1 - d : d; };
+// The four designs behind the buttons. Found with research/night/onedesign_search.mjs
+export const PRESET = { drawn: START, best: { width: 205, sheet: 12.5, job: 'laser', share: .85, cooling: 'p53', arms: 'oneway', gas: 'bottles', dots: true, stack: '1', reserve: .15 }, sail: { width: 49, sheet: 12.5, job: 'board', share: .1, cooling: 'p38', arms: 'oneway', gas: 'bottles', dots: true, stack: '1', reserve: .2 } };
 // name, most panels that fit in the stack (W 3.8), kg per m2, boiling liquid?, mirror strip above the wings? (H)
 export const COOL = { drawn: { n: 42, two: false, strip: false }, p38: { n: 38, two: false, strip: true }, p53: { n: 53, two: true, strip: true } };
 
@@ -15,7 +17,7 @@ export const COOL = { drawn: { n: 42, two: false, strip: false }, p38: { n: 38, 
    "skin": real thin skins and some dead pipes, fitted to the medians of the random cases of H (137, 102, 90, 78 C), within 2 degrees. */
 export function heat(Q, L, c) {                                                  // Q in W, L = length of one wing in m, four arms with two wings each
   const [b, a] = c.strip ? [196.4, .1740] : [312.2, .1714], q = Q / (4 * max(L, .6)), ideal = T4(b + a * q); let wing = ideal;
-  for (let i = 0; i < 30; i++) wing = T4(b + a * q * (1.11 + .0021 * clamp(wing, 0, 300)));
+  for (let i = 0; i < 9; i++) wing = T4(b + a * q * (1.11 + .0021 * clamp(wing, 0, 300)));
   return { ideal, wing, plate: wing + (c.two ? 28.5 : 38) };                     // on to the plate under the lasers: joints, plate, liquid (H)
 }
 const PLATE = 16, NINE = 12.5;                                                   // plate: 9 of 10 cases lie within 16 degrees, 9 of 10 stay under middle + 12.5 (H)
@@ -33,18 +35,18 @@ export function design(input = {}) {
   const Qof = (L, sh) => el * .9 * .6 * .97 * .91 * .155 * (1 - loss(L)) * sh * 1e6;    // 9% lost while gathering the threads, 15.5% of the rest stays in the frame as heat (H)
   let n = 0, wing = 0, plate = null, hot = null, light120 = 1;
   if (laser) {
-    if (I.panels) n = min(I.panels, most); else for (n = 1; n < most && heat(Qof(n * 1.25, 1), n * 1.25, c).plate > LIMIT.plate; n++);
+    if (I.panels) n = min(I.panels, most); else { const cool = k => heat(Qof(k * 1.25, 1), k * 1.25, c).plate <= LIMIT.plate; let lo = 0; n = most; while (n - lo > 1) { const m = (n + lo) >> 1; if (cool(m)) n = m; else lo = m; } }
     wing = n * 1.25; const now = heat(Qof(wing, share), wing, c); plate = [now.plate - PLATE * share, now.plate, now.plate + PLATE * share];
     // film right above the wings plus 4 degrees at a small laser. Fitted to H: 76, 70, 68 C without a strip, 67 and 63 C with one
     hot = T4(616 + 83 * (1 - share) + (c.strip ? .123 : .175) * up4(now.ideal)) + 4 * share;
-    let lo = 0, hi = 1; if (heat(Qof(wing, 1), wing, c).plate + NINE > LIMIT.plate) { for (let i = 0; i < 24; i++) { const m = (lo + hi) / 2; heat(Qof(wing, m), wing, c).plate + NINE * m > LIMIT.plate ? hi = m : lo = m; } light120 = lo; }
+    let lo = 0, hi = 1; if (heat(Qof(wing, 1), wing, c).plate + NINE > LIMIT.plate) { for (let i = 0; i < 14; i++) { const m = (lo + hi) / 2; heat(Qof(wing, m), wing, c).plate + NINE * m > LIMIT.plate ? hi = m : lo = m; } light120 = lo; }
   }
   const strip = laser ? loss(wing) : 0, film = laser ? T4((1180.3 - 139.7 * share) / 1.7) : panel ? 63 : 63;   // C. Laser: 49 on, 59 off (B 7.1). Used on board: 61 to 71 (A). Relay piece: 47 to 63 (P)
   const sent = laser ? el * .9 * .6 * .97 * .91 * .85 * (1 - strip) * share : 0, grid = x => sent * x * .5 * .6 * .82 * .74;      // B: laser light to socket
   const used = board ? el * .81 * share : 0;                                     // MW that reach the machines on board (O)
   /* WEIGHT, tonnes: [plan of the book, low, high]. Range = the teams' own */
   const first = min(w, one ? 70 : 49), boom = x => x <= 1 ? 1.1 * x ** 1.54 : 1.1 * x;      // booms: 1.1 t at 173 m (B), 93 kg at 35 m with drives (W). Above 245 m the drawn section only gets longer (G)
-  const hinge = s ** .6;                                                         // G: core and control shrink slower than the film. 49 m gives 0.4 t of core, P has 0.3 to 0.7
+  const hinge = s ** .6;                                                         // G: the core shrinks slower than the film. 49 m gives 0.4 t, P has 0.3 to 0.7. Control stays 245 kg down to 49 m
   const skin = (12.5 - I.sheet) * 1.246 * w * w / 1e6;                           // 3.5 micrometres less save 260 kg (W)
   const quarter = clamp(plate ? Qof(wing, 1) / 1.139e6 : 0, 0, 1) ** .4, area = 8 * wing * 2;                   // G: thinner pipes for less heat
   const loop = c.two ? .097 + .0109 * wing : .243 + .0262 * wing;                // t: liquid, pipes, stone sheets, pumps at full heat (H: 1.62, 2.31, 2.64 pumped, 0.67, 0.96, 1.09 boiling)
@@ -61,27 +63,29 @@ export function design(input = {}) {
       ['First sail: own booms, thicker glass', 0, one ? .13 * (first / 70) ** 2 : 0, one ? .30 * (first / 70) ** 2 : 0],                                // W: 93 kg for 49 m, T: 5 micrometres of glass on 70 m
       ['Core', .75, (I.stack === '2' ? 1.70 : .90) * hinge, (I.stack === '2' ? 1.90 : 1.28) * hinge],            // W: a core that carries a second collector is 0.7 t heavier
       [`${all} engines with power units`, 1.377, .01564 * all, .02354 * all],     // W: 0 to 695 kg more for 88
-      ['Control, computers, radio', .245, .245 * hinge, .245 * hinge],
-      ['Cooling', 2.1075, laser ? area * .0025 + loop * quarter + .096 * hinge + .245 * a * share ** 0 : .15 * s, laser ? area * .0035 + loop * quarter + .096 * hinge + .245 * a : .15 * s],   // H: panels 2.5 to 3.5 kg/m2, calm zone 0.245, flaps on the pods 0.096
-      ['Laser frame', .76, laser ? .76 : 0, laser ? .76 : 0],
+      ['Control, computers, radio', .245, .245 * min(1, s * 5), .245 * min(1, s * 5)],
+      ['Cooling', 2.1075, laser ? area * .0025 + loop * quarter + .096 * hinge + .245 * a : .15 * s, laser ? area * .0035 + loop * quarter + .096 * hinge + .245 * a : .15 * s],   // H: panels 2.5 to 3.5 kg/m2, calm zone 0.245, flaps on the pods 0.096
+      ['Laser frame', .76, laser ? .76 : 0, laser ? 1.20 : 0],
       ['Tanks and bottles', .2, .2 * q ** .8 + (bot ? .05 * q : 0), .2 * q ** .8 + (bot ? .05 * q : 0)],         // T: 200 kg of argon in 50 kg of bottles
       ['Dots, ties and wire against sticking', 0, dots ? .0445 * a : 0, dots ? .0445 * a : 0],                   // S: 26.5 + 1 kg, W: ties 5 to 30 kg
       ['Spools, gas, covers', 0, small * .78, small * 1.22],
       ['The machines that use the power', 0, used * 1.8, used * 9.8]];            // A: 1.8 to 14 kg for each kW, middle 5.8
+    if (I.count === 'book') G = G.map(([t, p], i) => { const x = i === 9 ? p * a : p; return [t, p, x, x]; });       // only for the check: the old weights of the book, scaled as W did
     G = G.map(([name, plan, lo, hi]) => ({ name, plan: board || panel ? null : plan, lo, mid: (lo + hi) / 2, hi })); const cut = .9 * hypot(...G.map(g => (g.hi - g.lo) / 2)), mid = G.reduce((x, g) => x + g.mid, 0);
     dry = [mid - cut, mid, mid + cut]; dryM = mid * (1 + I.reserve); load = (panel ? .24 : bot ? .3395 : .3188) * dryM; inBottles = bot ? .2 * dryM / 14.726 : 0; const nw = dryM + load + inBottles; if (Math.abs(nw - wet) < 1e-5) break; wet = nw;
   }
   G = G.filter(g => g.hi > 0); const wets = dry.map(d => d * (1 + I.reserve) * wet / dryM), push = work * ONE * (panel ? .6 : 1), acc = push / wet;   // N, mm/s2
   const plan = !board && !panel ? 12.271 : null;                                 // t: what the book counted at 245 m
-  /* TRIP to 1.5 million km. T flew it with Moon, Sun and shadow: 0.777 mm/s2 -> 4.19 t of 19.42, push until day 172, arrival 226; 205 m: 0.993 -> 3.08 t of 15.2, 153, 210; 66 engines 0.69 -> 245 */
+  /* TRIP to 1.5 million km. T flew it with Moon, Sun and shadow: 0.777 mm/s2 -> 4.19 t of 19.42, push until day 172, arrival 226; 205 m: 0.993 -> 3.08 t of 15.2, 153, 210; 66 engines 0.69 -> 245.
+     Heavier craft: the push alone was flown again with trip2.c at 0.69, 0.63 and 0.57: 202, 225 and 253 days, the same share of argon. The arrival was not flown for them. */
   let use, days, arrive, wait;
   if (panel) { use = [.169, .2025, .236].map(x => x * dryM); days = [3822, 4500, 5190].map(v => (dryM + load / 2) * 1e3 * v / push / 86400); arrive = days; wait = 0; }   // to 35,786 km (P)
-  else if (one) { const f = clamp(.2158 - .0616 * (acc - .777), .19, .24) * wet; use = [f * .95, f, f * 1.07]; const d = 84.6 + 67.9 / acc, z = 152.6 + 57 / acc; days = [d * .95, d, d * 1.08]; arrive = [z * .95, z, z * 1.08]; wait = z - d; }
+  else if (one) { const f = clamp(.2158 - .0616 * max(0, acc - .777), .2, .22) * wet; use = [f * .95, f, f * 1.07]; const d = 172 + (1 / acc - 1.287) * (acc < .777 ? 178 : 68), z = d + 55; days = [d * .95, d, d * 1.08]; arrive = [z * .95, z, z * 1.08]; wait = z - d; }
   else { const f = .2194 * wet; use = [f, f, f * 1.19]; const d = f * 1e3 * VE / push / 86400; days = [d, d, d * 1.25]; arrive = [d + 39, d + 39, d * 1.25 + 85]; wait = 39; }      // old sum with the Earth only: 80 days, 4.26 t. With Moon and shadow 5.09 t and 185 days (T)
   const boils = (bot ? 4.6 : 13) / 1e3 * (load / 4.695) ** (2 / 3) * wait, left = use.map(u => max(0, load - u - boils) + inBottles).reverse(), hold = left.map(x => x / (.020 * dryM / 14.726));     // T: 13 kg a day boil away, 234 kg in 54 days with one ball empty. Holding the place takes 20 kg a year
   const ball = 1.54 * (load / 2 / 2.3474) ** (1 / 3);                             // m across, two balls (B)
   /* FOLDING (W, B 4.3). One layer in the roll takes 0.108 mm at 17.3 micrometres of sheet, metal and cells */
-  const lay = panel ? .18e-3 : .10829e-3 * (I.sheet + 4.76) / 17.26, roll = sqrt(.09 + max(0, w * w - (w > first ? (first + .4) ** 2 : 0)) / 4 / 1.25 * lay * 4 / PI);
+  const lay = panel ? .18e-3 : .10829e-3 * (I.sheet + 4.76) / 17.26, roll = sqrt((w > 60 ? .09 : .0225) + max(0, w * w - (w > first ? (first + .4) ** 2 : 0)) / 4 / 1.25 * lay * 4 / PI);
   const bend = 124 * (s <= 1 ? s ** .206 : s ** -2), may = .8 * bend / 1.7;       // N: boom of 173 m 124 N, of 35 m 89 N (W). May push: cut by 0.8, then 1.7 to spare (W 4.10)
   const peel = max(0, w * w - (w > 60 ? 49.4 ** 2 : 0)) / (sqrt(2) * w), base = 11.8 + 7.7 * clamp((w - 49) / 156, -1, 1) * (w < 49 ? .5 : 1);    // m of film edge that one boom peels: 166 at 245 m (S)
   const pull = [base * .7, base + (dots ? .0072 : .071) * peel, base * 1.3 + (dots ? .016 : .72) * peel], spread = dots ? .40 : .58 + .095 * clamp((peel - 33) / 133, 0, 1.3), stuck = 1 - Phi(log(LIMIT.clutch / pull[1]) / spread);      // S: 31 N and 36% above 40 N as drawn, 21 N and 5% with dots
@@ -104,14 +108,15 @@ export function design(input = {}) {
     if (I.cooling === 'drawn') { if (n > 40) red('stack', `${n} thick panels do not fit in the folded stack.`, 'Take 38 thick or 53 thin ones.'); } else if (I.cooling === 'p53') amber('boil', 'Cooling with a boiling liquid was never flown in this size, as far as we know.');
     if (w < 60) amber('frame', 'The laser frame stays 4 m wide, however small the film is. So a small sail carries it badly.');
   }
-  if (board) amber('board', `The film is 61 to 71 °C warm, so only small machines of about 10 W each can sit on it.${used ? ` Together they weigh ${r1(used * 1.8)} to ${r1(used * 9.8)} t.` : ''}`);
+  if (board) amber('board', `The film is 61 to 71 °C warm, so only small machines of about 10 W each can sit on it.${used ? ` Together they weigh ${used * 9.8 < .95 ? `${r0(used * 1800)} to ${r0(used * 9800)} kg` : `${r1(used * 1.8)} to ${r1(used * 9.8)} t`}.` : ''}`);
   if (panel) amber('panel', 'One panel alone can not send power to the ground. About nine must fly side by side. This panel stays near the Earth.');
   if (!one) red('arms', 'Engine arms that turn freely are only a wish. They would hit the film rolls.', 'Push only one way and lean the craft.'); else if (!panel && w > 70) amber('sail', 'The first sail must be 70 m wide. Its bigger rolls have no place in the drawing yet.');
   if (!panel) { if (left[1] < .05 * dryM / 14.726) red('gas', 'The last argon boils away before it arrives. It can not stop.', 'Empty one ball first and take four gas bottles.'); else if (left[0] < .1 * dryM / 14.726) amber('gas', 'In bad cases almost no argon is left at the end.'); }
   if (ball > 1.6) amber('ball', `The argon balls grow to ${ball.toFixed(2)} m. The drawing has room for about 1.54 m.`);
-  if (acc < .69 && !panel) amber('slow', `The push is weak for this weight. Nobody has flown such a slow trip in the computer.`);
+  if (acc < .69 && !panel) amber('slow', `It is heavy for its engines, so the push takes ${r0(days[1])} days. We have flown only that push in the computer, not the arrival.`);
   if (stuck > .2) red('stick', `The film may stick in its roll. In ${r0(stuck * 100)} of 100 cases a boom needs more than the 40 N that its motor gives.`, 'Print hard dots between the layers.'); else if (stuck > .08) amber('stick', `In ${r0(stuck * 100)} of 100 cases the film sticks more than the motor can pull.`);
   if (need > may) red('boom', `The booms are too long and thin. They may be pushed with ${r0(may)} N, and the space rule asks for ${r0(need)} N.`, 'Shorter booms: 260 m of film is about the most.');
+  if (I.sheet < 9 && !panel) amber('sheet', 'Nobody was asked if sheet thinner than 9 micrometres can be made and handled in this width.');
   if (I.reserve < .1) amber('reserve', 'Less than 10% reserve. New machines nearly always get heavier while they are built.');
   return { input: I, groups: G, dry, plan, dryWithReserve: dryM, argon: load + inBottles, wet, wets, pack, packs, rocket, cap, fits, panels: laser ? n : 0, wing, wingArea: area, plate, hot, film: laser ? [film - 2, film, film + 6] : panel ? [47, 56, 65] : [61, 63, 71], light120: laser ? light120 : 1,
     push, acc, engines: work, days, arrive, argonUsed: use, argonLeft: left, holdYears: hold, ball, roll, boom: w / sqrt(2), pull, stuck, bend, sway,

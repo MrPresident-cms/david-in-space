@@ -1,12 +1,12 @@
 # P-01. The collector is too heavy
 
 ## What is broken
-One rocket may lift 14.7 tonnes of collector without argon. Our honest list comes to 2.0 to 3.4 tonnes more.
+Two collectors share one rocket, and each may weigh 14.7 tonnes without argon. Our honest list comes to 2.0 to 3.4 tonnes more. As drawn, eight things fail at once.
 
 ## What we already tried
 - Thinner plastic film: saves about 0.26 t.
 - Each collector carries only itself, and a wide tube carries the upper one: saves about 0.6 t.
-- A smaller film. At 203 m it fits with 10% spare, but it makes only 69% of the power.
+- Best answer so far: a film of 205 m, one on each rocket, with better cooling. It closes on paper, but it makes only about 0.5 MW on the ground. Try it on the website: Research file, Tests, Design your own.
 
 ## The goal
 All parts together, plus 20% reserve, stay at 14.7 t or less, and the film stays 245 m wide.

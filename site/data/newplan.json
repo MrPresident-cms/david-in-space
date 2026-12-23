@@ -11,7 +11,7 @@
     "Weight of one collector",
     "12.3 t, or 14.7 t with the reserve",
     "2.0 to 3.4 t more than the reserve can hold",
-    "The film must shrink from 245 m to about 203 m to keep a reserve of 10%, or the cooling must get much lighter. A film of 203 m catches only 69% of the light"
+    "Two on one rocket would need a film of about 203 m. One on each rocket works with 205 m and better cooling, also in our bad cases. A film of 205 m catches only 70% of the light"
    ],
    [
     "Cooling of the laser frame",
@@ -50,7 +50,7 @@
     "The same film near the Earth would give more power. See the page “Are we on the right road?”"
    ]
   ],
-  "note": "All of this is calculated, and nothing is tested. The changes add up: a film of 203 m, with the loss in the glass threads, gives only about 0.55 MW from one collector."
+  "note": "All of this is calculated, and nothing is tested. The changes add up: a film of 205 m, with 85% of the light and the loss in the glass threads, gives only about 0.5 MW from one collector."
  },
  "sure": {
   "title": "In 60 seconds",
@@ -115,7 +115,7 @@
   [
    "2",
    "One collector",
-   "245 by 245 m as drawn, about 203 m by our newest weight sum. It flies to the balance point, 1.5 million km from Earth, and opens there.",
+   "245 by 245 m as drawn, about 205 m by our newest sum. It flies to the balance point, 1.5 million km from Earth, and opens there.",
    "none for the grid, it is a test",
    "1",
    "Around 2040",

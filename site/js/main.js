@@ -237,7 +237,7 @@ function labels(E) {
   const list = travel ? [] : (cur.labels?.(world, cam) ?? []); let n = 0; const v = new THREE.Vector3(), used = [];
   for (const [text, p] of list) {
     const d = V.sub(p, cam.pos), l = V.len(d); v.set(d[0] / l, d[1] / l, d[2] / l).applyMatrix4(camera.matrixWorldInverse); if (v.z > -0.01) continue;
-    let hid = false; for (const [q, r] of [[[0, 0, 0], C.sun.R], [E, C.earth.R]]) { const o = V.sub(q, cam.pos), u = V.mul(d, 1 / l), tca = V.dot(o, u), m2 = V.dot(o, o) - tca * tca; if (tca > 0 && m2 < r * r * 0.98 && tca - Math.sqrt(r * r - m2) < l * 0.999 && !(S.cutaway > 0.5)) hid = true; }
+    let hid = false; for (const [q, r] of [[[0, 0, 0], C.sun.R], [E, C.earth.R]]) { if (V.len(V.sub(p, q)) < r) continue;      /* the name of the body itself is never behind it */ const o = V.sub(q, cam.pos), u = V.mul(d, 1 / l), tca = V.dot(o, u), m2 = V.dot(o, o) - tca * tca; if (tca > 0 && m2 < r * r * 0.98 && tca - Math.sqrt(r * r - m2) < l * 0.999 && !(S.cutaway > 0.5)) hid = true; }
     if (hid) continue; v.applyMatrix4(camera.projectionMatrix); const x = (v.x * 0.5 + 0.5) * innerWidth; let y = (0.5 - v.y * 0.5) * innerHeight; if (x < 0 || x > innerWidth - 60 || y < 50 || y > innerHeight - 80) continue;
     const el = pool[n] ??= $('labels').appendChild(document.createElement('span')); if (el.textContent !== text || el.vw !== innerWidth) { el.textContent = text; el.vw = innerWidth; el.w = el.offsetWidth; el.h = el.offsetHeight; }
     const X = Math.max(4, Math.min(x, innerWidth - el.w - 6)); if (y > off.top - 8 && X < off.right) continue;                     // never under the panel
