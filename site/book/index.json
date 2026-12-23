@@ -1,5 +1,5 @@
 {
-"rev": "Rev E, 23 Dec 2026",
+"rev": "Rev F, 23 Dec 2026",
 "chapters": [
 {
 "n": 0,
@@ -97,888 +97,916 @@
 },
 {
 "no": "0.5",
-"title": "How to read this book",
+"title": "What changed since Rev E, and why",
 "file": "00_05.svg",
 "page": 5,
+"ch": 0
+},
+{
+"no": "0.6",
+"title": "Does it close?",
+"file": "00_06.svg",
+"page": 6,
+"ch": 0
+},
+{
+"no": "0.7",
+"title": "How to read this book",
+"file": "00_07.svg",
+"page": 7,
 "ch": 0
 },
 {
 "no": "1.1",
 "title": "What Arc One does, in one picture",
 "file": "01_01.svg",
-"page": 6,
+"page": 8,
 "ch": 1
 },
 {
 "no": "1.2",
 "title": "What it must do: numbers and proof",
 "file": "01_02.svg",
-"page": 7,
+"page": 9,
 "ch": 1
 },
 {
 "no": "1.3",
 "title": "Open and folded, next to David",
 "file": "01_03.svg",
-"page": 8,
+"page": 10,
 "ch": 1
 },
 {
 "no": "1.4",
 "title": "From the pad to the beam: the timeline",
 "file": "01_04.svg",
-"page": 9,
+"page": 11,
 "ch": 1
 },
 {
 "no": "1.5",
 "title": "Weight budget and reserve",
 "file": "01_05.svg",
-"page": 10,
+"page": 12,
 "ch": 1
 },
 {
 "no": "1.6",
 "title": "From sunlight to the grid",
 "file": "01_06.svg",
-"page": 11,
+"page": 13,
 "ch": 1
 },
 {
 "no": "1.7",
 "title": "First flight: what it must show",
 "file": "01_07.svg",
-"page": 12,
+"page": 14,
 "ch": 1
 },
 {
 "no": "1.8",
 "title": "How sure are the numbers",
 "file": "01_08.svg",
-"page": 13,
+"page": 15,
 "ch": 1
 },
 {
 "no": "2.1",
 "title": "The ride in one picture",
 "file": "02_01.svg",
-"page": 14,
+"page": 16,
 "ch": 2
 },
 {
 "no": "2.2",
 "title": "Which rocket, and why none is ready today",
 "file": "02_02.svg",
-"page": 15,
+"page": 17,
 "ch": 2
 },
 {
 "no": "2.3",
 "title": "The flight path in four graphs",
 "file": "02_03.svg",
-"page": 16,
+"page": 18,
 "ch": 2
 },
 {
 "no": "2.4",
 "title": "Push along and across",
 "file": "02_04.svg",
-"page": 17,
+"page": 19,
 "ch": 2
 },
 {
 "no": "2.5",
 "title": "Shaking, sound and knocks",
 "file": "02_05.svg",
-"page": 18,
+"page": 20,
 "ch": 2
 },
 {
 "no": "2.6",
 "title": "Air pressure and heat",
 "file": "02_06.svg",
-"page": 19,
+"page": 21,
 "ch": 2
 },
 {
 "no": "2.7",
 "title": "How the nose cone lets go",
 "file": "02_07.svg",
-"page": 20,
+"page": 22,
 "ch": 2
 },
 {
 "no": "2.8",
 "title": "From the factory to the pad",
 "file": "02_08.svg",
-"page": 21,
+"page": 23,
 "ch": 2
 },
 {
 "no": "2.9",
 "title": "Rocket drawing: outside, cut open, and our place in it",
 "file": "02_09.svg",
-"page": 22,
+"page": 24,
 "ch": 2
 },
 {
 "no": "3.1",
-"title": "The package for one and for two collectors",
+"title": "The package: one collector on the rocket",
 "file": "03_01.svg",
-"page": 23,
+"page": 25,
 "ch": 3
 },
 {
 "no": "3.2",
 "title": "One collector folded: every part",
 "file": "03_02.svg",
-"page": 24,
+"page": 26,
 "ch": 3
 },
 {
 "no": "3.3",
 "title": "Cuts from above, three levels",
 "file": "03_03.svg",
-"page": 25,
+"page": 27,
 "ch": 3
 },
 {
 "no": "3.4",
 "title": "The order of folding and stacking",
 "file": "03_04.svg",
-"page": 26,
+"page": 28,
 "ch": 3
 },
 {
 "no": "3.5",
-"title": "The kick stage: what we ask for",
+"title": "The foot: what we ask of the rocket",
 "file": "03_05.svg",
-"page": 27,
+"page": 29,
 "ch": 3
 },
 {
 "no": "3.6",
 "title": "Centre of weight and hook loads",
 "file": "03_06.svg",
-"page": 28,
+"page": 30,
 "ch": 3
 },
 {
 "no": "3.7",
 "title": "Sway: is the stack stiff enough?",
 "file": "03_07.svg",
-"page": 29,
+"page": 31,
 "ch": 3
 },
 {
 "no": "3.8",
 "title": "Gaps, and what touches first",
 "file": "03_08.svg",
-"page": 30,
+"page": 32,
 "ch": 3
 },
 {
 "no": "4.1",
 "title": "All mechanisms at a glance",
 "file": "04_01.svg",
-"page": 31,
+"page": 33,
 "ch": 4
 },
 {
 "no": "4.2",
 "title": "Release ring, whole",
 "file": "04_02.svg",
-"page": 32,
+"page": 34,
 "ch": 4
 },
 {
 "no": "4.3",
 "title": "One hook, closed and open",
 "file": "04_03.svg",
-"page": 33,
+"page": 35,
 "ch": 4
 },
 {
 "no": "4.4",
 "title": "What if one latch opens late?",
 "file": "04_04.svg",
-"page": 34,
+"page": 36,
 "ch": 4
 },
 {
 "no": "4.5",
-"title": "Engine pod hinge",
+"title": "Engine pods: fixed on the Sun side",
 "file": "04_05.svg",
-"page": 35,
+"page": 37,
 "ch": 4
 },
 {
 "no": "4.6",
 "title": "Boom drum: from flat strip to round tube",
 "file": "04_06.svg",
-"page": 36,
+"page": 38,
 "ch": 4
 },
 {
 "no": "4.7",
-"title": "Small sail and large film: two pieces, two sets of spools",
+"title": "The whole film opens in one go",
 "file": "04_07.svg",
-"page": 37,
+"page": 39,
 "ch": 4
 },
 {
 "no": "4.8",
 "title": "Large film spool: pulling the film out",
 "file": "04_08.svg",
-"page": 38,
+"page": 40,
 "ch": 4
 },
 {
 "no": "4.9",
 "title": "Cooling wing fan and laser cover",
 "file": "04_09.svg",
-"page": 39,
+"page": 41,
 "ch": 4
 },
 {
 "no": "4.10",
 "title": "What can stick, and how strong the motors are",
 "file": "04_10.svg",
-"page": 40,
+"page": 42,
 "ch": 4
 },
 {
 "no": "5.1",
 "title": "How the load goes from the nose to the rocket",
 "file": "05_01.svg",
-"page": 41,
+"page": 43,
 "ch": 5
 },
 {
 "no": "5.2",
 "title": "Core tube: wall, ribs, frames and openings",
 "file": "05_02.svg",
-"page": 42,
+"page": 44,
 "ch": 5
 },
 {
 "no": "5.3",
-"title": "Cones, hoops and the joint at the 4,400 ring",
+"title": "Cone, hoops and the joint at the 4,400 ring",
 "file": "05_03.svg",
-"page": 43,
+"page": 45,
 "ch": 5
 },
 {
 "no": "5.4",
 "title": "The boom, flat and round",
 "file": "05_04.svg",
-"page": 44,
+"page": 46,
 "ch": 5
 },
 {
 "no": "5.5",
 "title": "How strong and how slow: the boom along its length",
 "file": "05_05.svg",
-"page": 45,
+"page": 47,
 "ch": 5
 },
 {
 "no": "5.6",
 "title": "Boom tip, film pull and wrinkles",
 "file": "05_06.svg",
-"page": 46,
+"page": 48,
 "ch": 5
 },
 {
 "no": "5.7",
 "title": "How the open craft bends",
 "file": "05_07.svg",
-"page": 47,
+"page": 49,
 "ch": 5
 },
 {
 "no": "6.1",
 "title": "The whole film: squares, quarters and numbers",
 "file": "06_01.svg",
-"page": 48,
+"page": 50,
 "ch": 6
 },
 {
 "no": "6.2",
 "title": "Section through the film: layers, thickness and weight",
 "file": "06_02.svg",
-"page": 49,
+"page": 51,
 "ch": 6
 },
 {
 "no": "6.3",
 "title": "One square of 5 m, front and back",
 "file": "06_03.svg",
-"page": 50,
+"page": 52,
 "ch": 6
 },
 {
 "no": "6.4",
 "title": "One-line electric diagram, from the cell to the laser and to the hub",
 "file": "06_04.svg",
-"page": 51,
+"page": 53,
 "ch": 6
 },
 {
 "no": "6.5",
 "title": "Power at each step of the trip",
 "file": "06_05.svg",
-"page": 52,
+"page": 54,
 "ch": 6
 },
 {
 "no": "6.6",
-"title": "How the two films are folded, rolled and opened",
+"title": "How the film is folded, rolled and opened",
 "file": "06_06.svg",
-"page": 53,
+"page": 55,
 "ch": 6
 },
 {
 "no": "6.7",
 "title": "Glass fibres: from the film to the laser frame",
 "file": "06_07.svg",
-"page": 54,
+"page": 56,
 "ch": 6
 },
 {
 "no": "6.8",
 "title": "Ageing: how much power is left after ten years",
 "file": "06_08.svg",
-"page": 55,
+"page": 57,
 "ch": 6
 },
 {
 "no": "7.1",
 "title": "Heat map of the whole collector at its place",
 "file": "07_01.svg",
-"page": 56,
+"page": 58,
 "ch": 7
 },
 {
 "no": "7.2",
 "title": "Where the heat goes, in megawatts",
 "file": "07_02.svg",
-"page": 57,
+"page": 59,
 "ch": 7
 },
 {
 "no": "7.3",
-"title": "Heat map folded and during the climb",
+"title": "Heat map: folded, and while the engines push",
 "file": "07_03.svg",
-"page": 58,
+"page": 60,
 "ch": 7
 },
 {
 "no": "7.4",
 "title": "Temperature of every part through all 14 steps",
 "file": "07_04.svg",
-"page": 59,
+"page": 61,
 "ch": 7
 },
 {
 "no": "7.5",
 "title": "One small laser on its graphite: how many are needed?",
 "file": "07_05.svg",
-"page": 60,
+"page": 62,
 "ch": 7
 },
 {
 "no": "7.6",
 "title": "Cooling wings and the fluid loop",
 "file": "07_06.svg",
-"page": 61,
+"page": 63,
 "ch": 7
 },
 {
 "no": "7.7",
-"title": "What happens in the shadow of the Earth",
+"title": "Sun and shadow: once dark, then always light",
 "file": "07_07.svg",
-"page": 62,
+"page": 64,
 "ch": 7
 },
 {
 "no": "7.8",
 "title": "Temperature limits, heaters and insulation",
 "file": "07_08.svg",
-"page": 63,
+"page": 65,
 "ch": 7
 },
 {
 "no": "8.1",
-"title": "Engines and argon at a glance",
+"title": "Engines and gas at a glance",
 "file": "08_01.svg",
-"page": 64,
-"ch": 8
-},
-{
-"no": "8.2",
-"title": "One engine pod: 22 engines",
-"file": "08_02.svg",
-"page": 65,
-"ch": 8
-},
-{
-"no": "8.3",
-"title": "Argon balls: keeping 4.7 tonnes cold",
-"file": "08_03.svg",
 "page": 66,
 "ch": 8
 },
 {
-"no": "8.4",
-"title": "Pipes and valves: from the ball to the engine",
-"file": "08_04.svg",
+"no": "8.2",
+"title": "One engine pod: seven engines, fixed",
+"file": "08_02.svg",
 "page": 67,
 "ch": 8
 },
 {
-"no": "8.5",
-"title": "The climb, day by day",
-"file": "08_05.svg",
+"no": "8.3",
+"title": "Gas bottles: how much argon, and how long it lasts",
+"file": "08_03.svg",
 "page": 68,
 "ch": 8
 },
 {
-"no": "8.6",
-"title": "The open problem: where the exhaust goes",
-"file": "08_06.svg",
+"no": "8.4",
+"title": "Pipes and valves: from the bottle to the engine",
+"file": "08_04.svg",
 "page": 69,
 "ch": 8
 },
 {
-"no": "8.7",
-"title": "Three ways out, and what each one costs",
-"file": "08_07.svg",
+"no": "8.5",
+"title": "The ride, day by day",
+"file": "08_05.svg",
 "page": 70,
 "ch": 8
 },
 {
-"no": "8.8",
-"title": "Wear and spares: 88 engines, 74 at work",
-"file": "08_08.svg",
+"no": "8.6",
+"title": "Where the exhaust goes",
+"file": "08_06.svg",
 "page": 71,
+"ch": 8
+},
+{
+"no": "8.7",
+"title": "How much braking, and what makes it more",
+"file": "08_07.svg",
+"page": 72,
+"ch": 8
+},
+{
+"no": "8.8",
+"title": "Wear and spares: 60 engines, 44 at work",
+"file": "08_08.svg",
+"page": 73,
+"ch": 8
+},
+{
+"no": "8.9",
+"title": "Second choice: the slow climb",
+"file": "08_09.svg",
+"page": 74,
 "ch": 8
 },
 {
 "no": "9.1",
 "title": "Laser frame and link at a glance",
 "file": "09_01.svg",
-"page": 72,
+"page": 75,
 "ch": 9
 },
 {
 "no": "9.2",
 "title": "The frame: front and section",
 "file": "09_02.svg",
-"page": 73,
+"page": 76,
 "ch": 9
 },
 {
 "no": "9.3",
 "title": "How the fibres arrive, and the cover",
 "file": "09_03.svg",
-"page": 74,
+"page": 77,
 "ch": 9
 },
 {
 "no": "9.4",
 "title": "Where the heat goes",
 "file": "09_04.svg",
-"page": 75,
+"page": 78,
 "ch": 9
 },
 {
 "no": "9.5",
 "title": "The link in one picture",
 "file": "09_05.svg",
-"page": 76,
+"page": 79,
 "ch": 9
 },
 {
 "no": "9.6",
 "title": "On and off: how the beam is allowed and stopped",
 "file": "09_06.svg",
-"page": 77,
+"page": 80,
 "ch": 9
 },
 {
 "no": "10.1",
 "title": "Control and computers at a glance",
 "file": "10_01.svg",
-"page": 78,
+"page": 81,
 "ch": 10
 },
 {
 "no": "10.2",
 "title": "Block diagram: computers, sensors, radio, power",
 "file": "10_02.svg",
-"page": 79,
+"page": 82,
 "ch": 10
 },
 {
 "no": "10.3",
 "title": "How it turns and holds still",
 "file": "10_03.svg",
-"page": 80,
+"page": 83,
 "ch": 10
 },
 {
 "no": "10.4",
 "title": "Radio: how much, how slow, and the Sun in the way",
 "file": "10_04.svg",
-"page": 81,
+"page": 84,
 "ch": 10
 },
 {
 "no": "10.5",
 "title": "Who decides, and safe mode",
 "file": "10_05.svg",
-"page": 82,
+"page": 85,
 "ch": 10
 },
 {
 "no": "10.6",
-"title": "Step by step: the software of the opening",
+"title": "Step by step: the software of the ride",
 "file": "10_06.svg",
-"page": 83,
+"page": 86,
 "ch": 10
 },
 {
 "no": "11.1",
 "title": "From raw material to finished collector: the factory",
 "file": "11_01.svg",
-"page": 84,
+"page": 87,
 "ch": 11
 },
 {
 "no": "11.2",
 "title": "Making the film: strips, joints and the coating line",
 "file": "11_02.svg",
-"page": 85,
+"page": 88,
 "ch": 11
 },
 {
 "no": "11.3",
 "title": "Folding table and spool machine",
 "file": "11_03.svg",
-"page": 86,
+"page": 89,
 "ch": 11
 },
 {
 "no": "11.4",
 "title": "Booms: pressed, cured, glued and rolled",
 "file": "11_04.svg",
-"page": 87,
+"page": 90,
 "ch": 11
 },
 {
 "no": "11.5",
 "title": "Putting it together: exploded view and order",
 "file": "11_05.svg",
-"page": 88,
+"page": 91,
 "ch": 11
 },
 {
 "no": "11.6",
 "title": "Test ladder: from a piece the size of a hand to the whole craft",
 "file": "11_06.svg",
-"page": 89,
+"page": 92,
 "ch": 11
 },
 {
 "no": "11.7",
 "title": "The first test: on a table, by students",
 "file": "11_07.svg",
-"page": 90,
+"page": 93,
 "ch": 11
 },
 {
 "no": "11.8",
 "title": "Which sizes matter, and the paper trail",
 "file": "11_08.svg",
-"page": 91,
+"page": 94,
 "ch": 11
 },
 {
 "no": "12.1",
 "title": "The whole flight and its go / no-go questions",
 "file": "12_01.svg",
-"page": 92,
+"page": 95,
 "ch": 12
 },
 {
 "no": "12.2",
 "title": "What can go wrong: 22 failures",
 "file": "12_02.svg",
-"page": 93,
+"page": 96,
 "ch": 12
 },
 {
 "no": "12.3",
 "title": "Where each failure sits",
 "file": "12_03.svg",
-"page": 94,
+"page": 97,
 "ch": 12
 },
 {
 "no": "12.4",
 "title": "If it dies on the way: does it fall, stay or drift?",
 "file": "12_04.svg",
-"page": 95,
+"page": 98,
 "ch": 12
 },
 {
 "no": "12.5",
 "title": "Space junk: how often, and how it steps aside",
 "file": "12_05.svg",
-"page": 96,
+"page": 99,
 "ch": 12
 },
 {
 "no": "12.6",
 "title": "The end: going dark and leaving",
 "file": "12_06.svg",
-"page": 97,
+"page": 100,
 "ch": 12
 },
 {
 "no": "12.7",
 "title": "People on the ground: rocket, falling parts, light",
 "file": "12_07.svg",
-"page": 98,
+"page": 101,
 "ch": 12
 },
 {
 "no": "12.8",
 "title": "Rules, permits and decisions people must take",
 "file": "12_08.svg",
-"page": 99,
+"page": 102,
 "ch": 12
 },
 {
 "no": "13.1",
 "title": "Repairs: what is in this chapter",
 "file": "13_01.svg",
-"page": 100,
+"page": 103,
 "ch": 13
 },
 {
 "no": "13.2",
 "title": "The Steward in three views",
 "file": "13_02.svg",
-"page": 101,
+"page": 104,
 "ch": 13
 },
 {
 "no": "13.3",
 "title": "Arms, joints and hands",
 "file": "13_03.svg",
-"page": 102,
+"page": 105,
 "ch": 13
 },
 {
 "no": "13.4",
 "title": "Docking, and moving around the collector",
 "file": "13_04.svg",
-"page": 103,
+"page": 106,
 "ch": 13
 },
 {
 "no": "13.5",
 "title": "Parts that can be swapped",
 "file": "13_05.svg",
-"page": 104,
+"page": 107,
 "ch": 13
 },
 {
 "no": "13.6",
 "title": "Holes in the film: what is repaired and what is left",
 "file": "13_06.svg",
-"page": 105,
+"page": 108,
 "ch": 13
 },
 {
 "no": "13.7",
 "title": "How long a visit takes, how often, and which spares",
 "file": "13_07.svg",
-"page": 106,
+"page": 109,
 "ch": 13
 },
 {
 "no": "13.8",
 "title": "Small robots on the collector: an idea by David",
 "file": "13_08.svg",
-"page": 107,
+"page": 110,
 "ch": 13
 },
 {
 "no": "14.1",
 "title": "All parts of one collector, pulled apart",
 "file": "14_01.svg",
-"page": 108,
+"page": 111,
 "ch": 14
 },
 {
 "no": "14.2",
 "title": "Tree of all parts",
 "file": "14_02.svg",
-"page": 109,
+"page": 112,
 "ch": 14
 },
 {
 "no": "14.3",
 "title": "Parts list 1: film, cables, booms, cooling",
 "file": "14_03.svg",
-"page": 110,
+"page": 113,
 "ch": 14
 },
 {
 "no": "14.4",
 "title": "Parts list 2: core, engines, argon, lasers, control",
 "file": "14_04.svg",
-"page": 111,
+"page": 114,
 "ch": 14
 },
 {
 "no": "14.5",
 "title": "Materials: what each one must stand",
 "file": "14_05.svg",
-"page": 112,
+"page": 115,
 "ch": 14
 },
 {
 "no": "14.6",
 "title": "Weight by part, and what the reserve is for",
 "file": "14_06.svg",
-"page": 113,
+"page": 116,
 "ch": 14
 },
 {
 "no": "14.7",
 "title": "Rare materials, and the parts that are hardest to get",
 "file": "14_07.svg",
-"page": 114,
+"page": 117,
 "ch": 14
 },
 {
 "no": "14.8",
 "title": "What the first collector would cost",
 "file": "14_08.svg",
-"page": 115,
+"page": 118,
 "ch": 14
 },
 {
 "no": "14.9",
 "title": "What to buy for the first test on a table",
 "file": "14_09.svg",
-"page": 116,
+"page": 119,
+"ch": 14
+},
+{
+"no": "14.10",
+"title": "A test at home: does the film stick in its roll?",
+"file": "14_10.svg",
+"page": 120,
 "ch": 14
 },
 {
 "no": "15.1",
 "title": "Ten points that decide if it can work",
 "file": "15_01.svg",
-"page": 117,
+"page": 121,
 "ch": 15
 },
 {
 "no": "15.2",
 "title": "What is not solved, part 1",
 "file": "15_02.svg",
-"page": 118,
+"page": 122,
 "ch": 15
 },
 {
 "no": "15.3",
 "title": "What is not solved, part 2",
 "file": "15_03.svg",
-"page": 119,
+"page": 123,
 "ch": 15
 },
 {
 "no": "15.4",
 "title": "What is not solved, part 3",
 "file": "15_04.svg",
-"page": 120,
+"page": 124,
 "ch": 15
 },
 {
 "no": "15.5",
 "title": "What is not solved, part 4",
 "file": "15_05.svg",
-"page": 121,
+"page": 125,
 "ch": 15
 },
 {
 "no": "15.6",
 "title": "What is not solved, part 5. Mistakes we found, part 1",
 "file": "15_06.svg",
-"page": 122,
+"page": 126,
 "ch": 15
 },
 {
 "no": "15.7",
 "title": "Mistakes we found, part 2",
 "file": "15_07.svg",
-"page": 123,
+"page": 127,
 "ch": 15
 },
 {
 "no": "15.8",
 "title": "Mistakes we found, part 3",
 "file": "15_08.svg",
-"page": 124,
+"page": 128,
 "ch": 15
 },
 {
 "no": "15.9",
 "title": "Mistakes we found, part 4",
 "file": "15_09.svg",
-"page": 125,
-"ch": 15
-},
-{
-"no": "15.10",
-"title": "Mistakes we found, part 5",
-"file": "15_10.svg",
-"page": 126,
-"ch": 15
-},
-{
-"no": "15.11",
-"title": "Mistakes we found, part 6. Sources from others, part 1",
-"file": "15_11.svg",
-"page": 127,
-"ch": 15
-},
-{
-"no": "15.12",
-"title": "Sources from others, part 2",
-"file": "15_12.svg",
-"page": 128,
-"ch": 15
-},
-{
-"no": "15.13",
-"title": "Sources from others, part 3. Our own sums and files, part 1",
-"file": "15_13.svg",
 "page": 129,
 "ch": 15
 },
 {
-"no": "15.14",
-"title": "Our own sums and files, part 2",
-"file": "15_14.svg",
+"no": "15.10",
+"title": "Mistakes we found, part 5. Sources from others, part 1",
+"file": "15_10.svg",
 "page": 130,
+"ch": 15
+},
+{
+"no": "15.11",
+"title": "Sources from others, part 2",
+"file": "15_11.svg",
+"page": 131,
+"ch": 15
+},
+{
+"no": "15.12",
+"title": "Sources from others, part 3. Our own sums and files, part 1",
+"file": "15_12.svg",
+"page": 132,
+"ch": 15
+},
+{
+"no": "15.13",
+"title": "Our own sums and files, part 2",
+"file": "15_13.svg",
+"page": 133,
+"ch": 15
+},
+{
+"no": "15.14",
+"title": "Our own sums and files, part 3",
+"file": "15_14.svg",
+"page": 134,
 "ch": 15
 }
 ],
-"open": 105,
-"faults": 126,
-"sources": 40
+"open": 110,
+"faults": 87,
+"sources": 45
 }
