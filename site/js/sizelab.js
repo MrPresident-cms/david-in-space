@@ -82,6 +82,6 @@ export function mountSize(box) {
   box.addEventListener('click', async e => { const b = e.target.closest('button'); if (!b || b.disabled) return;
     if (b.dataset.k) { s[b.dataset.k] = b.dataset.k === 'dots' ? b.dataset.v === 'true' : b.dataset.v; run(); }
     else if (b.dataset.p) { Object.assign(s, PRESET[b.dataset.p]); run(); }
-    else if (b.dataset.a === 'copy') { const t = copyText(o), c = $('.szc'), a = c.querySelector('textarea'); a.value = t; c.hidden = false; let ok = true; try { await navigator.clipboard.writeText(t); } catch { a.focus(); a.select(); ok = false; try { ok = document.execCommand('copy'); } catch { /* the text stays marked */ } } c.querySelector('p').textContent = ok ? 'Copied. Paste it into a new idea and write what you would change.' : 'The text is marked. Copy it with your keyboard.'; } });
+    else if (b.dataset.a === 'copy') { const t = copyText(o), c = $('.szc'), a = c.querySelector('textarea'); a.value = t; c.hidden = false; let ok = true; try { await navigator.clipboard.writeText(t); } catch { a.focus(); a.select(); ok = false; try { ok = document.execCommand('copy'); } catch { /* the text stays marked */ } } c.querySelector('p').textContent = ok ? 'Copied. Paste it into a new idea.' : 'The text is marked. Copy it with your keyboard.'; } });
   new ResizeObserver(() => o && draw(cv, o)).observe(cv); run();
 }

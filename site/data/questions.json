@@ -89,7 +89,7 @@
     {
      "q": "Will it make a shadow and block our sunlight?",
      "short": "No. It is far too small and too far away.",
-     "adult": "The first collectors do stand between us and the Sun, 1.5 million km away. One is 205 m wide, and its full shadow is only about 22 km long. After that the Sun shines round its edges. So no shadow reaches us. Even 5,000 collectors together take away less than 2 millionths of our sunlight. Nobody could see or feel that. The relay stations near Earth are about 1 km wide, and their full shadow ends about 110 km behind them, far above the ground.",
+     "adult": "The first collectors do stand between us and the Sun, 1.5 million km away. One is 205 m wide, and its full shadow is only about 22 km long. After that the Sun shines round its edges. So no shadow reaches us. Even 5,000 collectors together take away less than 2 millionths of our sunlight. Nobody could see or feel that. The relay stations near Earth are at most 1 km wide, and their full shadow ends at most 110 km behind them, far above the ground.",
      "kids": "Hold up a coin and it can hide the Sun. Let a bird carry it very far away, and the coin hides nothing. Our collectors are four times as far away as the Moon. That is much too far for a shadow. Your sunny spot stays sunny!",
      "see": "Why so close to Earth?",
      "status": "Calculated",

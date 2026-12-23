@@ -37,7 +37,7 @@ uniform vec4 uGenA, uGenB;   // rotation angle, age in days, seed, weight
 uniform float uSharpW;       // weight of generation A for the granulation
 uniform float uGranT, uLayers, uTime, uAnim, uCorRot, uRefRate;
 uniform vec4 uRegC[NREG]; uniform vec4 uRegX[NREG]; uniform vec4 uRegY[NREG];   // centre+strength, x axis+size, y axis+variant
-uniform vec3 uCutA, uCutB;   // normals of the cutaway planes
+uniform vec3 uCutA, uCutB; uniform float uDeep;   // the two upright walls of the opening, and how deep it goes: 1 is the surface, 0.2 the core. Its floor is the plane of the equator
 uniform sampler2DArray tGran, tSpots, tField;
 uniform sampler2D tChromo, tLimb, tBody, tInside;
 uniform samplerCube tCube;
@@ -183,13 +183,21 @@ float spicules(vec3 foot, float z, float px, vec3 along, vec3 axis, float tall){
 float vh(vec2 p){ p = fract(p*vec2(0.1031, 0.1030)); p += dot(p, p.yx + 33.33); return fract((p.x + p.y)*p.x*7.13 + p.y); }
 float vn(vec2 p){ vec2 i = floor(p), f = p - i; f = f*f*f*(f*(f*6.0 - 15.0) + 10.0); return mix(mix(vh(i), vh(i + vec2(1,0)), f.x), mix(vh(i + vec2(0,1)), vh(i + vec2(1,1)), f.x), f.y); }
 float vf(vec2 p){ return 0.5*vn(p) + 0.27*vn(p*2.03 + 17.1) + 0.15*vn(p*4.1 + 5.3) + 0.08*vn(p*8.3 + 9.7); }
-vec3 inside(float r, float ang0){
+vec3 heatColour(float r){
   // Colour goes with log temperature: red at the surface, blue-white at the centre.
   float x = (texture2D(tInside, vec2(r, 0.5)).r - 3.76)/3.44, t = uAnim; vec3 c;       // 0 at 5,772 K, 1 at 15.7 million K
   c = mix(vec3(0.34, 0.022, 0.003), vec3(0.85, 0.10, 0.008), smoothstep(0.0, 0.40, x));
   c = mix(c, vec3(1.02, 0.27, 0.022), smoothstep(0.38, 0.60, x)); c = mix(c, vec3(1.10, 0.44, 0.055), smoothstep(0.58, 0.76, x)); c = mix(c, vec3(1.35, 0.80, 0.20), smoothstep(0.75, 0.84, x));
-  c = mix(c, vec3(1.55, 1.24, 0.62), smoothstep(0.82, 0.92, x)); c = mix(c, vec3(1.75, 1.95, 2.35), smoothstep(0.91, 1.0, x));
-  float g = 1.0;
+  c = mix(c, vec3(1.55, 1.24, 0.62), smoothstep(0.82, 0.92, x)); c = mix(c, vec3(1.75, 1.95, 2.35), smoothstep(0.91, 1.0, x)); return c; }
+// looking straight down on a layer: rising cells with dark lanes in the boiling part, smooth below it
+vec3 layerTop(float r, vec3 n){
+  vec3 c = heatColour(min(r, 0.985)); float on = smoothstep(0.700, 0.745, r), k = mix(5.0, 11.0, smoothstep(0.72, 1.0, r)), t = uAnim; vec3 c0 = normalize(uCutA + uCutB), e = vec3(-c0.y, c0.x, 0.0), m = normalize(c0 + vec3(0.0, 0.0, 0.7)), e2 = cross(m, e); vec2 p = vec2(dot(n, e), dot(n, e2))/(0.55 + 0.45*max(dot(n, m), 0.0))*k + 50.0;   // flat map around the middle of the opening, so nothing is pinched
+  vec2 w = vec2(vf(p*0.9 + vec2(0.0, t*0.03)), vf(p*0.9 + vec2(9.2, -t*0.035))) - 0.5, w2 = vec2(vf(p*2.1 + w*3.0 + 3.7), vf(p*2.1 + w*3.0 + 8.1)) - 0.5;
+  float a = vf(p + w*2.4 + w2*0.9), b = vf(p*2.6 + w*3.0 + w2*2.0 + 17.0), lane = 1.0 - smoothstep(0.0, 0.16, abs(a - 0.5)), hot = smoothstep(0.22, 0.80, a*0.6 + b*0.4);
+  vec3 boil = c*mix(vec3(0.66, 0.50, 0.42), vec3(1.40, 1.60, 1.75), hot)*(1.0 - 0.42*lane);
+  return mix(c*(1.0 + 0.10*(b - 0.5)), boil, on) + vec3(0.9, 1.05, 1.35)*exp(-sq(r/0.105))*1.3; }
+vec3 inside(float r, float ang0){
+  vec3 c = heatColour(r); float t = uAnim, g = 1.0;
   if (r > 0.700){ // convection: large slow cells deep down, small ones near the top, size follows depth
     float dep = max(1.0 - r, 0.0012), lv = -log2(dep/0.30)*0.9, l0 = floor(lv), f = smoothstep(0.0, 1.0, lv - l0), hot = 0.0, sink = 0.0;
     for (int k = 0; k < 2 + ZERO; k++){ float L = l0 + float(k), s = exp2(L/0.9), w = k == 0 ? 1.0 - f : f; vec2 p = vec2(ang0*s*4.2 + L*37.0, dep*s*5.5 + L*11.0);
@@ -271,23 +279,33 @@ void main(){
   bool cut = false, open = false;
 
   #if CUTAWAY
-  if (cov > 0.0){ vec3 pS = uM*pc, dS = uM*dir, e = pS - dS*mu;
-    if (dot(e, uCutA) > 0.0 && dot(e, uCutB) > 0.0){ float da = dot(dS, uCutA), db = dot(dS, uCutB);
-      float ta = da < 0.0 ? -dot(pS, uCutA)/da : 1e9, tb = db < 0.0 ? -dot(pS, uCutB)/db : 1e9, t = min(ta, tb);
-      if (t < mu){ cut = true; vec3 hit = pS + dS*t, nf = ta < tb ? uCutA : uCutB; float r = length(hit);
-        surf = inside(r, atan(hit.z, length(hit.xy)) + (ta < tb ? 0.0 : 3.0)); tHit = tca + t;
-        surf *= 0.80 + 0.35*abs(dot(dS, nf)); float ap = length(pS + dS*clamp(0.0, -mu, t));
-        surf += vec3(1.0, 0.86, 0.66)*0.32*exp(-ap*5.5) + vec3(1.0, 0.7, 0.4)*0.8*(1.0 - smoothstep(0.0, 0.004 + px*1.5, 1.0 - r)); }   // glow of the core in the open space, bright rim
+  float early = 0.0;                                                 // 1 while the opening has not left the surface yet
+  if (cov > 0.0){ vec3 pS = uM*pc, dS = uM*dir, e = pS - dS*mu; float eA = dot(e, uCutA), eB = dot(e, uCutB);
+    if (eA > 0.0 && eB > 0.0 && e.z > 0.0){ float da = dot(dS, uCutA), db = dot(dS, uCutB);
+      float ta = da < 0.0 ? -dot(pS, uCutA)/da : 1e9, tb = db < 0.0 ? -dot(pS, uCutB)/db : 1e9, tz = dS.z < 0.0 ? -pS.z/dS.z : 1e9, tr = h2 < uDeep*uDeep ? -sqrt(uDeep*uDeep - h2) : 1e9, t = min(min(ta, tb), min(tz, tr));
+      if (t < mu){ cut = true; vec3 hit = pS + dS*t, nf = t == tr ? hit/uDeep : t == ta ? uCutA : t == tb ? uCutB : vec3(0.0, 0.0, 1.0); float r = length(hit), lon = atan(hit.y, hit.x), la = atan(hit.z, length(hit.xy)), up = abs(dot(dS, nf));
+        if (t == tr){ surf = layerTop(uDeep, nf)*(0.50 + 0.70*up); }                     // the round floor of the opening
+        else { surf = inside(r, t == ta ? la : t == tb ? la + 3.0 : lon + 6.0)*(0.80 + 0.35*up); surf *= 1.0 - 0.45*exp(-(r - uDeep)/0.03)*step(uDeep, r)*smoothstep(1.0, 0.9, uDeep);          // a soft shade where the wall meets the floor
+          float m1 = min(min(abs(dot(hit, uCutA)), abs(dot(hit, uCutB))), hit.z), m2 = max(max(min(abs(dot(hit, uCutA)), abs(dot(hit, uCutB))), min(abs(dot(hit, uCutA)), hit.z)), min(abs(dot(hit, uCutB)), hit.z)); surf *= 0.72 + 0.28*smoothstep(0.0, 0.05, m2); }
+        tHit = tca + t; float ap = length(pS + dS*clamp(0.0, -mu, t)), lit = smoothstep(1.0, 0.25, uDeep);
+        surf += vec3(1.0, 0.86, 0.66)*0.30*lit*exp(-max(ap - 0.10, 0.0)*5.5) + vec3(1.0, 0.7, 0.4)*0.8*(1.0 - smoothstep(0.0, 0.004 + px*1.5, 1.0 - r))*step(0.001, 1.0 - uDeep);   // glow of the core in the open space, bright rim
+        early = smoothstep(0.93, 0.999, uDeep)*smoothstep(0.0, 0.12, min(min(eA, eB), e.z) + 0.12*smoothstep(0.97, 1.0, uDeep)); }
       else { open = true; cov = 0.0; } } }
+  vec3 dug = surf; bool skin = cov > 0.0 && (!cut || early > 0.0);
+  #else
+  bool skin = cov > 0.0;
   #endif
 
-  if (cov > 0.0 && !cut){ surf = surface(nc, n, dx, dy, dir, mu, pxs);
+  if (skin){ surf = surface(nc, n, dx, dy, dir, mu, pxs);
     #if MODE == 2
     surf = pal(surf.x*0.80 + 1.25*euvCorona(pc, h2, dir, max(-0.95, -tca), -mu));
     #elif MODE == 3
     surf = pal(surf.x + 0.9*euvCorona(pc, h2, dir, max(-0.95, -tca), -mu));
     #endif
   }
+  #if CUTAWAY
+  if (cut) surf = mix(dug, surf, early);
+  #endif
 
   if (cov < 1.0){ float hh = max(h, 1.0), z = hh - 1.0; vec3 up = uM*(pc/max(h, 1e-6)), ax = uM*dir, along = normalize(cross(ax, up)); float D = length(uC); vec3 ec = uC/D, ep = normalize(pc - ec*dot(pc, ec) + 1e-9), foot = uM*(ec/D + ep*sqrt(max(0.0, 1.0 - 1.0/(D*D)))); bool rim = tca > 0.0 && !open;
     #if MODE == 0

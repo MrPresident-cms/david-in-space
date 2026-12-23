@@ -2,7 +2,7 @@
  "about": "The plan today, for the research file. Numbers of one collector come from the design book Rev F (on GitHub: site/book and code/model.json) and js/sizemodel.js, with these inputs: its preset 'best', but width 205, ride 'direct' and body 'wide' (see book/model.mjs). With body 'narrow' the same width gives 14.3 t and 50 working engines: that is another craft. The model counts 61 engines, the drawing has 60. Texts of the first plan (700 m) stay in the other data files.",
  "dropped": "We dropped that plan, because the laser beam spreads too much over that distance, the film could not aim it, the air could not take so many launches, and it costs too much.",
  "band": "This page belongs to our first plan (700 m): 110,088 collectors in ten years, 21 to 26 million km away. We dropped that plan, because the laser beam spreads too much over that distance, the film could not aim it, the air could not take so many launches, and it costs too much. We keep the page because it shows what a very big swarm would need.",
- "lead": "Arc One is the name of the project. Leaf is one collector. The first group, 1.5 million km from Earth, is the cloud. The arc is a later step. First we drew 110,088 big collectors in ten years. We tested that plan with numbers and it failed. Then we drew one collector of 245 m. That did not fit together either. The plan of today is one collector of 205 m, and a ladder of small steps. After each step people can stop.",
+ "lead": "One collector of 205 m, then a ladder of small steps. Arc One is the name of the project, Leaf is one collector. The first group, 1.5 million km from Earth, is the cloud. The arc is a later step. First we drew 110,088 big collectors in ten years. We tested that plan with numbers and it failed. Then we drew one collector of 245 m. That did not fit together either. The plan of today is one collector of 205 m, and a ladder of small steps. After each step people can stop.",
  "newer": {
   "title": "How the design changed",
   "lead": "We drew this collector three times. Each time we checked our own drawing as hard as we could, and twice the sums said no. So we changed it. To us this is the most useful part of the project, because the old versions show what does not work.",
@@ -91,7 +91,7 @@
     "Power on the ground from one, new",
     "about 5 MW on paper",
     "0.9 MW on paper, nothing in truth",
-    "0.50 MW (0.44 to 0.54)"
+    "0.1 MW. Before we worked out the relay we wrote 0.50"
    ],
    [
     "Did the sums close?",
@@ -119,8 +119,8 @@
     "Calculated by us. Nobody has tested it",
     [
      "A rocket and small engines can bring one collector to the balance point in about six weeks. The slow way, with small engines only, takes about eight months.",
-     "70 to 81% of the light lands on a relay of 1 km. This is true only if a small mirror can correct the beam while it is hot.",
-     "A bit less than 1% of the sunlight reaches the grid: 0.5 MW from one collector, about 12 MW from 24.",
+     "70 to 81% of the light lands on a relay of 1 km, and about 65% on the first plate of 616 m. This is true only if a small mirror can correct the beam while it is hot.",
+     "About 0.2% of the sunlight on a collector reaches the grid: 0.1 MW from one. We first wrote 0.5 MW. The cells on the relay use weak laser light worse than we thought.",
      "Weight, heat, folding, trip and rocket fit together on paper. In 10,000 test flights on the computer about 12 of 100 are still lost. If our guessed bad luck is three times smaller or larger, it is 8 to 24, and 28 if the rocket flies for the first time."
     ]
    ],
@@ -186,8 +186,8 @@
    "4",
    "The first 24",
    "24 collectors at the balance point, one relay station near Earth and one field on the ground.",
-   "about 12 MW when new",
-   "24, one on each rocket, and about 5 for the relay, so 29. With steps 2 and 3 it is 31",
+   "about 12 MW in the best hour, 9 MW on average. The 24 collectors give one fifth, the cells on the relay the rest",
+   "24, one on each rocket, and 9 for the relay, so 33. With steps 2 and 3 it is 35",
    "After 2045",
    "In doubt. Panels near the Earth would give more power. The relay has a first concept, the field has none"
   ],
@@ -195,10 +195,10 @@
    "5",
    "A cloud of about 5,000",
    "210 km² of film. Old collectors are replaced all the time.",
-   "about 2.5 GW when new, 0.07% of world electricity",
+   "about 0.5 GW by today’s sums",
    "about 570 a year, more than twice our own limit of 235",
    "After 2065, if the air allows it",
-   "Held back by clean air. With 235 flights a year only about 2,100 can work at one time, 0.9 GW with old and new ones together"
+   "Held back by clean air. With 235 flights a year only about 2,100 can work at one time, 0.2 GW with old and new ones together"
   ],
   [
    "6",
@@ -267,7 +267,7 @@
   ],
   [
    "Power",
-   "57.0 MW of sunlight in, 10.5 MW of electricity, 3.6 MW of laser light, 0.50 MW to the grid (0.44 to 0.54). At the start 85% of the electricity is used, so that the lasers stay cool enough",
+   "57.0 MW of sunlight in, 10.5 MW of electricity, 3.6 MW of laser light, 0.1 MW to the grid. At the start 85% of the electricity is used, so that the lasers stay cool enough",
    "Calculated from assumed steps"
   ],
   [
@@ -569,15 +569,15 @@
   "Transmission and storage": [
    [
     "The way of the power",
-    "A collector at the balance point turns sunlight into laser light. After 5 seconds the light lands on a relay station near the Earth, about 1 km wide. The relay makes microwaves from it. A field of antennas on the ground makes electricity again. About 0.5 MW from one collector reaches the grid, and about 12 MW from 24."
+    "A collector turns sunlight into laser light. After 5 seconds it lands on a relay station near the Earth, 616 m wide. The relay makes microwaves from it and from its own sunlight. A field of antennas on the ground makes electricity again: about 9 MW on average."
    ],
    [
     "The first relay",
-    "One relay must be ready before the 24 collectors can send power to the ground. Robots would put it together in space. Nobody has built one this big. We have a first concept: nine panels of 245 m, side by side, 735 m wide in all, from the time when the collector had that size. It weighs about 146 t and needs five flights. About 73% of the light lands on it. The smaller relay needs a larger field on the ground, about 5.2 km wide and not 3.6 km. Nothing of this is tested."
+    "One relay must be ready before the 24 collectors can send power to the ground. It is worked out on paper now: nine sheets of 205 m that work as one plate of 616 m, about 13.6 t each, one rocket for each. Nobody has built such a sheet. The pages Relay station and Ground station show every part."
    ],
    [
     "A fair comparison",
-    "The sunlight on the relay is more than ten times stronger than the laser light of 24 collectors. So solar cells on the relay itself would give more power than all 24. On the ground, 12 MW from a field of 13 km² is only about 1 W for each m² of land. Solar panels on the same field would give more and cost much less. We do it to learn how to build large things in space."
+    "The cells on the relay give four times more power than the light of 24 collectors. And solar panels on the same land would give about 26 times more than the field. We do it to learn how to build large things in space."
    ],
    [
     "Storage",

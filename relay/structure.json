@@ -1,0 +1,1899 @@
+{
+ "boom": {
+  "length_m": {
+   "value": 145.0,
+   "label": "C",
+   "how": "205 / root 2"
+  },
+  "flat_width_mm": {
+   "value": 697.5,
+   "label": "C",
+   "how": ""
+  },
+  "EI_small_axis_Nm2": {
+   "value": 906300.0,
+   "label": "C",
+   "how": "E 90 GPa: between 71.7 and 101 GPa of the NASA laminates"
+  },
+  "EI_big_axis_Nm2": {
+   "value": 1494000.0,
+   "label": "C",
+   "how": ""
+  },
+  "bare_kg_per_m": {
+   "value": 1.116,
+   "label": "C",
+   "how": ""
+  },
+  "kg_per_m": {
+   "value": 1.175,
+   "label": "P",
+   "how": "book/calc45.py, with glue and coating"
+  },
+  "check_DLR_tube_radius_mm / wall_mm": {
+   "value": [
+    52.78,
+    0.1639
+   ],
+   "label": "C",
+   "how": "round tube with the EI (5,298) and weight (100 g/m) of the DLR boom, E 70 GPa assumed"
+  },
+  "check_DLR_kink_moment_formula_Nm": {
+   "value": 187.1,
+   "label": "C",
+   "how": "tests of DLR: 51.5 to 83.9"
+  },
+  "knock_down_from_test": {
+   "value": 0.2753,
+   "label": "C",
+   "how": "lowest test / formula"
+  },
+  "kink_moment_ours_Nm (formula, allowed with safety 2)": {
+   "value": [
+    8270.0,
+    1138.0
+   ],
+   "label": "C",
+   "how": "knock-down not above 0.6"
+  },
+  "longest_built": {
+   "value": [
+    14.0,
+    16.5
+   ],
+   "label": "D/M",
+   "how": "14 m DLR (read). 16.5 m NASA is from the title words of a search, not read"
+  },
+  "times_longer_than_14_m": {
+   "value": 10.35,
+   "label": "C",
+   "how": ""
+  },
+  "coil_outer_diameter_mm for hub 600 / 1200 mm": {
+   "value": [
+    759.7,
+    1287.0
+   ],
+   "label": "C",
+   "how": ""
+  },
+  "wall_strain_flattening_% / rolling on 600 mm_%": {
+   "value": [
+    0.2485,
+    0.08333
+   ],
+   "label": "C",
+   "how": "breaking strain in pressure about 1.0% (NASA table)"
+  },
+  "4_booms_kg": {
+   "value": 681.3,
+   "label": "C",
+   "how": ""
+  }
+ },
+ "sheet": {
+  "strips_per_quarter / panel": {
+   "value": [
+    41,
+    164
+   ],
+   "label": "C",
+   "how": ""
+  },
+  "strip_length_total_m": {
+   "value": 16750.0,
+   "label": "C",
+   "how": ""
+  },
+  "edge_tapes_kg (carbon 10 x 0.1 mm, two on each strip)": {
+   "value": 53.61,
+   "label": "C",
+   "how": ""
+  },
+  "battens_kg (carbon lens 30 x 0.15 mm, 2.5 m, one each 2.5 m)": {
+   "value": 120.6,
+   "label": "C",
+   "how": ""
+  },
+  "room [cone, spool radius mm, room m3, share filled, sheet mm that fits]": {
+   "value": [
+    [
+     "Falcon cone, 4.6 m free",
+     820,
+     19.2,
+     0.25,
+     0.114
+    ],
+    [
+     "Falcon cone, 4.6 m free",
+     820,
+     19.2,
+     0.4,
+     0.183
+    ],
+    [
+     "Falcon cone, 4.6 m free",
+     820,
+     19.2,
+     0.55,
+     0.252
+    ],
+    [
+     "7 m cone, 6.3 m free",
+     1145,
+     39.2,
+     0.25,
+     0.234
+    ],
+    [
+     "7 m cone, 6.3 m free",
+     1145,
+     39.2,
+     0.4,
+     0.375
+    ],
+    [
+     "7 m cone, 6.3 m free",
+     1145,
+     39.2,
+     0.55,
+     0.515
+    ],
+    [
+     "8.7 m cone, 7.9 m free",
+     1445,
+     63.6,
+     0.25,
+     0.38
+    ],
+    [
+     "8.7 m cone, 7.9 m free",
+     1445,
+     63.6,
+     0.4,
+     0.608
+    ],
+    [
+     "8.7 m cone, 7.9 m free",
+     1445,
+     63.6,
+     0.55,
+     0.836
+    ]
+   ],
+   "label": "C",
+   "how": "spool tube radius 250 mm. Share filled: 0.25 is the plan of the collector, 0.4 is our guess for flat strips"
+  },
+  "chosen_mean_thickness_mm": {
+   "value": 0.2,
+   "label": "G",
+   "how": "weight decides, not room"
+  },
+  "spool_outer_radius_mm / turns": {
+   "value": [
+    853.8,
+    25.45
+   ],
+   "label": "C",
+   "how": ""
+  },
+  "pack_thickness_in_the_middle_mm": {
+   "value": 20.5,
+   "label": "C",
+   "how": ""
+  },
+  "slip_between_two_neighbour_strips_at_the_end_mm": {
+   "value": 79.95,
+   "label": "C",
+   "how": "turning angle x layer. A glued fold cannot slip, so strips hang together with loose ties"
+  },
+  "cell_strain_on_250_mm_tube_%": {
+   "value": 0.04,
+   "label": "C",
+   "how": ""
+  },
+  "thickness_and_weight: 0.5 mm sheet at 1 g/cm3 weighs_t": {
+   "value": 20.94,
+   "label": "C",
+   "how": "more than the 14 t rocket. So 0.5 mm would fit in an 8.7 m cone but cannot fly"
+  },
+  "pull_N_per_m": {
+   "value": 0.3,
+   "label": "G",
+   "how": "DLR sail: 69 kPa x 5 micrometres = 0.35 N/m"
+  },
+  "pull_of_one_strip_N": {
+   "value": 0.75,
+   "label": "C",
+   "how": ""
+  },
+  "push_in_boom_at_root_N": {
+   "value": 43.49,
+   "label": "C",
+   "how": "pull x boom length"
+  },
+  "sag_of_longest_strip_by_sunlight_mm / slope_mrad": {
+   "value": [
+    103.8,
+    2.025
+   ],
+   "label": "C",
+   "how": ""
+  }
+ },
+ "weight": {
+  "structure_kg [booms, tapes, battens, core, drives, heads, springs, boom lines, roofs]": {
+   "value": [
+    681.3,
+    53.61,
+    120.6,
+    900.0,
+    180.0,
+    16.0,
+    18.56,
+    5.783,
+    20.87
+   ],
+   "label": "C/G",
+   "how": "core 900, drives 45 each, heads 4 each are guesses"
+  },
+  "place_kept_for_engines_argon_computers_kg": {
+   "value": 1600.0,
+   "label": "G",
+   "how": "other specialists decide"
+  },
+  "heaviest_sheet_with_cells_and_antennas_g_per_m2": {
+   "value": 204.8,
+   "label": "C",
+   "how": "14 t rocket, 15% reserve"
+  },
+  "panel_with_160_g_per_m2_sheet_t (reserve in)": {
+   "value": 11.84,
+   "label": "C",
+   "how": "160 g/m2 = Caltech paper design, never built"
+  },
+  "panel_g_per_m2": {
+   "value": 281.8,
+   "label": "C",
+   "how": ""
+  },
+  "reserve_kg": {
+   "value": 1545.0,
+   "label": "G",
+   "how": ""
+  },
+  "Falcon Heavy thrown away, straight to 35,786 km_t": {
+   "value": 9.72,
+   "label": "C",
+   "how": "from 14.9 t at C3 0.26 (project file), 1,060 m/s more, empty stage 4.5 t is our guess. Launch engineer decides"
+  },
+  "  heaviest sheet then_g_per_m2": {
+   "value": 115.9,
+   "label": "C",
+   "how": ""
+  },
+  "structure_only_g_per_m2": {
+   "value": 54.64,
+   "label": "C",
+   "how": ""
+  }
+ },
+ "today": {
+  "NRL tile, sunlight in, microwaves out, tested in vacuum": {
+   "value": [
+    21.9,
+    917.2,
+    65.51,
+    136.9
+   ],
+   "label": "D/C",
+   "how": "kg/m2, t for one 205 m panel, flights of 14 t, times heavier than 160 g/m2"
+  },
+  "iROSA wing with its box, electricity only": {
+   "value": [
+    6.053,
+    253.5,
+    18.11,
+    37.83
+   ],
+   "label": "D/C",
+   "how": "kg/m2, t for one 205 m panel, flights of 14 t, times heavier than 160 g/m2"
+  },
+  "old ISS wing, electricity only": {
+   "value": [
+    2.696,
+    112.9,
+    8.065,
+    16.85
+   ],
+   "label": "D/C",
+   "how": "kg/m2, t for one 205 m panel, flights of 14 t, times heavier than 160 g/m2"
+  }
+ },
+ "heat": {
+  "half_shadow_seconds": {
+   "value": 127.6,
+   "label": "C",
+   "how": "the Sun is 0.533 degrees wide, the relay moves 360 degrees a day"
+  },
+  "sheet_C after 2,3,5,10,70 min": {
+   "value": [
+    -38.41,
+    -96.35,
+    -134.9,
+    -165.0,
+    -190.0
+   ],
+   "label": "C",
+   "how": "160 J/m2K, start 60 C, earth glow 5.4 W/m2"
+  },
+  "boom_wall_C after 2,3,5,10,70 min": {
+   "value": [
+    -12.18,
+    -40.99,
+    -74.22,
+    -112.6,
+    -178.6
+   ],
+   "label": "C",
+   "how": ""
+  },
+  "sheet_drop_K": {
+   "value": 249.8,
+   "label": "C",
+   "how": ""
+  },
+  "stretch of 205 m, mm [part: change over the drop]": {
+   "value": [
+    [
+     "Polyimide film (Kapton HN)",
+     -1024.0
+    ],
+    [
+     "Vectran rope",
+     245.8
+    ],
+    [
+     "NASA boom laminate [45PW/0]",
+     3.6
+    ],
+    [
+     "M55J cyanate ester, quasi-isotropic",
+     7.2
+    ],
+    [
+     "Aluminium (text book)",
+     -1178.0
+    ],
+    [
+     "Titanium (text book)",
+     -440.4
+    ]
+   ],
+   "label": "D/C",
+   "how": "minus = gets longer in the cold"
+  },
+  "slack_for_one_tile_of_2.5_m_mm": {
+   "value": 12.49,
+   "label": "C",
+   "how": ""
+  },
+  "heat that reaches the boom under a silver roof_W/m2 (bare boom)": {
+   "value": [
+    12.23,
+    1157.0
+   ],
+   "label": "C",
+   "how": "roof: takes 35% of the sunlight, glows 0.6 outside and 0.03 inside (typical values, not looked up). Edges leak, so we count 10 degrees, not 1"
+  },
+  "boom_bend_at_tip_mm for 0.5 / 0.1 ppm": {
+   "value": [
+    713.9,
+    142.8
+   ],
+   "label": "C",
+   "how": "53 degrees between the two shells in the sun (P, calc45)"
+  },
+  "earth_shadow_longest_min (full / with half shadow)": {
+   "value": [
+    69.41,
+    71.54
+   ],
+   "label": "C",
+   "how": "power.json says 81 minutes, twice a day. A plate 35,786 km up passes the shadow once a day"
+  },
+  "days_with_shadow_a_year": {
+   "value": 93.62,
+   "label": "C",
+   "how": ""
+  },
+  "cold_rounds_in_10 / 15 years": {
+   "value": [
+    936.2,
+    1404.0
+   ],
+   "label": "C",
+   "how": ""
+  }
+ },
+ "misfit": {
+  "boom of 7 m that is 10 mm crooked: same bend all along 145 m gives_m": {
+   "value": 4.288,
+   "label": "C",
+   "how": "NASA: 125 mm on 7 m with metal moulds, below 10 mm with better ones"
+  },
+  "same but each 7 m piece bends another way_m (1 sigma)": {
+   "value": 1.049,
+   "label": "C",
+   "how": ""
+  },
+  "tip_stiffness_N_per_m": {
+   "value": 0.8926,
+   "label": "C",
+   "how": ""
+  },
+  "force_to_pull_a_tip_1.1_m_N": {
+   "value": 0.9819,
+   "label": "C",
+   "how": ""
+  }
+ },
+ "creep": {
+  "EI left": {
+   "value": [
+    [
+     "width loss 15%",
+     0.692
+    ],
+    [
+     "width loss 30% (NASA, months of storage, small boom)",
+     0.451
+    ]
+   ],
+   "label": "C",
+   "how": "lower shell height, same wall"
+  },
+  "resin_softening_in_one_year_%": {
+   "value": [
+    49,
+    15
+   ],
+   "label": "D",
+   "how": "PMT-F7 / best NASA resin, forecast at 20 C, not measured for a year"
+  }
+ },
+ "dust": {
+  "hits_on_the_sheet_in_15_years, bigger than 0.05 / 0.1 / 0.5 / 1 mm": {
+   "value": [
+    8351000.0,
+    1454000.0,
+    7157.0,
+    532.3
+   ],
+   "label": "C",
+   "how": "Gruen model, both faces. Man-made pieces not counted"
+  },
+  "area_lost_as_holes_in_15_years_% (hole 4 x the grain, guess)": {
+   "value": 0.003429,
+   "label": "C",
+   "how": ""
+  },
+  "tapes_cut_in_15_years (grain above 3 mm or a third of the 10 mm tape)": {
+   "value": 0.07681,
+   "label": "C",
+   "how": ""
+  },
+  "boom_lines_cut_in_15_years (carbon tape 10 x 0.3 mm)": {
+   "value": 0.001329,
+   "label": "C",
+   "how": "grain above 3 mm"
+  },
+  "holes_through_a_boom_wall (grain above 0.2 mm), 4 booms": {
+   "value": 1470.0,
+   "label": "C",
+   "how": ""
+  },
+  "one_torn_tile_loses_%": {
+   "value": 0.01492,
+   "label": "C",
+   "how": ""
+  }
+ },
+ "flat": {
+  "wave_length_mm": {
+   "value": 51.69,
+   "label": "C",
+   "how": ""
+  },
+  "no phase correction: allowed rms_mm for 1 / 5 / 10% loss": {
+   "value": [
+    0.8247,
+    1.863,
+    2.67
+   ],
+   "label": "C",
+   "how": "loss = 1 - exp(-(2 pi e / wave)^2)"
+  },
+  "with correction: allowed tilt of one tile_mrad for 1% loss [0.25, 0.5, 2.5 m tile]": {
+   "value": [
+    11.4,
+    5.699,
+    1.14
+   ],
+   "label": "C",
+   "how": "one axis. loss = (pi d a / wave)^2 / 3"
+  },
+  "that is, over one panel of 205 m_m": {
+   "value": 1.168,
+   "label": "C",
+   "how": ""
+  }
+ },
+ "model": {
+  "check 1: one boom held at the core, mHz (model / formula)": {
+   "value": [
+    20.09,
+    20.18
+   ],
+   "label": "C",
+   "how": "sqrt(3EI/L3/(tip+0.2427 mL))"
+  },
+  "check 2: push that folds a boom, spread along it, N (model / formula)": {
+   "value": [
+    335.8,
+    338.0
+   ],
+   "label": "C",
+   "how": "7.837 EI / L2"
+  },
+  "check 3: 3 x 3 with free hinges: swings slower than 4 h with almost free hinges (model / theory)": {
+   "value": [
+    7,
+    7
+   ],
+   "label": "C",
+   "how": "3 for the whole plate and 2(n-1) fold lines"
+  },
+  "check 5: longest strip alone, mHz (model / formula)": {
+   "value": [
+    3.031,
+    3.075
+   ],
+   "label": "C",
+   "how": "sqrt(T/m)/2S. Strips of all lengths, the longest swings first"
+  },
+  "check 4: turning the whole plate costs (must be 0)": {
+   "value": 2.598e-16,
+   "label": "C",
+   "how": ""
+  }
+ },
+ "panel": {
+  "pull at which the free panel folds_N_per_m / push at boom root_N": {
+   "value": [
+    2.272,
+    329.3
+   ],
+   "label": "C",
+   "how": ""
+  },
+  "safety_now / with 30% creep of the shell": {
+   "value": [
+    7.573,
+    3.415
+   ],
+   "label": "C",
+   "how": ""
+  },
+  "careful sum: boom alone, all push at the tip_N": {
+   "value": 106.4,
+   "label": "C",
+   "how": "pi2 EI / 4L2"
+  },
+  "  safety with it, new / after 30% creep": {
+   "value": [
+    2.447,
+    1.103
+   ],
+   "label": "C",
+   "how": ""
+  },
+  "first swings of one panel_mHz": {
+   "value": [
+    3.055,
+    3.095,
+    3.343,
+    3.343,
+    4.053,
+    4.317
+   ],
+   "label": "C",
+   "how": ""
+  },
+  "  as time for one swing_s": {
+   "value": [
+    327.3,
+    323.1,
+    299.1
+   ],
+   "label": "C",
+   "how": ""
+  },
+  "weight in model_t": {
+   "value": 11.83,
+   "label": "C",
+   "how": ""
+  }
+ },
+ "plate": {
+  "3 x 3, free hinge ball (1 Nm/rad)": {
+   "first_swings_s": [
+    53800.0,
+    53800.0,
+    21600.0,
+    21600.0
+   ],
+   "each panel pushes itself, no error, soft start": [
+    0.164,
+    0.0761,
+    0.00116,
+    0.0149,
+    0.00108
+   ],
+   "same, hard start": [
+    0.218,
+    0.0982,
+    0.00112,
+    0.0207,
+    0.00111
+   ],
+   "only the two outer rows push, soft start": [
+    40.3,
+    24.9,
+    0.5,
+    0.0196,
+    0.375
+   ],
+   "one outer panel is dead, soft start": [
+    107.0,
+    48.8,
+    0.685,
+    0.0693,
+    0.368
+   ],
+   "each panel pushes itself, 10% error, soft start, worst of 6 draws": [
+    54.6,
+    21.5,
+    0.306,
+    0.0646,
+    0.163
+   ],
+   "Earth shadow, bare boom 0.5 ppm, 53 degrees": [
+    0.899,
+    0.362,
+    0.00238,
+    0.000391,
+    0.00201
+   ],
+   "Earth shadow, bare boom 0.1 ppm, 53 degrees": [
+    0.18,
+    0.0723,
+    0.000477,
+    7.81e-05,
+    0.000401
+   ],
+   "Earth shadow, boom under a silver roof, 0.1 ppm, 10 degrees": [
+    0.0339,
+    0.0136,
+    8.99e-05,
+    1.47e-05,
+    7.57e-05
+   ],
+   "crooked booms (10 mm on 7 m, by chance), standing still, mean of 6": [
+    3.05,
+    0.984,
+    0.0151,
+    1.22,
+    0.0119
+   ],
+   "sunlight on the sheet, engines at the cores": [
+    0.191,
+    0.0758,
+    0.000849,
+    1.33e-05,
+    0.000131
+   ]
+  },
+  "3 x 3, very soft tie (300 Nm/rad)": {
+   "first_swings_s": [
+    3420.0,
+    3240.0,
+    1340.0,
+    1340.0
+   ],
+   "each panel pushes itself, no error, soft start": [
+    0.179,
+    0.0546,
+    0.000362,
+    0.0156,
+    0.0914
+   ],
+   "same, hard start": [
+    0.311,
+    0.0908,
+    0.000863,
+    0.0208,
+    0.176
+   ],
+   "only the two outer rows push, soft start": [
+    0.483,
+    0.249,
+    0.00482,
+    0.0222,
+    0.917
+   ],
+   "one outer panel is dead, soft start": [
+    6.69,
+    3.21,
+    0.0442,
+    0.0965,
+    5.5
+   ],
+   "each panel pushes itself, 10% error, soft start, worst of 6 draws": [
+    3.15,
+    1.27,
+    0.0176,
+    0.072,
+    2.57
+   ],
+   "Earth shadow, bare boom 0.5 ppm, 53 degrees": [
+    8.05,
+    3.09,
+    0.0425,
+    0.0255,
+    5.69
+   ],
+   "Earth shadow, bare boom 0.1 ppm, 53 degrees": [
+    1.61,
+    0.619,
+    0.00851,
+    0.00509,
+    1.14
+   ],
+   "Earth shadow, boom under a silver roof, 0.1 ppm, 10 degrees": [
+    0.304,
+    0.117,
+    0.00161,
+    0.000961,
+    0.215
+   ],
+   "crooked booms (10 mm on 7 m, by chance), standing still, mean of 6": [
+    3.04,
+    0.962,
+    0.0147,
+    1.19,
+    3.17
+   ],
+   "sunlight on the sheet, engines at the cores": [
+    0.191,
+    0.0758,
+    0.000849,
+    8.66e-05,
+    0.0385
+   ]
+  },
+  "3 x 3, soft tie (3 000 Nm/rad)": {
+   "first_swings_s": [
+    1720.0,
+    1320.0,
+    1130.0,
+    609.0
+   ],
+   "each panel pushes itself, no error, soft start": [
+    0.183,
+    0.0551,
+    0.000404,
+    0.0189,
+    0.361
+   ],
+   "same, hard start": [
+    0.295,
+    0.0896,
+    0.000774,
+    0.0224,
+    0.981
+   ],
+   "only the two outer rows push, soft start": [
+    0.241,
+    0.0815,
+    0.00119,
+    0.0241,
+    1.18
+   ],
+   "one outer panel is dead, soft start": [
+    1.31,
+    0.602,
+    0.00854,
+    0.0889,
+    4.57
+   ],
+   "each panel pushes itself, 10% error, soft start, worst of 6 draws": [
+    0.455,
+    0.175,
+    0.00235,
+    0.0586,
+    2.65
+   ],
+   "Earth shadow, bare boom 0.5 ppm, 53 degrees": [
+    7.82,
+    3.02,
+    0.0415,
+    0.151,
+    40.6
+   ],
+   "Earth shadow, bare boom 0.1 ppm, 53 degrees": [
+    1.56,
+    0.605,
+    0.0083,
+    0.0303,
+    8.12
+   ],
+   "Earth shadow, boom under a silver roof, 0.1 ppm, 10 degrees": [
+    0.295,
+    0.114,
+    0.00157,
+    0.00571,
+    1.53
+   ],
+   "crooked booms (10 mm on 7 m, by chance), standing still, mean of 6": [
+    3.04,
+    0.907,
+    0.0135,
+    1.08,
+    19.3
+   ],
+   "sunlight on the sheet, engines at the cores": [
+    0.19,
+    0.0758,
+    0.000852,
+    0.000657,
+    0.315
+   ]
+  },
+  "3 x 3, stiff joint (1 000 000 Nm/rad)": {
+   "first_swings_s": [
+    1400.0,
+    1040.0,
+    827.0,
+    503.0
+   ],
+   "each panel pushes itself, no error, soft start": [
+    0.187,
+    0.0554,
+    0.000487,
+    0.0205,
+    1.04
+   ],
+   "same, hard start": [
+    0.367,
+    0.102,
+    0.00119,
+    0.0308,
+    4.13
+   ],
+   "only the two outer rows push, soft start": [
+    0.216,
+    0.0677,
+    0.000793,
+    0.0246,
+    2.32
+   ],
+   "one outer panel is dead, soft start": [
+    0.82,
+    0.35,
+    0.00497,
+    0.0912,
+    6.05
+   ],
+   "each panel pushes itself, 10% error, soft start, worst of 6 draws": [
+    0.355,
+    0.095,
+    0.00125,
+    0.0471,
+    4.49
+   ],
+   "Earth shadow, bare boom 0.5 ppm, 53 degrees": [
+    7.39,
+    2.88,
+    0.0394,
+    0.443,
+    121.0
+   ],
+   "Earth shadow, bare boom 0.1 ppm, 53 degrees": [
+    1.48,
+    0.575,
+    0.00788,
+    0.0887,
+    24.2
+   ],
+   "Earth shadow, boom under a silver roof, 0.1 ppm, 10 degrees": [
+    0.279,
+    0.109,
+    0.00149,
+    0.0167,
+    4.57
+   ],
+   "crooked booms (10 mm on 7 m, by chance), standing still, mean of 6": [
+    3.37,
+    0.966,
+    0.0145,
+    1.07,
+    93.7
+   ],
+   "sunlight on the sheet, engines at the cores": [
+    0.189,
+    0.0757,
+    0.000855,
+    0.00178,
+    1.26
+   ]
+  },
+  "4 x 4, free hinge ball (1 Nm/rad)": {
+   "first_swings_s": [
+    97400.0,
+    97400.0,
+    34900.0,
+    34900.0
+   ],
+   "each panel pushes itself, no error, soft start": [
+    0.246,
+    0.107,
+    0.00107,
+    0.0121,
+    0.00122
+   ],
+   "same, hard start": [
+    0.305,
+    0.133,
+    0.00106,
+    0.0188,
+    0.00132
+   ],
+   "only the two outer rows push, soft start": [
+    101.0,
+    56.6,
+    0.666,
+    0.0468,
+    0.665
+   ],
+   "one outer panel is dead, soft start": [
+    137.0,
+    50.3,
+    0.73,
+    0.215,
+    0.404
+   ],
+   "each panel pushes itself, 10% error, soft start, worst of 6 draws": [
+    68.7,
+    22.0,
+    0.303,
+    0.132,
+    0.172
+   ],
+   "Earth shadow, bare boom 0.5 ppm, 53 degrees": [
+    0.921,
+    0.372,
+    0.00305,
+    0.000299,
+    0.00345
+   ],
+   "Earth shadow, bare boom 0.1 ppm, 53 degrees": [
+    0.184,
+    0.0745,
+    0.000611,
+    5.98e-05,
+    0.000689
+   ],
+   "Earth shadow, boom under a silver roof, 0.1 ppm, 10 degrees": [
+    0.0348,
+    0.0141,
+    0.000115,
+    1.13e-05,
+    0.00013
+   ],
+   "crooked booms (10 mm on 7 m, by chance), standing still, mean of 6": [
+    4.31,
+    1.1,
+    0.0185,
+    1.1,
+    0.0131
+   ],
+   "sunlight on the sheet, engines at the cores": [
+    0.313,
+    0.117,
+    0.00127,
+    5.75e-06,
+    0.000187
+   ]
+  },
+  "4 x 4, very soft tie (300 Nm/rad)": {
+   "first_swings_s": [
+    6190.0,
+    5850.0,
+    2160.0,
+    2160.0
+   ],
+   "each panel pushes itself, no error, soft start": [
+    0.319,
+    0.0916,
+    0.00066,
+    0.0133,
+    0.143
+   ],
+   "same, hard start": [
+    0.501,
+    0.145,
+    0.00112,
+    0.021,
+    0.303
+   ],
+   "only the two outer rows push, soft start": [
+    2.37,
+    1.31,
+    0.0152,
+    0.0802,
+    4.09
+   ],
+   "one outer panel is dead, soft start": [
+    37.3,
+    15.9,
+    0.176,
+    0.221,
+    19.7
+   ],
+   "each panel pushes itself, 10% error, soft start, worst of 6 draws": [
+    16.6,
+    7.41,
+    0.081,
+    0.118,
+    10.5
+   ],
+   "Earth shadow, bare boom 0.5 ppm, 53 degrees": [
+    15.1,
+    5.39,
+    0.0631,
+    0.0318,
+    7.25
+   ],
+   "Earth shadow, bare boom 0.1 ppm, 53 degrees": [
+    3.02,
+    1.08,
+    0.0126,
+    0.00636,
+    1.45
+   ],
+   "Earth shadow, boom under a silver roof, 0.1 ppm, 10 degrees": [
+    0.57,
+    0.203,
+    0.00238,
+    0.0012,
+    0.274
+   ],
+   "crooked booms (10 mm on 7 m, by chance), standing still, mean of 6": [
+    4.25,
+    1.09,
+    0.018,
+    1.06,
+    3.47
+   ],
+   "sunlight on the sheet, engines at the cores": [
+    0.313,
+    0.117,
+    0.00127,
+    4.2e-05,
+    0.0545
+   ]
+  },
+  "4 x 4, soft tie (3 000 Nm/rad)": {
+   "first_swings_s": [
+    3100.0,
+    2360.0,
+    2030.0,
+    981.0
+   ],
+   "each panel pushes itself, no error, soft start": [
+    0.315,
+    0.0883,
+    0.000647,
+    0.0193,
+    0.584
+   ],
+   "same, hard start": [
+    0.548,
+    0.145,
+    0.00111,
+    0.0309,
+    1.64
+   ],
+   "only the two outer rows push, soft start": [
+    0.406,
+    0.188,
+    0.00202,
+    0.0871,
+    3.6
+   ],
+   "one outer panel is dead, soft start": [
+    5.09,
+    2.11,
+    0.0253,
+    0.203,
+    10.2
+   ],
+   "each panel pushes itself, 10% error, soft start, worst of 6 draws": [
+    2.2,
+    0.77,
+    0.00924,
+    0.106,
+    5.92
+   ],
+   "Earth shadow, bare boom 0.5 ppm, 53 degrees": [
+    14.5,
+    5.31,
+    0.0596,
+    0.209,
+    51.7
+   ],
+   "Earth shadow, bare boom 0.1 ppm, 53 degrees": [
+    2.9,
+    1.06,
+    0.0119,
+    0.0419,
+    10.3
+   ],
+   "Earth shadow, boom under a silver roof, 0.1 ppm, 10 degrees": [
+    0.548,
+    0.2,
+    0.00225,
+    0.0079,
+    1.95
+   ],
+   "crooked booms (10 mm on 7 m, by chance), standing still, mean of 6": [
+    4.09,
+    1.08,
+    0.0168,
+    0.909,
+    20.6
+   ],
+   "sunlight on the sheet, engines at the cores": [
+    0.313,
+    0.117,
+    0.00128,
+    0.000233,
+    0.427
+   ]
+  },
+  "4 x 4, stiff joint (1 000 000 Nm/rad)": {
+   "first_swings_s": [
+    2510.0,
+    1830.0,
+    1470.0,
+    849.0
+   ],
+   "each panel pushes itself, no error, soft start": [
+    0.334,
+    0.0922,
+    0.000758,
+    0.0205,
+    2.39
+   ],
+   "same, hard start": [
+    0.535,
+    0.142,
+    0.0016,
+    0.0657,
+    8.37
+   ],
+   "only the two outer rows push, soft start": [
+    0.268,
+    0.095,
+    0.000807,
+    0.0892,
+    3.62
+   ],
+   "one outer panel is dead, soft start": [
+    3.17,
+    1.28,
+    0.016,
+    0.16,
+    15.2
+   ],
+   "each panel pushes itself, 10% error, soft start, worst of 6 draws": [
+    1.3,
+    0.438,
+    0.00535,
+    0.0634,
+    8.93
+   ],
+   "Earth shadow, bare boom 0.5 ppm, 53 degrees": [
+    14.1,
+    5.18,
+    0.0581,
+    0.596,
+    147.0
+   ],
+   "Earth shadow, bare boom 0.1 ppm, 53 degrees": [
+    2.82,
+    1.04,
+    0.0116,
+    0.119,
+    29.5
+   ],
+   "Earth shadow, boom under a silver roof, 0.1 ppm, 10 degrees": [
+    0.533,
+    0.195,
+    0.00219,
+    0.0225,
+    5.56
+   ],
+   "crooked booms (10 mm on 7 m, by chance), standing still, mean of 6": [
+    3.82,
+    1.06,
+    0.0173,
+    0.855,
+    76.9
+   ],
+   "sunlight on the sheet, engines at the cores": [
+    0.314,
+    0.116,
+    0.00129,
+    0.00109,
+    1.61
+   ]
+  },
+  "5 x 5, free hinge ball (1 Nm/rad)": {
+   "first_swings_s": [
+    154000.0,
+    153000.0,
+    54700.0,
+    54700.0
+   ],
+   "each panel pushes itself, no error, soft start": [
+    0.487,
+    0.161,
+    0.00175,
+    0.0104,
+    0.00197
+   ],
+   "same, hard start": [
+    0.509,
+    0.181,
+    0.00169,
+    0.0168,
+    0.00208
+   ],
+   "only the two outer rows push, soft start": [
+    296.0,
+    177.0,
+    3.14,
+    0.0422,
+    1.66
+   ],
+   "one outer panel is dead, soft start": [
+    151.0,
+    51.6,
+    0.696,
+    0.233,
+    0.374
+   ],
+   "each panel pushes itself, 10% error, soft start, worst of 6 draws": [
+    86.1,
+    26.8,
+    0.447,
+    0.263,
+    0.22
+   ],
+   "Earth shadow, bare boom 0.5 ppm, 53 degrees": [
+    0.916,
+    0.368,
+    0.00287,
+    0.000206,
+    0.00225
+   ],
+   "Earth shadow, bare boom 0.1 ppm, 53 degrees": [
+    0.183,
+    0.0736,
+    0.000574,
+    4.12e-05,
+    0.000449
+   ],
+   "Earth shadow, boom under a silver roof, 0.1 ppm, 10 degrees": [
+    0.0346,
+    0.0139,
+    0.000108,
+    7.77e-06,
+    8.48e-05
+   ],
+   "crooked booms (10 mm on 7 m, by chance), standing still, mean of 6": [
+    5.82,
+    1.82,
+    0.0259,
+    1.16,
+    0.0177
+   ],
+   "sunlight on the sheet, engines at the cores": [
+    0.482,
+    0.173,
+    0.0017,
+    5.39e-06,
+    0.000189
+   ]
+  },
+  "5 x 5, very soft tie (300 Nm/rad)": {
+   "first_swings_s": [
+    9760.0,
+    9230.0,
+    3390.0,
+    3390.0
+   ],
+   "each panel pushes itself, no error, soft start": [
+    0.522,
+    0.155,
+    0.0017,
+    0.0122,
+    0.22
+   ],
+   "same, hard start": [
+    0.602,
+    0.161,
+    0.00136,
+    0.0193,
+    0.292
+   ],
+   "only the two outer rows push, soft start": [
+    20.7,
+    11.2,
+    0.169,
+    0.173,
+    18.8
+   ],
+   "one outer panel is dead, soft start": [
+    65.5,
+    30.0,
+    0.267,
+    0.249,
+    22.6
+   ],
+   "each panel pushes itself, 10% error, soft start, worst of 6 draws": [
+    35.6,
+    14.2,
+    0.128,
+    0.248,
+    11.5
+   ],
+   "Earth shadow, bare boom 0.5 ppm, 53 degrees": [
+    23.2,
+    8.04,
+    0.079,
+    0.0271,
+    6.08
+   ],
+   "Earth shadow, bare boom 0.1 ppm, 53 degrees": [
+    4.63,
+    1.61,
+    0.0158,
+    0.00542,
+    1.22
+   ],
+   "Earth shadow, boom under a silver roof, 0.1 ppm, 10 degrees": [
+    0.874,
+    0.303,
+    0.00298,
+    0.00102,
+    0.229
+   ],
+   "crooked booms (10 mm on 7 m, by chance), standing still, mean of 6": [
+    5.66,
+    1.76,
+    0.0238,
+    1.09,
+    4.34
+   ],
+   "sunlight on the sheet, engines at the cores": [
+    0.481,
+    0.172,
+    0.0017,
+    0.000165,
+    0.0548
+   ]
+  },
+  "5 x 5, soft tie (3 000 Nm/rad)": {
+   "first_swings_s": [
+    4890.0,
+    3700.0,
+    3180.0,
+    1530.0
+   ],
+   "each panel pushes itself, no error, soft start": [
+    0.468,
+    0.128,
+    0.00129,
+    0.0192,
+    0.827
+   ],
+   "same, hard start": [
+    0.914,
+    0.252,
+    0.00302,
+    0.0434,
+    3.07
+   ],
+   "only the two outer rows push, soft start": [
+    2.87,
+    1.4,
+    0.0219,
+    0.203,
+    15.2
+   ],
+   "one outer panel is dead, soft start": [
+    21.2,
+    9.18,
+    0.0848,
+    0.262,
+    26.9
+   ],
+   "each panel pushes itself, 10% error, soft start, worst of 6 draws": [
+    9.25,
+    4.06,
+    0.0387,
+    0.194,
+    13.0
+   ],
+   "Earth shadow, bare boom 0.5 ppm, 53 degrees": [
+    24.1,
+    8.3,
+    0.0831,
+    0.222,
+    46.6
+   ],
+   "Earth shadow, bare boom 0.1 ppm, 53 degrees": [
+    4.82,
+    1.66,
+    0.0166,
+    0.0444,
+    9.31
+   ],
+   "Earth shadow, boom under a silver roof, 0.1 ppm, 10 degrees": [
+    0.909,
+    0.313,
+    0.00314,
+    0.00838,
+    1.76
+   ],
+   "crooked booms (10 mm on 7 m, by chance), standing still, mean of 6": [
+    5.26,
+    1.64,
+    0.0208,
+    0.866,
+    23.7
+   ],
+   "sunlight on the sheet, engines at the cores": [
+    0.482,
+    0.172,
+    0.0017,
+    0.000937,
+    0.432
+   ]
+  },
+  "5 x 5, stiff joint (1 000 000 Nm/rad)": {
+   "first_swings_s": [
+    3940.0,
+    2840.0,
+    2300.0,
+    1310.0
+   ],
+   "each panel pushes itself, no error, soft start": [
+    0.553,
+    0.148,
+    0.00152,
+    0.0209,
+    3.53
+   ],
+   "same, hard start": [
+    1.01,
+    0.259,
+    0.00347,
+    0.0534,
+    9.21
+   ],
+   "only the two outer rows push, soft start": [
+    1.27,
+    0.591,
+    0.00934,
+    0.197,
+    20.9
+   ],
+   "one outer panel is dead, soft start": [
+    10.7,
+    4.4,
+    0.0425,
+    0.2,
+    25.2
+   ],
+   "each panel pushes itself, 10% error, soft start, worst of 6 draws": [
+    4.72,
+    1.97,
+    0.0198,
+    0.126,
+    19.2
+   ],
+   "Earth shadow, bare boom 0.5 ppm, 53 degrees": [
+    23.8,
+    8.16,
+    0.0815,
+    0.61,
+    148.0
+   ],
+   "Earth shadow, bare boom 0.1 ppm, 53 degrees": [
+    4.75,
+    1.63,
+    0.0163,
+    0.122,
+    29.7
+   ],
+   "Earth shadow, boom under a silver roof, 0.1 ppm, 10 degrees": [
+    0.897,
+    0.308,
+    0.00307,
+    0.023,
+    5.6
+   ],
+   "crooked booms (10 mm on 7 m, by chance), standing still, mean of 6": [
+    4.91,
+    1.56,
+    0.0188,
+    0.713,
+    73.8
+   ],
+   "sunlight on the sheet, engines at the cores": [
+    0.483,
+    0.172,
+    0.00171,
+    0.00295,
+    1.6
+   ]
+  },
+  "4 x 4, soft tie, quarter turn in 6 h": {
+   "first_swings_s": [
+    3100.0,
+    2360.0,
+    2030.0,
+    981.0
+   ],
+   "each panel pushes itself, no error, soft start": [
+    0.0338,
+    0.00944,
+    6.46e-05,
+    0.00204,
+    0.0539
+   ],
+   "same, hard start": [
+    0.0609,
+    0.0155,
+    0.000103,
+    0.00339,
+    0.153
+   ],
+   "only the two outer rows push, soft start": [
+    0.0413,
+    0.0192,
+    0.0002,
+    0.00911,
+    0.37
+   ],
+   "one outer panel is dead, soft start": [
+    0.416,
+    0.166,
+    0.00209,
+    0.0205,
+    0.86
+   ],
+   "each panel pushes itself, 10% error, soft start, worst of 6 draws": [
+    0.19,
+    0.0634,
+    0.000766,
+    0.00961,
+    0.477
+   ]
+  },
+  "5 x 5, soft tie, quarter turn in 6 h": {
+   "first_swings_s": [
+    4890.0,
+    3700.0,
+    3180.0,
+    1530.0
+   ],
+   "each panel pushes itself, no error, soft start": [
+    0.0538,
+    0.0144,
+    0.000132,
+    0.00211,
+    0.0831
+   ],
+   "same, hard start": [
+    0.0958,
+    0.0245,
+    0.000278,
+    0.00435,
+    0.277
+   ],
+   "only the two outer rows push, soft start": [
+    0.285,
+    0.145,
+    0.00225,
+    0.019,
+    1.58
+   ],
+   "one outer panel is dead, soft start": [
+    1.14,
+    0.452,
+    0.00429,
+    0.0237,
+    1.57
+   ],
+   "each panel pushes itself, 10% error, soft start, worst of 6 draws": [
+    0.497,
+    0.206,
+    0.00211,
+    0.0168,
+    0.83
+   ]
+  },
+  "columns": [
+   "largest distance from best flat plane, m",
+   "rms, m",
+   "largest tilt of a panel against the mean, rad",
+   "force in one tie, N",
+   "turning force in one tie, Nm"
+  ]
+ },
+ "turn": {
+  "3 x 3: argon a year for two quarter turns a day in 2 h, t [push at the rim / each panel itself]": {
+   "value": [
+    0.2839,
+    0.4731
+   ],
+   "label": "C",
+   "how": "power2.py counts only one of the two edges, so its 0.5 t must be about 1 t"
+  },
+  "3 x 3: push of one outermost panel_N (hard start / soft peak)": {
+   "value": [
+    0.2942,
+    0.4622
+   ],
+   "label": "C",
+   "how": ""
+  },
+  "4 x 4: argon a year for two quarter turns a day in 2 h, t [push at the rim / each panel itself]": {
+   "value": [
+    0.6729,
+    1.178
+   ],
+   "label": "C",
+   "how": "power2.py counts only one of the two edges, so its 0.5 t must be about 1 t"
+  },
+  "4 x 4: push of one outermost panel_N (hard start / soft peak)": {
+   "value": [
+    0.4414,
+    0.6933
+   ],
+   "label": "C",
+   "how": ""
+  },
+  "5 x 5: argon a year for two quarter turns a day in 2 h, t [push at the rim / each panel itself]": {
+   "value": [
+    1.314,
+    2.155
+   ],
+   "label": "C",
+   "how": "power2.py counts only one of the two edges, so its 0.5 t must be about 1 t"
+  },
+  "5 x 5: push of one outermost panel_N (hard start / soft peak)": {
+   "value": [
+    0.5885,
+    0.9244
+   ],
+   "label": "C",
+   "how": ""
+  }
+ },
+ "gravity": {
+  "3 x 3: turning force of gravity difference, plate at 45 degrees_Nm / pull across the middle_N": {
+   "value": [
+    26.79,
+    0.1307
+   ],
+   "label": "C",
+   "how": "it grows evenly with the distance, so it turns the plate but does not bend it"
+  },
+  "4 x 4: turning force of gravity difference, plate at 45 degrees_Nm / pull across the middle_N": {
+   "value": [
+    84.68,
+    0.3098
+   ],
+   "label": "C",
+   "how": "it grows evenly with the distance, so it turns the plate but does not bend it"
+  },
+  "5 x 5: turning force of gravity difference, plate at 45 degrees_Nm / pull across the middle_N": {
+   "value": [
+    206.7,
+    0.6051
+   ],
+   "label": "C",
+   "how": "it grows evenly with the distance, so it turns the plate but does not bend it"
+  }
+ },
+ "tie": {
+  "time_for_a_swing_of_3x3_to_fade_to_a_third_h (1% damping, guess)": {
+   "value": 7.604,
+   "label": "C",
+   "how": ""
+  },
+  "damper needed in a tie to be of use_Nms/rad": {
+   "value": 821200.0,
+   "label": "C",
+   "how": "far too big for a small part: the engines must calm the slow swings"
+  },
+  "root trim of a boom by 1.5 degrees moves its tip_m": {
+   "value": 3.795,
+   "label": "C",
+   "how": ""
+  },
+  "boom line stretch under full pull_mm (carbon tape 10 x 0.3 mm, 120 GPa)": {
+   "value": 8.755,
+   "label": "C",
+   "how": ""
+  },
+  "strip spring travel needed_mm: 0.5 ppm wrong between tape and boom over 205 m, 250 degrees": {
+   "value": 25.63,
+   "label": "C",
+   "how": ""
+  },
+  "two panels meet at 20 mm/s: push_N / travel of the boom tips_m": {
+   "value": [
+    1.028,
+    2.304
+   ],
+   "label": "C",
+   "how": "the soft booms are the buffer"
+  },
+  "  turning force at the boom root_Nm (allowed 1138)": {
+   "value": 149.0,
+   "label": "C",
+   "how": ""
+  }
+ },
+ "free": {
+  "5 x 5 without ties: speed change a year of an outer panel_m/s [gravity difference, turns]": {
+   "value": [
+    103.2,
+    261.2
+   ],
+   "label": "C",
+   "how": "half of the time for the first"
+  },
+  "  argon a year for it_kg": {
+   "value": 174.7,
+   "label": "C",
+   "how": ""
+  },
+  "gap of 20 m: share of the plate that is filled_%": {
+   "value": 83.01,
+   "label": "C",
+   "how": "20 m is a guess: tips move up to 1 m and engines can fail"
+  },
+  "drift if an engine sticks at 0.2 N: minutes to cross 20 m": {
+   "value": 25.4,
+   "label": "C",
+   "how": ""
+  }
+ },
+ "road2": {
+  "aluminium truss 1 x 1 m, four tubes 30 x 1.5 mm: kg/m / EI_Nm2": {
+   "value": [
+    3.176,
+    9755000.0
+   ],
+   "label": "C",
+   "how": "60% more for cross rods, 30% for knots and motors (guess)"
+  },
+  "ISS truss piece S1 with its machines_kg/m": {
+   "value": 1031.0,
+   "label": "D",
+   "how": ""
+  },
+  "carbon truss made by a machine (Trusselator, ground sample 10 m)_g/m": {
+   "value": 34.0,
+   "label": "D",
+   "how": "340 g for 10 m"
+  },
+  "frame for 205 x 205 m: truss length_m / t": {
+   "value": [
+    1640.0,
+    5.208
+   ],
+   "label": "C",
+   "how": "six long beams and two cross beams"
+  },
+  "iROSA wings, electricity only, one face [kg/m2 with frame, t, flights of 14 t for 205 m square, for 3 x 3]": {
+   "value": [
+    6.177,
+    259.6,
+    18.54,
+    166.9
+   ],
+   "label": "C",
+   "how": ""
+  },
+  "NRL tiles, both jobs, one face to each side [kg/m2 with frame, t, flights of 14 t for 205 m square, for 3 x 3]": {
+   "value": [
+    22.02,
+    925.6,
+    66.11,
+    595.0
+   ],
+   "label": "C",
+   "how": ""
+  },
+  "number of iROSA wings on 205 x 205 m": {
+   "value": 369,
+   "label": "C",
+   "how": "ISS crews mounted them one by one by hand"
+  },
+  "aluminium frame shrinks over 205 m in the shadow_mm": {
+   "value": 1037.0,
+   "label": "C",
+   "how": ""
+  },
+  "one long beam with its wings, half length held in the middle: swing time_s": {
+   "value": 87.1,
+   "label": "C",
+   "how": ""
+  }
+ },
+ "sources": {
+  "nasa_booms": "https://ntrs.nasa.gov/api/citations/20170001569/downloads/20170001569.pdf",
+  "dlr_boom": "https://scispace.com/pdf/lightweight-deployable-booms-design-manufacture-verification-3mngcu5x3w.pdf",
+  "dlr_sail": "https://elib.dlr.de/130802/1/ISSS_SolarSailConcept_Hillebrandt.pdf",
+  "nasa_creep": "https://ntrs.nasa.gov/api/citations/20210021369/downloads/NASA-TM-20210021369%20Jan2022.pdf",
+  "kapton": "https://static.elitesecurity.org/uploads/4/0/4056124/DEC-Kapton-summary-of-properties.pdf",
+  "vectran": "https://ntrs.nasa.gov/api/citations/20050040773/downloads/20050040773.pdf",
+  "m55j": "https://compositesworld.com/articles/designing-for-dimensional-stability-in-space",
+  "caltech_160": "https://authors.library.caltech.edu/records/v5pac-cwn85",
+  "caltech_dolce": "https://www.its.caltech.edu/~sslab/PUBLICATIONS/Gdoutos-SciTech2022-SSPD_1_and_DOLCE.pdf",
+  "nrl_tile": "https://drum.lib.umd.edu/handle/1903/14811",
+  "irosa": "https://spaceflightnow.com/2021/06/02/new-solar-arrays-ready-to-upgrade-international-space-stations-power-grid/",
+  "iss_truss": "https://en.wikipedia.org/wiki/Integrated_Truss_Structure",
+  "trusselator": "https://www.engr.washington.edu/files/facresearch/docs/ccam-jan2016/CCAM-Aerosapce-TethersUnlimited-Hoyt.pdf",
+  "meteoroids": "https://arxiv.org/pdf/1510.06374"
+ }
+}

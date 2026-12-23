@@ -45,7 +45,7 @@ export function createSun(THREE, renderer) {
     uGenA: { value: V4() }, uGenB: { value: V4() }, uSharpW: { value: 1 }, uGranT: { value: 0 }, uLayers: { value: 16 },
     uTime: { value: 0 }, uAnim: { value: 0 }, uCorRot: { value: 0 }, uRefRate: { value: 0 },
     uRegC: { value: Array.from({ length: NR }, V4) }, uRegX: { value: Array.from({ length: NR }, V4) }, uRegY: { value: Array.from({ length: NR }, V4) },
-    uCutA: { value: new THREE.Vector3() }, uCutB: { value: new THREE.Vector3() },
+    uCutA: { value: new THREE.Vector3() }, uCutB: { value: new THREE.Vector3() }, uDeep: { value: 1 },
     tGran: { value: null }, tSpots: { value: null }, tField: { value: null }, tChromo: { value: null }, tCube: { value: null },
     tLimb: { value: tLimb }, tBody: { value: tBody }, tInside: { value: tInside },
   };
@@ -101,16 +101,18 @@ export function createSun(THREE, renderer) {
   const REF = ROT[0] + ROT[1] * 0.12 + ROT[2] * 0.0144;                              // degrees a day, reference frame for the patterns
 
   // ---- cutaway
-  let cutPhi = null, cutNow = 0;
+  // A corner is taken out of the northern half, 100 degrees wide. Then the opening goes down, layer by layer, until the core lies free as a ball.
+  let cutPhi = null, cutNow = 0, deep = 1; const WIDE = 50 * Math.PI / 180, CORE = 0.2;
   const toWorld = v => [0, 1, 2].map(k => AX.X[k] * v[0] + AX.Y[k] * v[1] + AX.Z[k] * v[2]);
   const toSun = v => [dot(AX.X, v), dot(AX.Y, v), dot(AX.Z, v)];
   function setCut(cam, a) {
-    if (a > 0 && cutPhi === null) { const c = toSun(cam); cutPhi = Math.atan2(c[1], c[0]) + 0.16; }
-    if (a <= 0) { cutPhi = null; cutNow = 0; return; }
-    const b = cutNow = a * 55 * Math.PI / 180, A = cutPhi + b, B = cutPhi - b;
+    if (a > 0 && cutPhi === null) { const c = toSun(cam); cutPhi = Math.atan2(c[1], c[0]) + 0.10; }
+    if (a <= 0) { cutPhi = null; cutNow = 0; deep = 1; return; }
+    const b = cutNow = WIDE, A = cutPhi + b, B = cutPhi - b; uniforms.uDeep.value = deep = 1 - (1 - CORE) * a;
     uniforms.uCutA.value.set(Math.sin(A), -Math.cos(A), 0); uniforms.uCutB.value.set(-Math.sin(B), Math.cos(B), 0);
-    const lat = [0, 26, -30, 6, -52, 64, 40], at = [0.03, 0.48, 0.713, 0.86, 1, 1.0015, 1.30], side = [0, 1, 0, 1, 1, 0, 0];
-    layers.forEach((l, i) => { const L = lat[i] * Math.PI / 180, r = at[i], ph = side[i] ? B : A; l.anchor = toWorld([Math.cos(L) * Math.cos(ph) * r, Math.cos(L) * Math.sin(ph) * r, Math.sin(L) * r]); });
+    // where the names point to: [height over the floor in degrees, distance from the middle, wall A, wall B or the ball in the middle]
+    const at = [[30, CORE, 2], [34, 0.46, 0], [26, 0.713, 1], [44, 0.86, 0], [62, 1, 1], [30, 1.0015, 0], [18, 1.30, 0]];
+    layers.forEach((l, i) => { const [la, r, w] = at[i] ?? [40, 1, 0], L = la * Math.PI / 180, ph = w === 2 ? cutPhi : w ? B : A; l.anchor = toWorld([Math.cos(L) * Math.cos(ph) * r, Math.cos(L) * Math.sin(ph) * r, Math.sin(L) * r]); l.reached = i > 3 || deep <= r + 0.01; });
   }
 
   const cam = [0, 0, 0]; let regions = [];
@@ -143,7 +145,7 @@ export function createSun(THREE, renderer) {
     u.uCorRot.value = mod(S.ts * rate, TAU);
     regions = regionsAt(S.ts, NR);
     regions.forEach((g, i) => { u.uRegC.value[i].set(...g.c, g.env); u.uRegX.value[i].set(...g.ex, g.size); u.uRegY.value[i].set(...g.ey, g.variant); });
-    plasma.update(ctx, o, { mode, q, regions, cam, cutPhi, cut: cutNow, S, noise: tex ? tex.chromo : blank });
+    plasma.update(ctx, o, { mode, q, regions, cam, cutPhi, cut: cutNow, deep, S, noise: tex ? tex.chromo : blank });
     Object.assign(state, plasma.state);
     state.slowed = S.slowed; state.regions = regions; state.modeLabel = MODE_LABEL[MODES[mode]];
   }

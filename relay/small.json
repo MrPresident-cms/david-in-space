@@ -1,0 +1,636 @@
+{
+ "dollar to euro": {
+  "value": 0.86,
+  "unit": "EUR for 1 USD",
+  "label": "G"
+ },
+ "A light on cell 1 in full sun": {
+  "value": 6.6,
+  "unit": "W",
+  "label": "C"
+ },
+ "A chain": {
+  "value": [
+   [
+    "sunlight on cell 1 to electricity",
+    13.6,
+    898.0
+   ],
+   [
+    "electricity to red LED light",
+    34.0,
+    305.0
+   ],
+   [
+    "LED light that lands on cell 2, 0.5 m, with lens",
+    40.0,
+    122.0
+   ],
+   [
+    "light to electricity in cell 2",
+    18.0,
+    22.0
+   ],
+   [
+    "store and steady voltage",
+    60.0,
+    13.2
+   ],
+   [
+    "electricity to radio, module at 14 dBm",
+    16.7,
+    2.2
+   ],
+   [
+    "radio over 10 cm, two simple antennas",
+    18.9,
+    0.416
+   ],
+   [
+    "radio to electricity in the harvest board",
+    45.0,
+    0.187
+   ]
+  ],
+  "unit": "step, % kept, mW left (mean)",
+  "label": "C from G efficiencies; radio step is the free space rule"
+ },
+ "A whole chain, Sun to last LED": {
+  "value": 0.00283,
+  "unit": "%",
+  "label": "C"
+ },
+ "A radio may be on, share of time from energy / legal in 869.40 to 869.65 MHz": {
+  "value": [
+   8.79,
+   10.0
+  ],
+  "unit": "%",
+  "label": "C / M, EU rule 869.4-869.65 MHz: 500 mW, 10%"
+ },
+ "A seconds of sending in an hour, from energy / legal": {
+  "value": [
+   316.0,
+   360.0
+  ],
+  "unit": "s",
+  "label": "C"
+ },
+ "A received while sending at 10 cm / 30 cm / 1 m": {
+  "value": [
+   4.73,
+   0.525,
+   0.0473
+  ],
+  "unit": "mW",
+  "label": "C"
+ },
+ "A radio strength at 10 cm / public limit at 869 MHz": {
+  "value": [
+   0.315,
+   4.35
+  ],
+  "unit": "W/m2",
+  "label": "C / M, ICNIRP 2020"
+ },
+ "big chain, collector to socket: sunlight to laser": {
+  "value": 6.35,
+  "unit": "%",
+  "label": "P"
+ },
+ "big chain, collectors: Sun to socket, best hour / year mean": {
+  "value": [
+   0.31,
+   0.239
+  ],
+  "unit": "%",
+  "label": "C from power.json"
+ },
+ "big chain, sunlight on the relay itself to socket, best hour / year mean": {
+  "value": [
+   3.32,
+   2.55
+  ],
+  "unit": "%",
+  "label": "C from power.json"
+ },
+ "A parts": {
+  "value": [
+   [
+    "2 solar cells 6 V, 1 W, about 110 x 60 mm",
+    16
+   ],
+   [
+    "red power LED with lens, resistor, heat plate, card tube",
+    15
+   ],
+   [
+    "charge board for small cells and a 5 to 10 F supercapacitor",
+    20
+   ],
+   [
+    "2 LoRa boards for 868 MHz with antenna, CE marked, for example Seeed Wio-E5 or Dragino LA66",
+    60
+   ],
+   [
+    "2 simple multimeters",
+    40
+   ],
+   [
+    "breadboard, wire, clamps, black card for the light tube",
+    25
+   ]
+  ],
+  "unit": "EUR with VAT",
+  "label": "G 23 Dec 2026"
+ },
+ "A1 signal version / A2 with Powercast harvest board and 2 antennas": {
+  "value": [
+   176.0,
+   650.0
+  ],
+  "unit": "EUR",
+  "label": "G; board 413.96 with VAT is D https://www.digikey.at/en/products/detail/powercast-corporation/P21XXCSR-EVB/9385201"
+ },
+ "A3 cheaper: UHF reader made for 865 to 868 MHz plus LED tags, with 21% VAT and 20 for tags": {
+  "value": 249.0,
+  "unit": "EUR",
+  "label": "reader 219.93 USD D https://store.gototags.com/gototags-e310-uhf-rfid-desktop-usb-reader-eu/, rest G"
+ },
+ "A3 reader 25 dBm + 2 dBi (round wave, half lost): tag gets at 0.3 m": {
+  "value": 3.46,
+  "unit": "mW",
+  "label": "C"
+ },
+ "A3 strength at 0.3 m": {
+  "value": 0.443,
+  "unit": "W/m2",
+  "label": "C"
+ },
+ "B weight of a 60 mm tile at 200 / 1000 / 1500 / 21900 g/m2": {
+  "value": [
+   0.72,
+   3.6,
+   5.4,
+   78.8
+  ],
+  "unit": "g",
+  "label": "C"
+ },
+ "B weight of a 100 mm tile at 200 / 1000 / 1500 / 21900 g/m2": {
+  "value": [
+   2.0,
+   10.0,
+   15.0,
+   219.0
+  ],
+  "unit": "g",
+  "label": "C"
+ },
+ "B 100 mm tile, two space cells 80 x 40: electric / microwaves at 35%": {
+  "value": [
+   2.07,
+   0.725
+  ],
+  "unit": "W",
+  "label": "C"
+ },
+ "B watts of microwaves for each kg: Jaffe tile / ours 100 mm at 1500 g/m2 / big design": {
+  "value": [
+   4.97,
+   48.3,
+   402.0
+  ],
+  "unit": "W/kg",
+  "label": "C"
+ },
+ "B Sun to microwaves of the 100 mm tile": {
+  "value": 5.32,
+  "unit": "%",
+  "label": "C"
+ },
+ "B lamp needed: light on a 100 mm tile": {
+  "value": 13.6,
+  "unit": "W",
+  "label": "C"
+ },
+ "B cost": {
+  "value": {
+   "boards": [
+    1500,
+    5000
+   ],
+   "cells": [
+    600,
+    2000
+   ],
+   "chips": [
+    300,
+    1500
+   ],
+   "lamp_and_measuring_days": [
+    1000,
+    6000
+   ],
+   "vacuum": [
+    0,
+    6000
+   ],
+   "travel": [
+    500,
+    2500
+   ]
+  },
+  "unit": "EUR low, high",
+  "label": "G 23 Dec 2026, helpers at the university not paid"
+ },
+ "B sum": {
+  "value": [
+   3900.0,
+   23000.0
+  ],
+  "unit": "EUR",
+  "label": "G"
+ },
+ "C falls from 500 km: film open, days (thin/mean/thick air) / film stuck, years": {
+  "value": [
+   [
+    25.0,
+    7.51,
+    2.5
+   ],
+   [
+    21.4,
+    6.43,
+    2.14
+   ]
+  ],
+  "unit": "days, years",
+  "label": "C, air table M (Vallado)"
+ },
+ "C falls from 550 km: film open, days (thin/mean/thick air) / film stuck, years": {
+  "value": [
+   [
+    57.3,
+    17.2,
+    5.73
+   ],
+   [
+    49.0,
+    14.7,
+    4.9
+   ]
+  ],
+  "unit": "days, years",
+  "label": "C, air table M (Vallado)"
+ },
+ "C falls from 600 km: film open, days (thin/mean/thick air) / film stuck, years": {
+  "value": [
+   [
+    128.0,
+    38.3,
+    12.8
+   ],
+   [
+    109.0,
+    32.8,
+    10.9
+   ]
+  ],
+  "unit": "days, years",
+  "label": "C, air table M (Vallado)"
+ },
+ "C falls from 720 km: film open, days (thin/mean/thick air) / film stuck, years": {
+  "value": [
+   [
+    747.0,
+    224.0,
+    74.7
+   ],
+   [
+    200.0,
+    192.0,
+    63.9
+   ]
+  ],
+  "unit": "days, years",
+  "label": "C, air table M (Vallado)"
+ },
+ "C check: the same sum for LightSail 2 (32 m2, 5 kg, 720 km), years thin/mean/thick air; it really took 3.4": {
+  "value": [
+   0.726,
+   0.218,
+   0.0726
+  ],
+  "unit": "years",
+  "label": "C; mass M; dates D https://en.wikipedia.org/wiki/LightSail. So our days may be 4 or more times too short"
+ },
+ "C 1 W from a 100 mm tile, dish 1.2 m, 550 km: received W / signal over noise dB in 10 kHz": {
+  "value": [
+   5.39e-12,
+   48.9
+  ],
+  "unit": "W, dB",
+  "label": "C, 500 K noise G"
+ },
+ "C 1 W from a 100 mm tile, dish 1.2 m, 1500 km: received W / signal over noise dB in 10 kHz": {
+  "value": [
+   7.24e-13,
+   40.2
+  ],
+  "unit": "W, dB",
+  "label": "C, 500 K noise G"
+ },
+ "C years to collect the energy of one AA battery (10 kJ) that way": {
+  "value": 58800000.0,
+  "unit": "years",
+  "label": "C"
+ },
+ "C spot on the ground from a 100 mm tile at 550 km, wide": {
+  "value": 569.0,
+  "unit": "km",
+  "label": "C"
+ },
+ "C launch at SpaceX list price: smallest order (50 kg) / 24 kg by weight": {
+  "value": [
+   301000.0,
+   144000.0
+  ],
+  "unit": "EUR",
+  "label": "C; 350,000 USD to 50 kg and 7,000 USD/kg D https://newspaceeconomy.ca/2026/02/27/spacex-rideshare-pricing-as-of-february-2026-what-it-costs-whats-included-and-how-buyers-budget-a-mission/"
+ },
+ "C1 small, 3U, 10 m2 cost parts": {
+  "value": {
+   "platform": [
+    150,
+    350
+   ],
+   "booms_film": [
+    100,
+    300
+   ],
+   "cells_and_tile": [
+    40,
+    120
+   ],
+   "people_mostly_students": [
+    150,
+    500
+   ],
+   "tests": [
+    20,
+    100
+   ],
+   "launch_deployer_transport": [
+    0,
+    200
+   ],
+   "licences_law_insurance": [
+    20,
+    80
+   ],
+   "ground_and_control": [
+    5,
+    40
+   ]
+  },
+  "unit": "thousand EUR low, high",
+  "label": "G 23 Dec 2026"
+ },
+ "C1 small, 3U, 10 m2 with 30% reserve": {
+  "value": [
+   0.63,
+   2.2
+  ],
+  "unit": "million EUR",
+  "label": "G"
+ },
+ "C2 real, 16U, 50 m2 cost parts": {
+  "value": {
+   "platform": [
+    600,
+    1500
+   ],
+   "booms_film": [
+    500,
+    1500
+   ],
+   "cells_and_tile": [
+    150,
+    500
+   ],
+   "people_8_for_3_years": [
+    1000,
+    1700
+   ],
+   "tests": [
+    100,
+    300
+   ],
+   "launch_deployer_transport": [
+    350,
+    700
+   ],
+   "licences_law_insurance": [
+    40,
+    200
+   ],
+   "ground_and_control": [
+    30,
+    150
+   ]
+  },
+  "unit": "thousand EUR low, high",
+  "label": "G 23 Dec 2026"
+ },
+ "C2 real, 16U, 50 m2 with 30% reserve": {
+  "value": [
+   3.6,
+   8.52
+  ],
+  "unit": "million EUR",
+  "label": "G"
+ },
+ "D panels": {
+  "value": [
+   [
+    10.0,
+    7.07,
+    140.0,
+    270.0,
+    8.05,
+    384.0,
+    2.19e-07,
+    5.69,
+    0.000996,
+    4.51
+   ],
+   [
+    20.0,
+    14.1,
+    280.0,
+    800.0,
+    32.2,
+    192.0,
+    3.5e-06,
+    2.84,
+    0.0159,
+    18.1
+   ],
+   [
+    49.0,
+    34.6,
+    1280.0,
+    4400.0,
+    193.0,
+    78.3,
+    0.000126,
+    1.16,
+    0.574,
+    108.0
+   ],
+   [
+    205.0,
+    145.0,
+    13700.0,
+    68300.0,
+    3380.0,
+    18.7,
+    0.0386,
+    0.277,
+    176.0,
+    1900.0
+   ]
+  ],
+  "columns": [
+   "side m",
+   "boom m",
+   "kg with 200 g/m2",
+   "kg with 1500 g/m2",
+   "microwaves kW",
+   "spot from 36,000 km, km",
+   "middle W/m2",
+   "spot from 550 km, km",
+   "middle W/m2 from 550 km",
+   "socket kW if the field catches the whole spot"
+  ],
+  "label": "C, hoped cells and chips; weight of the rest is G, 205 m is P"
+ },
+ "D launch at 7,000 USD/kg: 10 m, 20 m hoped / 1500 g/m2": {
+  "value": [
+   [
+    0.843,
+    1.63
+   ],
+   [
+    1.69,
+    4.82
+   ]
+  ],
+  "unit": "million EUR",
+  "label": "C"
+ },
+ "D cost": {
+  "value": [
+   [
+    10,
+    14.0,
+    54.0
+   ],
+   [
+    20,
+    28.0,
+    160.0
+   ],
+   [
+    49,
+    64.0,
+    440.0
+   ],
+   [
+    205,
+    410.0,
+    960.0
+   ]
+  ],
+  "columns": [
+   "side m",
+   "million EUR low",
+   "million EUR high"
+  ],
+  "label": "G: weight x thousand EUR per kg [(100, 200), (100, 200), (50, 100), (30, 70)], CubeSat step is about 160 to 390"
+ },
+ "20 m panel at 550 km: a dish 3.6 m gets / after a 50% rectifier": {
+  "value": [
+   0.0892,
+   0.0446
+  ],
+  "unit": "W",
+  "label": "C, dish 55% G"
+ },
+ "one pass above 45 degrees, minutes": {
+  "value": 2.62,
+  "unit": "min",
+  "label": "C, straight overhead, 7.0 km/s over ground"
+ },
+ "never": {
+  "value": [
+   [
+    "tile 100 mm",
+    0.805,
+    38400.0,
+    2.19e-15,
+    1.72e-13,
+    2.34e-18
+   ],
+   [
+    "CubeSat film 7 m, all antennas",
+    3940.0,
+    548.0,
+    5.25e-08,
+    4.12e-06,
+    5.61e-11
+   ],
+   [
+    "panel 20 m",
+    32200.0,
+    192.0,
+    3.5e-06,
+    0.000275,
+    3.74e-09
+   ],
+   [
+    "panel 205 m",
+    3380000.0,
+    18.7,
+    0.0386,
+    3.03,
+    4.13e-05
+   ]
+  ],
+  "columns": [
+   "what",
+   "sends W",
+   "spot km, flat sum",
+   "middle W/m2",
+   "10 m dish gets W",
+   "one ground antenna gets W"
+  ],
+  "label": "C"
+ },
+ "how much the middle of the beam drops when the width halves": {
+  "value": "16 times (width to the power 4)",
+  "unit": "",
+  "label": "C"
+ },
+ "way to the field": {
+  "value": 37100.0,
+  "unit": "km",
+  "label": "C"
+ },
+ "microwaves from sunlight, hoped": {
+  "value": 80.5,
+  "unit": "W/m2",
+  "label": "C from power.json"
+ }
+}

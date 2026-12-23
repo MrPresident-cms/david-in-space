@@ -1,0 +1,1173 @@
+{
+ "trip": {
+  "New Glenn 9x4 straight to 36,000 km, t (more than; planned, no date)": {
+   "value": 14.0,
+   "source": "documented https://www.blueorigin.com/news/new-glenn-upgraded-engines-subcooled-components-drive-enhanced-performance"
+  },
+  "New Glenn 9x4 nose cone, m": {
+   "value": 8.7,
+   "source": "documented https://www.blueorigin.com/news/new-glenn-upgraded-engines-subcooled-components-drive-enhanced-performance"
+  },
+  "Falcon Heavy to the transfer orbit, t": {
+   "value": 26.7,
+   "source": "documented https://www.airandspaceforces.com/weapons/falcon-heavy/"
+  },
+  "Falcon Heavy straight up, t: from 14.9 t to escape / from 26.7 t to the transfer orbit": {
+   "value": [
+    9.72,
+    13.91
+   ],
+   "source": "calculated, empty stage 4.5 t is a guess; first number structure.py"
+  },
+  "heaviest satellite Falcon Heavy brought straight up so far, t": {
+   "value": "about 6 (ViaSat-3 F3, April 2026)",
+   "source": "documented, title only https://spaceflightnow.com/2026/04/29/spacex-launches-6-ton-viasat-3-f3-satellite-on-falcon-heavy-r"
+  },
+  "Falcon Heavy and a chemical stage: what arrives, t": {
+   "value": 13.88,
+   "source": "calculated: 1,800 m/s, 320 s, stage weighs 10% of its fuel (guess)"
+  },
+  "electric tug of 60 kW, 3.5 t: push N, argon t, start weight t, days from the transfer orbit": {
+   "value": [
+    2.447,
+    1.846,
+    19.05,
+    232.7
+   ],
+   "source": "calculated; tug weight, 2.5 km/s, half of the power into push are guesses"
+  },
+  "electric tug of 100 kW, 4.5 t: push N, argon t, start weight t, days from the transfer orbit": {
+   "value": [
+    4.079,
+    1.954,
+    20.15,
+    147.7
+   ],
+   "source": "calculated; tug weight, 2.5 km/s, half of the power into push are guesses"
+  },
+  "electric tug of 200 kW, 6.5 t: push N, argon t, start weight t, days from the transfer orbit": {
+   "value": [
+    8.158,
+    2.169,
+    22.37,
+    81.99
+   ],
+   "source": "calculated; tug weight, 2.5 km/s, half of the power into push are guesses"
+  },
+  "Eutelsat 172B, 3.55 t, climb with electric engines, months": {
+   "value": 4,
+   "source": "documented https://www.airbus.com/en/newsroom/press-releases/2017-10-airbus-built-full-electric-eutelsat-172b-satellite-reaches"
+  },
+  "Mission Robotic Vehicle, climb with electric engines, months": {
+   "value": "about 12, started 21 July 2026",
+   "source": "documented https://www.darpa.mil/news/2026/robotic-servicing-of-geosynchronous-satellites-lifts-off"
+  },
+  "panel: sheet, frame, engines and argon and computers, reserve 15%, sum, kg": {
+   "value": [
+    8405.0,
+    2037,
+    1600,
+    1806.0,
+    13850.0
+   ],
+   "source": "project structure.json, power.json"
+  }
+ },
+ "dock": {
+  "boom gives way when pushed along: new / shell 30% flatter after storage, N; it already carries N": {
+   "value": [
+    103,
+    47,
+    43
+   ],
+   "source": "project structure.md (2.4 times and 1.1 times 43 N)"
+  },
+  "boom root may bend, N m": {
+   "value": 1138,
+   "source": "project structure.json"
+  },
+  "corner heads touch in the plane at 2 mm/s, coil of 100 mm": {
+   "value": {
+    "grab_N": 0.5629,
+    "coil_mm": 28.1,
+    "boom_bend_Nm": 3.102,
+    "boom_push_N": 36.58,
+    "strip_pull_times_normal": 1.078,
+    "middle_moves_up_m": 0.0,
+    "loose_corner_moves_m": 0.0,
+    "verdict": "holds"
+   },
+   "source": "calculated"
+  },
+  "corner heads touch in the plane at 5 mm/s, coil of 100 mm": {
+   "value": {
+    "grab_N": 1.408,
+    "coil_mm": 70.27,
+    "boom_bend_Nm": 7.763,
+    "boom_push_N": 37.03,
+    "strip_pull_times_normal": 1.203,
+    "middle_moves_up_m": 0.0,
+    "loose_corner_moves_m": 0.0,
+    "verdict": "holds"
+   },
+   "source": "calculated"
+  },
+  "corner heads touch in the plane at 7 mm/s, coil of 100 mm": {
+   "value": {
+    "grab_N": 1.971,
+    "coil_mm": 98.4,
+    "boom_bend_Nm": 10.87,
+    "boom_push_N": 37.33,
+    "strip_pull_times_normal": 1.287,
+    "middle_moves_up_m": 0.0,
+    "loose_corner_moves_m": 0.0,
+    "verdict": "holds"
+   },
+   "source": "calculated"
+  },
+  "corner heads touch in the plane at 8 mm/s, coil of 100 mm": {
+   "value": {
+    "grab_N": 10.96,
+    "coil_mm": 100.0,
+    "boom_bend_Nm": 19.57,
+    "boom_push_N": 49.28,
+    "strip_pull_times_normal": 1.5,
+    "middle_moves_up_m": 0.0,
+    "loose_corner_moves_m": 0.0,
+    "verdict": "only with a new boom"
+   },
+   "source": "calculated"
+  },
+  "corner heads touch in the plane at 10 mm/s, coil of 100 mm": {
+   "value": {
+    "grab_N": 19.62,
+    "coil_mm": 100.1,
+    "boom_bend_Nm": 31.96,
+    "boom_push_N": 61.72,
+    "strip_pull_times_normal": 1.783,
+    "middle_moves_up_m": 0.0,
+    "loose_corner_moves_m": 0.0,
+    "verdict": "only with a new boom"
+   },
+   "source": "calculated"
+  },
+  "corner heads touch in the plane at 20 mm/s, coil of 100 mm": {
+   "value": {
+    "grab_N": 88.76,
+    "coil_mm": 100.4,
+    "boom_bend_Nm": 57.41,
+    "boom_push_N": 122.3,
+    "strip_pull_times_normal": 12.58,
+    "middle_moves_up_m": 0.0,
+    "loose_corner_moves_m": 0.0,
+    "verdict": "breaks"
+   },
+   "source": "calculated"
+  },
+  "corner heads touch in the plane at 50 mm/s, coil of 100 mm": {
+   "value": {
+    "grab_N": 416.2,
+    "coil_mm": 102.1,
+    "boom_bend_Nm": 123.6,
+    "boom_push_N": 436.0,
+    "strip_pull_times_normal": 24.88,
+    "middle_moves_up_m": 0.0,
+    "loose_corner_moves_m": 0.0,
+    "verdict": "breaks"
+   },
+   "source": "calculated"
+  },
+  "touch from above at 2 mm/s": {
+   "value": {
+    "grab_N": 0.07352,
+    "coil_mm": 3.622,
+    "boom_bend_Nm": 3.339,
+    "boom_push_N": 36.29,
+    "strip_pull_times_normal": 0.9995,
+    "middle_moves_up_m": 2.374,
+    "loose_corner_moves_m": 0.0,
+    "verdict": "holds"
+   },
+   "source": "calculated"
+  },
+  "touch from above at 5 mm/s": {
+   "value": {
+    "grab_N": 0.1838,
+    "coil_mm": 9.057,
+    "boom_bend_Nm": 8.348,
+    "boom_push_N": 36.36,
+    "strip_pull_times_normal": 1.01,
+    "middle_moves_up_m": 5.932,
+    "loose_corner_moves_m": 0.0,
+    "verdict": "holds"
+   },
+   "source": "calculated"
+  },
+  "touch from above at 10 mm/s": {
+   "value": {
+    "grab_N": 0.3681,
+    "coil_mm": 18.13,
+    "boom_bend_Nm": 16.71,
+    "boom_push_N": 36.57,
+    "strip_pull_times_normal": 1.054,
+    "middle_moves_up_m": 11.85,
+    "loose_corner_moves_m": 0.0,
+    "verdict": "holds"
+   },
+   "source": "calculated"
+  },
+  "touch from above at 50 mm/s": {
+   "value": {
+    "grab_N": 1.893,
+    "coil_mm": 93.35,
+    "boom_bend_Nm": 85.32,
+    "boom_push_N": 41.76,
+    "strip_pull_times_normal": 2.739,
+    "middle_moves_up_m": 56.24,
+    "loose_corner_moves_m": 0.0,
+    "verdict": "holds"
+   },
+   "source": "calculated"
+  },
+  "touch from above at 100 mm/s": {
+   "value": {
+    "grab_N": 96.52,
+    "coil_mm": 100.5,
+    "boom_bend_Nm": 176.9,
+    "boom_push_N": 79.78,
+    "strip_pull_times_normal": 8.765,
+    "middle_moves_up_m": 93.7,
+    "loose_corner_moves_m": 0.0,
+    "verdict": "springs at their stop"
+   },
+   "source": "calculated"
+  },
+  "rope with winch that slips at 2 N stops 20 mm/s": {
+   "value": {
+    "grab_N": 2.0,
+    "coil_mm": 650.0,
+    "boom_bend_Nm": 14.18,
+    "boom_push_N": 39.29,
+    "strip_pull_times_normal": 1.402,
+    "middle_moves_up_m": 0.0,
+    "loose_corner_moves_m": 0.0,
+    "verdict": "holds"
+   },
+   "source": "calculated"
+  },
+  "rope with winch that slips at 2 N stops 50 mm/s": {
+   "value": {
+    "grab_N": 2.0,
+    "coil_mm": 4210.0,
+    "boom_bend_Nm": 14.55,
+    "boom_push_N": 39.16,
+    "strip_pull_times_normal": 1.453,
+    "middle_moves_up_m": 0.0,
+    "loose_corner_moves_m": 0.0,
+    "verdict": "holds"
+   },
+   "source": "calculated"
+  },
+  "rope with winch that slips at 5 N stops 20 mm/s": {
+   "value": {
+    "grab_N": 5.0,
+    "coil_mm": 382.6,
+    "boom_bend_Nm": 25.75,
+    "boom_push_N": 44.12,
+    "strip_pull_times_normal": 1.756,
+    "middle_moves_up_m": 0.0,
+    "loose_corner_moves_m": 0.0,
+    "verdict": "holds"
+   },
+   "source": "calculated"
+  },
+  "rope with winch that slips at 5 N stops 50 mm/s": {
+   "value": {
+    "grab_N": 5.0,
+    "coil_mm": 1627.0,
+    "boom_bend_Nm": 35.39,
+    "boom_push_N": 43.8,
+    "strip_pull_times_normal": 2.401,
+    "middle_moves_up_m": 0.0,
+    "loose_corner_moves_m": 0.0,
+    "verdict": "holds"
+   },
+   "source": "calculated"
+  },
+  "both corners 0.1 m wrong along the edge, one each way, pulled shut": {
+   "value": {
+    "grab_N": 1.684,
+    "coil_mm": 84.22,
+    "boom_bend_Nm": 11.01,
+    "boom_push_N": 36.91,
+    "strip_pull_times_normal": 1.12,
+    "middle_moves_up_m": 0.0,
+    "loose_corner_moves_m": 0.0,
+    "verdict": "holds"
+   },
+   "source": "calculated"
+  },
+  "both corners 0.15 m wrong along the edge, one each way, pulled shut": {
+   "value": {
+    "grab_N": 5.424,
+    "coil_mm": 100.0,
+    "boom_bend_Nm": 32.48,
+    "boom_push_N": 38.47,
+    "strip_pull_times_normal": 1.361,
+    "middle_moves_up_m": 0.0,
+    "loose_corner_moves_m": 0.0,
+    "verdict": "holds"
+   },
+   "source": "calculated"
+  },
+  "both corners 0.2 m wrong along the edge, one each way, pulled shut": {
+   "value": {
+    "grab_N": 8.839,
+    "coil_mm": 100.0,
+    "boom_bend_Nm": 64.74,
+    "boom_push_N": 40.41,
+    "strip_pull_times_normal": 1.726,
+    "middle_moves_up_m": 0.0,
+    "loose_corner_moves_m": 0.0,
+    "verdict": "holds"
+   },
+   "source": "calculated"
+  },
+  "both corners 0.3 m wrong along the edge, one each way, pulled shut": {
+   "value": {
+    "grab_N": 40.11,
+    "coil_mm": 100.2,
+    "boom_bend_Nm": 120.8,
+    "boom_push_N": 82.47,
+    "strip_pull_times_normal": 16.87,
+    "middle_moves_up_m": 0.0,
+    "loose_corner_moves_m": 0.0,
+    "verdict": "springs at their stop"
+   },
+   "source": "calculated"
+  },
+  "both corners 0.55 m wrong along the edge, one each way, pulled shut": {
+   "value": {
+    "grab_N": 210.8,
+    "coil_mm": 101.0,
+    "boom_bend_Nm": 409.3,
+    "boom_push_N": 334.6,
+    "strip_pull_times_normal": 95.9,
+    "middle_moves_up_m": 0.0,
+    "loose_corner_moves_m": 0.0,
+    "verdict": "breaks"
+   },
+   "source": "calculated"
+  },
+  "both corners -0.1 m wrong along the edge, one each way, pulled shut": {
+   "value": {
+    "grab_N": 1.682,
+    "coil_mm": 84.11,
+    "boom_bend_Nm": 11.06,
+    "boom_push_N": 36.55,
+    "strip_pull_times_normal": 1.328,
+    "middle_moves_up_m": 0.0,
+    "loose_corner_moves_m": 0.0,
+    "verdict": "holds"
+   },
+   "source": "calculated"
+  },
+  "both corners -0.15 m wrong along the edge, one each way, pulled shut": {
+   "value": {
+    "grab_N": 5.42,
+    "coil_mm": 100.0,
+    "boom_bend_Nm": 32.68,
+    "boom_push_N": 36.54,
+    "strip_pull_times_normal": 1.983,
+    "middle_moves_up_m": 0.0,
+    "loose_corner_moves_m": 0.0,
+    "verdict": "holds"
+   },
+   "source": "calculated"
+  },
+  "both corners -0.2 m wrong along the edge, one each way, pulled shut": {
+   "value": {
+    "grab_N": 102.7,
+    "coil_mm": 100.5,
+    "boom_bend_Nm": 65.58,
+    "boom_push_N": 36.53,
+    "strip_pull_times_normal": 50.8,
+    "middle_moves_up_m": 0.0,
+    "loose_corner_moves_m": 0.0,
+    "verdict": "springs at their stop"
+   },
+   "source": "calculated"
+  },
+  "0.55 m wrong along the edge, rope of 5 N, ring stays open": {
+   "value": {
+    "grab_N": 5.0,
+    "coil_mm": 501.2,
+    "boom_bend_Nm": 32.43,
+    "boom_push_N": 38.05,
+    "strip_pull_times_normal": 1.358,
+    "middle_moves_up_m": 0.0,
+    "loose_corner_moves_m": 0.0,
+    "verdict": "holds"
+   },
+   "source": "calculated"
+  },
+  "one corner 1.1 m further away": {
+   "value": {
+    "grab_N": 0.6023,
+    "coil_mm": 30.08,
+    "boom_bend_Nm": 3.178,
+    "boom_push_N": 36.62,
+    "strip_pull_times_normal": 1.045,
+    "middle_moves_up_m": 0.0,
+    "loose_corner_moves_m": 0.0,
+    "verdict": "holds"
+   },
+   "source": "calculated"
+  },
+  "one corner 3 m too high": {
+   "value": {
+    "grab_N": 0.5787,
+    "coil_mm": 30.64,
+    "boom_bend_Nm": 10.89,
+    "boom_push_N": 36.59,
+    "strip_pull_times_normal": 1.079,
+    "middle_moves_up_m": 0.3313,
+    "loose_corner_moves_m": 0.0,
+    "verdict": "holds"
+   },
+   "source": "calculated"
+  },
+  "tips swing by 1 m before the touch, 5 mm/s": {
+   "value": {
+    "grab_N": 1.424,
+    "coil_mm": 71.06,
+    "boom_bend_Nm": 18.37,
+    "boom_push_N": 37.18,
+    "strip_pull_times_normal": 1.232,
+    "middle_moves_up_m": 6.009,
+    "loose_corner_moves_m": 0.0,
+    "verdict": "holds"
+   },
+   "source": "calculated"
+  },
+  "only one corner catches, 5 mm/s": {
+   "value": {
+    "grab_N": 1.559,
+    "coil_mm": 77.87,
+    "boom_bend_Nm": 7.704,
+    "boom_push_N": 37.2,
+    "strip_pull_times_normal": 1.066,
+    "middle_moves_up_m": 0.0,
+    "loose_corner_moves_m": 2.384,
+    "verdict": "holds"
+   },
+   "source": "calculated"
+  },
+  "only one corner catches, 2 mm/s": {
+   "value": {
+    "grab_N": 0.6237,
+    "coil_mm": 31.15,
+    "boom_bend_Nm": 3.079,
+    "boom_push_N": 36.64,
+    "strip_pull_times_normal": 1.023,
+    "middle_moves_up_m": 0.0,
+    "loose_corner_moves_m": 0.9484,
+    "verdict": "holds"
+   },
+   "source": "calculated"
+  },
+  "sheet still rolled up, 5 mm/s": {
+   "value": {
+    "grab_N": 1.749,
+    "coil_mm": 87.37,
+    "boom_bend_Nm": 11.11,
+    "boom_push_N": 36.28,
+    "strip_pull_times_normal": 0.9995,
+    "middle_moves_up_m": 0.0,
+    "loose_corner_moves_m": 0.0,
+    "verdict": "holds"
+   },
+   "source": "calculated"
+  },
+  "booms half as stiff, 5 mm/s": {
+   "value": {
+    "grab_N": 1.399,
+    "coil_mm": 69.83,
+    "boom_bend_Nm": 6.19,
+    "boom_push_N": 37.07,
+    "strip_pull_times_normal": 1.232,
+    "middle_moves_up_m": 0.0,
+    "loose_corner_moves_m": 0.0,
+    "verdict": "holds"
+   },
+   "source": "calculated"
+  },
+  "first two panels, both free, 5 mm/s": {
+   "value": {
+    "grab_N": 0.9076,
+    "coil_mm": 45.22,
+    "boom_bend_Nm": 5.686,
+    "boom_push_N": 36.71,
+    "strip_pull_times_normal": 1.149,
+    "middle_moves_up_m": 0.0,
+    "loose_corner_moves_m": 0.0,
+    "verdict": "holds"
+   },
+   "source": "calculated"
+  },
+  "after joining: engine of 0.2 N stuck on, up, 30 min": {
+   "value": {
+    "grab_N": 0.05498,
+    "coil_mm": 2.745,
+    "boom_bend_Nm": 6.789,
+    "boom_push_N": 36.29,
+    "strip_pull_times_normal": 1.0,
+    "middle_moves_up_m": 18.69,
+    "loose_corner_moves_m": 0.0,
+    "verdict": "holds"
+   },
+   "source": "calculated"
+  },
+  "check: nothing moves": {
+   "value": {
+    "grab_N": 1.53e-08,
+    "coil_mm": 7.629e-07,
+    "boom_bend_Nm": 0.02994,
+    "boom_push_N": 36.28,
+    "strip_pull_times_normal": 0.9995,
+    "middle_moves_up_m": 0.0,
+    "loose_corner_moves_m": 0.0,
+    "verdict": "holds"
+   },
+   "source": "calculated"
+  },
+  "check: 5 mm/s with half the time step": {
+   "value": {
+    "grab_N": 1.408,
+    "coil_mm": 70.27,
+    "boom_bend_Nm": 7.763,
+    "boom_push_N": 37.03,
+    "strip_pull_times_normal": 1.203,
+    "middle_moves_up_m": 0.0,
+    "loose_corner_moves_m": 0.0,
+    "verdict": "holds"
+   },
+   "source": "calculated"
+  },
+  "check: two coils by hand, 5 mm/s without damping, N each": {
+   "value": 1.851,
+   "source": "calculated"
+  },
+  "check: rope of 2 N by hand, 50 mm/s, m": {
+   "value": 4.281,
+   "source": "calculated"
+  },
+  "drift: sideways push at 205 m from the round path, N": {
+   "value": 0.0448,
+   "source": "calculated"
+  },
+  "drift: one sheet 10% heavier, N; m in 3 h": {
+   "value": [
+    0.02099,
+    89.34
+   ],
+   "source": "calculated"
+  },
+  "stop from 2 / 5 mm/s with 0.1 N sideways: seconds, m": {
+   "value": [
+    [
+     274.0,
+     0.274
+    ],
+    [
+     685.0,
+     1.712
+    ]
+   ],
+   "source": "calculated: engine of 0.2 N leaned 30 degrees off straight up"
+  },
+  "keep away: gas of 0.2 N electric engine / 22 N chemical engine pushes harder than ten Suns nearer than, m": {
+   "value": [
+    37.82,
+    392.7
+   ],
+   "source": "calculated, gas evenly in a cone of 45 degrees"
+  },
+  "electric engine at 10 m: film worn away, micrometres an hour": {
+   "value": 0.006908,
+   "source": "guess: 0.03 mm3 for each coulomb"
+  },
+  "lone panel: quarter turn with two engines of 0.2 N, 2 m from the middle, h": {
+   "value": 5.392,
+   "source": "calculated"
+  },
+  "MEV stops before the touch, m": {
+   "value": [
+    80,
+    15,
+    3,
+    1
+   ],
+   "source": "documented https://www.nasaspaceflight.com/2021/05/mev-success-ng-future-servicing/"
+  },
+  "ETS-VII 1998: docking by itself from 2 m; one later try flew off to 12 km before it worked": {
+   "value": "2.5 t to 0.41 t",
+   "source": "documented https://eoportal.org/satellite-missions/ets-vii"
+  },
+  "AERCam Sprint, free flying camera ball: kg, mm, minutes in free flight": {
+   "value": [
+    16,
+    360,
+    30
+   ],
+   "source": "documented https://en.wikipedia.org/wiki/AERCam_Sprint"
+  },
+  "step A 50 km to 1 km, in steps, from the outer side": {
+   "value": {
+    "way_m": 49000,
+    "speed_mm_s": 300,
+    "hours": 49.37
+   },
+   "source": "our plan; waits are guesses"
+  },
+  "step B 1 km to 100 m": {
+   "value": {
+    "way_m": 900,
+    "speed_mm_s": 50,
+    "hours": 6.0
+   },
+   "source": "our plan; waits are guesses"
+  },
+  "step C 100 m to 10 m": {
+   "value": {
+    "way_m": 90,
+    "speed_mm_s": 10,
+    "hours": 3.5
+   },
+   "source": "our plan; waits are guesses"
+  },
+  "step D 10 m to 5 m, hold, measure tips, trim booms": {
+   "value": {
+    "way_m": 5,
+    "speed_mm_s": 5,
+    "hours": 4.278
+   },
+   "source": "our plan; waits are guesses"
+  },
+  "step E helper ball carries two ropes over": {
+   "value": {
+    "way_m": 5,
+    "speed_mm_s": 10,
+    "hours": 1.139
+   },
+   "source": "our plan; waits are guesses"
+  },
+  "step F both winches, 5 m to 1 m": {
+   "value": {
+    "way_m": 4,
+    "speed_mm_s": 5,
+    "hours": 0.2222
+   },
+   "source": "our plan; waits are guesses"
+  },
+  "step G last metre": {
+   "value": {
+    "way_m": 0.5,
+    "speed_mm_s": 2,
+    "hours": 0.06944
+   },
+   "source": "our plan; waits are guesses"
+  },
+  "step H wait until the swing has died, hooks": {
+   "value": {
+    "way_m": 0,
+    "speed_mm_s": 0,
+    "hours": 2.0
+   },
+   "source": "our plan; waits are guesses"
+  },
+  "step I plugs, checks": {
+   "value": {
+    "way_m": 0,
+    "speed_mm_s": 0,
+    "hours": 12.0
+   },
+   "source": "our plan; waits are guesses"
+  },
+  "all steps, h": {
+   "value": 78.58,
+   "source": "calculated"
+  }
+ },
+ "build": {
+  "1 x 1": {
+   "value": {
+    "panels": 1,
+    "weight_t": 13.7,
+    "sends_MW": 4.285,
+    "lands_on_same_field_MW": 1.22,
+    "share_on_6200_m_field": 0.2846,
+    "middle_W_m2": 0.04815
+   },
+   "source": "calculated from 3.9 W/m2 of power.md; flat square plate, 5.8 GHz"
+  },
+  "2 x 2": {
+   "value": {
+    "panels": 4,
+    "weight_t": 54.8,
+    "sends_MW": 17.14,
+    "lands_on_same_field_MW": 11.94,
+    "share_on_6200_m_field": 0.6963,
+    "middle_W_m2": 0.7704
+   },
+   "source": "calculated from 3.9 W/m2 of power.md; flat square plate, 5.8 GHz"
+  },
+  "3 x 3": {
+   "value": {
+    "panels": 9,
+    "weight_t": 123.3,
+    "sends_MW": 38.57,
+    "lands_on_same_field_MW": 31.33,
+    "share_on_6200_m_field": 0.8122,
+    "middle_W_m2": 3.9
+   },
+   "source": "calculated from 3.9 W/m2 of power.md; flat square plate, 5.8 GHz"
+  },
+  "months: test panel alone 6, then one flight every 2 months": {
+   "value": {
+    "1 panel": 0,
+    "2 panels": 6,
+    "2 x 2": 10,
+    "3 x 3": 20,
+    "argon and spare parts": 22,
+    "spare panel": 24
+   },
+   "source": "guess"
+  }
+ },
+ "orbit": {
+  "area for each kg, m2/kg; own oval": {
+   "value": [
+    3.068,
+    0.03221
+   ],
+   "source": "calculated"
+  },
+  "flat ring, starts round": {
+   "value": {
+    "oval": [
+     2.711e-20,
+     0.06542
+    ],
+    "east_west_deg": 7.519,
+    "height_km": [
+     -2770.0,
+     2748.0
+    ],
+    "days_within_100km_of_the_others_ring": 143,
+    "shadows": 88,
+    "shadow_h": 82.09,
+    "longest_min": 73.0,
+    "to_hold_the_lean_m_s": 53.49,
+    "argon_for_that_kg_panel": 29.86,
+    "drift_in_a_year_deg": 68.16
+   },
+   "source": "calculated"
+  },
+  "flat ring, own oval": {
+   "value": {
+    "oval": [
+     0.02937,
+     0.03389
+    ],
+    "east_west_deg": 3.94,
+    "height_km": [
+     -1445.0,
+     1412.0
+    ],
+    "days_within_100km_of_the_others_ring": 138,
+    "shadows": 87,
+    "shadow_h": 82.06,
+    "longest_min": 72.0,
+    "to_hold_the_lean_m_s": 53.34,
+    "argon_for_that_kg_panel": 29.77,
+    "drift_in_a_year_deg": 79.41
+   },
+   "source": "calculated"
+  },
+  "CHOICE: leaned 3 deg, fewer shadows": {
+   "value": {
+    "oval": [
+     0.02829,
+     0.03391
+    ],
+    "east_west_deg": 3.935,
+    "height_km": [
+     -1446.0,
+     1412.0
+    ],
+    "days_within_100km_of_the_others_ring": 33,
+    "shadows": 78,
+    "shadow_h": 72.88,
+    "longest_min": 72.0,
+    "to_hold_the_lean_m_s": 71.56,
+    "argon_for_that_kg_panel": 39.93,
+    "drift_in_a_year_deg": 79.44
+   },
+   "source": "calculated"
+  },
+  "leaned 3 deg, other way": {
+   "value": {
+    "oval": [
+     0.03031,
+     0.03384
+    ],
+    "east_west_deg": 3.929,
+    "height_km": [
+     -1443.0,
+     1410.0
+    ],
+    "days_within_100km_of_the_others_ring": 28,
+    "shadows": 100,
+    "shadow_h": 94.18,
+    "longest_min": 72.0,
+    "to_hold_the_lean_m_s": 34.79,
+    "argon_for_that_kg_panel": 19.43,
+    "drift_in_a_year_deg": 79.26
+   },
+   "source": "calculated"
+  },
+  "leaned 7.3 deg, the lazy ring": {
+   "value": {
+    "oval": [
+     0.03131,
+     0.03367
+    ],
+    "east_west_deg": 3.924,
+    "height_km": [
+     -1436.0,
+     1403.0
+    ],
+    "days_within_100km_of_the_others_ring": 30,
+    "shadows": 129,
+    "shadow_h": 120.6,
+    "longest_min": 72.0,
+    "to_hold_the_lean_m_s": 9.528,
+    "argon_for_that_kg_panel": 5.323,
+    "drift_in_a_year_deg": 78.79
+   },
+   "source": "calculated"
+  },
+  "leaned 7.3 deg, few shadows": {
+   "value": {
+    "oval": [
+     0.02651,
+     0.0339
+    ],
+    "east_west_deg": 3.943,
+    "height_km": [
+     -1445.0,
+     1412.0
+    ],
+    "days_within_100km_of_the_others_ring": 31,
+    "shadows": 69,
+    "shadow_h": 63.15,
+    "longest_min": 71.0,
+    "to_hold_the_lean_m_s": 96.27,
+    "argon_for_that_kg_panel": 53.69,
+    "drift_in_a_year_deg": 79.25
+   },
+   "source": "calculated"
+  },
+  "push of sunlight on the plate, N; speed a year, m/s": {
+   "value": [
+    1.654,
+    423.5
+   ],
+   "source": "calculated"
+  },
+  "3 x 3: argon a year to stay round against the light, t": {
+   "value": 2.111,
+   "source": "calculated, upper value"
+  },
+  "to get into the oval once, m/s, kg a panel": {
+   "value": [
+    49.52,
+    27.64
+   ],
+   "source": "calculated"
+  },
+  "engines dead for 40 years, tumbling": {
+   "value": {
+    "height_km": [
+     -1363.0,
+     1354.0
+    ],
+    "lean_deg": 18.41,
+    "wanders_deg": 127.6,
+    "days_until_0p1_1_10_deg_away": [
+     1.542,
+     13.5,
+     77.33
+    ]
+   },
+   "source": "calculated, place 20 deg east"
+  },
+  "engines dead for 40 years, face to the Sun": {
+   "value": {
+    "height_km": [
+     -1907.0,
+     1897.0
+    ],
+    "lean_deg": 19.32,
+    "wanders_deg": 136.4,
+    "days_until_0p1_1_10_deg_away": [
+     1.083,
+     9.708,
+     65.83
+    ]
+   },
+   "source": "calculated, place 20 deg east"
+  },
+  "chance that a dead satellite hits the plate in 10 years if it never steps aside, %": {
+   "value": 1.229,
+   "source": "guess of the traffic: 1,500 bodies, 0.8 km/s, plate in that layer 15% of the time"
+  }
+ },
+ "turn": {
+  "two swings of 90 deg a day, 1 h each": {
+   "value": {
+    "argon_t_a_year": 0.9634,
+    "push_of_an_outer_panel_N": 1.362,
+    "turning_force_Nm": 1884.0,
+    "no_beam_h": 1.2,
+    "power_against_instant_turn": 0.9685
+   },
+   "source": "calculated; gravity counted; no beam beyond 50 deg"
+  },
+  "two swings of 90 deg a day, 2 h each": {
+   "value": {
+    "argon_t_a_year": 0.4977,
+    "push_of_an_outer_panel_N": 0.3404,
+    "turning_force_Nm": 471.0,
+    "no_beam_h": 2.203,
+    "power_against_instant_turn": 0.9398
+   },
+   "source": "calculated; gravity counted; no beam beyond 50 deg"
+  },
+  "two swings of 90 deg a day, 3 h each": {
+   "value": {
+    "argon_t_a_year": 0.326,
+    "push_of_an_outer_panel_N": 0.1513,
+    "turning_force_Nm": 209.3,
+    "no_beam_h": 3.074,
+    "power_against_instant_turn": 0.9132
+   },
+   "source": "calculated; gravity counted; no beam beyond 50 deg"
+  },
+  "two swings of 90 deg a day, 4 h each": {
+   "value": {
+    "argon_t_a_year": 0.2284,
+    "push_of_an_outer_panel_N": 0.08509,
+    "turning_force_Nm": 117.7,
+    "no_beam_h": 3.845,
+    "power_against_instant_turn": 0.8883
+   },
+   "source": "calculated; gravity counted; no beam beyond 50 deg"
+  },
+  "two swings of 90 deg a day, 6 h each": {
+   "value": {
+    "argon_t_a_year": 0.1113,
+    "push_of_an_outer_panel_N": 0.03781,
+    "turning_force_Nm": 52.32,
+    "no_beam_h": 5.16,
+    "power_against_instant_turn": 0.8424
+   },
+   "source": "calculated; gravity counted; no beam beyond 50 deg"
+  },
+  "gravity alone, no argon: power against instant turn; hours without beam": {
+   "value": [
+    0.7803,
+    6.779
+   ],
+   "source": "calculated; needs a very exact start, see \"lost\""
+  },
+  "engines stop: hours until the field is out of reach (just after noon / 2 h later / in the middle of a turn)": {
+   "value": [
+    4.111,
+    2.664,
+    0.05278
+   ],
+   "source": "calculated"
+  }
+ },
+ "argon": {
+  "one panel, kg a year": {
+   "value": {
+    "turns_and_rocking": 55.3,
+    "lean": 39.93,
+    "place_and_spare": 2.794
+   },
+   "source": "calculated"
+  },
+  "sum a year for one panel / 3 x 3, kg": {
+   "value": [
+    98.02,
+    882.2
+   ],
+   "source": "calculated"
+  },
+  "once: into the oval and joining; at the end: graveyard, kg": {
+   "value": [
+    33.22,
+    79.84
+   ],
+   "source": "calculated"
+  },
+  "3 years without refuelling: argon and its bottles (20% more), kg": {
+   "value": 488.6,
+   "source": "calculated; bottles are a guess"
+  },
+  "5 years without refuelling: argon and its bottles (20% more), kg": {
+   "value": 723.8,
+   "source": "calculated; bottles are a guess"
+  },
+  "10 years without refuelling: argon and its bottles (20% more), kg": {
+   "value": 1312.0,
+   "source": "calculated; bottles are a guess"
+  },
+  "15 years without refuelling: argon and its bottles (20% more), kg": {
+   "value": 1900.0,
+   "source": "calculated; bottles are a guess"
+  },
+  "argon for 3 years: weight on the rocket, kg (engines and computers 600, holder 300)": {
+   "value": 13560.0,
+   "source": "calculated with 15% reserve; 600 and 300 are guesses"
+  },
+  "argon for 5 years: weight on the rocket, kg (engines and computers 600, holder 300)": {
+   "value": 13830.0,
+   "source": "calculated with 15% reserve; 600 and 300 are guesses"
+  },
+  "argon for 10 years: weight on the rocket, kg (engines and computers 600, holder 300)": {
+   "value": 14510.0,
+   "source": "calculated with 15% reserve; 600 and 300 are guesses"
+  },
+  "argon for 15 years: weight on the rocket, kg (engines and computers 600, holder 300)": {
+   "value": 15180.0,
+   "source": "calculated with 15% reserve; 600 and 300 are guesses"
+  },
+  "same, 3 years, lacquer 25 um (+22 g/m2) / sheet of 180 g/m2 with 10 years, kg": {
+   "value": [
+    14620.0,
+    13540.0
+   ],
+   "source": "calculated"
+  }
+ },
+ "shadow": {
+  "coldest, C; longest, min": {
+   "value": [
+    -188,
+    72
+   ],
+   "source": "project power.md, structure.md"
+  },
+  "shadows in 10 / 15 years, choice against flat ring": {
+   "value": [
+    [
+     780,
+     870
+    ],
+    [
+     1170,
+     1305
+    ]
+   ],
+   "source": "calculated"
+  },
+  "battery for one panel, 2 kW for 80 min, 150 Wh/kg, 60% used, kg": {
+   "value": 29.63,
+   "source": "guess of the 2 kW"
+  }
+ },
+ "stones": {
+  "stones of 1 mm or more on 3 x 3, both faces, a year": {
+   "value": 320.5,
+   "source": "calculated, formula https://spenvis.oma.be/ecss/e_st_10_04c/ecss_10_02_04.htm"
+  },
+  "stones of 10 mm or more on 3 x 3, both faces, a year": {
+   "value": 0.03711,
+   "source": "calculated, formula https://spenvis.oma.be/ecss/e_st_10_04c/ecss_10_02_04.htm"
+  },
+  "stones of 1 mm or more through one of the 36 booms, a year": {
+   "value": 1.947,
+   "source": "calculated"
+  },
+  "panels that fail in ten years if 1% fail a year": {
+   "value": 0.8606,
+   "source": "guess of the rate"
+  },
+  "panels that fail in ten years if 3% fail a year": {
+   "value": 2.363,
+   "source": "guess of the rate"
+  },
+  "refuelling flight every 3 years, argon t": {
+   "value": 2.647,
+   "source": "calculated"
+  },
+  "Orbital Express 2007: hydrazine moved in one test kg, and a battery put in by a robot arm": {
+   "value": 14.5,
+   "source": "documented https://boeing.mediaroom.com/2007-04-17-Boeing-Orbital-Express-Conducts-First-Autonomous-Spacecraft-to-Spacecraft-Fluid-and-Component-Transfer?asPDF=1"
+  },
+  "Shijian-21 and 25 at 36,000 km": {
+   "value": "seen merged as one point, 2 to 6 July 2025; fuel transfer not confirmed",
+   "source": "documented https://www.scmp.com/news/china/science/article/3318050/chinas-shijian-satellite-pair-appears-dock-orbit-historic-refuelling-mission"
+  },
+  "Mission Robotic Vehicle: two arms of seven joints for satellites at 36,000 km": {
+   "value": "launched 21 July 2026, work starts in about a year",
+   "source": "documented https://www.darpa.mil/news/2026/robotic-servicing-of-geosynchronous-satellites-lifts-off"
+  },
+  "Canadarm2: m, kg, load kg": {
+   "value": [
+    17.6,
+    1800,
+    116000
+   ],
+   "source": "documented https://rdataspace.github.io/station_iss/tech/canadarm2-dextre.html"
+  },
+  "BlueBird 6 flat antenna, m2, unfolded February 2026": {
+   "value": 223.0,
+   "source": "documented https://www.satellitetoday.com/connectivity/2026/02/11/ast-spacemobiles-bluebird-6-array-successfully-unfolds-in-leo/"
+  }
+ },
+ "end": {
+  "rule: lift by 235 km + 1,000 x Cr x area / weight": {
+   "value": 4223.0,
+   "source": "documented https://www.unoosa.org/documents/pdf/spacelaw/sd/R-REC-S1003-2-201012-IPDF-E.pdf ; Cr 1.3 is a guess"
+  },
+  "speed m/s; argon kg a panel; 3 x 3 t": {
+   "value": [
+    143.3,
+    79.84,
+    0.7185
+   ],
+   "source": "calculated"
+  },
+  "same rule for a normal satellite of 0.02 m2/kg, km": {
+   "value": 261.0,
+   "source": "documented https://www.unoosa.org/documents/pdf/spacelaw/sd/R-REC-S1003-2-201012-IPDF-E.pdf"
+  },
+  "after the lift, 100 years, tumbling: lowest km over the ring": {
+   "value": 2312.0,
+   "source": "calculated"
+  },
+  "after the lift, 100 years, face always to the Sun, worst: lowest km over the ring": {
+   "value": 436.8,
+   "source": "calculated"
+  },
+  "sailing up without argon: face to the Sun only while flying away from it, km higher in a year": {
+   "value": 4292.0,
+   "source": "calculated"
+  }
+ }
+}

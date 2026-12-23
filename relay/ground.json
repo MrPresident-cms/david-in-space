@@ -1,0 +1,1323 @@
+{
+ "45 N: relay above the horizon deg, tilt of net from flat deg, way km, field east-west m, north-south m, land km2, net area km2, middle W/m2": {
+  "value": [
+   38.17,
+   51.83,
+   37920.0,
+   6375.0,
+   10310.0,
+   65.75,
+   40.64,
+   3.744
+  ],
+  "unit": "",
+  "label": "C"
+ },
+ "35 N: relay above the horizon deg, tilt of net from flat deg, way km, field east-west m, north-south m, land km2, net area km2, middle W/m2": {
+  "value": [
+   49.34,
+   40.66,
+   37120.0,
+   6240.0,
+   8225.0,
+   51.32,
+   38.93,
+   3.908
+  ],
+  "unit": "",
+  "label": "C"
+ },
+ "diode efficiency at beam W/m2, with 1, 4, 16, 64 dipoles for one diode (36 mm pitch)": {
+  "value": [
+   [
+    0.05,
+    0.0,
+    0.08,
+    0.375,
+    0.58
+   ],
+   [
+    0.1,
+    0.0,
+    0.231,
+    0.501,
+    0.659
+   ],
+   [
+    0.3,
+    0.179,
+    0.458,
+    0.639,
+    0.693
+   ],
+   [
+    1,
+    0.43,
+    0.62,
+    0.694,
+    0.67
+   ],
+   [
+    2,
+    0.54,
+    0.679,
+    0.686,
+    0.613
+   ],
+   [
+    3.9,
+    0.621,
+    0.695,
+    0.666,
+    0.574
+   ]
+  ],
+  "unit": "",
+  "label": "C, MA4E1317, own time step model; its tuning loss is fitted to one measured point of another diode (72.1% at 15 dBm, D classF)"
+ },
+ "check of the model with another diode: MA4E1317 at 18.3 dBm, model / measured": {
+  "value": [
+   66.1,
+   71.3
+  ],
+  "unit": "%",
+  "label": "C / D ma4e"
+ },
+ "other diodes at 0.3, 1, 3.9 W/m2 with 16 dipoles": {
+  "value": {
+   "HSMS-286 (silicon)": [
+    0.59,
+    0.69,
+    0.7
+   ],
+   "SMS7630 (silicon, zero bias)": [
+    0.49,
+    0.31,
+    0.12
+   ],
+   "SMS7621 (silicon)": [
+    0.59,
+    0.51,
+    0.29
+   ],
+   "MA4E1317 (gallium arsenide)": [
+    0.64,
+    0.69,
+    0.67
+   ]
+  },
+  "unit": "",
+  "label": "C"
+ },
+ "peak back voltage on the diode in the middle (limit 7 V)": {
+  "value": 5.594,
+  "unit": "V",
+  "label": "C, two times the direct voltage"
+ },
+ "power into one diode at 0.3, 1, 3.9 W/m2": {
+  "value": [
+   5.5,
+   18.3,
+   71.4
+  ],
+  "unit": "mW",
+  "label": "C"
+ },
+ "cell volt at 0.3, 1, 3.9 W/m2": {
+  "value": [
+   2.63,
+   2.79,
+   2.8
+  ],
+  "unit": "V",
+  "label": "C"
+ },
+ "beam to direct current at the diode, whole net, 0.3, 1, 3.9 W/m2": {
+  "value": [
+   56.4,
+   61.4,
+   58.8
+  ],
+  "unit": "%",
+  "label": "C"
+ },
+ "half width of what one cell of 144 mm sees / loss when a cell leans 2, 5 deg": {
+  "value": [
+   18.22,
+   3.072,
+   17.95
+  ],
+  "unit": "deg, %, %",
+  "label": "C"
+ },
+ "dipoles / diodes for each m2": {
+  "value": [
+   771.6,
+   48.23
+  ],
+  "unit": "",
+  "label": "C"
+ },
+ "power that leaks through reflector: wires 0.4 mm each 4 mm / 0.5 each 5 / 0.65 each 6.4": {
+  "value": [
+   3.211,
+   5.018,
+   8.003
+  ],
+  "unit": "%",
+  "label": "C, grid formula from memory"
+ },
+ "closed part: antenna net, reflector, both": {
+  "value": [
+   0.2346,
+   0.118,
+   0.3249
+  ],
+  "unit": "",
+  "label": "C"
+ },
+ "weight antenna net / reflector mat": {
+  "value": [
+   46.75,
+   369.9
+  ],
+  "unit": "g/m2",
+  "label": "C"
+ },
+ "module side, cells, dipoles, m2": {
+  "value": [
+   3.024,
+   441,
+   7056,
+   9.145
+  ],
+  "unit": "",
+  "label": "C"
+ },
+ "45 N: tilt": {
+  "value": 51.83,
+  "unit": "",
+  "label": "C, Eurocode formulas from memory (H); qb 0.40 kPa, snow 1.5 kPa for the Cluj area H, check with the national annex"
+ },
+ "45 N: lower": {
+  "value": 2.0,
+  "unit": "",
+  "label": "C, Eurocode formulas from memory (H); qb 0.40 kPa, snow 1.5 kPa for the Cluj area H, check with the national annex"
+ },
+ "45 N: upper": {
+  "value": 4.377,
+  "unit": "",
+  "label": "C, Eurocode formulas from memory (H); qb 0.40 kPa, snow 1.5 kPa for the Cluj area H, check with the national annex"
+ },
+ "45 N: row_step": {
+  "value": 4.893,
+  "unit": "",
+  "label": "C, Eurocode formulas from memory (H); qb 0.40 kPa, snow 1.5 kPa for the Cluj area H, check with the national annex"
+ },
+ "45 N: row_depth": {
+  "value": 1.869,
+  "unit": "",
+  "label": "C, Eurocode formulas from memory (H); qb 0.40 kPa, snow 1.5 kPa for the Cluj area H, check with the national annex"
+ },
+ "45 N: lane": {
+  "value": 3.024,
+  "unit": "",
+  "label": "C, Eurocode formulas from memory (H); qb 0.40 kPa, snow 1.5 kPa for the Cluj area H, check with the national annex"
+ },
+ "45 N: qp": {
+  "value": 0.7409,
+  "unit": "",
+  "label": "C, Eurocode formulas from memory (H); qb 0.40 kPa, snow 1.5 kPa for the Cluj area H, check with the national annex"
+ },
+ "45 N: wind_net": {
+  "value": 0.3129,
+  "unit": "",
+  "label": "C, Eurocode formulas from memory (H); qb 0.40 kPa, snow 1.5 kPa for the Cluj area H, check with the national annex"
+ },
+ "45 N: wind_iced": {
+  "value": 0.5186,
+  "unit": "",
+  "label": "C, Eurocode formulas from memory (H); qb 0.40 kPa, snow 1.5 kPa for the Cluj area H, check with the national annex"
+ },
+ "45 N: snow_flat": {
+  "value": 1.5,
+  "unit": "",
+  "label": "C, Eurocode formulas from memory (H); qb 0.40 kPa, snow 1.5 kPa for the Cluj area H, check with the national annex"
+ },
+ "45 N: snow_net": {
+  "value": 0.3268,
+  "unit": "",
+  "label": "C, Eurocode formulas from memory (H); qb 0.40 kPa, snow 1.5 kPa for the Cluj area H, check with the national annex"
+ },
+ "45 N: design": {
+  "value": 0.7779,
+  "unit": "",
+  "label": "C, Eurocode formulas from memory (H); qb 0.40 kPa, snow 1.5 kPa for the Cluj area H, check with the national annex"
+ },
+ "45 N: push_module_kN": {
+  "value": 4.742,
+  "unit": "",
+  "label": "C, Eurocode formulas from memory (H); qb 0.40 kPa, snow 1.5 kPa for the Cluj area H, check with the national annex"
+ },
+ "45 N: purlin_middle_MPa": {
+  "value": 293.3,
+  "unit": "",
+  "label": "C, Eurocode formulas from memory (H); qb 0.40 kPa, snow 1.5 kPa for the Cluj area H, check with the national annex"
+ },
+ "45 N: purlin_edge_MPa": {
+  "value": 277.6,
+  "unit": "",
+  "label": "C, Eurocode formulas from memory (H); qb 0.40 kPa, snow 1.5 kPa for the Cluj area H, check with the national annex"
+ },
+ "45 N: post_pull_kN": {
+  "value": 25.6,
+  "unit": "",
+  "label": "C, Eurocode formulas from memory (H); qb 0.40 kPa, snow 1.5 kPa for the Cluj area H, check with the national annex"
+ },
+ "45 N: back_post_can_carry_kN": {
+  "value": 31.43,
+  "unit": "",
+  "label": "C, Eurocode formulas from memory (H); qb 0.40 kPa, snow 1.5 kPa for the Cluj area H, check with the national annex"
+ },
+ "45 N: back_post_smaller_C100_kN": {
+  "value": 18.02,
+  "unit": "",
+  "label": "C, Eurocode formulas from memory (H); qb 0.40 kPa, snow 1.5 kPa for the Cluj area H, check with the national annex"
+ },
+ "45 N: ground_grip_needed_kPa": {
+  "value": 35.56,
+  "unit": "",
+  "label": "C, Eurocode formulas from memory (H); qb 0.40 kPa, snow 1.5 kPa for the Cluj area H, check with the national annex"
+ },
+ "45 N: post_snow_kN": {
+  "value": 5.541,
+  "unit": "",
+  "label": "C, Eurocode formulas from memory (H); qb 0.40 kPa, snow 1.5 kPa for the Cluj area H, check with the national annex"
+ },
+ "45 N: kg_m2": {
+  "value": {
+   "posts": 2.409,
+   "brace": 0.5605,
+   "rafter": 0.6427,
+   "purlins": 2.276,
+   "struts": 0.8267,
+   "reflector": 0.3699
+  },
+  "unit": "",
+  "label": "C, Eurocode formulas from memory (H); qb 0.40 kPa, snow 1.5 kPa for the Cluj area H, check with the national annex"
+ },
+ "45 N: steel": {
+  "value": 7.085,
+  "unit": "",
+  "label": "C, Eurocode formulas from memory (H); qb 0.40 kPa, snow 1.5 kPa for the Cluj area H, check with the national annex"
+ },
+ "45 N: solid_wind": {
+  "value": 1.037,
+  "unit": "",
+  "label": "C, Eurocode formulas from memory (H); qb 0.40 kPa, snow 1.5 kPa for the Cluj area H, check with the national annex"
+ },
+ "35 N: tilt": {
+  "value": 40.66,
+  "unit": "",
+  "label": "C, Eurocode formulas from memory (H); qb 0.40 kPa, snow 1.5 kPa for the Cluj area H, check with the national annex"
+ },
+ "35 N: lower": {
+  "value": 2.0,
+  "unit": "",
+  "label": "C, Eurocode formulas from memory (H); qb 0.40 kPa, snow 1.5 kPa for the Cluj area H, check with the national annex"
+ },
+ "35 N: upper": {
+  "value": 3.97,
+  "unit": "",
+  "label": "C, Eurocode formulas from memory (H); qb 0.40 kPa, snow 1.5 kPa for the Cluj area H, check with the national annex"
+ },
+ "35 N: row_step": {
+  "value": 3.986,
+  "unit": "",
+  "label": "C, Eurocode formulas from memory (H); qb 0.40 kPa, snow 1.5 kPa for the Cluj area H, check with the national annex"
+ },
+ "35 N: row_depth": {
+  "value": 2.294,
+  "unit": "",
+  "label": "C, Eurocode formulas from memory (H); qb 0.40 kPa, snow 1.5 kPa for the Cluj area H, check with the national annex"
+ },
+ "35 N: lane": {
+  "value": 1.692,
+  "unit": "",
+  "label": "C, Eurocode formulas from memory (H); qb 0.40 kPa, snow 1.5 kPa for the Cluj area H, check with the national annex"
+ },
+ "35 N: qp": {
+  "value": 0.7185,
+  "unit": "",
+  "label": "C, Eurocode formulas from memory (H); qb 0.40 kPa, snow 1.5 kPa for the Cluj area H, check with the national annex"
+ },
+ "35 N: wind_net": {
+  "value": 0.3035,
+  "unit": "",
+  "label": "C, Eurocode formulas from memory (H); qb 0.40 kPa, snow 1.5 kPa for the Cluj area H, check with the national annex"
+ },
+ "35 N: wind_iced": {
+  "value": 0.503,
+  "unit": "",
+  "label": "C, Eurocode formulas from memory (H); qb 0.40 kPa, snow 1.5 kPa for the Cluj area H, check with the national annex"
+ },
+ "35 N: snow_flat": {
+  "value": 1.5,
+  "unit": "",
+  "label": "C, Eurocode formulas from memory (H); qb 0.40 kPa, snow 1.5 kPa for the Cluj area H, check with the national annex"
+ },
+ "35 N: snow_net": {
+  "value": 0.7738,
+  "unit": "",
+  "label": "C, Eurocode formulas from memory (H); qb 0.40 kPa, snow 1.5 kPa for the Cluj area H, check with the national annex"
+ },
+ "35 N: design": {
+  "value": 0.7544,
+  "unit": "",
+  "label": "C, Eurocode formulas from memory (H); qb 0.40 kPa, snow 1.5 kPa for the Cluj area H, check with the national annex"
+ },
+ "35 N: push_module_kN": {
+  "value": 4.599,
+  "unit": "",
+  "label": "C, Eurocode formulas from memory (H); qb 0.40 kPa, snow 1.5 kPa for the Cluj area H, check with the national annex"
+ },
+ "35 N: purlin_middle_MPa": {
+  "value": 284.5,
+  "unit": "",
+  "label": "C, Eurocode formulas from memory (H); qb 0.40 kPa, snow 1.5 kPa for the Cluj area H, check with the national annex"
+ },
+ "35 N: purlin_edge_MPa": {
+  "value": 269.2,
+  "unit": "",
+  "label": "C, Eurocode formulas from memory (H); qb 0.40 kPa, snow 1.5 kPa for the Cluj area H, check with the national annex"
+ },
+ "35 N: post_pull_kN": {
+  "value": 18.23,
+  "unit": "",
+  "label": "C, Eurocode formulas from memory (H); qb 0.40 kPa, snow 1.5 kPa for the Cluj area H, check with the national annex"
+ },
+ "35 N: back_post_can_carry_kN": {
+  "value": 37.35,
+  "unit": "",
+  "label": "C, Eurocode formulas from memory (H); qb 0.40 kPa, snow 1.5 kPa for the Cluj area H, check with the national annex"
+ },
+ "35 N: back_post_smaller_C100_kN": {
+  "value": 21.51,
+  "unit": "",
+  "label": "C, Eurocode formulas from memory (H); qb 0.40 kPa, snow 1.5 kPa for the Cluj area H, check with the national annex"
+ },
+ "35 N: ground_grip_needed_kPa": {
+  "value": 25.32,
+  "unit": "",
+  "label": "C, Eurocode formulas from memory (H); qb 0.40 kPa, snow 1.5 kPa for the Cluj area H, check with the national annex"
+ },
+ "35 N: post_snow_kN": {
+  "value": 16.1,
+  "unit": "",
+  "label": "C, Eurocode formulas from memory (H); qb 0.40 kPa, snow 1.5 kPa for the Cluj area H, check with the national annex"
+ },
+ "35 N: kg_m2": {
+  "value": {
+   "posts": 2.311,
+   "brace": 0.5643,
+   "rafter": 0.6427,
+   "purlins": 2.276,
+   "struts": 0.8267,
+   "reflector": 0.3699
+  },
+  "unit": "",
+  "label": "C, Eurocode formulas from memory (H); qb 0.40 kPa, snow 1.5 kPa for the Cluj area H, check with the national annex"
+ },
+ "35 N: steel": {
+  "value": 6.991,
+  "unit": "",
+  "label": "C, Eurocode formulas from memory (H); qb 0.40 kPa, snow 1.5 kPa for the Cluj area H, check with the national annex"
+ },
+ "35 N: solid_wind": {
+  "value": 1.006,
+  "unit": "",
+  "label": "C, Eurocode formulas from memory (H); qb 0.40 kPa, snow 1.5 kPa for the Cluj area H, check with the national annex"
+ },
+ "weight of everything above and in the ground, kg for each m2 of net, 45 N / 35 N": {
+  "value": [
+   7.231,
+   7.137
+  ],
+  "unit": "",
+  "label": "C"
+ },
+ "light under the net at 45 N, sun in the south, 65 / 45 / 21 deg high (June, March, December noon)": {
+  "value": [
+   79.87,
+   71.78,
+   52.88
+  ],
+  "unit": "%",
+  "label": "C, PET parts counted as dark"
+ },
+ "rain that falls straight past the net without touching it": {
+  "value": 87.59,
+  "unit": "%",
+  "label": "C"
+ },
+ "chain without antenna and diode": {
+  "value": {
+   "air": 0.98,
+   "alleys": 0.97,
+   "dirt_and_wet": 0.97,
+   "dead_cells": 0.99,
+   "dc_wires": 0.98,
+   "inverter": 0.97,
+   "transformers": 0.985,
+   "cables": 0.99,
+   "all": 0.8462
+  },
+  "unit": "",
+  "label": "C and G"
+ },
+ "middle, one module: volt, ampere, watt; open circuit volt at most (breakdown 7 V / 2 holds it)": {
+  "value": [
+   58.73,
+   0.3589,
+   20.97,
+   73.5
+  ],
+  "unit": "",
+  "label": "C"
+ },
+ "string of 16 modules: volt at work in the middle, at 1, 0.3 and 0.1 W/m2, open at most": {
+  "value": [
+   939.7,
+   937.2,
+   884.4,
+   518.9,
+   1176.0
+  ],
+  "unit": "V",
+  "label": "C"
+ },
+ "blocks": {
+  "value": [
+   {
+    "beam": 3.5,
+    "net_m2": 52670.0,
+    "rf_kW": 184.4,
+    "dc_kW": 102.5,
+    "volt": 952.4,
+    "row_A": 1.794,
+    "row_loss_pct": 0.04404,
+    "trunk_loss_pct": 0.2291
+   },
+   {
+    "beam": 1.0,
+    "net_m2": 52670.0,
+    "rf_kW": 52.67,
+    "dc_kW": 30.1,
+    "volt": 937.2,
+    "row_A": 0.5354,
+    "row_loss_pct": 0.01336,
+    "trunk_loss_pct": 0.06948
+   },
+   {
+    "beam": 0.3,
+    "net_m2": 52670.0,
+    "rf_kW": 15.8,
+    "dc_kW": 8.305,
+    "volt": 884.4,
+    "row_A": 0.1565,
+    "row_loss_pct": 0.004138,
+    "trunk_loss_pct": 0.02152
+   },
+   {
+    "beam": 0.1,
+    "net_m2": 52670.0,
+    "rf_kW": 5.267,
+    "dc_kW": 2.173,
+    "volt": 518.9,
+    "row_A": 0.06981,
+    "row_loss_pct": 0.003146,
+    "trunk_loss_pct": 0.01636
+   }
+  ],
+  "unit": "",
+  "label": "C"
+ },
+ "block size east-west, north-south (45 N) m": {
+  "value": [
+   290.3,
+   293.6
+  ],
+  "unit": "",
+  "label": "C"
+ },
+ "price of 1 m2 of net, euro, parts (big field)": {
+  "value": {
+   "steel_kg": 1.6,
+   "net": 3.0,
+   "diodes": 1.93,
+   "plugs_wires": 1.5,
+   "power_electronics": 0.6,
+   "work": 6.0,
+   "roads_fence_drains": 1.0,
+   "steel_45N": 11.34,
+   "sum_45N": 25.36,
+   "sum_35N": 25.21
+  },
+  "unit": "",
+  "label": "G, all prices ours; steel weight C"
+ },
+ "fixed parts, MEUR": {
+  "value": {
+   "guide station": 1.5,
+   "control building, fences gates, software": 1.5,
+   "110 kV station": 3.5,
+   "line to the grid and permits": 3.0
+  },
+  "unit": "",
+  "label": "G"
+ },
+ "field 45 N full": {
+  "value": {
+   "width_km": 6.375,
+   "length_km": 10.31,
+   "land_km2": 65.75,
+   "net_km2": 40.64,
+   "edge_W_m2": 5.689e-33,
+   "rf_MW": 31.0,
+   "best_MW": 15.64,
+   "mean_MW": 11.98,
+   "GWh_year": 105.0,
+   "modules": 4444000.0,
+   "dipoles_1e9": 31.35,
+   "diodes_1e6": 1960.0,
+   "blocks": 771.5,
+   "tonnes": 293800.0,
+   "price_MEUR": 1231.0,
+   "income_MEUR": 8.403,
+   "upkeep_MEUR": 18.46,
+   "years_income_only": 146.5,
+   "years_with_upkeep": "never",
+   "eur_per_mean_W": 102.7,
+   "mean_MW_if_42pct": 8.441,
+   "diodes_at_shop_price_MEUR": 7568.0
+  },
+  "unit": "",
+  "label": "C, prices G"
+ },
+ "field 45 N half": {
+  "value": {
+   "width_km": 3.187,
+   "length_km": 5.157,
+   "land_km2": 16.44,
+   "net_km2": 10.16,
+   "edge_W_m2": 1.517,
+   "rf_MW": 22.77,
+   "best_MW": 11.59,
+   "mean_MW": 8.668,
+   "GWh_year": 75.99,
+   "modules": 1111000.0,
+   "dipoles_1e9": 7.839,
+   "diodes_1e6": 489.9,
+   "blocks": 192.9,
+   "tonnes": 73460.0,
+   "price_MEUR": 315.7,
+   "income_MEUR": 6.079,
+   "upkeep_MEUR": 4.735,
+   "years_income_only": 51.93,
+   "years_with_upkeep": 234.9,
+   "eur_per_mean_W": 36.42,
+   "mean_MW_if_42pct": 6.053,
+   "diodes_at_shop_price_MEUR": 1892.0
+  },
+  "unit": "",
+  "label": "C, prices G"
+ },
+ "field 45 N quarter": {
+  "value": {
+   "width_km": 1.594,
+   "length_km": 2.579,
+   "land_km2": 4.11,
+   "net_km2": 2.54,
+   "edge_W_m2": 3.035,
+   "rf_MW": 8.308,
+   "best_MW": 4.194,
+   "mean_MW": 3.138,
+   "GWh_year": 27.51,
+   "modules": 277700.0,
+   "dipoles_1e9": 1.96,
+   "diodes_1e6": 122.5,
+   "blocks": 48.22,
+   "tonnes": 18370.0,
+   "price_MEUR": 86.9,
+   "income_MEUR": 2.201,
+   "upkeep_MEUR": 1.303,
+   "years_income_only": 39.48,
+   "years_with_upkeep": 96.83,
+   "eur_per_mean_W": 27.69,
+   "mean_MW_if_42pct": 2.21,
+   "diodes_at_shop_price_MEUR": 473.0
+  },
+  "unit": "",
+  "label": "C, prices G"
+ },
+ "field 35 N full": {
+  "value": {
+   "width_km": 6.24,
+   "length_km": 8.225,
+   "land_km2": 51.32,
+   "net_km2": 38.93,
+   "edge_W_m2": 5.938e-33,
+   "rf_MW": 31.0,
+   "best_MW": 15.63,
+   "mean_MW": 11.98,
+   "GWh_year": 105.0,
+   "modules": 4257000.0,
+   "dipoles_1e9": 30.04,
+   "diodes_1e6": 1878.0,
+   "blocks": 739.1,
+   "tonnes": 277900.0,
+   "price_MEUR": 1161.0,
+   "income_MEUR": 8.402,
+   "upkeep_MEUR": 17.42,
+   "years_income_only": 138.2,
+   "years_with_upkeep": "never",
+   "eur_per_mean_W": 96.93,
+   "mean_MW_if_42pct": 8.446,
+   "diodes_at_shop_price_MEUR": 7251.0
+  },
+  "unit": "",
+  "label": "C, prices G"
+ },
+ "field 35 N half": {
+  "value": {
+   "width_km": 3.12,
+   "length_km": 4.112,
+   "land_km2": 12.83,
+   "net_km2": 9.733,
+   "edge_W_m2": 1.584,
+   "rf_MW": 22.77,
+   "best_MW": 11.57,
+   "mean_MW": 8.659,
+   "GWh_year": 75.9,
+   "modules": 1064000.0,
+   "dipoles_1e9": 7.51,
+   "diodes_1e6": 469.4,
+   "blocks": 184.8,
+   "tonnes": 69470.0,
+   "price_MEUR": 298.3,
+   "income_MEUR": 6.072,
+   "upkeep_MEUR": 4.475,
+   "years_income_only": 49.13,
+   "years_with_upkeep": 186.7,
+   "eur_per_mean_W": 34.45,
+   "mean_MW_if_42pct": 6.056,
+   "diodes_at_shop_price_MEUR": 1813.0
+  },
+  "unit": "",
+  "label": "C, prices G"
+ },
+ "field 35 N quarter": {
+  "value": {
+   "width_km": 1.56,
+   "length_km": 2.056,
+   "land_km2": 3.207,
+   "net_km2": 2.433,
+   "edge_W_m2": 3.167,
+   "rf_MW": 8.308,
+   "best_MW": 4.184,
+   "mean_MW": 3.135,
+   "GWh_year": 27.48,
+   "modules": 266100.0,
+   "dipoles_1e9": 1.878,
+   "diodes_1e6": 117.3,
+   "blocks": 46.2,
+   "tonnes": 17370.0,
+   "price_MEUR": 82.56,
+   "income_MEUR": 2.198,
+   "upkeep_MEUR": 1.238,
+   "years_income_only": 37.56,
+   "years_with_upkeep": 86.0,
+   "eur_per_mean_W": 26.34,
+   "mean_MW_if_42pct": 2.212,
+   "diodes_at_shop_price_MEUR": 453.2
+  },
+  "unit": "",
+  "label": "C, prices G"
+ },
+ "DESIGN.md says best / mean MW at the socket for the full field; this sum gives (35 N)": {
+  "value": [
+   21.3,
+   16.4,
+   15.63,
+   11.98
+  ],
+  "unit": "",
+  "label": "P / C"
+ },
+ "same power if diodes had the 78% x 90% of NASA 2024 at every strength": {
+  "value": 21.33,
+  "unit": "MW",
+  "label": "D nasa2024"
+ },
+ "test 1 module": {
+  "value": {
+   "size_m": [
+    3.024,
+    1.869
+   ],
+   "net_m2": 9.145,
+   "diodes": 441.0,
+   "dipoles": 7056.0,
+   "kg": 66.13,
+   "price_EUR": 12300.0,
+   "price_of_diodes_EUR": 1703.0,
+   "3x3 relay": {
+    "beam": 3.744,
+    "best_W": 17.66,
+    "mean_W": 13.65
+   },
+   "one 205 m panel": {
+    "beam": 0.04622,
+    "best_W": 0.1166,
+    "mean_W": 0.08509
+   },
+   "one panel, net with 64 dipoles to a diode": {
+    "best_W": 0.1723,
+    "diodes": 110.2
+   }
+  },
+  "unit": "",
+  "label": "C, price G"
+ },
+ "test row of 12 modules": {
+  "value": {
+   "size_m": [
+    36.29,
+    1.869
+   ],
+   "net_m2": 109.7,
+   "diodes": 5292.0,
+   "dipoles": 84670.0,
+   "kg": 793.5,
+   "price_EUR": 96430.0,
+   "price_of_diodes_EUR": 20440.0,
+   "3x3 relay": {
+    "beam": 3.744,
+    "best_W": 212.0,
+    "mean_W": 163.8
+   },
+   "one 205 m panel": {
+    "beam": 0.04622,
+    "best_W": 1.399,
+    "mean_W": 1.021
+   },
+   "one panel, net with 64 dipoles to a diode": {
+    "best_W": 2.068,
+    "diodes": 1323.0
+   }
+  },
+  "unit": "",
+  "label": "C, price G"
+ },
+ "test 100 x 100 m": {
+  "value": {
+   "size_m": [
+    96.77,
+    97.86
+   ],
+   "net_m2": 5853.0,
+   "diodes": 282200.0,
+   "dipoles": 4516000.0,
+   "kg": 42320.0,
+   "price_EUR": 2332000.0,
+   "price_of_diodes_EUR": 1090000.0,
+   "3x3 relay": {
+    "beam": 3.744,
+    "best_W": 11300.0,
+    "mean_W": 8736.0
+   },
+   "one 205 m panel": {
+    "beam": 0.04622,
+    "best_W": 74.62,
+    "mean_W": 54.46
+   },
+   "one panel, net with 64 dipoles to a diode": {
+    "best_W": 110.3,
+    "diodes": 70560.0
+   }
+  },
+  "unit": "",
+  "label": "C, price G"
+ },
+ "sender for a ground test of one module at 1 / 4 W/m2: microwave W that must land on it": {
+  "value": [
+   9.145,
+   36.58
+  ],
+  "unit": "W",
+  "label": "C"
+ },
+ "solar plant Europe, euro for each W / for each W of year mean": {
+  "value": [
+   0.7242,
+   5.291
+  ],
+  "unit": "",
+  "label": "D irena2025 (823 USD/kW), 0.88 euro a dollar G, 1,200 kWh each kW a year G"
+ },
+ "net alone at 3.7 W/m2 in the best hour: euro for each W of year mean": {
+  "value": 19.92,
+  "unit": "",
+  "label": "C, prices G"
+ },
+ "net alone at 8 W/m2 in the best hour: euro for each W of year mean": {
+  "value": 10.12,
+  "unit": "",
+  "label": "C, prices G"
+ },
+ "net alone at 10 W/m2 in the best hour: euro for each W of year mean": {
+  "value": 8.255,
+  "unit": "",
+  "label": "C, prices G"
+ },
+ "net alone at 15 W/m2 in the best hour: euro for each W of year mean": {
+  "value": 5.739,
+  "unit": "",
+  "label": "C, prices G"
+ },
+ "net alone at 27 W/m2 in the best hour: euro for each W of year mean": {
+  "value": 3.188,
+  "unit": "",
+  "label": "C, prices G"
+ },
+ "solar plus battery for 14 hours of its mean power, euro for each W of year mean": {
+  "value": 7.508,
+  "unit": "",
+  "label": "C from D and G"
+ },
+ "solar on the land of 45N full": {
+  "value": {
+   "solar_MWp": 6575.0,
+   "solar_mean_MW": 900.1,
+   "times": 75.12,
+   "solar_price_MEUR": 4762.0,
+   "same_energy_land_ha": 87.53,
+   "same_energy_price_MEUR": 63.39,
+   "solar_under_the_net_mean_MW": 630.1
+  },
+  "unit": "",
+  "label": "C"
+ },
+ "solar on the land of 45N half": {
+  "value": {
+   "solar_MWp": 1644.0,
+   "solar_mean_MW": 225.0,
+   "times": 25.96,
+   "solar_price_MEUR": 1191.0,
+   "same_energy_land_ha": 63.32,
+   "same_energy_price_MEUR": 45.86,
+   "solar_under_the_net_mean_MW": 157.5
+  },
+  "unit": "",
+  "label": "C"
+ },
+ "solar on the land of 35N full": {
+  "value": {
+   "solar_MWp": 5132.0,
+   "solar_mean_MW": 702.5,
+   "times": 58.63,
+   "solar_price_MEUR": 3717.0,
+   "same_energy_land_ha": 87.53,
+   "same_energy_price_MEUR": 63.39,
+   "solar_under_the_net_mean_MW": 491.8
+  },
+  "unit": "",
+  "label": "C"
+ },
+ "solar on the land of 35N half": {
+  "value": {
+   "solar_MWp": 1283.0,
+   "solar_mean_MW": 175.6,
+   "times": 20.28,
+   "solar_price_MEUR": 929.2,
+   "same_energy_land_ha": 63.25,
+   "same_energy_price_MEUR": 45.81,
+   "solar_under_the_net_mean_MW": 122.9
+  },
+  "unit": "",
+  "label": "C"
+ },
+ "middle W/m2, volt/m; mean if the load is off and all is thrown back; highest spots in front of the net then": {
+  "value": [
+   3.908,
+   38.37,
+   7.815,
+   15.63
+  ],
+  "unit": "W/m2, V/m, W/m2, W/m2",
+  "label": "C"
+ },
+ "under the net, middle": {
+  "value": 0.1255,
+  "unit": "W/m2",
+  "label": "C"
+ },
+ "strongest side beam outside the fence": {
+  "value": 0.1844,
+  "unit": "W/m2",
+  "label": "P power.json"
+ },
+ "  volt/m there": {
+  "value": 8.336,
+  "unit": "V/m",
+  "label": "C"
+ },
+ "limits: public whole body 30 min, public on one spot 6 min (2 to 6 GHz), workers whole body, workers spot": {
+  "value": [
+   10,
+   40,
+   50,
+   200
+  ],
+  "unit": "W/m2",
+  "label": "D icnirp"
+ },
+ "planes: big planes are tested for a mean of V/m at 4 to 6 GHz (environment II / I) against ours": {
+  "value": [
+   160,
+   200,
+   38.37
+  ],
+  "unit": "V/m",
+  "label": "D planes / C"
+ },
+ "lightning strikes in a year at 45 N, 2.5 each km2, full / half field": {
+  "value": [
+   164.4,
+   41.1
+  ],
+  "unit": "",
+  "label": "C, 2.5 G"
+ },
+ "fence 45 N, 50 m outside, full / half": {
+  "value": [
+   33.78,
+   17.09
+  ],
+  "unit": "km",
+  "label": "C"
+ },
+ "battery 45N full": {
+  "value": {
+   "turn_out_MWh": 21.97,
+   "shadow_out_MWh": 16.89,
+   "installed_MWh": 26.25,
+   "price_MEUR": 4.157
+  },
+  "unit": "",
+  "label": "C; Europe 150 USD/kWh (D battery: double of China 75), 0.88 euro a dollar and 20% for building G"
+ },
+ "battery 45N half": {
+  "value": {
+   "turn_out_MWh": 15.89,
+   "shadow_out_MWh": 12.52,
+   "installed_MWh": 18.99,
+   "price_MEUR": 3.008
+  },
+  "unit": "",
+  "label": "C; Europe 150 USD/kWh (D battery: double of China 75), 0.88 euro a dollar and 20% for building G"
+ },
+ "battery 35N full": {
+  "value": {
+   "turn_out_MWh": 21.97,
+   "shadow_out_MWh": 16.88,
+   "installed_MWh": 26.25,
+   "price_MEUR": 4.157
+  },
+  "unit": "",
+  "label": "C; Europe 150 USD/kWh (D battery: double of China 75), 0.88 euro a dollar and 20% for building G"
+ },
+ "battery 35N half": {
+  "value": {
+   "turn_out_MWh": 15.88,
+   "shadow_out_MWh": 12.5,
+   "installed_MWh": 18.97,
+   "price_MEUR": 3.005
+  },
+  "unit": "",
+  "label": "C; Europe 150 USD/kWh (D battery: double of China 75), 0.88 euro a dollar and 20% for building G"
+ },
+ "time from \"stop\" to the end of the beam on the ground": {
+  "value": 0.253,
+  "unit": "s",
+  "label": "C"
+ },
+ "guide station": {
+  "value": {
+   "dish_mm": 3700,
+   "mast_mm": 6000,
+   "spare_dishes": 1,
+   "distance_between_mm": 30000,
+   "hut_mm": [
+    6058,
+    2438,
+    2896
+   ],
+   "price_EUR": 1500000.0
+  },
+  "label": "G, dish class sold today for satellite ground stations"
+ },
+ "control": {
+  "value": {
+   "building_mm": [
+    30000,
+    12000,
+    4500
+   ],
+   "battery_box_mm": [
+    6058,
+    2438,
+    2896
+   ],
+   "battery_box_MWh": 5,
+   "transformer": "20/110 kV, 20 MVA, two of them",
+   "people_at_work": 3
+  },
+  "label": "G; battery box class 5 MWh H"
+ },
+ "built rectennas": {
+  "columns": [
+   "place, year",
+   "size",
+   "distance",
+   "result",
+   "label"
+  ],
+  "value": [
+   [
+    "Goldstone, California, 1975",
+    "24 m2 (NASA; a later review also says 26.8)",
+    "1.54 km",
+    "30.4 kW direct current, over 80%, 2.388 GHz, up to 1,700 W/m2",
+    "D goldstone, rodenbeck"
+   ],
+   [
+    "Maui to Hawaii, 2008",
+    "not on the page",
+    "up to 148 km",
+    "link shown; under 0.001% of the beam caught",
+    "D hawaii, rodenbeck"
+   ],
+   [
+    "Kobe, Japan, 1994",
+    "3.2 x 3.54 m, 2,304 antennas",
+    "42 m",
+    "2.45 GHz, 74% of the beam caught",
+    "D rodenbeck"
+   ],
+   [
+    "Kobe airship, 1995",
+    "about 3 x 3 m, 1,200 antennas",
+    "50 m",
+    "2.8 kW, 81% per part, 2.45 GHz",
+    "D rodenbeck"
+   ],
+   [
+    "Hyogo, Japan, March 2015",
+    "2.6 x 2.3 m, 36 modules",
+    "55 m",
+    "about 335 W, 5.8 GHz, 59% rectifier, 42% whole receiver",
+    "D rodenbeck"
+   ],
+   [
+    "Kobe pier, Mitsubishi Heavy, 2015",
+    "8 x 8 m",
+    "500 m",
+    "lit a sign, 2.45 GHz",
+    "D rodenbeck"
+   ],
+   [
+    "NRL SCOPE-M, Maryland, 2022",
+    "tens of thousands of antennas",
+    "1 km",
+    "1.6 kW, 10 GHz",
+    "D nrl"
+   ],
+   [
+    "Korea, 2021 (arXiv 2110.02509)",
+    "4 x 4 antennas",
+    "25 m",
+    "3.7 mW, 5.8 GHz",
+    "D skku"
+   ],
+   [
+    "Boulder, 2020",
+    "6 x 6 cm, 16 antennas",
+    "laboratory",
+    "near 20% at 1 W/m2, 10 GHz",
+    "D boulder2020"
+   ]
+  ]
+ },
+ "parts of one bay, 2 modules, 45 N": {
+  "columns": [
+   "part",
+   "size mm",
+   "number",
+   "state"
+  ],
+  "label": "C sizes, state from memory (H) unless sources says more",
+  "value": [
+   [
+    "front post, lipped C, steel S350, zinc magnesium",
+    "100 x 50 x 15 x 2.0, 4,000 long, 2,000 in the ground",
+    1,
+    "sold today"
+   ],
+   [
+    "back post, lipped C",
+    "120 x 60 x 20 x 2.0, 6259 long, 2,000 in the ground",
+    1,
+    "sold today"
+   ],
+   [
+    "brace, lipped C",
+    "100 x 50 x 15 x 1.5, about 3,600 long",
+    1,
+    "sold today"
+   ],
+   [
+    "rafter, lipped C",
+    "100 x 50 x 15 x 2.0, 3,100 long",
+    1,
+    "sold today"
+   ],
+   [
+    "middle purlin",
+    "120 x 50 x 15 x 1.5, 6,048 long",
+    1,
+    "sold today"
+   ],
+   [
+    "edge purlin",
+    "100 x 50 x 15 x 1.0, 6,048 long",
+    2,
+    "sold today"
+   ],
+   [
+    "cross strut",
+    "3,000 long, 0.8 kg/m",
+    6,
+    "sold today"
+   ],
+   [
+    "reflector mat, welded wire, zinc",
+    "3,024 x 3,024, wire 0.4 each 4.0, stiffer wire 1.0 each 50",
+    2,
+    "sold in this class, size to order"
+   ],
+   [
+    "antenna net, aluminium 0.009 on PET 0.125, strips 4 and 5 wide",
+    "3,024 x 3,024, 13 in front of the mat",
+    2,
+    "method sold for radio labels, this net must be invented"
+   ],
+   [
+    "diode, class MA4E1317, gallium arsenide, 7 V",
+    "chip under 1 x 1",
+    882,
+    "sold today, 3.86 euro each at 1,000 pieces"
+   ]
+  ]
+ },
+ "drawing sheets": {
+  "columns": [
+   "sheet",
+   "content",
+   "true size mm"
+  ],
+  "label": "C",
+  "value": [
+   [
+    "G1",
+    "field from above, half and full, 45 N",
+    "3,187,000 x 5,157,000; 6,375,000 x 10,310,000"
+   ],
+   [
+    "G2",
+    "one block",
+    "290,300 x 293,600; station box 6,058 x 2,438"
+   ],
+   [
+    "G3",
+    "rows from the side",
+    "row step 4,893; lane 3,024; lower edge 2,000; upper edge 4,377; tilt 51.8 degrees"
+   ],
+   [
+    "G4",
+    "one bay of 2 modules",
+    "6,048 x 3,024"
+   ],
+   [
+    "G5",
+    "one cell",
+    "144 x 144, 16 dipoles, step 36, one diode"
+   ],
+   [
+    "G6",
+    "cut through net and mat",
+    "13 gap, film 0.125, wire 0.4 each 4.0"
+   ],
+   [
+    "G7",
+    "posts and ground",
+    "posts 2,000 deep"
+   ],
+   [
+    "G8",
+    "electric path",
+    "cell 2.8 V, module 59 V, string 940 V, 20 kV, 110 kV"
+   ],
+   [
+    "G9",
+    "guide station",
+    "dish 3,700, mast 6,000, hut 6,058 x 2,438 x 2,896"
+   ],
+   [
+    "G10",
+    "control building",
+    "30,000 x 12,000 x 4,500; battery boxes 6,058 x 2,438 x 2,896"
+   ],
+   [
+    "G11",
+    "test field",
+    "96,770 x 97,860"
+   ]
+  ]
+ },
+ "sources": {
+  "icnirp": "https://modgov.sefton.gov.uk/documents/s125303/ICNIRPrfgdl2020.pdf (copy of ICNIRP 2020)",
+  "goldstone": "https://ntrs.nasa.gov/citations/19760004119",
+  "rodenbeck": "https://alert5.com/wp-content/uploads/2021/04/09318744.pdf",
+  "classF": "https://arxiv.org/pdf/2512.00954",
+  "ma4e": "https://www.mdpi.com/2076-3417/11/5/2295",
+  "boulder2020": "https://www.colorado.edu/faculty/popovic-zoya/sites/default/files/attached-files/Kwiatkowski2020.pdf",
+  "hagerty": "https://apps.dtic.mil/sti/tr/pdf/ADP017228.pdf",
+  "nasa2024": "https://www.nasa.gov/wp-content/uploads/2024/01/otps-sbsp-report-final-tagged-approved-1-8-24-tagged-v2.pdf",
+  "nrl": "https://www.nrl.navy.mil/Media/News/Article/3004608/nrl-conducts-successful-terrestrial-microwave-power-beaming-demonstration/",
+  "hawaii": "https://spacenews.com/?p=450665",
+  "skku": "https://arxiv.org/pdf/2110.02509",
+  "pacemaker": "https://cdn.standards.iteh.ai/samples/73915/4058bd4cddd74c5ca265bece2ce55588/ISO-14117-2019.pdf",
+  "diode_shop": "https://www.digikey.de/en/products/detail/macom-technology-solutions/MA4E1317/4429528",
+  "hsms_gone": "https://www.digikey.com/en/products/detail/broadcom-limited/HSMS-286B-TR2G/1234916",
+  "sms_gone": "https://www.digikey.de/en/products/detail/skyworks-solutions-inc/SMS7621-040LF/2349591",
+  "planes": "https://ecfr.io/Title-14/Part-25/Appendix-appendix-l-to-part-25",
+  "crops": "https://link.springer.com/article/10.1007/s13593-022-00783-7",
+  "bees": "https://www.osti.gov/biblio/6600584",
+  "birds": "https://ssi.org/wp-content/fbs/ssisp_v06n02_1986/3",
+  "irena2025": "https://greentechlead.com/solar/solar-pv-installation-costs-fall-88-since-2010-as-global-capacity-surpasses-2393-gw-in-2025-irena-54058",
+  "hailnet": "https://extension.umn.edu/commercial-fruit-growing-guides/hail-netting-apple-orchards",
+  "maple": "https://arxiv.org/html/2401.15267v1 (read by the project earlier)",
+  "battery": "https://www.energy-storage.news/global-energy-storage-cost-reductions-slow-sharply-in-2026-as-lithium-ion-prices-rise-bnef/ (world 109 USD/kWh, China 75, Europe about double China)"
+ }
+}

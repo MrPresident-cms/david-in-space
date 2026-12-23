@@ -2,64 +2,68 @@ Arc One
 
 The whole research file in one document
 
-38 chapters. 23 December 2026.
+42 chapters. 23 December 2026.
 
 Please read this first. This is a concept study made with AI specialists. Nothing in it has been built or tested, and no engineer has checked it. The drawings are in a second document, the design book.
 
 Contents
 Start here
 1. Overview
-2. Are we on the right road?
-3. Findings and fails
-4. Why so close to Earth?
-5. Step by step
-6. Big questions
-7. What is new
-8. New ideas
-9. 100-year plan
+2. Start small
+3. Are we on the right road?
+4. Findings and fails
+5. Why so close to Earth?
+6. Step by step
+7. Big questions
+8. What is new
+9. New ideas
+10. 100-year plan
 Tests
-10. Tests to do
-11. Fly 1,000 missions
-12. Design your own
-13. Simulation lab
-14. Wall of mistakes
-15. Parking spot
+11. Tests to do
+12. Fly 1,000 missions
+13. Design your own
+14. Simulation lab
+15. Wall of mistakes
+16. Parking spot
 Build it
-16. How to build it
-17. Shopping list
-18. Answered steps
-19. Maintenance
-20. Schedule
-21. Supply chain
+17. How to build it
+18. Control room software
+19. Shopping list
+20. Answered steps
+21. Maintenance
+22. Schedule
+23. Supply chain
 People
-22. Workforce
-23. Team
-24. Organisation
+24. Workforce
+25. Team
+26. Organisation
 Power and space
-25. Transmission and storage
-26. Full sphere
-27. Radiation and durability
-28. Impacts and recovery
+27. Relay station
+28. Ground station
+29. Transmission and storage
+30. Full sphere
+31. Radiation and durability
+32. Impacts and recovery
 Money and law
-29. Business
-30. Politics and law
+33. Business
+34. Politics and law
 Safety
-31. Safety
-32. AI review board
+35. Safety
+36. AI review board
 Research
-33. Sources
-34. All data
-35. Original analysis
-36. Knowledge library
-37. History
-38. Glossary
+37. Sources
+38. All data
+39. Original analysis
+40. Knowledge library
+41. History
+42. Glossary
 
 Start here
 
 1. Overview
 Arc One starts with one collector
 
-Arc One is the name of the project. Leaf is one collector. The first group, 1.5 million km from Earth, is the cloud. The arc is a later step. First we drew 110,088 big collectors in ten years. We tested that plan with numbers and it failed. Then we drew one collector of 245 m. That did not fit together either. The plan of today is one collector of 205 m, and a ladder of small steps. After each step people can stop.
+One collector of 205 m, then a ladder of small steps. Arc One is the name of the project, Leaf is one collector. The first group, 1.5 million km from Earth, is the cloud. The arc is a later step. First we drew 110,088 big collectors in ten years. We tested that plan with numbers and it failed. Then we drew one collector of 245 m. That did not fit together either. The plan of today is one collector of 205 m, and a ladder of small steps. After each step people can stop.
 
 205 m
 on each side: one collector, called Leaf
@@ -67,10 +71,10 @@ on each side: one collector, called Leaf
 from Earth, towards the Sun
 6 weeks
 from the launch pad to its place, day 36 to 50
-0.5 MW
+0.1 MW
 to the grid from one collector, when a relay is there
-24
-collectors would come next, about 12 MW when new
+9 MW
+on average from the first relay with 24 collectors
 2,100
 is about as many as clean air allows today
 In 60 seconds
@@ -82,8 +86,8 @@ A laser has sent 800 W over 8.6 km on the ground, for 30 seconds. Nobody has sen
 Solar panels on the ground make cheaper power today.
 Calculated by us. Nobody has tested it
 A rocket and small engines can bring one collector to the balance point in about six weeks. The slow way, with small engines only, takes about eight months.
-70 to 81% of the light lands on a relay of 1 km. This is true only if a small mirror can correct the beam while it is hot.
-A bit less than 1% of the sunlight reaches the grid: 0.5 MW from one collector, about 12 MW from 24.
+70 to 81% of the light lands on a relay of 1 km, and about 65% on the first plate of 616 m. This is true only if a small mirror can correct the beam while it is hot.
+About 0.2% of the sunlight on a collector reaches the grid: 0.1 MW from one. We first wrote 0.5 MW. The cells on the relay use weak laser light worse than we thought.
 Weight, heat, folding, trip and rocket fit together on paper. In 10,000 test flights on the computer about 12 of 100 are still lost. If our guessed bad luck is three times smaller or larger, it is 8 to 24, and 28 if the rocket flies for the first time.
 Guessed
 How fast the new solar cells get old. No film like this has worked in space for years.
@@ -92,7 +96,7 @@ All prices and all years. No maker and no country has been asked.
 Not solved
 Why we should send light to a relay that already stands in stronger sunlight. We have no good reason yet.
 The correcting mirror while it is hot.
-How the light of 67 million small lasers becomes one clean beam. Glass threads can only carry it to the frame. There, 19 larger lasers must take in this light and send it out again as one. We count 15% loss for that step. The inside of these 19 is not designed, and joining the threads is not solved.
+How the light of 67 million small lasers becomes one clean beam. Glass threads can only carry it to the frame. There, 19 larger lasers must take in this light and send it out again as one. We count 15% loss for that step. A measured laser of 700 W lost 33% at room temperature. Then the frame gets twice the heat, 1.4 and not 0.66 MW, and only about 40% of the full light can be used. The inside of these 19 is not designed, and joining the threads is not solved.
 A stiff rolled boom of 145 m. The longest ones tested so far are about 30 m long.
 A film that must open at the first try, far from the Earth, after months in its roll.
 Who pays.
@@ -124,7 +128,7 @@ The ride	slow climb from a low orbit, then a long drift	small rocket stage, smal
 Arrival	after about a year	day 119 as drawn, but it could not stop	day 36 to 50
 On one rocket	one, on a giant rocket	two	one, on a New Glenn 9x4, which is only planned
 Plate under the lasers	no plate	158 to 193 °C	107 °C (93 to 120)
-Power on the ground from one, new	about 5 MW on paper	0.9 MW on paper, nothing in truth	0.50 MW (0.44 to 0.54)
+Power on the ground from one, new	about 5 MW on paper	0.9 MW on paper, nothing in truth	0.1 MW. Before we worked out the relay we wrote 0.50
 Did the sums close?	No	No, eight things failed	Yes, on paper
 
 There is a second choice that could fly on a rocket of today: a film of 175 m on a Falcon Heavy, with 0.32 to 0.39 MW on the ground. The package for it must be narrower, and nobody has drawn it. The slow climb is also a second choice now. It takes about eight months and needs 5.5 t of argon.
@@ -147,10 +151,10 @@ A small craft with the same laser frame, about 60,000 km from the Moon. It gives
 	10 kW, then 100 kW	1	Early 2040s, only with a signed customer	Possible first customer. Nobody has signed
 4	The first 24
 24 collectors at the balance point, one relay station near Earth and one field on the ground.
-	about 12 MW when new	24, one on each rocket, and about 5 for the relay, so 29. With steps 2 and 3 it is 31	After 2045	In doubt. Panels near the Earth would give more power. The relay has a first concept, the field has none
+	about 12 MW in the best hour, 9 MW on average. The 24 collectors give one fifth, the cells on the relay the rest	24, one on each rocket, and 9 for the relay, so 33. With steps 2 and 3 it is 35	After 2045	In doubt. Panels near the Earth would give more power. The relay has a first concept, the field has none
 5	A cloud of about 5,000
 210 km² of film. Old collectors are replaced all the time.
-	about 2.5 GW when new, 0.07% of world electricity	about 570 a year, more than twice our own limit of 235	After 2065, if the air allows it	Held back by clean air. With 235 flights a year only about 2,100 can work at one time, 0.9 GW with old and new ones together
+	about 0.5 GW by today’s sums	about 570 a year, more than twice our own limit of 235	After 2065, if the air allows it	Held back by clean air. With 235 flights a year only about 2,100 can work at one time, 0.2 GW with old and new ones together
 6	The arc
 Collectors along the path of the Earth, 21 to 26 million km away. The laser does not reach us from there, so the power would be used on the spot.
 	not worked out yet	needs parts made in space	No date	Not solved
@@ -172,7 +176,7 @@ Engines	60 small argon engines of 5 kW, in fixed places. 52 look at the Sun, and
 Place	The balance point, 1.5 million km from Earth, between us and the Sun	Calculated
 Trip	36 to 50 days. The rocket throws the folded collector away from the Earth, just under the speed that leaves it for ever. The film opens on day 1 to 3. The engines brake from day 3 to 9 and from day 33 to 43. They use 0.26 to 0.42 t of argon	Calculated by one team
 Signal	5 seconds each way	Calculated
-Power	57.0 MW of sunlight in, 10.5 MW of electricity, 3.6 MW of laser light, 0.50 MW to the grid (0.44 to 0.54). At the start 85% of the electricity is used, so that the lasers stay cool enough	Calculated from assumed steps
+Power	57.0 MW of sunlight in, 10.5 MW of electricity, 3.6 MW of laser light, 0.1 MW to the grid. At the start 85% of the electricity is used, so that the lasers stay cool enough	Calculated from assumed steps
 Life	Ten years planned. Then about 61% of the power is left	Assumed: the new solar cells must age slowly
 Rocket	One collector on each rocket. We count on the New Glenn 9x4. Second choice: a Falcon Heavy with a film of 175 m	Bought. The New Glenn 9x4 is only planned. The Falcon Heavy flies today, but nobody has drawn our package for it
 Price of the first one	About $230 million to $1.2 billion with the rocket. Design work, trial pieces, the relay and the field on the ground are not in it	Calculated from assumed prices
@@ -205,7 +209,7 @@ No published work shows how to send much power over millions of kilometres. In t
 
 It is not the cheapest power for Earth
 
-The first 24 collectors give about 12 MW and need a field of 13 km² on the ground. Solar panels on the same field would give more and cost much less. We do it to learn how to build large things in space. In our first plan the same solar film in a desert would even have given about 3.8 times more electricity.
+The first relay and 24 collectors give about 9 MW on average and need 16 km² of land. Solar panels on that land would give about 26 times more and cost much less. We do it to learn how to build large things in space.
 
 The film has only one chance
 
@@ -325,7 +329,115 @@ In simple wordsWe wanted to build a whole city of sails at once. Now we build on
 
 Start here
 
-2. Are we on the right road?
+2. Start small
+Start small: what you can really make
+
+The big plan needs one thing that nobody has: a sheet that makes power and sends it, and weighs almost nothing. So the best first step is not a rocket. It is one tile of 10 by 10 cm, really made and really measured.
+
+100 mm
+one tile, the smallest useful thing
+50 W for each kg
+our goal for the microwaves it sends
+5 W for each kg
+the only tested tile we found that does both jobs
+400 W for each kg
+what the big relay station would need
+Four steps, from the table to orbit
+Step	What	It worked if	Money	Time	Now
+A	On your table
+The whole chain in small: sunlight, a cell, light through the air, a second cell, a weak radio, a lamp
+	The lamp blinks once a minute for 30 minutes, fed only by the light	180 to 650 euro	3 weekends	You can start now
+B	One real tile, 10 cm
+Light on one side, microwaves out of the other, and very light
+	50 W for each kg, also after ten rounds of hot and cold	4,000 to 23,000 euro	9 to 15 months	Needs a university lab
+C	A film in orbit
+A film of 7 by 7 m opens in space. Its own cells feed one tile, and we hear it on the ground
+	A clear signal on three passes	3.6 to 8.5 million euro	3 to 4 years	Only if B worked
+D	A panel of 20 m
+The first lamp lit from orbit. Booms of 14 m for this size were already built by the German space agency DLR
+	0.04 W on the ground, enough for a small LED	28 to 160 million euro	After C	A dream with numbers
+
+All prices and times are our guesses of 23 December 2026. We asked nobody for an offer yet. The booms of 14 m stand in a DLR report.
+
+Step A: the table model
+
+No lasers, no mains power, no parts of a microwave oven. The light comes from the Sun and a red LED. The radio is a bought board with a CE mark, and it may be used without a licence at this low power. Check the rules in your country first.
+
+Shopping list
+Part	Euro, our guess
+2 small solar cells, 6 V, 1 W, 110 x 60 mm	16
+Red LED with a lens, resistor, card tube	15
+Charge board and a supercapacitor	20
+2 radio boards for 868 MHz with CE mark (LoRa)	60
+2 multimeters	40
+Wire, clamps, black card	25
+Together	176
+Our prediction, before the test
+Step	Keeps	Milliwatts left
+Sunlight to electricity	14%	898
+Electricity to LED light	34%	305
+Light that lands on cell 2	40%	122
+Light to electricity	18%	22
+Store	60%	13
+Electricity to radio	17%	2.2
+Radio over 10 cm	19%	0.42
+Radio to electricity	45%	0.19
+
+This is our prediction, written down before the test. Measure each step and tell us where we are wrong. The table should keep about 0.003% of the light. Our big chain keeps about 0.2 to 0.9% from the far collectors, and 2.6% from the sunlight on the relay station itself.
+
+Do it
+Measure volts and amperes at both cells in the Sun.
+Write down the current of cell 2 in full sun, and then under the LED.
+Let the store fill, then send for 2 seconds.
+Read the signal strength at 1, 2 and 4 metres.
+Block the light. The blinking must stop when the store is empty.
+Do all of it three times.
+
+It shows how a loss table works. It shows nothing about weight, heat or a wide beam.
+
+Step B: the tile that decides everything
+
+Of all our open questions this one weighs the most. If a tile of 10 cm stays at 200 grams, the relay station can never fly. If it gets down to 15 grams and still sends 0.7 W, the first door is open.
+
+One tile of 10 by 10 cm	Weight	Microwaves for each kg
+Tested tile, thesis of Paul Jaffe, 2013	219 g	5 W
+Our goal, as light as the tile of Caltech	15 g	50 W
+What the big relay station needs	2 g	400 W
+
+Not 6 cm: space solar cells are sold in pieces of 80 by 40 mm. Two of them fit on 10 cm. The test: weigh it, put it in the light, measure the microwaves in a closed test room, then ten rounds of hot and cold in a vacuum chamber, and measure again.
+
+A lecturer for electronics and two or three master students can do this. Test places with vacuum chambers exist at universities and at the European Space Agency, which lends them to students for up to 20 working days.
+
+Use rockets that already exist
+
+This was David's own question on GitHub, and the answer is yes. We never build a rocket. A small satellite can share a flight with others. In February 2026 such a place cost 350,000 dollars for up to 50 kg. Newspapers write that shared flights after late 2028 are not sold at the moment. The company did not confirm it. So a small mission should ask early.
+
+What can never work in small
+
+A small sender makes a wide spot. A panel of 20 m in the high orbit would spread its power over 192 km. A dish of 10 m would catch 0.0003 W of it. So a small satellite can show that the tile works. It can not bring power. Only the full plate of 616 m can do that.
+
+Sender in the high orbit	Sends	A dish of 10 m gets
+Tile of 10 cm	0.8 W	almost nothing
+Panel of 20 m	32 kW	0.0003 W
+Panel of 205 m	3.4 MW	3 W
+What we do next
+January: build the table model and put the loss table on GitHub.
+January: write one page about the tile for the electronics faculty in Cluj.
+June 2027: the next chance for a student balloon of the European programme REXUS/BEXUS, by our guess. A university must lead.
+Sources
+
+Jaffe 2013, a tile that turns sunlight into microwaves (University of Maryland)
+Caltech, a lightweight tile
+DLR, booms of 14 m
+Prices for shared flights, February 2026
+SpaceQ on shared flights after 2028
+European Space Agency, test chambers for students
+REXUS/BEXUS schedule
+Caltech sent power without wires in orbit, 2023
+
+Start here
+
+3. Are we on the right road?
 Are we on the right road?
 
 We gave our plan to an AI reviewer who had not worked on it, and then let a second one attack the answer. Both found the same weak place. A human expert has not looked at it yet. We show it here, because an honest plan must also show this.
@@ -373,7 +485,7 @@ The program is near_far.py in the code folder on GitHub.
 
 Four roads
 Road	What we would build	What it gives	Good	Bad
-A. The plan of today	24 collectors of 205 m send laser light to a relay near the Earth	About 12 MW on the ground	The dream as we drew it. Everything on this site shows it	The panels near the Earth would do it better. The laser frame is heavy and hot, and nobody has shown that it works
+A. The plan of today	24 collectors of 205 m send laser light to a relay near the Earth	About 9 MW on the ground, averaged over a year. Four fifths from the cells on the relay	The dream as we drew it. Everything on this site shows it	The panels near the Earth would do it better. The laser frame is heavy and hot, and nobody has shown that it works
 B. Panels near the Earth first	The same 24 films, 36,000 km high, with a radio antenna on the back. They fly together as one plate of 1 km and send radio waves to the ground	About 58 MW, by our sum 48 to 72	Five times more power, and no laser	The antenna makes each film much heavier. It needs all 24 at once, because a small antenna cannot aim. Others already work on it, and it is not a swarm around the Sun
 C. A storm ring	4 to 6 small craft with a sheet of 10 m, each on its own path around the Sun, 10 to 20 million km away. They warn the Earth of solar storms	2.5 to 3.5 hours of warning, and data on how thin film ages	It is small, and it really is a swarm around the Sun. Each country can own one craft	A European craft of 29 kg flies early in 2027. If it is enough, our sheet is only a guest
 D. Leaves that compute	Later, larger films carry computer chips on their back and send home only answers	1 to 7 MW for the chips in one flight	Data can cross millions of km, power cannot	Chips on a bare film may die from radiation, and it costs several times more than on the ground
@@ -399,7 +511,7 @@ In simple wordsWe wanted to carry water from a far lake with buckets. Then we sa
 
 Start here
 
-3. Findings and fails
+4. Findings and fails
 What we found, and what failed
 
 Other people work on the same questions. So here is everything that could save them time: what we found, how to check it, and what did not work. Each piece has a number, so that you can point to it.
@@ -821,7 +933,7 @@ In simple wordsWhen you find a way out of a maze, you draw a map for the next pe
 
 Start here
 
-4. Why so close to Earth?
+5. Why so close to Earth?
 Why the collectors moved close to Earth
 
 Our first plan put big collectors 21 to 26 million km away, along the path of the Earth. A laser beam spreads on such a long way, and a wobbly film cannot aim it. So we moved the first ones to 1.5 million km and made them smaller, first 245 m and now 205 m. The far place stays in the plan as a later step.
@@ -830,7 +942,7 @@ Our first plan put big collectors 21 to 26 million km away, along the path of th
 million km, in place of 21 to 26
 205 m
 wide, in place of 700 m
-75%
+64.5%
 of the light lands on the relay, in the middle case of our newest sum
 70%
 is what we need
@@ -842,8 +954,8 @@ Where do they stand?	Along the path of the Earth, 21 to 26 million km away	At th
 How wide is one?	700 m, with stiff booms of 495 m	205 m, with rolled booms of 145 m. In between we drew one of 245 m, but its sums did not fit together
 Who sends the light?	Lasers all over the thin film	One stiff frame, 4 m wide, with 19 lasers that work as one. The film only collects
 How many at first?	110,088 in ten years	One. Then a small craft for the Moon. Then 24
-How many rocket flights?	125,100 in ten years	24 for the first 24, one on each rocket, and about 5 for the relay
-How much power for the grid?	566 GW when new, on paper	0.5 MW from one, about 12 MW from the first 24 when new. About 2.5 GW from a cloud of 5,000
+How many rocket flights?	125,100 in ten years	24 for the first 24, one on each rocket, and 9 for the relay
+How much power for the grid?	566 GW when new, on paper	About 9 MW on average from the first relay. Four fifths come from its own solar cells, one fifth from 24 collectors
 Five reasons, one after the other
 The beam spreads. Every beam of light gets wider on its way. From 23.5 million km only about 11% of the light landed on the relay in our sums, even with a stiff mirror 6.5 m wide.
 The film cannot aim. A thin film always bends and shakes a little. To hit a target of 1 km from so far away it would have to lie almost perfectly still.
@@ -884,18 +996,19 @@ Small lasers on the film	60%	8.5%
 Thin glass threads that gather the light	91%	7.7%
 Glass fibres to the frame	97%	7.5%
 19 lasers in the frame	85%	6.4%
-Light that lands on the relay	75%	4.8%
-Relay: light back to electricity	50%	2.4%
-Relay: electricity to microwaves	60%	1.4%
-Down through the air	82%	1.2%
-Ground station to the grid	74%	0.9%
+Light that lands on the relay	64.5%	4.1%
+Relay: light back to electricity	21.3%	0.9%
+Relay: electricity to microwaves	63%	0.6%
+Down through the air	81.5%	0.4%
+Part that falls on the half field	73.5%	0.3%
+Ground station to the grid	50.9%	0.2%
 
-About 0.9% of the sunlight reaches the grid. From the 57 MW of sunlight on one collector that is about 0.5 MW. Most of these steps are assumed, not measured. The table counts 75% for the light that lands, a little less than the middle case of the simulation above. If between 70 and 81% lands, one collector gives 0.44 to 0.54 MW.
+About 0.2% of the sunlight reaches the grid. From the 57 MW of sunlight on one collector that is about 0.1 MW. Most of these steps are assumed, not measured. Until 23 December 2026 we wrote 0.5 MW. Then we worked out the relay: it is smaller than we thought, and its cells use weak laser light badly.
 
 What this does not solve
 The correcting mirror under heat. Nobody has shown it.
-The sunlight on the relay. It is more than ten times stronger than the laser light of 24 collectors. So panels near the Earth would give more power. This is the biggest doubt about the whole plan. Are we on the right road?
-The relay near the Earth and the field on the ground. The relay has a first concept, the field has none.
+The sunlight on the relay. It is nine times stronger than the laser light of 24 collectors. So the relay makes four fifths of the power by itself. This is the biggest doubt about the whole plan. Are we on the right road?
+The relay near the Earth and the field on the ground. Both are worked out on paper now, and both need parts that nobody makes yet.
 The film. It must open at the first try, far from the Earth. If it does not, the engines have no power, and nothing can brake.
 The heat. We count on lasers that work on a plate of 120 °C. No laser maker has been asked.
 The rocket. The New Glenn 9x4 is only planned.
@@ -914,10 +1027,10 @@ In simple wordsIf your torch cannot reach the far hill, walk closer and hold it 
 
 Start here
 
-5. Step by step
+6. Step by step
 The plan today, step by step
 
-Arc One is the name of the project. Leaf is one collector. The first group, 1.5 million km from Earth, is the cloud. The arc is a later step. First we drew 110,088 big collectors in ten years. We tested that plan with numbers and it failed. Then we drew one collector of 245 m. That did not fit together either. The plan of today is one collector of 205 m, and a ladder of small steps. After each step people can stop.
+One collector of 205 m, then a ladder of small steps. Arc One is the name of the project, Leaf is one collector. The first group, 1.5 million km from Earth, is the cloud. The arc is a later step. First we drew 110,088 big collectors in ten years. We tested that plan with numbers and it failed. Then we drew one collector of 245 m. That did not fit together either. The plan of today is one collector of 205 m, and a ladder of small steps. After each step people can stop.
 
 Step	What	Power to the grid	Rocket flights	When, our guess	How sure
 0	On a table
@@ -934,10 +1047,10 @@ A small craft with the same laser frame, about 60,000 km from the Moon. It gives
 	10 kW, then 100 kW	1	Early 2040s, only with a signed customer	Possible first customer. Nobody has signed
 4	The first 24
 24 collectors at the balance point, one relay station near Earth and one field on the ground.
-	about 12 MW when new	24, one on each rocket, and about 5 for the relay, so 29. With steps 2 and 3 it is 31	After 2045	In doubt. Panels near the Earth would give more power. The relay has a first concept, the field has none
+	about 12 MW in the best hour, 9 MW on average. The 24 collectors give one fifth, the cells on the relay the rest	24, one on each rocket, and 9 for the relay, so 33. With steps 2 and 3 it is 35	After 2045	In doubt. Panels near the Earth would give more power. The relay has a first concept, the field has none
 5	A cloud of about 5,000
 210 km² of film. Old collectors are replaced all the time.
-	about 2.5 GW when new, 0.07% of world electricity	about 570 a year, more than twice our own limit of 235	After 2065, if the air allows it	Held back by clean air. With 235 flights a year only about 2,100 can work at one time, 0.9 GW with old and new ones together
+	about 0.5 GW by today’s sums	about 570 a year, more than twice our own limit of 235	After 2065, if the air allows it	Held back by clean air. With 235 flights a year only about 2,100 can work at one time, 0.2 GW with old and new ones together
 6	The arc
 Collectors along the path of the Earth, 21 to 26 million km away. The laser does not reach us from there, so the power would be used on the spot.
 	not worked out yet	needs parts made in space	No date	Not solved
@@ -978,7 +1091,7 @@ The ride	slow climb from a low orbit, then a long drift	small rocket stage, smal
 Arrival	after about a year	day 119 as drawn, but it could not stop	day 36 to 50
 On one rocket	one, on a giant rocket	two	one, on a New Glenn 9x4, which is only planned
 Plate under the lasers	no plate	158 to 193 °C	107 °C (93 to 120)
-Power on the ground from one, new	about 5 MW on paper	0.9 MW on paper, nothing in truth	0.50 MW (0.44 to 0.54)
+Power on the ground from one, new	about 5 MW on paper	0.9 MW on paper, nothing in truth	0.1 MW. Before we worked out the relay we wrote 0.50
 Did the sums close?	No	No, eight things failed	Yes, on paper
 
 There is a second choice that could fly on a rocket of today: a film of 175 m on a Falcon Heavy, with 0.32 to 0.39 MW on the ground. The package for it must be narrower, and nobody has drawn it. The slow climb is also a second choice now. It takes about eight months and needs 5.5 t of argon.
@@ -1011,7 +1124,7 @@ In simple wordsIf you want to build a treehouse, you do not start with a whole v
 
 Start here
 
-6. Big questions
+7. Big questions
 29 questions people really ask
 
 A short film and a simple answer first, then the detail. Status labels show how far each problem is solved. Several are not.
@@ -1070,7 +1183,7 @@ The scientific answer
 Calculated
 No. It is far too small and too far away.
 
-The first collectors do stand between us and the Sun, 1.5 million km away. One is 205 m wide, and its full shadow is only about 22 km long. After that the Sun shines round its edges. So no shadow reaches us. Even 5,000 collectors together take away less than 2 millionths of our sunlight. Nobody could see or feel that. The relay stations near Earth are about 1 km wide, and their full shadow ends about 110 km behind them, far above the ground.
+The first collectors do stand between us and the Sun, 1.5 million km away. One is 205 m wide, and its full shadow is only about 22 km long. After that the Sun shines round its edges. So no shadow reaches us. Even 5,000 collectors together take away less than 2 millionths of our sunlight. Nobody could see or feel that. The relay stations near Earth are at most 1 km wide, and their full shadow ends at most 110 km behind them, far above the ground.
 
 ESA, the balance point L1
 
@@ -1408,7 +1521,7 @@ Blue Origin, the New Glenn 9x4 rocket, which is planned
 
 Start here
 
-7. What is new
+8. What is new
 What is ours, and what is not?
 
 Mostly known ideas in a new combination. The swarm, the laser-to-microwave relay and direct laser wiring already existed. We thought that the parking place set by beam recoil was new. A later search found a thesis from Kyoto with the same effect near the Earth, so we lowered that label. Nothing is proven new. Five ideas below could become real contributions, because cheap tests can prove them wrong. The parking place belongs to the arc, which is now a later step. The first collectors stay at the balance point 1.5 million km away. That place is well known and already used by other craft.
@@ -1601,7 +1714,7 @@ A rule for when a power converter is not worth its weight	NASA already compared 
 
 Start here
 
-8. New ideas
+9. New ideas
 Send us your idea
 Eight new directions, and none is a proven first
 
@@ -1846,7 +1959,7 @@ A live race clock against ground solar with batteries	Honest and easy, but the r
 
 Start here
 
-9. 100-year plan
+10. 100-year plan
 The steps, and who pays for each
 
 All countries pay together, into one fund, each by the size of its economy. Each step can be the last one. This is our proposal: no country has agreed to it yet. The prices are our own sums with assumed prices, and no maker has been asked.
@@ -1856,8 +1969,8 @@ Step	Who pays	What is sold	What it costs	Does it earn?
 1. A small pair in orbit, with a film of 40 m	All countries together, through one shared fund, as research	Nothing. It tests the laser link over 3,300 km	A few hundred million euro, a rough guess	No
 2. One collector of 205 m	All countries together, through one shared fund, as research	Nothing. It sends no power to the grid	US$0.23 to 1.2 billion with its rocket, without the research before it	No
 3. Light for the Moon	First the shared fund. Then a Moon base or a space agency, with a signed contract. Nobody has signed	Light in the Moon night: first 10 kW, then 100 kW	Not worked out well enough yet	Perhaps. This is the first step that could earn
-4. The first 24 collectors, with one relay and one field on the ground	All countries together, through one shared fund, once, to learn	About 12 MW when new. That sells for about US$4.5 to 9 million a year	US$4 to 20 billion for the collectors and their rockets. The relay and the field are not worked out yet	No. In ten years it sells for about US$36 to 71 million
-5. A cloud of about 5,000	All countries together, after a new vote	About 2.5 GW when new. That sells for about US$0.9 to 1.9 billion a year	US$51 to 175 billion a year, only to replace old collectors. Relays and fields come on top	No. It costs at least 25 times what it earns
+4. The first 24 collectors, with one relay and one field on the ground	All countries together, through one shared fund, once, to learn	About 9 MW on average. That sells for about US$3.6 to 7 million a year	US$4 to 20 billion for the collectors and their rockets. The relay and the field: US$2.8 to 19 billion more	No. In ten years it sells for about US$36 to 71 million
+5. A cloud of about 5,000	All countries together, after a new vote	About 0.5 GW by today’s sums. That sells for about US$0.2 to 0.4 billion a year	US$51 to 175 billion a year, only to replace old collectors. Relays and fields come on top	No. It costs at least 25 times what it earns
 6 to 8. The arc, a ring, the sphere	Nobody	Power, mostly used in space	Not worked out	No date. Selling to Earth probably never pays for it
 Who pays: the whole Earth together
 
@@ -1865,7 +1978,7 @@ What does it mean for one person? If all people on Earth shared step 4, it would
 
 Why should all countries pay, and not one company? A company needs a profit, and this makes none for a very long time. Together the bill is small for each country, and nobody owns the power alone. It is not done for the power: solar panels on the ground give more for less money. The reason is to learn how to build and run very large things in space. People may decide that this is not worth it.
 
-How we got the sales: 0.50 MW from each collector to the grid, 90% of the hours, US$48 to 95 for each MWh. The film gets old, so over ten years the average is about a fifth less. The collector prices come from page 14.8 of our design book: each time the number built doubles, the price of the craft falls by 15%. For the cloud we counted about 500 new collectors a year. People, spares, insurance and interest are not in these prices. For the relay there is only a first rough sum: a station of sixteen panels near the Earth would cost US$2.8 to 9.9 billion. The field on the ground has no price yet.
+How we got the sales: 76 GWh a year from the first relay, US$48 to 95 for each MWh. The film gets old, so over ten years the average is about a fifth less. The collector prices come from page 14.8 of our design book: each time the number built doubles, the price of the craft falls by 15%. For the cloud we counted about 500 new collectors a year. People, spares, insurance and interest are not in these prices. For the relay there is only a first rough sum: a station of sixteen panels near the Earth would cost US$2.8 to 9.9 billion. The field on the ground has no price yet.
 
 What if a step fails? If the laser test of the small pair fails, we do not build step 2. We stop, or we take plan B: collectors in Earth orbit that send microwaves straight down. These need another back side of the film. The money already spent is then the price of the lesson.
 
@@ -1895,7 +2008,7 @@ Years	Phase	Go ahead only if
 Tests on a table, a small pair in orbit, one collector, and light for the Moon if somebody signs for it. At the same time countries work on a treaty. Paid as public research. No profit is expected.
 	The laser link of the small pair works, one collector has opened, and independent inspectors have seen the beam switch off.
 2045–2065	The first 24
-24 collectors at the balance point, 1.5 million km away, with one relay near Earth and one field on the ground. About 12 MW when new. Governments pay once, to learn. Customers in space can buy from it first.
+24 collectors at the balance point, 1.5 million km away, with one relay near Earth and one field on the ground. About 9 MW on average, most of it from the cells on the relay. Governments pay once, to learn. Customers in space can buy from it first.
 	The real cost is measured and published, and a new vote says yes.
 2065–2095	A cloud, if the air allows it
 Up to about 5,000 collectors. That needs about 500 rocket flights a year, twice what we allow today, for as long as the cloud exists. This happens only if somebody pays the gap between cost and sales. If nobody does, the swarm stays small. Nobody is promised their money back.
@@ -2025,7 +2138,7 @@ A proposal for discussion. Not a forecast, an offer or investment advice.
 
 Tests
 
-10. Tests to do
+11. Tests to do
 Test it, then build it
 
 A calculation is only a promise. These are the first things to build, cheapest first. The order is the same as on the ladder: a table, a small pair, one collector, light for the Moon, the first 24. Each has a pass mark that was written down before the test, so nobody can move the goal afterwards.
@@ -2111,7 +2224,7 @@ Cost: EUR 0 to 500. Pass mark: Pass: the group finds at least 32 of 40 errors (8
 
 Tests
 
-11. Fly 1,000 missions
+12. Fly 1,000 missions
 Fly the whole mission 1,000 times
 
 Each dot is one full mission, from the launch pad to the end of the first year. Bad luck strikes in every flight, and never in the same way twice. Many flights fail. That is the point of this test.
@@ -2123,7 +2236,7 @@ The new ride is not luckier, only quicker. 12% are lost, against 12% for the old
 One collector is never enough. We must build several, and expect to lose some of them.
 The recorded test
 
-We flew each line 10,000 times and wrote down what came out. “Close to the plan” means at least 80% of the planned power on the ground after one year. That is 0.40 of 0.50 MW today, and 0.72 of 0.9 MW in the old plan. These are not exact chances. 12 of the 23 numbers behind them are our own guesses. With every guess three times better or three times worse, 8 to 22% of the flights are lost. With a rocket that flies for the first time it can be 34%.
+We flew each line 10,000 times and wrote down what came out. “Close to the plan” means at least 80% of the planned power on the ground after one year. The runs still count with the 0.5 MW that we had then. These are not exact chances. 12 of the 23 numbers behind them are our own guesses. With every guess three times better or three times worse, 8 to 22% of the flights are lost. With a rocket that flies for the first time it can be 34%.
 
 Setting	Close to the plan	Works, but weaker	Lost	Power on the ground, average
 Plan of today (205 m), rocket that has flown often	53%	35%	12%	0.38 MW
@@ -2199,7 +2312,7 @@ In simple wordsThink of a board game where each square can throw you out. We pla
 
 Tests
 
-12. Design your own
+13. Design your own
 Design your own collector
 
 Weight, heat, trip, folding, sway and power must fit together. When you change one, the others move. Try to make all red flags go away.
@@ -2207,8 +2320,8 @@ Weight, heat, trip, folding, sway and power must fit together. When you change o
 What we found
 Our old drawing of 245 m did not close. It was too heavy for two on one rocket, the lasers got too hot, and the last argon boiled away. So we changed it.
 The ride changed everything. If the rocket sends the folded craft straight away from the Earth, it arrives after about six weeks and not eight months. It needs 0.6 t of argon and not 5 t. The extra rocket stage, the first sail and the cold tanks disappear.
-The plan of today closes on paper. 205 m, one on each New Glenn 9x4, 0.5 MW on the ground. That rocket is only planned.
-A film of 175 m closes too. It could ride on a Falcon Heavy, a rocket that flies today, if the folded package gets narrower. Nobody has drawn that package yet. It gives 0.32 to 0.39 MW on the ground.
+The plan of today closes on paper. 205 m, one on each New Glenn 9x4, 0.1 MW on the ground. That rocket is only planned.
+A film of 175 m closes too. It could ride on a Falcon Heavy, a rocket that flies today, if the folded package gets narrower. Nobody has drawn that package yet.
 The slow climb is our second choice. 205 m closes with it as well, but it takes about eight months and needs a much heavier package.
 Closing is not the same as being useful. By our sums, a flat panel of the same size near the Earth gives about six times more power to the ground, if many fly together.
 What the model knows
@@ -2225,7 +2338,7 @@ A red square means that it fails in the middle case. A yellow dot means that it 
 
 Tests
 
-13. Simulation lab
+14. Simulation lab
 Five problems, simulated a million times each
 
 These five problems were waiting for a real test. We cannot do those tests yet, so we built simulations. They were made for our first collector of 700 m, not for the one of today. Before a model may say anything about our design, it must first match a real test that somebody else has published.
@@ -2270,7 +2383,7 @@ Each lab below starts with the first design. Move the sliders, or press “Use t
 
 Will a radiation-cooled argon engine stay cool enough?
 
-The real test. NASA ran its 12.5 kW HERMeS engine at full power until the temperatures settled. It made 982 W of heat, 7.9% of its power. The inner coil reached about 387 °C. One listed part got a little hotter, 404 °C. NASA: Hall thruster thermal modelling and test data
+The real test. NASA ran its 12.5 kW HERMeS engine at full power until the temperatures settled. It made 982 W of heat, 7.9% of its power. The inner coil reached about 387 °C, and one listed part 404 °C. NASA: Hall thruster thermal modelling and test data
 
 How well the model fits it. Fixed to this one test: 387 °C at 982 W. NASA’s own detailed model matched its 15 measured points within 10 °C. Ours has only one point, so it cannot show its own error.
 
@@ -2279,7 +2392,7 @@ Pass mark. Under 500 °C in 90% of runs.
 First design: 94.7% of runs pass.
 Changed design: 96.7% of runs pass. Fire more gas through the channel, and give the engine 2.1 times the cooling area.
 Measure this first: extra heat from argon. It causes about 75% of the spread in the results.
-What only a real test can show: Argon puts more heat into the walls than xenon. We assume 1 to 1.9 times. We also take NASA’s engine at about 1,000 A/m². One test of an argon engine with temperature sensors would settle it.
+What only a real test can show: Argon puts more heat into the walls than xenon. We assume 1 to 1.9 times, and NASA’s engine at about 1,000 A/m². One test of an argon engine with temperature sensors would settle it.
 Is argon efficient enough?
 
 The real test. Georgia Tech measured argon in a small 450 W engine: at 200 V, 60% of the gas was used and 19.9% of the power became thrust. Its best run, at 262 V, gave 22.7%. SpaceX states 50%, 2,500 s and 170 mN for its flying 4.2 kW argon engine. Georgia Tech: performance with several gases, 2026
@@ -2294,7 +2407,7 @@ Measure this first: other losses in the engine. It causes about 72% of the sprea
 What only a real test can show: Another university test, at about 4 kW in an engine built for other gases, reached only 24.8% with argon. The engine must be designed for argon.
 Will the engines live through a 1,748 hour climb?
 
-The real test. 8,336 Starlink V2 Mini satellites with argon engines had been launched by 21 December 2026. We counted about 87 that were lost to faults of any kind, or 1.0%. A second look at the same table gave 67, so we use the worse number. NASA also ran one xenon engine for 3,570 hours without losing performance. Jonathan McDowell: Starlink statistics
+The real test. 8,336 Starlink V2 Mini satellites with argon engines had been launched by 21 December 2026. We counted about 87 that were lost to faults of any kind, or 1.0%, and we use it although a second look gave 67. NASA also ran one xenon engine for 3,570 hours without losing performance. Jonathan McDowell: Starlink statistics
 
 How well the model fits it. The random failure rate comes straight from those satellites. The hours each one has burned are our estimate, 150 to 500. We count between 10% and all of the losses as engine faults.
 
@@ -2327,7 +2440,7 @@ Pass mark. At most half of the field that ten real implants survived.
 First design: 100% of runs pass.
 Change: No change needed for implants. Keep homes where the beam is below 0.27 W/m², for devices worn on the body.
 Measure this first: field close to the test antenna. It causes about 79% of the spread in the results.
-What only a real test can show: The test was at 3.6 GHz, not 5.8 GHz, and ten devices are few. Devices worn on the body are less protected: many are tested only to 10 V/m, which is 0.27 W/m². This model looks only at electronics. The public limit of 10 W/m² stays, whatever it shows.
+What only a real test can show: The test was at 3.6 GHz, not 5.8 GHz, and ten devices are few. Devices worn on the body are less protected: many are tested only to 10 V/m, which is 0.27 W/m². The public limit of 10 W/m² stays, whatever this model of the electronics shows.
 Does the folded film open without breaking?
 
 The real test. NASA unfolded a 413 m² solar sail quadrant, 2.5 µm thin, along 29 m booms. The team stopped at 18 N of tension. The report names no tear in the film, but static, pinching and several broken circuits from the handling gear. Solar Cruiser quadrant deployment, 2023
@@ -2354,7 +2467,7 @@ In simple wordsBefore you trust a weather forecast, you check if it was right ye
 
 Tests
 
-14. Wall of mistakes
+15. Wall of mistakes
 Every mistake we found in our own work
 
 We publish our own errors. A plan that hides them cannot be trusted, and a reader who finds the next one makes the project better. Our earlier review checked the numbers page by page. It did not check the story from end to end. So it missed the biggest hole, and David found it. The tables further down, from the second round and the maths check, are mostly about our first plan (700 m).
@@ -2367,9 +2480,11 @@ of 63 answers needed a correction after the maths check
 passages reworded after the source check
 24
 more found in the second round
-10
+15
 important ones found in December 2026, at the top of the list
 Mistake	What was wrong	Who found it	What changed
+One collector gives a fifth of what we wrote	We wrote 0.5 MW on the ground from one collector, and 12 MW from 24. It is 0.1 MW from one, and 2.3 MW from 24. The relay is smaller than we had drawn, its cells use weak laser light badly, and weak microwaves are hard to turn into power.	Found when we worked out the relay and the field part by part	All numbers corrected. The relay makes four fifths of the power with its own solar cells
+Our paper missed a number that was in print	We wrote that the plan called Dyson Dots gives no value for the losses of its beam. We had only read the summary. Their conference paper of 2011 says it: 80% is lost on the way to the grid.	Found by Grok in his second review. He opened the whole paper	Draft 3 of our paper uses the number. It gives between 1/3 and 3/5 of what the same cells would give near the Earth
 The second laser that we forgot to mention	We wrote that glass threads bring the light of 67 million small lasers to the frame, and that the frame sends one clean beam. Threads alone cannot make one clean beam out of many. For that, 19 larger lasers in the frame must take in the light and send it out again.	Found after a review by another AI, Grok, that David asked for	Our sums counted the 15% loss of this step, but no page said that it exists. Nobody has designed its inside. It now stands in the list of things that are not solved
 24 and 5 made 26	Our plan said 24 rockets for the collectors and about 5 for the relay, “with the first steps 26”. We forgot the relay in the sum.	Found in the same review by Grok	It is 29, and 31 with steps 2 and 3
 The robot judge could be fooled	Our program that checks answers from visitors accepted a spacecraft with parts that weigh nothing, and engines that push for 5,000 days on a trip of 20 days.	Found in the same review by Grok, who tried it	The judge now asks for believable weights and times, and these tricks are tests that must fail
@@ -2506,7 +2621,7 @@ In simple wordsEverybody makes mistakes. The trick is to look for them, say them
 
 Tests
 
-15. Parking spot
+16. Parking spot
 The plan today
 Not the balance point
 
@@ -2552,7 +2667,7 @@ In simple wordsStand in the wind and lean into it. If you lean just right, you d
 
 Build it
 
-16. How to build it
+17. How to build it
 One collector, from the factory to its last day
 
 This is a plan. Nothing here has been built. The weeks in the factory are our guess, the trip is calculated.
@@ -2676,7 +2791,48 @@ In simple wordsMake it, fold it, throw it away from the Earth, open it, brake, s
 
 Build it
 
-17. Shopping list
+18. Control room software
+Which software runs the control room?
+
+A control room needs programs for four jobs: talk to the craft, show how it is, know where it flies, and practise with a pretend craft. Most of them exist and are free. We have not installed them yet.
+
+Program	What for	Who makes or uses it
+Yamcs	The main server: receive, store, warn, send commands	Made by Space Applications Services in Belgium. We would start with this one
+OpenC3 COSMOS	The same job, also for a lab bench	Satellite teams
+NASA Open MCT	Screens in the browser	NASA
+NASA cFS	Software on board	NASA missions
+F Prime	Software on board, easier for a small satellite	NASA JPL, the Mars helicopter
+NOS3	A whole pretend satellite to practise with	NASA small satellites
+GMAT	Plan a path in space	NASA
+Orekit	Paths inside our own programs	European agencies and companies
+Basilisk	Turning, engines, push of sunlight	University of Colorado
+SatNOGS	Hear real satellites with a small antenna	Volunteers all over the world
+
+Who uses what is partly from memory. Read the licence of each program before you use it.
+
+What nobody sells, so we must write it
+A map of the tiles. No screen shows millions of tiles. We need one picture for each panel.
+The page of the guide signal. Do all tiles keep the same beat? How much power lands inside the fence?
+The stop chain. The field ends its signal and the beam ends. This must work without the control room.
+Nine panels as one craft. Gaps, ties, small engines and the two turns each day.
+A model of the loose film. The free programs know stiff bodies, not a soft sheet of 205 m.
+The electricity side. Companies that run the power grid use other programs. Somebody must join the two.
+Protection from intruders. Signed commands, and two people for each risky one.
+A control room at home
+Step	Hours, our guess
+Install Java, Python and Git	2
+Start the Yamcs example with its small simulator	2
+Learn: one chart, one warning, one command	3
+Write down our craft: about 30 values for each of 9 panels	6
+Feed the simulator with our table of one day, 24 hours in 24 minutes	8
+Make three screens: plate, field, orbit	5
+Practise three faults: a dead panel, no guide signal, the shadow of the Earth	4
+
+About 30 hours for a beginner, by our guess, on a normal laptop and for no money. The test: a person who did not build it finds all three faults, each within one minute.
+
+Build it
+
+19. Shopping list
 Shopping list for one collector of 205 m
 
 The groups of parts from the design book. Of 60 kinds of parts, 18 can be bought, 30 can be made to order and 12 must still be invented. The weights are middle values from one model.
@@ -3094,7 +3250,7 @@ In simple wordsMany things can be bought. The thin solar film and the tiny laser
 
 Build it
 
-18. Answered steps
+20. Answered steps
 Six build steps that had no answer
 
 Folding, hinges, tank pressure, welds, film and tensioner were marked “open” on the drawings. Each one now has a worked answer with sizes, loads and safety factors. All of it is calculation: no part has been made or tested, and a licensed engineer must check it before anybody builds.
@@ -3224,7 +3380,7 @@ The nine old drawing sheets show the 700 m design. The design book shows the col
 
 Build it
 
-19. Maintenance
+21. Maintenance
 How the swarm is kept working
 
 Nobody goes up there to repair it. The film is left to age. A robot, 2.8 m high, could swap the parts that wear out in the middle. The robot is a first draft. In the plan of today the first 24 collectors get no visit at all. Each one carries 66 kg of spare parts inside, and what still breaks stays broken.
@@ -3286,7 +3442,7 @@ In simple wordsThe big sheet just gets old, like a tent in the sun. A robot coul
 
 Build it
 
-20. Schedule
+22. Schedule
 The order of the steps
 
 Each step must pass its test before the next one starts.
@@ -3306,10 +3462,10 @@ A small craft with the same laser frame, about 60,000 km from the Moon. It gives
 	10 kW, then 100 kW	1	Early 2040s, only with a signed customer	Possible first customer. Nobody has signed
 4	The first 24
 24 collectors at the balance point, one relay station near Earth and one field on the ground.
-	about 12 MW when new	24, one on each rocket, and about 5 for the relay, so 29. With steps 2 and 3 it is 31	After 2045	In doubt. Panels near the Earth would give more power. The relay has a first concept, the field has none
+	about 12 MW in the best hour, 9 MW on average. The 24 collectors give one fifth, the cells on the relay the rest	24, one on each rocket, and 9 for the relay, so 33. With steps 2 and 3 it is 35	After 2045	In doubt. Panels near the Earth would give more power. The relay has a first concept, the field has none
 5	A cloud of about 5,000
 210 km² of film. Old collectors are replaced all the time.
-	about 2.5 GW when new, 0.07% of world electricity	about 570 a year, more than twice our own limit of 235	After 2065, if the air allows it	Held back by clean air. With 235 flights a year only about 2,100 can work at one time, 0.9 GW with old and new ones together
+	about 0.5 GW by today’s sums	about 570 a year, more than twice our own limit of 235	After 2065, if the air allows it	Held back by clean air. With 235 flights a year only about 2,100 can work at one time, 0.2 GW with old and new ones together
 6	The arc
 Collectors along the path of the Earth, 21 to 26 million km away. The laser does not reach us from there, so the power would be used on the spot.
 	not worked out yet	needs parts made in space	No date	Not solved
@@ -3565,7 +3721,7 @@ In simple wordsThis is a list of what must be ready before the next thing can st
 
 Build it
 
-21. Supply chain
+23. Supply chain
 The plan today
 One collector
 
@@ -4079,7 +4235,7 @@ In simple wordsNo single country can make all of this. Two groups of countries w
 
 People
 
-22. Workforce
+24. Workforce
 The plan today
 One collector
 
@@ -4425,7 +4581,7 @@ In simple wordsFor the big plan, as many people as live in a small country would
 
 People
 
-23. Team
+25. Team
 Design team
 
 AI specialists who produced this file. The owner directs the project manager; the project manager directs every lead.
@@ -4674,7 +4830,7 @@ tens of thousands
 
 People
 
-24. Organisation
+26. Organisation
 The plan today
 A small team first
 
@@ -4954,19 +5110,558 @@ In simple wordsThe people who check for danger do not work for the people who ar
 
 Power and space
 
-25. Transmission and storage
+27. Relay station
+Relay station
+
+Nine thin sheets fly as one plate and send sunlight home as a weak radio beam. It stands 35,786 km up, above one fenced field. Nobody has built it. Everything here is calculated, not tested.
+
+616 m
+wide, nine sheets of 205 m
+122 t
+in all, one rocket for each sheet
+9 MW
+on average over a year, with half the field
+4 W/m²
+in the middle of the beam. The public limit is 10
+
+Look inside in 3D Blueprints (PDF)
+
+How it works
+The Sun side makes electricity. Thin solar cells cover the whole plate. Laser light from the collectors adds one fifth.
+Each tile sends it on at once. A tile of 60 mm has its own chip and antennas. No thick power cable crosses the plate.
+Millions of tiles keep one beat. The field sends a weak guide signal up. With it all small waves add up to one wide beam.
+No guide signal, no beam. The tiles lose the common beat and switch off.
+Twice a day it turns by a quarter. So the cells keep facing the Sun and the antennas the Earth. For about 3.7 hours a day no beam comes down.
+Who gives the power?
+
+Four fifths come from the solar cells on the relay itself.
+
+Source	Average over a year, MW
+Its own cells	7
+24 collectors	1.7
+Both	8.7
+Shopping list
+
+9 of 32 parts must still be invented.
+
+Part	Material	One sheet	Weight, kg	Can you get it?	Nearest real thing
+Clear lacquer, slightly conducting skin
+0.010 thick mm
+	Clear polyimide with silicon in it, CORIN class	42,025 m²	630	tested on the ground	CORIN XLS film by NeXolve, sold 0.0025 to 0.025 mm thick, up to 1,524 mm wide
+CORIN XLS Polyimide, NeXolve
+
+Solar cell
+0.0036 thick mm
+	CIGS class, tuned to take laser light too	42,025 m²	933	must be invented	Rollable CIGS panels by Ascent Solar, 500 to 600 W for each kg. Ours needs about 3,700 with its film and lacquer
+Ascent Solar, Semiconductor Today, August 2026
+
+Film that carries the cell
+0.0125 thick mm
+	Polyimide, Kapton class	42,025 m²	748	flies today	Kapton by DuPont
+DuPont Kapton, summary of properties
+
+Front antennas
+24 x 24 each, 0.004 thick, one every 30 mm
+	Aluminium on the film	47 million	408	flies today	Metal coated film flies on many craft. An antenna sheet of this kind was only measured on the ground, by Caltech
+Caltech array, 1,000 g/m²
+
+Thin ribs in the two gaps
+2 x 1 high, one line every 30, two gaps of 1.0 mm
+	Glass or quartz fibre with a metal coat	2 gaps of 42,025 m²	336	tested on the ground	Springs in the light tiles of Caltech
+Caltech tile, 1,500 g/m²
+
+Middle foil
+0.0155 thick mm
+	Polyimide with aluminium on both sides	42,025 m²	1,353	flies today	Metal coated Kapton
+DuPont Kapton, summary of properties
+
+Wires, glue and seams
+wires 0.009 thick, glue 0.004 mm
+	Copper, space glue	42,025 m²	643	flies today	Normal parts of solar wings. No maker looked up
+
+Graphite discs under the chips
+30 wide, 0.025 thick mm
+	Graphite sheet	11.7 million	412	flies today	Graphite sheet as in phones and satellites. From memory
+
+Chips: one amplifier and one control chip for each tile
+about 5 x 5 x 0.3 mm
+	Gallium nitride and silicon	23 million	1,168	must be invented	Amplifier chips for 5 to 6 GHz are sold, but for 7 W and more. Ours give 0.6 W and weigh 0.1 g a tile with small parts
+GaN amplifiers at 5.8 GHz, IEICE
+
+Back antennas
+24 x 24 each, 0.004 thick, one every 30 mm
+	Aluminium on the film	47 million	294	flies today	As the front antennas
+Caltech array, 1,000 g/m²
+
+Back film
+0.025 thick mm
+	Dark polyimide, gives heat away	42,025 m²	1,492	flies today	Black Kapton
+DuPont Kapton, summary of properties
+
+Carbon tapes, cross ribs, boom lines
+tapes 10 x 0.1, ribs 30 x 2,500, boom lines 10 x 0.3 mm
+	Carbon fibre, M55J class	33.5 km of tape, 6,700 ribs	180	tested on the ground	M55J carbon fibre by Toray. It hardly changes length in the cold
+Designing for dimensional stability in space
+
+Booms
+145,000 long, 440 x 390, wall 0.5, flat 698 mm
+	Two carbon half shells, glued	4	681	must be invented	Opterus has an oven for booms of 38 m. DLR built 14 m
+Opterus installs 140-foot oven
+
+Boom drives with root screw
+coil 760 wide on a hub of 600 mm
+	Aluminium, steel, motors	4	180	tested on the ground	The boom machine of DLR, much smaller. The screw that trims two ways is new
+DLR, lightweight deployable booms
+
+Silver roofs on the booms
+900 wide, both faces mm
+	Plastic film with silver	1,160 m of film	21	flies today	Silver heat film for satellites. From memory
+
+Springs and rings on the booms
+spring travel 100, a ring every 10,000 mm
+	Steel, aluminium, slide plastic	312 springs, 56 rings	19	flies today	The springs fly today. A ring that rides out on a growing boom is new
+
+Corner heads
+300 x 300 x 120 mm
+	Aluminium 7075	4	9	must be invented	None known. The MEV craft join stiff satellites, not soft sheets
+MEV success, NASASpaceflight
+
+Hooks and soft cable springs
+three hooks of 50 N in each head mm
+	Steel	12 hooks	3	must be invented	Small hooks fly on many craft. This set is new
+
+Ropes with winches
+rope 2 thick, 6,000 long, slips at 2 N mm
+	Vectran by Kuraray	4	3	tested on the ground	Vectran rope is sold and was tested by NASA. A rope between two satellites is new
+NASA tests of Vectran
+
+Plugs
+24 pins, data and 500 W mm
+	Copper, gold, plastic	4	1	must be invented	In 2007 Orbital Express moved a battery and fuel between two craft
+Orbital Express, Boeing
+
+Core body
+1,600 wide, about 2,500 tall, in an opening of 12,000 mm
+	Aluminium	1	500	flies today	Normal satellite body
+
+Strip spools
+1,710 wide, 2,500 tall when full mm
+	Carbon tube, aluminium wheels	4	400	must be invented	iROSA wings by Redwire roll out 19 m. Ours roll out up to 205 m
+New solar arrays for the space station, Space.com
+
+Small electric engines
+class 0.2 N, number not decided, eight are drawn mm
+	Bought ready	8	360	flies today	Argon engines fly on Starlink (from memory). K2 Space tested a 20 kW engine with krypton
+K2 hotfire, Payload
+
+Argon bottles, with 407 kg of argon
+about 740 across inside for 290 bar mm
+	Carbon fibre over thin metal, 208 litres each	4	488	sold today	ARDE bottle 4929 by L3Harris: 52 litres, 290 bar, 10.2 kg
+ARDE COPV 4929 spec sheet
+
+Computers
+one box, about 400 x 300 x 200 mm
+	Radiation hard electronics	2, one is spare	40	flies today	Any maker of satellite computers. Not looked up
+
+Star cameras and Sun sensors
+about 170 x 170 x 300 mm
+	Bought ready	2 and 1	10	sold today	Rocket Lab ST-HP, made for low orbits and beyond
+Rocket Lab star tracker, Military Aerospace
+
+Radio dish and guide signal receiver
+dish 660 wide mm
+	Aluminium or carbon	1	40	flies today	Satellite radio is bought. The guide receiver for all tiles is new
+
+Battery
+2 kW for 80 minutes mm
+	Lithium ion, 150 Wh/kg	1	30	flies today	Normal satellite battery
+
+Cables, valves, heaters, port for new argon
+port not drawn yet mm
+	Mixed	1 set	120	must be invented	The RAFTI port of Orbit Fab costs US$30,000 and is made for liquid fuel, not for argon
+Orbit Fab port, TechCrunch
+
+Holder in the rocket
+packed panel 5,840 wide in a cone of 8,700 mm
+	Aluminium or carbon ring with release band	1	300	flies today	Release rings by Beyond Gravity, up to 3,100 mm wide, over 1,000 releases
+Payload adapters, Beyond Gravity, June 2026
+
+Reserve, 15%
+	For all that we forgot	1	1,770		New craft always get heavier while they are made. The weight is a rule, not a part
+
+Helper ball
+360 across, about 16 kg mm
+	Bought parts, cold gas	none	–	must be invented	AERCam Sprint, a flying camera ball of NASA. It never carried a rope
+AERCam Sprint, Wikipedia
+What we tried and dropped
+
+8 ideas failed on paper.
+
+One glued sheet. It cannot slide when it is rolled up. So it became about 156 loose strips.
+Stiff joints between the panels. The boom tips are about 1 m off, so stiff joints never fit. Now soft ties with ropes.
+No joints at all. One outer panel would drift away and need 175 kg of argon a year.
+Cells on both sides. They would catch nothing more. Antennas are needed on both sides, cells on one.
+All power through one joint. 151,000 ampere and 137 t of aluminium. So each tile makes and sends its own.
+Going up slowly with electric engines. The film may stay rolled up for 90 days at most.
+Holding the plate still against the push of sunlight. It costs 2.1 t of argon a year. So we let it swing.
+Our first power sum. We wrote 21 MW. A diode turns weak waves into less power than we thought: 11.6 MW at best with half the field.
+What does not fit yet
+
+When we drew it, 37 sizes clashed or were missing.
+
+The boom drive is wider than the space between two full strip wheels.
+The silver roof and the rings have no place in the packed panel.
+The argon bottles had to grow from 400 to 740 mm.
+The swing of 3.9 degrees costs about a tenth of the power on the ground. It is not in our sums yet: 8.7 MW would become about 7.8.
+
+All 37 are on the last sheet of the blueprints.
+
+Money
+
+US$2.8 to 19 billion with the field, and it sells for about US$5 million a year.
+
+What, in million US$	Low	Middle	High	How we got it
+Development, before the first panel	400	1,300	4,000	
+Tile, small film satellite and test panels of 20 and 49 m: US$110 to 710 million, from small.md. The rest is for a boom of 145 m on the ground, the first strips of sheet and a hall to make them. G
+
+First panel, on the ground and tested (inside the next line, not added)	87	266	721	
+Sheet 8,417 kg at US$5,000, 15,000 and 40,000 a kg. Frame and core 1,997 kg at 5,000, 10,000 and 20,000. Engines, bottles and computers 681 kg at 20,000, 50,000 and 100,000. Holder like the frame. Putting together and testing 30, 45 and 60% on top. The prices for a kg of frame, engines and computers are close to the collector plan, the one for the sheet is ours. G
+
+Nine panels, the first one counted	568	1,738	4,710	
+Each time the number doubles, the price of a copy falls by 15%, as in the collector plan. The 2nd costs 85% of the first, the 4th 72%, the 9th 60%. Together that is 6.53 times the first. Not proved by anybody for such a thing. C from G
+
+Nine rockets	612	990	1,350	
+68, 110 or 150 for each flight. 68 is a public figure for the small New Glenn. A Falcon Heavy has a list price of 97. No price is known for the New Glenn 9x4 that we need. G
+
+Joining gear and two helper balls	20	60	150	
+The ropes and hooks are inside the panels. This is for the balls, a test hall and the training. G
+
+New argon for ten years	324	600	1,590	
+Three visits of 2.65 t each, 7.95 t. Low and middle: one tank craft at 40 or 90, plus its rocket. High: the price of Orbit Fab from 2022, US$20 million for up to 100 kg of fuel in high orbit. Low and middle G, high C from D
+
+Control room for the craft, ten years	20	50	120	
+15 to 40 people in shifts. The software is free. G
+
+One spare panel with its rocket	119	265	570	
+The 10th copy costs 58% of the first. We take a spare and no insurance. Insurance for the launch and the first year costs about 5 to 12% of the value (D). C from G
+
+Reserve for the relay	413	1,501	4,996	
+20, 30 and 40%. The collector plan has 20 and 40. G
+
+Relay alone, ten years	2,476	6,504	17,486	
+Sum of the lines above. C from G
+
+Field on the ground, half size, with battery	260	371	640	
+319 million euro from ground.md, at 0.86 euro for a dollar. Low: 30% less. High: diodes at 0.40 euro and a net twice as dear. With the diode price of a shop today the diodes alone would cost US$2,200 million. C from G
+
+Upkeep of the field, ten years	37	55	160	
+1% of the price each year, 1.5% and 2.5%. G
+
+Reserve for the field	59	128	320	
+20, 30 and 40%. G
+
+Relay with field, ten years	2,832	7,058	18,606	
+Sum of "Relay alone" and the three field lines. Money of 2026, no interest, no inflation. The collectors are not in it. No maker has been asked. C from G
+
+To compare: power sold in ten years (not in the sum)	36	54	72	
+76 GWh a year at US$48 to 95 for each MWh is US$3.6 to 7.2 million a year, before the film gets old. 24 collectors give one fifth of this power. So each MWh would cost about US$3,700 to 24,500, in the middle 9,300. The middle sum is about 100 to 200 times what the power sells for. C
+
+Check: one panel at prices of real antennas in orbit (not in the sum)	49	–	4,100	
+A BlueBird satellite costs US$21 to 23 million with its launch (D), weighs 6,100 kg and has 223 m² (D). By weight our panel would cost US$49 million. By area it would cost US$4,100 million. Our sheet is much lighter for each m² than anything on sale, so nobody can say which one is right. C from D
+
+D: found in a source. C: our sum. G: our guess.
+
+People
+
+About 700 at the busiest time, by our guess.
+
+Group	Most at one time	How long	What they do
+Leaders and whole-system engineers	25	about 20 years, from the first small steps	They keep one set of numbers, one weight list and one time plan
+Sheet and solar cells	80	about 12 years	They make the layers, roll them, and test 1,400 cold rounds
+Chips and antennas	60	about 12 years	They make each tile light and keep the common beat of all tiles
+Booms, core and springs	45	about 10 years	They build the boom of 145 m and prove that it comes out straight
+Engines, argon, electricity, heat	40	about 10 years	They buy engines and bottles, and join them to the panel
+Joining and robots	35	about 8 years	Ropes, hooks, helper ball, refuelling, changing a panel
+Software and control	40	about 12 years	Control room, practice craft, tile map, stop chain
+Safety checkers	20	the whole time	They look for danger and can say no. They do not work for the people who are in a hurry
+Permits, law, neighbours	12	from year 1 to the end	Place in the sky, radio, land, talks with the villages
+Workshop for nine panels	140	about 3 years	One panel every two months, and testing
+Building half a field	300	about 3 years	1.1 million modules, about 1.4 hours of work for each
+Running it	40	ten years, in shifts	Three people at work at any hour at the field, two or three for the craft, plus repair, sheep fences and grass
+Basis	–		All numbers are our guess. Only the builders of the field are a sum: 6 euro of work for each m² of net is 61 million euro, at 40 euro an hour that is 1.5 million hours, or about 900 work years. Not all groups are busy at the same time. At the peak it is about 400 people for the craft and 300 on the field. For one collector we guessed 118.
+Steps and time
+
+From a table model to the full plate in about 22 years, if every step works.
+
+Step	Starts	Takes	Must work before we go on
+Table model, Sun to a small lamp	year 1	three weekends	The lamp blinks for 30 minutes and stops when the light is blocked
+Asking for permits: place in the sky, radio, land	year 1	many years, to the end	A clear yes for a plate that swings 3.9 degrees each way. Without it we do not fly the first large panel
+One real tile, 100 mm	year 1	9 to 15 months	50 W of microwaves for each kg, also after ten hot and cold rounds
+Small film satellite, 7 x 7 m	year 3	3 to 4 years	The film opens, and its own cells feed one tile that we hear on three passes
+Large pieces on the ground: a boom of 40 m, then 145 m, a strip of 205 m	year 3	about 6 years	The boom tip is less than 1.1 m off after 90 days in the roll. The sheet weighs 200 g/m² and lives through 1,400 cold rounds
+Test panel of 20 m in a low orbit	year 7	about 3 years	It lights a small lamp on the ground, and all tiles keep one beat
+Test panel of 49 m	year 10	about 4 years	Many strips come out side by side. The boom of 35 m stays straight
+Test field of 100 x 100 m on the ground	year 11	about 2 years	The net keeps half of a wave of 0.3 to 4 W/m², dry, wet and with ice. The diode costs a few cents
+First panel of 205 m, 36,000 km up	year 14	about 5 years, with 6 months of tests in orbit	It opens, stays below 125 °C on the lit side, turns by a quarter and goes dark without the guide signal
+Second panel, first joining	year 19	6 months after the first one opened	Two soft sheets meet at 2 mm a second and hold through one season of shadows
+Four panels, 2 x 2	year 20	4 months, a flight every 2 months	The bend stays small in the turn. New argon flows in orbit
+Half of the field	year 19, first blocks. The rest after 2 x 2 works	about 3 years	People outside the fence get less than 1 W/m². The stop works by wire
+Full plate, 3 x 3	year 21	10 months after 2 x 2	All of the above. Full power with the field in about year 22
+Basis			These years are our guess. Only the 20 months from the first to the ninth panel come from assembly.md, and they are a guess too. Such plans are nearly always late. After each step people can stop.
+What could go wrong
+
+The sheet is the biggest risk: nobody has made one so light.
+
+Risk	How likely	How bad	What the design does	Still open
+The sheet is too heavy or dies early	very likely	ends the project	One panel is flown alone first. Small tiles are tested before anything else	200 g/m² has never been made. The best tile with cells that was measured weighs 1,500. It must live through about 80 cold shocks a year
+The boom of 145 m comes out crooked or weak	likely	that panel is lost	90 days in the roll at most, a screw at each boom root, a silver roof	The longest that a maker names is 38 m. If the shell goes flat in the roll, only 1.1 times the needed strength is left
+The film does not open	middle	that panel is lost	Loose strips on four spools. No glued folds	Nobody has rolled out 156 strips together. There is no way to repair it
+Two panels hit each other	middle	two panels are lost	2 mm a second, ropes, a winch that slips at 2 N, a way back until the last 0.27 m	The boom tips may be 1.1 m off, the ropes allow 0.15 m. Joining the third side was never simulated
+No rocket for 14 t	middle	years of waiting	The panel weighs 13.6 t with its reserve	The New Glenn 9x4 has not flown and has no date. By our sum a Falcon Heavy is too weak
+No permit for the place	likely	no start	The ring leans by 3 degrees and stays away from the lane of others on most days	The plate swings 3.9 degrees to each side. Normal is 0.1. We know of no such permit
+New argon does not come	middle	the beam is lost after 3 years	Argon for 3 years on board. A closed bottle for the end	We know of nobody who has moved argon between two craft. At the only public price it costs US$1,590 million in ten years
+Someone gets more microwaves than allowed	unlikely	very bad for people and for trust	4 W/m² in the middle, 10 is the public limit. Fence, gates and a beam that spreads out without the guide signal	People with a pacemaker stay outside until a doctor says yes. Wave throwback of 16 W/m² in small spots was only calculated
+The diodes stay dear or break in a storm	likely	at the shop price the field is more than seven times dearer	One diode for 16 antennas. The cells work in small groups	A shop asks 3.86 euro, we need 0.04. About 41 lightning strikes a year hit half a field (guess)
+The common beat of 105 million tiles fails	middle	no beam, only a weak glow of radio	Each tile corrects itself with the guide signal. Dead tiles do not matter	Shown with a few antennas in orbit, never with millions
+The dead plate swings through the lane of others	unlikely	bad for all satellites up there	80 kg of argon for the end. Later a push by sunlight	If it can not turn any more, it crosses the lane twice a day for 40 years and more
+Nobody pays	very likely	the project stops on paper	Small steps, each one useful alone	The power sold in ten years pays about 1% of the cost. Solar panels do the same work for about 46 million euro
+Who makes something like it?
+
+We have not asked anybody.
+
+Thing	Who	How far from ours
+Rollable solar cells	Ascent Solar (USA)	About 7 times too heavy: 500 to 600 W for each kg, we need about 3,700. They are not made for laser light
+Ascent Solar, Semiconductor Today, August 2026
+
+Best space cells of today	Rocket Lab, former SolAero (USA); AZUR SPACE (Germany)	Sold today. With glass they weigh three times our whole sheet
+IMM Alpha data sheet
+
+Clear film against oxygen and light	NeXolve (USA)	Near. The film is sold in our thickness. The conducting skin is missing
+CORIN XLS Polyimide
+
+Tiles that take light and send microwaves	Caltech (USA), Naval Research Laboratory (USA)	7 to 110 times too heavy, and only small pieces
+Caltech tile, 1,500 g/m²
+
+A whole small power satellite	Japan Space Systems, project OHISAMA	A test craft of about 180 kg, being put together now. Ours is 9 times 13.6 t
+OHISAMA, IAC 2026
+
+Very large flat antennas	AST SpaceMobile (USA)	223 m² flies. Our plate has 378,000 m². Theirs has thick, stiff plates
+BlueBird 6 unfolds, Via Satellite
+
+Rolled carbon booms	Opterus (USA), DLR (Germany), Redwire (USA)	38 m can be made, we need 145 m, so 4 times longer
+Opterus installs 140-foot oven
+
+Solar wings that roll out	Redwire with Boeing (USA)	19 x 6 m, flies. Six cost US$103 million as a contract. At that price for each m² one of our panels costs US$6.3 billion
+New solar arrays for the space station, Space.com
+
+Electric engines	K2 Space, SpaceX and others (USA)	Near. Argon engines fly on Starlink, but we found none for sale with a price
+K2 hotfire, Payload
+
+Gas bottles	ARDE, part of L3Harris (USA)	Near. The bottle on sale holds 52 litres, we need four of about 208
+ARDE COPV 4929
+
+Star cameras	Rocket Lab (USA)	Ready to buy
+Rocket Lab star tracker
+
+Release rings for the rocket	Beyond Gravity (Switzerland, Sweden)	Near. Rings up to 3.1 m wide are sold. The cradle for our spools is new
+Payload adapters, June 2026
+
+Refuelling in high orbit	Orbit Fab, Northrop Grumman (USA)	Far. A price for liquid fuel exists since 2022. Nobody offers argon
+Orbit Fab prices, Payload
+
+Rocket	Blue Origin (USA)	Planned. The maker says over 14 t. No date and no price
+New Glenn 9x4
+
+Antenna net for the ground	Makers of radio labels such as Avery Dennison	The way of making is near. Our piece is 3 x 3 m and not a few cm, and must live 25 years in the rain
+AD Web U9 Pure
+
+Microwave power on the ground	Emrod (New Zealand)	550 W inside a hall. Our field must take 23 MW over 10 km²
+Emrod beams 550 W, TechCrunch
+
+Steel frames and posts	Schletter (Germany) and many others	Ready to buy
+Schletter, open area systems
+Sources
+
+AST SpaceMobile, talk on the first quarter of 2026, The Motley Fool: Price of one BlueBird with launch, US$21 to 23 million
+AST BlueBirds, KeepTrack: Weight 6,100 kg and 223 m²
+Falcon 9 launch cost, KeepTrack: List price of a Falcon Heavy, US$97 million, from 2022
+New Glenn 9x4 and the launch market, New Space Economy: 14 t to high orbit. No price, no date, not flown
+New Glenn 9x4, Blue Origin: Weight that the rocket lifts, size of the nose cone (opened by another report of ours)
+New Glenn, copy of Wikipedia: US$68 million for a small New Glenn. Taken over from our design book (not opened)
+Orbit Fab prices, Payload: US$20 million for up to 100 kg in high orbit
+Orbit Fab port, TechCrunch: Port for US$30,000, same fuel price
+Space insurance market, Orbital Radar: Insurance of 5 to 12% of the value
+Space insurance update, second quarter of 2026, Gallagher: Looked for prices, found none
+New solar arrays for the space station, Space.com: US$103 million for six wings of 19 x 6 m
+K2 hotfire, Payload: Class of electric engines, krypton
+Opterus installs 140-foot oven, CompositesWorld: Booms of 38 m can be made
+ARDE COPV 4929, L3Harris: Volume, pressure and weight of a gas bottle on sale
+Rocket Lab star tracker, Military Aerospace: Star camera on sale. The page gives no weight
+CORIN XLS Polyimide, NeXolve: Thickness and width of the clear film
+Ascent Solar, Semiconductor Today, August 2026: 500 to 600 W for each kg
+OHISAMA, IAC 2026: State of the Japanese test craft
+Payload adapters, Beyond Gravity, June 2026: Release rings. The page gives no weights
+Sungrow SG125HV, PV Tech: Inverter of 125 kW for 1,500 V (not opened)
+Schletter, open area systems: Maker of driven posts and frames (not opened)
+3.7 m C-band antenna, Norsat: Class of the guide dishes (not opened)
+AD Web U9 Pure, Avery Dennison: Example of a radio label (not opened)
+Emrod beams 550 W, TechCrunch: Company with microwave power on the ground (not opened)
+MA4E1317, DigiKey: Price of the diode (opened by another report of ours)
+Battery prices 2026, Energy-Storage.news: Battery beside the field (opened by another report of ours)
+Caltech array, 1,000 g/m²: Weight of an antenna sheet of today (opened by another report of ours)
+Caltech tile, 1,500 g/m²: Lightest tile with cells that was measured (opened by another report of ours)
+GaN amplifiers at 5.8 GHz, IEICE: What amplifier chips can do (opened by another report of ours)
+IMM Alpha data sheet, Rocket Lab: Best space cells of today (opened by another report of ours)
+DuPont Kapton, summary of properties: Film (opened by another report of ours)
+Designing for dimensional stability in space, CompositesWorld: M55J carbon fibre (opened by another report of ours)
+DLR, lightweight deployable booms: Booms of 14 m and their machine (opened by another report of ours)
+NASA tests of Vectran: Rope (opened by another report of ours)
+MEV success, NASASpaceflight: Joining of stiff satellites in high orbit (opened by another report of ours)
+Orbital Express, Boeing: Fuel and a battery moved in 2007 (opened by another report of ours)
+BlueBird 6 unfolds, Via Satellite: Largest flat antenna of its kind (opened by another report of ours)
+AERCam Sprint, Wikipedia: Helper ball (opened by another report of ours)
+
+Power and space
+
+28. Ground station
+Ground station
+
+A wide, light net catches the weak beam and turns it into electricity. Grass and sheep can stay below it.
+
+3.2 x 5.2 km
+half of the beam, it keeps 72% of the power
+9 MW
+on average over a year
+7.8 billion
+small antennas
+US$0.4 billion
+if a diode costs 4 cents. Today it costs almost 4 euro
+
+Look inside in 3D Blueprints (PDF)
+
+How it works
+A net catches the wave. Small aluminium antennas on thin film, 13 mm in front of a wire mat.
+A diode turns it into direct current. 16 antennas feed one diode.
+Rows feed inverters. As in a solar park, up to the 110 kV grid.
+Light and rain fall through. Grass and sheep below. About 80% of the light in June.
+Is it better than solar panels?
+
+No. Panels make the same energy on 26 times less land.
+
+What	Average power	Land	Price
+Our half field with its relay	8.7 MW	16.4 km²	US$2.8 to 19 billion
+Solar panels that make the same in a year	8.7 MW	0.63 km²	about US$53 million
+The same land full of solar panels	225 MW	16.4 km²	about US$1.4 billion
+
+The beam also comes at night and in winter. Panels need a battery for that.
+
+Shopping list
+
+Only the antenna net must be invented. The diode is on sale, 100 times too dear.
+
+Part	Material	One module of 3 m	Half a field	Weight of one, kg	Can you get it?	Nearest real thing
+Posts
+front 100 x 50 x 15 x 2, 4,000 long; back 120 x 60 x 20 x 2, 6,259 long; 2,000 in the ground
+	Steel S350 with zinc	1 (half of each pair)	1,111,000	22	sold today	Driven steel posts for solar fields, for example Schletter
+Schletter, open area systems
+
+Braces
+100 x 50 x 15 x 1.5, 3,600 long
+	Steel with zinc	half	555,500	5.1	sold today	As the posts
+Schletter, open area systems
+
+Rafters
+100 x 50 x 15 x 2, 3,100 long
+	Steel with zinc	half	555,500	5.9	sold today	As the posts
+Schletter, open area systems
+
+Purlins
+6,048 long, 120 or 100 high
+	Steel with zinc	1.5	1,666,500	20.8	sold today	As the posts
+Schletter, open area systems
+
+Cross struts
+3,000 long, 0.8 kg/m
+	Steel with zinc	3	3,333,000	7.6	sold today	As the posts
+Schletter, open area systems
+
+Wire mat behind the net
+3,024 x 3,024, wire 0.4 every 4
+	Welded steel wire with zinc	1	1,111,000	3.4	sold today	Welded wire mesh, this size made to order
+
+Antenna net
+3,024 x 3,024, strips 4 and 5 wide, 13 in front of the mat
+	Aluminium 0.009 on polyester 0.125	1, with 7,056 small antennas	1.11 million, with 7.8 billion antennas	0.4	must be invented	Radio labels by Avery Dennison are made in a similar way, on rolls. No net like this exists
+AD Web U9 Pure, Avery Dennison
+
+Diodes
+under 1 x 1
+	Gallium arsenide, class MA4E1317	441	490 million	–	sold today	MACOM MA4E1317, 3.86 euro each for 1,000. We need 0.04 euro
+MA4E1317 at DigiKey
+
+Plugs, wires, small parts
+solar plugs, cable for 1,500 V
+	Copper, plastic	1 set	1,111,000 sets, 69,438 rows of 16	0.9	sold today	Solar cables and plugs, many makers
+
+Inverters
+125 kW box, 1,500 V class
+	Bought ready	0.0002	193, one for each block	–	sold today	Sungrow SG125HV
+Sungrow's 1500VDC SG125HV, PV Tech
+
+Transformers
+to 20 kV; two more of 20 MVA to 110 kV
+	Bought ready	none	about 48, and 2 large ones	–	sold today	As in any solar field
+
+Guide station
+two dishes of 3,700, 30,000 apart, masts 6,000
+	Aluminium dish, steel mast, hut	none	1, one dish is spare	–	sold today	3.7 m ground dishes by Norsat. The guide signal itself is new
+3.7 m C-band antenna, Norsat
+
+Battery boxes
+6,058 x 2,438 x 2,896, about 5 MWh
+	Lithium ion	none	4, together 19 MWh	–	sold today	Grid battery boxes, many makers
+Battery prices 2026, Energy-Storage.news
+
+Fence with gates that stop the beam
+17,090,000 long, 50 m outside the net
+	Steel wire and posts	none	17.1 km	–	sold today	Normal fence. The switch in the gate is made to order
+
+Control house
+30,000 x 12,000 x 4,500
+	Normal building	none	1, for three people at work	–	sold today	Any builder
+What we tried and dropped
+One diode for each antenna. Good in the middle, only 18% at the edge. Now 16 antennas share one.
+Closed panels. Twice the wind load, and no rain or light below.
+The full beam width. Four times the land for 38% more power. So we build the inner half.
+The first back post. It would buckle in a storm. Now it is 120 mm wide.
+People, birds and planes
+
+Outside the fence the beam stays below 2 W/m². The public limit is 10.
+
+Under the net: 0.13 W/m².
+Pacemakers: stay outside until a doctor and the maker agree. No test covers our frequency.
+Birds and bees: old tests with stronger waves found no harm, at another frequency. Flying into the net is the larger risk, we think.
+Large planes: tested for a field four times stronger. Gliders are not.
+Not solved
+A net measured at such weak beams, dry, wet and with ice.
+A diode for 4 cents.
+Thin film that lives through 25 years of sun and hail.
+
+Power and space
+
+29. Transmission and storage
 The plan today
 The way of the power
 
-A collector at the balance point turns sunlight into laser light. After 5 seconds the light lands on a relay station near the Earth, about 1 km wide. The relay makes microwaves from it. A field of antennas on the ground makes electricity again. About 0.5 MW from one collector reaches the grid, and about 12 MW from 24.
+A collector turns sunlight into laser light. After 5 seconds it lands on a relay station near the Earth, 616 m wide. The relay makes microwaves from it and from its own sunlight. A field of antennas on the ground makes electricity again: about 9 MW on average.
 
 The first relay
 
-One relay must be ready before the 24 collectors can send power to the ground. Robots would put it together in space. Nobody has built one this big. We have a first concept: nine panels of 245 m, side by side, 735 m wide in all, from the time when the collector had that size. It weighs about 146 t and needs five flights. About 73% of the light lands on it. The smaller relay needs a larger field on the ground, about 5.2 km wide and not 3.6 km. Nothing of this is tested.
+One relay must be ready before the 24 collectors can send power to the ground. It is worked out on paper now: nine sheets of 205 m that work as one plate of 616 m, about 13.6 t each, one rocket for each. Nobody has built such a sheet. The pages Relay station and Ground station show every part.
 
 A fair comparison
 
-The sunlight on the relay is more than ten times stronger than the laser light of 24 collectors. So solar cells on the relay itself would give more power than all 24. On the ground, 12 MW from a field of 13 km² is only about 1 W for each m² of land. Solar panels on the same field would give more and cost much less. We do it to learn how to build large things in space.
+The cells on the relay give four times more power than the light of 24 collectors. And solar panels on the same land would give about 26 times more than the field. We do it to learn how to build large things in space.
 
 Storage
 
@@ -5186,7 +5881,7 @@ In simple wordsLight goes to a station near the Earth. The station sends radio w
 
 Power and space
 
-26. Full sphere
+30. Full sphere
 What the full sphere would need, 2.13 times as far from the Sun as we are
 
 This is the last step of the ladder. Nobody plans it now.
@@ -5302,7 +5997,7 @@ In simple wordsWe can try to make one leaf. The whole tree is far, far away.
 
 Power and space
 
-27. Radiation and durability
+31. Radiation and durability
 The plan today
 More light on the film
 
@@ -5521,7 +6216,7 @@ In simple wordsSunlight makes the power, and it also slowly wears the film out.
 
 Power and space
 
-28. Impacts and recovery
+32. Impacts and recovery
 The plan today
 Dust
 
@@ -5810,7 +6505,7 @@ In simple wordsSmall stones will make holes. That is fine, if a hole stays a hol
 
 Money and law
 
-29. Business
+33. Business
 Selling power to Earth does not pay for the swarm
 
 We did this sum for our first plan: 110,088 large collectors in ten years. Sales would cover at most about a third of the cost, before interest. Solar with batteries on the ground is cheaper. The new small steps do not earn much either: the first 24 collectors would sell power for about US$8 to 16 million a year. So the first steps are research. The public pays for them, or they do not happen.
@@ -5824,8 +6519,8 @@ Step	Who pays	What is sold	What it costs	Does it earn?
 1. A small pair in orbit, with a film of 40 m	All countries together, through one shared fund, as research	Nothing. It tests the laser link over 3,300 km	A few hundred million euro, a rough guess	No
 2. One collector of 205 m	All countries together, through one shared fund, as research	Nothing. It sends no power to the grid	US$0.23 to 1.2 billion with its rocket, without the research before it	No
 3. Light for the Moon	First the shared fund. Then a Moon base or a space agency, with a signed contract. Nobody has signed	Light in the Moon night: first 10 kW, then 100 kW	Not worked out well enough yet	Perhaps. This is the first step that could earn
-4. The first 24 collectors, with one relay and one field on the ground	All countries together, through one shared fund, once, to learn	About 12 MW when new. That sells for about US$4.5 to 9 million a year	US$4 to 20 billion for the collectors and their rockets. The relay and the field are not worked out yet	No. In ten years it sells for about US$36 to 71 million
-5. A cloud of about 5,000	All countries together, after a new vote	About 2.5 GW when new. That sells for about US$0.9 to 1.9 billion a year	US$51 to 175 billion a year, only to replace old collectors. Relays and fields come on top	No. It costs at least 25 times what it earns
+4. The first 24 collectors, with one relay and one field on the ground	All countries together, through one shared fund, once, to learn	About 9 MW on average. That sells for about US$3.6 to 7 million a year	US$4 to 20 billion for the collectors and their rockets. The relay and the field: US$2.8 to 19 billion more	No. In ten years it sells for about US$36 to 71 million
+5. A cloud of about 5,000	All countries together, after a new vote	About 0.5 GW by today’s sums. That sells for about US$0.2 to 0.4 billion a year	US$51 to 175 billion a year, only to replace old collectors. Relays and fields come on top	No. It costs at least 25 times what it earns
 6 to 8. The arc, a ring, the sphere	Nobody	Power, mostly used in space	Not worked out	No date. Selling to Earth probably never pays for it
 Who pays: the whole Earth together
 
@@ -5833,7 +6528,7 @@ What does it mean for one person? If all people on Earth shared step 4, it would
 
 Why should all countries pay, and not one company? A company needs a profit, and this makes none for a very long time. Together the bill is small for each country, and nobody owns the power alone. It is not done for the power: solar panels on the ground give more for less money. The reason is to learn how to build and run very large things in space. People may decide that this is not worth it.
 
-How we got the sales: 0.50 MW from each collector to the grid, 90% of the hours, US$48 to 95 for each MWh. The film gets old, so over ten years the average is about a fifth less. The collector prices come from page 14.8 of our design book: each time the number built doubles, the price of the craft falls by 15%. For the cloud we counted about 500 new collectors a year. People, spares, insurance and interest are not in these prices. For the relay there is only a first rough sum: a station of sixteen panels near the Earth would cost US$2.8 to 9.9 billion. The field on the ground has no price yet.
+How we got the sales: 76 GWh a year from the first relay, US$48 to 95 for each MWh. The film gets old, so over ten years the average is about a fifth less. The collector prices come from page 14.8 of our design book: each time the number built doubles, the price of the craft falls by 15%. For the cloud we counted about 500 new collectors a year. People, spares, insurance and interest are not in these prices. For the relay there is only a first rough sum: a station of sixteen panels near the Earth would cost US$2.8 to 9.9 billion. The field on the ground has no price yet.
 
 What if a step fails? If the laser test of the small pair fails, we do not build step 2. We stop, or we take plan B: collectors in Earth orbit that send microwaves straight down. These need another back side of the film. The money already spent is then the price of the lesson.
 
@@ -6081,7 +6776,7 @@ This is information for discussion, not investment advice.
 
 Money and law
 
-30. Politics and law
+34. Politics and law
 Permission is as hard as engineering
 
 Space law does not forbid a solar power swarm, but no office can approve the whole thing. It needs a state that watches over it, a permit for radio waves, a shared duty to pay for damage, and a new agreement on who controls the beams. Nobody can promise when that agreement comes.
@@ -6272,7 +6967,7 @@ Launches, sky brightness and atmospheric change affect people whose governments 
 
 Safety
 
-31. Safety
+35. Safety
 What could go wrong
 
 25 things that could go wrong, and what we would do. Each number in the grid is one row of the table below. Higher up means worse. Further right means more likely. Red boxes are the worst. We gave the scores ourselves, before any protection. The small names, such as “Chief safety engineer”, are roles. AI specialists filled them, no real people. Nobody has tested the protections yet.
@@ -6477,7 +7172,7 @@ Correct the path early. If a boom sticks, turn back 2 m, wait for warmth and try
 
 Safety
 
-32. AI review board
+36. AI review board
 Design review board, made of AI reviewers
 
 No human expert sat on this board. Its members are AI reviewers who had no part in the design. They ask the difficult questions, answer them, and may overturn a decision.
@@ -7002,7 +7697,7 @@ Microwave rear face developed in parallel	Made	It is the only fallback if the op
 
 Research
 
-33. Sources
+37. Sources
 Do not take our word for it
 
 Every figure in the tables carries a label that says where it comes from. A careful reader should doubt the assumptions first.
@@ -7031,9 +7726,9 @@ Mass the Sun turns into light	L / c²	4.26 × 10⁹ kg/s
 Sunlight on one new collector	flux × 41,881 m², a film of 205 by 205 m that faces the Sun	57 MW
 Length of its full shadow	205 m × r / Sun’s diameter	22 km
 Sunlight that 5,000 of them take from us	5,000 × 41,881 m² / (π × (R × 1.5 million km / r)²)	1.4 millionths
-Losses from sunlight to socket, plan of today	0.925 × 0.2 × 0.85 × 0.9 × 0.6 × 0.91 × 0.97 × 0.85 × 0.75 × 0.5 × 0.6 × 0.82 × 0.74	0.87%
-Power from one collector to the grid, when new	57.0 MW × 0.87%	0.50 MW
-Power from the first 24, when new	24 × 0.50 MW	12 MW
+Losses from sunlight to socket, plan of today	0.925 × 0.2 × 0.85 × 0.9 × 0.6 × 0.91 × 0.97 × 0.85 × 0.645 × 0.213 × 0.63 × 0.815 × 0.735 × 0.509	0.17%
+Power from one collector to the grid, when new	57.0 MW × 0.17%	0.1 MW
+Power from the first relay with 24 collectors, averaged over a year	relay/chain.py: 7.0 MW from its own cells + 1.7 MW from the lasers	8.7 MW
 First plan (700 m): sunlight reaching one tilted collector	flux × 490,000 m² × cos 45°	472 MW
 First plan: losses from sunlight to socket	0.95 × 0.2 × 0.9 × 0.5 × 0.7 × 0.5 × 0.6 × 0.82 × 0.74	1.09%
 First plan: power to the grid from one collector	the two lines above, multiplied	5.14 MW
@@ -7338,7 +8033,7 @@ Star Catcher: first flight in October 2026 (text of a search result read) worldf
 
 Research
 
-34. All data
+38. All data
 Engineering data
 
 Every figure is marked as sourced, calculated, assumed or unverified. Figures about collectors, rockets and power belong to our first plan (700 m). The new collector is in the design book. Figures about the Sun do not change.
@@ -7771,10 +8466,14 @@ Equatorial relay orbit, around 90 days a year (calculation of the AI review boar
 
 Research
 
-35. Original analysis
+39. Original analysis
 What we worked out ourselves
 
 14 small results. Each one starts with a question and one answer. Move the sliders and see what changes. The formula comes last, and every word in it is explained. No human expert has checked them yet, so each card also says how to prove us wrong.
+
+Read our first paper: Near or far?
+
+Five pages, for people who like formulas. It is a draft. No expert has checked it yet.
 
 Near or far? Where the film should standFix the lasers first, then the solar cellsA promise needs twice as many collectorsA beam below the public limit loses to panelsSpread the swarm, and midnight stays litThe film shades more than its power warmsThree good years, then the power slowly fallsA village does not need a swarmOne dead collector: who notices?A swarm stops growing, however long you buildA planet can use almost nothing of its starHeat decides how fast you can use up MercuryMachines that build machines can also die outA collector that parks on its own beam
 
@@ -7827,7 +8526,7 @@ Two teams of AI agents worked it out, and one of them did not know the answer of
 
 What it does not say
 
-It compares the same area of film, not the price. For each launched kilogram near wins too in our middle case, but there our numbers are guesses. Room near the Earth, scrap and the push of sunlight on thin film are not counted. That is kind to near. Ordinary solar panels on the same ground field beat both roads in our case: 92 MW, against 58 MW from 24 near films and 12 MW from 24 far ones.
+It compares the same area of film, not the price. For each launched kilogram near wins too in our middle case, but there our numbers are guesses. Room near the Earth, scrap and the push of sunlight on thin film are not counted. That is kind to near. Ordinary solar panels on the same ground field beat both roads in our case: 92 MW, against 58 MW from 24 near films and 12 MW from 24 far ones. Our newer sums for the relay give the far ones even less.
 
 Who worked on this before
 Review and viability of a Dyson Swarm as a form of Dyson Sphere (Smith, 2022). A swarm of mirrors around Mars that sends power to the Earth. By the author’s own link numbers the same collectors near the Earth would give 3 to 19 times more for each hour in sunlight. We found no comparison with the Earth in it.
@@ -7895,7 +8594,7 @@ New use of known science
 
 A promise needs twice as many collectors
 
-How many collectors must we start, so that the power on the ground stays above 12 MW for ten years?
+How many collectors must we start, so that their power stays at the first-day level of 24 for ten years?
 
 51, not the 25 that are enough on the first day, if we want to be right in 99 of 100 cases and nobody sends new ones later.
 
@@ -7903,7 +8602,7 @@ Imagine that you invite friends to carry a heavy table for ten years. Some never
 
 Try it
 Power that we promiseLost on the wayDie in each year after that
-Chance to keep 12 MW for ten years (%)
+Chance to keep the full power for ten years (%)
 0
 50
 100
@@ -7913,7 +8612,7 @@ Chance to keep 12 MW for ten years (%)
 51 collectors: 99%
 Collectors started
 
-Why it matters. A power plant sells a promise, not a best day: 24 collectors with the usual losses give about 10.5 MW at the start and 6.8 MW after ten years. A large swarm needs less extra, because bad luck evens out.
+Why it matters. A power plant sells a promise, not a best day: 24 collectors with the usual losses give about 88% of their paper power at the start and 57% after ten years. A large swarm needs less extra, because bad luck evens out.
 
 The formula, with every word explained
 
@@ -8116,7 +8815,7 @@ Three good years, then the power slowly falls
 
 What makes the power go up and down over a day, a year, in bad weather and with age?
 
-In the long run age matters most, but not at once: for about 3 years nothing changes, and after ten years 72% is left, 0.36 of 0.50 MW, if new solar cells age as slowly as we hope.
+In the long run age matters most, but not at once: for about 3 years nothing changes, and after ten years 72% is left, if new solar cells age as slowly as we hope.
 
 A new collector is like a car that is never driven at full speed. At the start 15% of its electricity is not used, because the laser frame would get too hot. When the solar cells fade, that spare part steps in. Only when it is used up does the power on the ground start to fall.
 
@@ -8137,7 +8836,7 @@ Why it matters. A swarm gets some quiet years at the start, when new launches ca
 
 The formula, with every word explained
 
-Power on the ground = 0.50 MW × the smaller of 1 and (film power left × sunlight of the day ÷ 0.85) × share that gets through the rain
+Power on the ground = power on the first day × the smaller of 1 and (film power left × sunlight of the day ÷ 0.85) × share that gets through the rain
 
 film power left
 what the ageing film still gives, new = 0.99. 0.77 after 5 years, 0.61 after 10, 0.49 after 15
@@ -8531,7 +9230,7 @@ Solar sail orbits at artificial Sun-Earth libration points. Sunlight moves the b
 
 Research
 
-36. Knowledge library
+40. Knowledge library
 What the literature says, and what this design takes from it
 What the literature agrees on
 
@@ -8638,7 +9337,7 @@ Alex Ayling; Austin Fikes; Oren S. Mizrahi; Ailec Wu; Raha Riazati; Jesse Brunet
 
 Research
 
-37. History
+41. History
 Where the idea comes from
 
 The Dyson sphere began in fiction, not engineering. Olaf Stapledon imagined enclosed stars in 1937, and Freeman Dyson turned the idea into a testable astronomical prediction in 1960. He described a swarm of independent objects, not a solid shell. The name, later novels and television made the shell the familiar image. This study returns to the swarm and adds the engineering tradition of solar power satellites.
@@ -8849,7 +9548,7 @@ Jason T. Wright
 
 Research
 
-38. Glossary
+42. Glossary
 Glossary
 
 Choose “Words on this site” for the words of the flight and the money pages. The other groups are technical.

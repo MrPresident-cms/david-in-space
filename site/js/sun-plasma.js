@@ -151,19 +151,19 @@ void main(){
 
 const PHOTON_V = PRE + /* glsl */`
 precision highp sampler2D;
-attribute vec4 aRnd; attribute float aRow; uniform sampler2D tTracks; uniform float uR, uT, uWidth; uniform vec3 uFaceA, uFaceB, uNA, uNB; varying vec4 vA; varying vec3 vCol; varying float vEnd; ` + RIBBON + /* glsl */`
+attribute vec4 aRnd; attribute float aRow; uniform sampler2D tTracks; uniform float uR, uT, uWidth; uniform vec3 uFaceA, uFaceB, uNA, uNB; varying vec4 vA; varying vec3 vCol; varying float vEnd, vIn; uniform float uDeep; ` + RIBBON + /* glsl */`
 vec3 P(float i){ vec4 a = texelFetch(tTracks, ivec2(int(i), int(aRow)), 0); vec3 f = a.z < 0.5 ? uFaceA : uFaceB, n = a.z < 0.5 ? uNA : uNB; return f*a.x + vec3(0.0, 0.0, 1.0)*a.y + n*0.006; }
 void main(){ float i = position.x; vec3 p = P(i), d = P(min(i + 1.0, 255.0)) - P(max(i - 1.0, 0.0)); float dim; ribbon(p, normalize(d + 1e-7), position.y, uWidth*uR, dim); float r = length(p);
   vCol = r < 0.25 ? vec3(0.55, 0.75, 2.2) : r < 0.713 ? mix(vec3(0.55, 0.85, 2.2), vec3(0.6, 1.7, 1.5), (r - 0.25)/0.463) : mix(vec3(1.6, 1.5, 1.0), vec3(1.9, 1.7, 1.3), smoothstep(0.7, 1.0, r));
-  vEnd = 1.0 - smoothstep(1.02, 1.30, r); float head = fract(uT/26.0 + aRnd.x)*340.0; vA = vec4(position.y, i, head, dim);
+  vIn = min(p.z - 0.004, r - uDeep); vEnd = 1.0 - smoothstep(1.02, 1.30, r); float head = fract(uT/26.0 + aRnd.x)*340.0; vA = vec4(position.y, i, head, dim);
   #include <logdepthbuf_vertex>
 }`;
 const PHOTON_F = /* glsl */`
 #include <logdepthbuf_pars_fragment>
-uniform float uGain; varying vec4 vA; varying vec3 vCol; varying float vEnd;
+uniform float uGain; varying vec4 vA; varying vec3 vCol; varying float vEnd, vIn;
 void main(){
   #include <logdepthbuf_fragment>
-  float b = vA.z - vA.y; if (b < 0.0) discard; float tr = exp(-b/26.0)*0.75 + 0.16*exp(-b/120.0) + 2.6*exp(-b*b/2.0), a = max(exp(-vA.x*vA.x*3.0) - 0.05, 0.0)*vA.w*tr*vEnd; gl_FragColor = vec4(vCol*a*uGain*2.2, clamp(a*0.9, 0.0, 0.92)); }`;
+  float b = vA.z - vA.y; if (b < 0.0 || vIn < 0.0) discard; float tr = exp(-b/26.0)*0.75 + 0.16*exp(-b/120.0) + 2.6*exp(-b*b/2.0), a = max(exp(-vA.x*vA.x*3.0) - 0.05, 0.0)*vA.w*tr*vEnd; gl_FragColor = vec4(vCol*a*uGain*2.2, clamp(a*0.9, 0.0, 0.92)); }`;
 
 export function createPlasma(THREE, { R, AX, toWorld, dot }) {
   const object3D = new THREE.Group(); object3D.name = 'Sun plasma';
@@ -225,7 +225,7 @@ export function createPlasma(THREE, { R, AX, toWorld, dot }) {
     sets.wind = [windNear].map((w, j) => { const n = [2500, 6000, 14000][q], g = strip(2), s = [], SRC = 72; for (let k = 0; k < n; k++) { const c = Math.floor(rnd(k, j, 51) * SRC), wide = rnd(k, j, 59) < 0.35 ? 0.5 : 0.09; s.push(c * 2.39996 + wide * (rnd(k, j, 56) + rnd(k, j, 57) - 1), Math.asin(1.9 * (rnd(c, 55) - 0.5)) + wide * (rnd(k, j, 58) + rnd(k, j, 60) - 1)); }
       g.setAttribute('aRnd', I(rnds(n, 52, j), 4)); g.setAttribute('aSrc', I(s, 2)); g.instanceCount = n; return add(g, mk(WIND_V, WIND_F, U({ tWind: w.t, uPhase: 0, uRot: 0, uAmt: 1, uCamS: V3(), uView: new THREE.Matrix3(), uCol: V4() }), mode), 13); });
     { const n = [16, 28, 40][q], g = strip(TRACK_N); g.setAttribute('aRnd', I(rnds(n, 61), 4)); g.setAttribute('aRow', I(Array.from({ length: n }, (_, k) => k), 1)); g.instanceCount = n;
-      sets.photon = add(g, mk(PHOTON_V, PHOTON_F, { uPix, uT: uTr, ...val({ uR: R, uWidth: 0.0030, uGain: 1, tTracks, uFaceA: V3(), uFaceB: V3(), uNA: V3(), uNB: V3() }) }, mode), 14); }
+      sets.photon = add(g, mk(PHOTON_V, PHOTON_F, { uPix, uT: uTr, ...val({ uR: R, uWidth: 0.0030, uGain: 1, tTracks, uFaceA: V3(), uFaceB: V3(), uNA: V3(), uNB: V3(), uDeep: 1 }) }, mode), 14); }
     built.forEach(m => { m.onBeforeRender = (r, s, camera) => { const rt = r.getRenderTarget(), u = m.material.uniforms; uPix.value = 2 / camera.projectionMatrix.elements[5] / (rt ? rt.height : r.domElement.height); const e = camera.matrixWorldInverse.elements; uSunV.value.set(...[0, 1, 2].map(i => -(e[i] * camW[0] + e[i + 4] * camW[1] + e[i + 8] * camW[2]) / R));
       if (u.uView) { const M = [AX.X, AX.Y, AX.Z].map(a => [0, 1, 2].map(i => e[i] * a[0] + e[i + 4] * a[1] + e[i + 8] * a[2])); u.uView.value.set(M[0][0], M[1][0], M[2][0], M[0][1], M[1][1], M[2][1], M[0][2], M[1][2], M[2][2]); } m.material.uniformsNeedUpdate = true; }; });
   }
@@ -241,13 +241,13 @@ export function createPlasma(THREE, { R, AX, toWorld, dot }) {
     return { H, v: Math.min(vm, a * s), since: s, fade: (1 - ss(7, 14, H)) * (1 - ss(0.985 * CYCLE, CYCLE, u)) };
   }
 
-  function update(ctx, o, { mode, q, regions, cam, cutPhi, cut, S, noise }) {
+  function update(ctx, o, { mode, q, regions, cam, cutPhi, cut, deep = 1, S, noise }) {
     if (!sets || sets.q !== q) build(q, mode);
     if (sets.mode !== mode) { sets.mode = mode; built.forEach(m => { m.material.defines.MODE = mode; m.material.needsUpdate = true; }); }
     for (let i = 0; i < 3; i++) camW[i] = cam[i];
     uT.value = mod(S.plasma, 1e5) / 60; uTs.value = mod(S.plasma, 1e5); uTr.value = mod(S.real, 26000);
     const d = Math.hypot(...cam), cu = [dot(AX.X, cam) / d, dot(AX.Y, cam) / d, dot(AX.Z, cam) / d], horizon = R / d, loops = o.loops, base = mode === 0 ? o.coronaGain : o.sunGain;
-    const seen = (c, m) => dot(c, cu) > horizon - m, inCut = c => cut > 0 && Math.cos(Math.atan2(c[1], c[0]) - cutPhi) > Math.cos(cut + 0.16), on = loops > 0 && base > 0;
+    const seen = (c, m) => dot(c, cu) > horizon - m, inCut = c => cut > 0 && deep < 0.985 && c[2] > -0.12 && Math.cos(Math.atan2(c[1], c[0]) - cutPhi) > Math.cos(cut + 0.16), on = loops > 0 && base > 0;
     const lg = [0.28, 0, 0.85, 0.15][mode];
     for (let i = 0; i < 8; i++) {
       const g = regions[i], m = sets.loops[i], f = sets.flow[i], vis = on && !!g && g.env > 0.01 && seen(g.c, 0.42) && !inCut(g.c); m.visible = vis && lg > 0; f.visible = vis; if (!vis) continue;
@@ -273,8 +273,8 @@ export function createPlasma(THREE, { R, AX, toWorld, dot }) {
     sets.wind.forEach((m, j) => { const w = windNear, a = o.wind * (1 - ss(40, 90, d / R)); m.visible = a > 0.005; if (!m.visible) return; const P = m.material.uniforms;
       P.uPhase.value = mod(S.wind, w.T) / w.T; P.uRot.value = mod(S.wind * omega(0.2), TAU); P.uAmt.value = a; P.uCamS.value.set(...cu).multiplyScalar(d / R); P.uCol.value.set(0.62, 0.80, 1.0, 0.10 * Math.max(0.15, Math.min(1.5, mode === 0 ? o.coronaGain : 0.8))); });
     { // photons
-      const m = sets.photon; m.visible = cut > 0 && o.photons > 0; if (m.visible) { m.matrix.set(...[0, 1, 2].flatMap(i => [AX.X[i] * R, AX.Y[i] * R, AX.Z[i] * R, -cam[i]]), 0, 0, 0, 1); m.matrixWorldNeedsUpdate = true;
-        const A = cutPhi + cut, Bb = cutPhi - cut, P = m.material.uniforms; P.uFaceA.value.set(Math.cos(A), Math.sin(A), 0); P.uFaceB.value.set(Math.cos(Bb), Math.sin(Bb), 0); P.uNA.value.set(Math.sin(A), -Math.cos(A), 0); P.uNB.value.set(-Math.sin(Bb), Math.cos(Bb), 0); P.uGain.value = o.photons * o.sunGain; } }
+      const m = sets.photon; m.visible = cut > 0 && deep < 0.72 && o.photons > 0; if (m.visible) { m.matrix.set(...[0, 1, 2].flatMap(i => [AX.X[i] * R, AX.Y[i] * R, AX.Z[i] * R, -cam[i]]), 0, 0, 0, 1); m.matrixWorldNeedsUpdate = true;
+        const A = cutPhi + cut, Bb = cutPhi - cut, P = m.material.uniforms; P.uFaceA.value.set(Math.cos(A), Math.sin(A), 0); P.uFaceB.value.set(Math.cos(Bb), Math.sin(Bb), 0); P.uNA.value.set(Math.sin(A), -Math.cos(A), 0); P.uNB.value.set(-Math.sin(Bb), Math.cos(Bb), 0); P.uDeep.value = deep; P.uGain.value = o.photons * o.sunGain * Math.min(1, (0.72 - deep) / 0.2); } }
   }
   return { object3D, update, state, dispose() { built?.forEach(m => { m.geometry.dispose(); m.material.dispose(); }); [tLines, tFall, tTracks, windNear.t].forEach(t => t.dispose()); } };
 }

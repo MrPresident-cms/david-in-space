@@ -17,12 +17,14 @@ export const NEAR = {
   side: 205, area: 41881, boom: 144.957,      // m, m2 in the light (the open middle of 12 m is left out), m
   dry: 12.5e3, massLaunch: 15.0e3, argon: 0.62e3, thrust: 9, engines: 60, atWork: 44,   // kg (at launch with 15% spare weight and argon), N
   dist: 1.5e9,               // m from Earth, towards the Sun
-  sun: 57.0e6, cells: 10.5e6, used: 9.0e6, light: 3.63e6, grid: 0.5e6,      // W, new film. 85% of the power is used, so that the lasers stay cool enough
+  sun: 57.0e6, cells: 10.5e6, used: 9.0e6, light: 3.63e6, grid: 0.096e6,      // W, new film. 85% of the power is used, so that the lasers stay cool enough
   brake: [8, 13], arrive: [36, 50],           // days of push, day of arrival
   first: 24, cloud: 5000, covers: 22e3,      // collectors; m behind it where it still hides the whole Sun
 };
-// Sunlight to wall socket for this collector. Same sum as data/laserlink.json.
-export const NEAR_CHAIN = [['Film that makes power', 0.925], ['Solar cells', 0.20], ['Part that works, so that the lasers stay cool', 0.85], ['Electronics on board', 0.90], ['Small lasers on the film', 0.60], ['Glass threads that gather the light', 0.91], ['Glass fibres to the frame', 0.97], ['19 lasers in the frame', 0.85], ['Light that lands on the relay', 0.75], ['Relay: light to electricity', 0.50], ['Relay: electricity to microwaves', 0.60], ['Way down through the air', 0.82], ['Ground station to the grid', 0.74]];
+// Sunlight to wall socket for this collector, new, in the best hour. Collector: data/laserlink.json. Relay of 616 m and half field: relay/chain.py. Before 23 December 2026 we wrote 0.87% (0.5 MW).
+export const NEAR_CHAIN = [['Film that makes power', 0.925], ['Solar cells', 0.20], ['Part that works, so that the lasers stay cool', 0.85], ['Electronics on board', 0.90], ['Small lasers on the film', 0.60], ['Glass threads that gather the light', 0.91], ['Glass fibres to the frame', 0.97], ['19 lasers in the frame', 0.85], ['Light that lands on the relay', 0.645], ['Relay: weak laser light to electricity', 0.213], ['Relay: electricity to microwaves', 0.63], ['Way down through the air', 0.815], ['Part that falls on the half field', 0.735], ['Ground station to the grid', 0.509]];
+// The first relay (3 x 3 panels) with 24 collectors and the half field, W. Most of it comes from the relay's own solar cells.
+export const RELAY = { best: 11.6e6, mean: 8.7e6, lasers: 0.20, side: 616, land: 16.4 };
 
 // Our first plan (700 m), kept for the arc and the pages of the first plan. One collector, the "Leaf".
 export const LEAF = {

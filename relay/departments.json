@@ -1,0 +1,1305 @@
+{
+ "relayParts": [
+  [
+   "Clear lacquer, slightly conducting skin",
+   "0.010 thick",
+   "Clear polyimide with silicon in it, CORIN class",
+   "42,025 m²",
+   "378,225 m²",
+   630,
+   "tested on the ground",
+   "CORIN XLS film by NeXolve, sold 0.0025 to 0.025 mm thick, up to 1,524 mm wide",
+   "CORIN XLS Polyimide, NeXolve",
+   "https://www.knowde.com/stores/nexolve/products/corin-xls-polyimide"
+  ],
+  [
+   "Solar cell",
+   "0.0036 thick",
+   "CIGS class, tuned to take laser light too",
+   "42,025 m²",
+   "378,225 m²",
+   933,
+   "must be invented",
+   "Rollable CIGS panels by Ascent Solar, 500 to 600 W for each kg. Ours needs about 3,700 with its film and lacquer",
+   "Ascent Solar, Semiconductor Today, August 2026",
+   "https://semiconductor-today.com/news_items/2026/aug/ascent-solar-050826.shtml"
+  ],
+  [
+   "Film that carries the cell",
+   "0.0125 thick",
+   "Polyimide, Kapton class",
+   "42,025 m²",
+   "378,225 m²",
+   748,
+   "flies today",
+   "Kapton by DuPont",
+   "DuPont Kapton, summary of properties",
+   "https://static.elitesecurity.org/uploads/4/0/4056124/DEC-Kapton-summary-of-properties.pdf"
+  ],
+  [
+   "Front antennas",
+   "24 x 24 each, 0.004 thick, one every 30",
+   "Aluminium on the film",
+   "47 million",
+   "420 million",
+   408,
+   "flies today",
+   "Metal coated film flies on many craft. An antenna sheet of this kind was only measured on the ground, by Caltech",
+   "Caltech array, 1,000 g/m²",
+   "https://authors.library.caltech.edu/records/aprqe-vd583"
+  ],
+  [
+   "Thin ribs in the two gaps",
+   "2 x 1 high, one line every 30, two gaps of 1.0",
+   "Glass or quartz fibre with a metal coat",
+   "2 gaps of 42,025 m²",
+   "18 gaps of 42,025 m²",
+   336,
+   "tested on the ground",
+   "Springs in the light tiles of Caltech",
+   "Caltech tile, 1,500 g/m²",
+   "https://chic.caltech.edu/publication/a-lightweight-tile-structure-integrating-photovoltaic-conversion-and-rf-power-transfer-for-space-solar-power-applications/"
+  ],
+  [
+   "Middle foil",
+   "0.0155 thick",
+   "Polyimide with aluminium on both sides",
+   "42,025 m²",
+   "378,225 m²",
+   1353,
+   "flies today",
+   "Metal coated Kapton",
+   "DuPont Kapton, summary of properties",
+   "https://static.elitesecurity.org/uploads/4/0/4056124/DEC-Kapton-summary-of-properties.pdf"
+  ],
+  [
+   "Wires, glue and seams",
+   "wires 0.009 thick, glue 0.004",
+   "Copper, space glue",
+   "42,025 m²",
+   "378,225 m²",
+   643,
+   "flies today",
+   "Normal parts of solar wings. No maker looked up",
+   "No page opened",
+   ""
+  ],
+  [
+   "Graphite discs under the chips",
+   "30 wide, 0.025 thick",
+   "Graphite sheet",
+   "11.7 million",
+   "105 million",
+   412,
+   "flies today",
+   "Graphite sheet as in phones and satellites. From memory",
+   "No page opened",
+   ""
+  ],
+  [
+   "Chips: one amplifier and one control chip for each tile",
+   "about 5 x 5 x 0.3",
+   "Gallium nitride and silicon",
+   "23 million",
+   "210 million",
+   1168,
+   "must be invented",
+   "Amplifier chips for 5 to 6 GHz are sold, but for 7 W and more. Ours give 0.6 W and weigh 0.1 g a tile with small parts",
+   "GaN amplifiers at 5.8 GHz, IEICE",
+   "https://global.ieice.org/en_transactions/electronics/10.1587/transele.2024MMI0004/_pdf"
+  ],
+  [
+   "Back antennas",
+   "24 x 24 each, 0.004 thick, one every 30",
+   "Aluminium on the film",
+   "47 million",
+   "420 million",
+   294,
+   "flies today",
+   "As the front antennas",
+   "Caltech array, 1,000 g/m²",
+   "https://authors.library.caltech.edu/records/aprqe-vd583"
+  ],
+  [
+   "Back film",
+   "0.025 thick",
+   "Dark polyimide, gives heat away",
+   "42,025 m²",
+   "378,225 m²",
+   1492,
+   "flies today",
+   "Black Kapton",
+   "DuPont Kapton, summary of properties",
+   "https://static.elitesecurity.org/uploads/4/0/4056124/DEC-Kapton-summary-of-properties.pdf"
+  ],
+  [
+   "Carbon tapes, cross ribs, boom lines",
+   "tapes 10 x 0.1, ribs 30 x 2,500, boom lines 10 x 0.3",
+   "Carbon fibre, M55J class",
+   "33.5 km of tape, 6,700 ribs",
+   "300 km of tape, 60,000 ribs",
+   180,
+   "tested on the ground",
+   "M55J carbon fibre by Toray. It hardly changes length in the cold",
+   "Designing for dimensional stability in space",
+   "https://compositesworld.com/articles/designing-for-dimensional-stability-in-space"
+  ],
+  [
+   "Booms",
+   "145,000 long, 440 x 390, wall 0.5, flat 698",
+   "Two carbon half shells, glued",
+   "4",
+   "36",
+   681,
+   "must be invented",
+   "Opterus has an oven for booms of 38 m. DLR built 14 m",
+   "Opterus installs 140-foot oven",
+   "https://www.compositesworld.com/news/opterus-installs-140-foot-composite-curing-oven-for-large-solar-arrays"
+  ],
+  [
+   "Boom drives with root screw",
+   "coil 760 wide on a hub of 600",
+   "Aluminium, steel, motors",
+   "4",
+   "36",
+   180,
+   "tested on the ground",
+   "The boom machine of DLR, much smaller. The screw that trims two ways is new",
+   "DLR, lightweight deployable booms",
+   "https://scispace.com/pdf/lightweight-deployable-booms-design-manufacture-verification-3mngcu5x3w.pdf"
+  ],
+  [
+   "Silver roofs on the booms",
+   "900 wide, both faces",
+   "Plastic film with silver",
+   "1,160 m of film",
+   "10,440 m of film",
+   21,
+   "flies today",
+   "Silver heat film for satellites. From memory",
+   "No page opened",
+   ""
+  ],
+  [
+   "Springs and rings on the booms",
+   "spring travel 100, a ring every 10,000",
+   "Steel, aluminium, slide plastic",
+   "312 springs, 56 rings",
+   "2,808 springs, 504 rings",
+   19,
+   "flies today",
+   "The springs fly today. A ring that rides out on a growing boom is new",
+   "No page opened",
+   ""
+  ],
+  [
+   "Corner heads",
+   "300 x 300 x 120",
+   "Aluminium 7075",
+   "4",
+   "36",
+   9,
+   "must be invented",
+   "None known. The MEV craft join stiff satellites, not soft sheets",
+   "MEV success, NASASpaceflight",
+   "https://www.nasaspaceflight.com/2021/05/mev-success-ng-future-servicing/"
+  ],
+  [
+   "Hooks and soft cable springs",
+   "three hooks of 50 N in each head",
+   "Steel",
+   "12 hooks",
+   "108 hooks",
+   3,
+   "must be invented",
+   "Small hooks fly on many craft. This set is new",
+   "No page opened",
+   ""
+  ],
+  [
+   "Ropes with winches",
+   "rope 2 thick, 6,000 long, slips at 2 N",
+   "Vectran by Kuraray",
+   "4",
+   "36",
+   3,
+   "tested on the ground",
+   "Vectran rope is sold and was tested by NASA. A rope between two satellites is new",
+   "NASA tests of Vectran",
+   "https://ntrs.nasa.gov/api/citations/20050040773/downloads/20050040773.pdf"
+  ],
+  [
+   "Plugs",
+   "24 pins, data and 500 W",
+   "Copper, gold, plastic",
+   "4",
+   "36",
+   1,
+   "must be invented",
+   "In 2007 Orbital Express moved a battery and fuel between two craft",
+   "Orbital Express, Boeing",
+   "https://boeing.mediaroom.com/2007-04-17-Boeing-Orbital-Express-Conducts-First-Autonomous-Spacecraft-to-Spacecraft-Fluid-and-Component-Transfer?asPDF=1"
+  ],
+  [
+   "Core body",
+   "1,600 wide, about 2,500 tall, in an opening of 12,000",
+   "Aluminium",
+   "1",
+   "9",
+   500,
+   "flies today",
+   "Normal satellite body",
+   "No page opened",
+   ""
+  ],
+  [
+   "Strip spools",
+   "1,710 wide, 2,500 tall when full",
+   "Carbon tube, aluminium wheels",
+   "4",
+   "36",
+   400,
+   "must be invented",
+   "iROSA wings by Redwire roll out 19 m. Ours roll out up to 205 m",
+   "New solar arrays for the space station, Space.com",
+   "https://www.space.com/space-station-new-solar-arrays"
+  ],
+  [
+   "Small electric engines",
+   "class 0.2 N, number not decided, eight are drawn",
+   "Bought ready",
+   "8",
+   "72",
+   360,
+   "flies today",
+   "Argon engines fly on Starlink (from memory). K2 Space tested a 20 kW engine with krypton",
+   "K2 hotfire, Payload",
+   "https://payloadspace.com/k2-hotfire-paves-a-path-to-multi-orbit-missions"
+  ],
+  [
+   "Argon bottles, with 407 kg of argon",
+   "about 740 across inside for 290 bar",
+   "Carbon fibre over thin metal, 208 litres each",
+   "4",
+   "36",
+   488,
+   "sold today",
+   "ARDE bottle 4929 by L3Harris: 52 litres, 290 bar, 10.2 kg",
+   "ARDE COPV 4929 spec sheet",
+   "https://www.l3harris.com/sites/default/files/2024-10/arde-copv-part-4929-spec-sheet.pdf"
+  ],
+  [
+   "Computers",
+   "one box, about 400 x 300 x 200",
+   "Radiation hard electronics",
+   "2, one is spare",
+   "18",
+   40,
+   "flies today",
+   "Any maker of satellite computers. Not looked up",
+   "No page opened",
+   ""
+  ],
+  [
+   "Star cameras and Sun sensors",
+   "about 170 x 170 x 300",
+   "Bought ready",
+   "2 and 1",
+   "18 and 9",
+   10,
+   "sold today",
+   "Rocket Lab ST-HP, made for low orbits and beyond",
+   "Rocket Lab star tracker, Military Aerospace",
+   "https://www.militaryaerospace.com/sensors/product/55375858/rocket-lab-introduces-radiation-hardened-star-tracker-for-high-precision-spacecraft-pointing"
+  ],
+  [
+   "Radio dish and guide signal receiver",
+   "dish 660 wide",
+   "Aluminium or carbon",
+   "1",
+   "9",
+   40,
+   "flies today",
+   "Satellite radio is bought. The guide receiver for all tiles is new",
+   "No page opened",
+   ""
+  ],
+  [
+   "Battery",
+   "2 kW for 80 minutes",
+   "Lithium ion, 150 Wh/kg",
+   "1",
+   "9",
+   30,
+   "flies today",
+   "Normal satellite battery",
+   "No page opened",
+   ""
+  ],
+  [
+   "Cables, valves, heaters, port for new argon",
+   "port not drawn yet",
+   "Mixed",
+   "1 set",
+   "9 sets",
+   120,
+   "must be invented",
+   "The RAFTI port of Orbit Fab costs US$30,000 and is made for liquid fuel, not for argon",
+   "Orbit Fab port, TechCrunch",
+   "https://techcrunch.com/2024/03/29/orbit-fab-unveils-30k-port-to-refuel-satellites"
+  ],
+  [
+   "Holder in the rocket",
+   "packed panel 5,840 wide in a cone of 8,700",
+   "Aluminium or carbon ring with release band",
+   "1",
+   "9",
+   300,
+   "flies today",
+   "Release rings by Beyond Gravity, up to 3,100 mm wide, over 1,000 releases",
+   "Payload adapters, Beyond Gravity, June 2026",
+   "https://www.beyondgravity.com/sites/default/files/media_document/2026-06/Payload_Adapters_and_Separation_Systems.pdf"
+  ],
+  [
+   "Reserve, 15%",
+   "",
+   "For all that we forgot",
+   "1",
+   "9",
+   1770,
+   "",
+   "New craft always get heavier while they are made. The weight is a rule, not a part",
+   "relay/assembly.md",
+   ""
+  ],
+  [
+   "Helper ball",
+   "360 across, about 16 kg",
+   "Bought parts, cold gas",
+   "none",
+   "2 for the whole plate",
+   0,
+   "must be invented",
+   "AERCam Sprint, a flying camera ball of NASA. It never carried a rope",
+   "AERCam Sprint, Wikipedia",
+   "https://en.wikipedia.org/wiki/AERCam_Sprint"
+  ]
+ ],
+ "fieldParts": [
+  [
+   "Posts",
+   "front 100 x 50 x 15 x 2, 4,000 long; back 120 x 60 x 20 x 2, 6,259 long; 2,000 in the ground",
+   "Steel S350 with zinc",
+   "1 (half of each pair)",
+   "1,111,000",
+   22.0,
+   "sold today",
+   "Driven steel posts for solar fields, for example Schletter",
+   "Schletter, open area systems",
+   "https://schletter-group.com/open-area-systems/?lang=en"
+  ],
+  [
+   "Braces",
+   "100 x 50 x 15 x 1.5, 3,600 long",
+   "Steel with zinc",
+   "half",
+   "555,500",
+   5.1,
+   "sold today",
+   "As the posts",
+   "Schletter, open area systems",
+   "https://schletter-group.com/open-area-systems/?lang=en"
+  ],
+  [
+   "Rafters",
+   "100 x 50 x 15 x 2, 3,100 long",
+   "Steel with zinc",
+   "half",
+   "555,500",
+   5.9,
+   "sold today",
+   "As the posts",
+   "Schletter, open area systems",
+   "https://schletter-group.com/open-area-systems/?lang=en"
+  ],
+  [
+   "Purlins",
+   "6,048 long, 120 or 100 high",
+   "Steel with zinc",
+   "1.5",
+   "1,666,500",
+   20.8,
+   "sold today",
+   "As the posts",
+   "Schletter, open area systems",
+   "https://schletter-group.com/open-area-systems/?lang=en"
+  ],
+  [
+   "Cross struts",
+   "3,000 long, 0.8 kg/m",
+   "Steel with zinc",
+   "3",
+   "3,333,000",
+   7.6,
+   "sold today",
+   "As the posts",
+   "Schletter, open area systems",
+   "https://schletter-group.com/open-area-systems/?lang=en"
+  ],
+  [
+   "Wire mat behind the net",
+   "3,024 x 3,024, wire 0.4 every 4",
+   "Welded steel wire with zinc",
+   "1",
+   "1,111,000",
+   3.4,
+   "sold today",
+   "Welded wire mesh, this size made to order",
+   "No page opened",
+   ""
+  ],
+  [
+   "Antenna net",
+   "3,024 x 3,024, strips 4 and 5 wide, 13 in front of the mat",
+   "Aluminium 0.009 on polyester 0.125",
+   "1, with 7,056 small antennas",
+   "1.11 million, with 7.8 billion antennas",
+   0.4,
+   "must be invented",
+   "Radio labels by Avery Dennison are made in a similar way, on rolls. No net like this exists",
+   "AD Web U9 Pure, Avery Dennison",
+   "https://rfid.averydennison.com/en/home/product-finder/web-u9-pure.html"
+  ],
+  [
+   "Diodes",
+   "under 1 x 1",
+   "Gallium arsenide, class MA4E1317",
+   "441",
+   "490 million",
+   0,
+   "sold today",
+   "MACOM MA4E1317, 3.86 euro each for 1,000. We need 0.04 euro",
+   "MA4E1317 at DigiKey",
+   "https://www.digikey.de/en/products/detail/macom-technology-solutions/MA4E1317/4429528"
+  ],
+  [
+   "Plugs, wires, small parts",
+   "solar plugs, cable for 1,500 V",
+   "Copper, plastic",
+   "1 set",
+   "1,111,000 sets, 69,438 rows of 16",
+   0.9,
+   "sold today",
+   "Solar cables and plugs, many makers",
+   "No page opened",
+   ""
+  ],
+  [
+   "Inverters",
+   "125 kW box, 1,500 V class",
+   "Bought ready",
+   "0.0002",
+   "193, one for each block",
+   null,
+   "sold today",
+   "Sungrow SG125HV",
+   "Sungrow's 1500VDC SG125HV, PV Tech",
+   "https://www.pv-tech.org/sungrows-1500vdc-sg125hv-string-inverter-enables-5mw-pv-power-block-designs"
+  ],
+  [
+   "Transformers",
+   "to 20 kV; two more of 20 MVA to 110 kV",
+   "Bought ready",
+   "none",
+   "about 48, and 2 large ones",
+   null,
+   "sold today",
+   "As in any solar field",
+   "No page opened",
+   ""
+  ],
+  [
+   "Guide station",
+   "two dishes of 3,700, 30,000 apart, masts 6,000",
+   "Aluminium dish, steel mast, hut",
+   "none",
+   "1, one dish is spare",
+   null,
+   "sold today",
+   "3.7 m ground dishes by Norsat. The guide signal itself is new",
+   "3.7 m C-band antenna, Norsat",
+   "https://www.norsat.com/products/custom-es-100061"
+  ],
+  [
+   "Battery boxes",
+   "6,058 x 2,438 x 2,896, about 5 MWh",
+   "Lithium ion",
+   "none",
+   "4, together 19 MWh",
+   null,
+   "sold today",
+   "Grid battery boxes, many makers",
+   "Battery prices 2026, Energy-Storage.news",
+   "https://www.energy-storage.news/global-energy-storage-cost-reductions-slow-sharply-in-2026-as-lithium-ion-prices-rise-bnef/"
+  ],
+  [
+   "Fence with gates that stop the beam",
+   "17,090,000 long, 50 m outside the net",
+   "Steel wire and posts",
+   "none",
+   "17.1 km",
+   null,
+   "sold today",
+   "Normal fence. The switch in the gate is made to order",
+   "No page opened",
+   ""
+  ],
+  [
+   "Control house",
+   "30,000 x 12,000 x 4,500",
+   "Normal building",
+   "none",
+   "1, for three people at work",
+   null,
+   "sold today",
+   "Any builder",
+   "No page opened",
+   ""
+  ]
+ ],
+ "money": [
+  [
+   "Development, before the first panel",
+   400,
+   1300,
+   4000,
+   "Tile, small film satellite and test panels of 20 and 49 m: US$110 to 710 million, from small.md. The rest is for a boom of 145 m on the ground, the first strips of sheet and a hall to make them. G"
+  ],
+  [
+   "First panel, on the ground and tested (inside the next line, not added)",
+   87,
+   266,
+   721,
+   "Sheet 8,417 kg at US$5,000, 15,000 and 40,000 a kg. Frame and core 1,997 kg at 5,000, 10,000 and 20,000. Engines, bottles and computers 681 kg at 20,000, 50,000 and 100,000. Holder like the frame. Putting together and testing 30, 45 and 60% on top. The prices for a kg of frame, engines and computers are close to the collector plan, the one for the sheet is ours. G"
+  ],
+  [
+   "Nine panels, the first one counted",
+   568,
+   1738,
+   4710,
+   "Each time the number doubles, the price of a copy falls by 15%, as in the collector plan. The 2nd costs 85% of the first, the 4th 72%, the 9th 60%. Together that is 6.53 times the first. Not proved by anybody for such a thing. C from G"
+  ],
+  [
+   "Nine rockets",
+   612,
+   990,
+   1350,
+   "68, 110 or 150 for each flight. 68 is a public figure for the small New Glenn. A Falcon Heavy has a list price of 97. No price is known for the New Glenn 9x4 that we need. G"
+  ],
+  [
+   "Joining gear and two helper balls",
+   20,
+   60,
+   150,
+   "The ropes and hooks are inside the panels. This is for the balls, a test hall and the training. G"
+  ],
+  [
+   "New argon for ten years",
+   324,
+   600,
+   1590,
+   "Three visits of 2.65 t each, 7.95 t. Low and middle: one tank craft at 40 or 90, plus its rocket. High: the price of Orbit Fab from 2022, US$20 million for up to 100 kg of fuel in high orbit. Low and middle G, high C from D"
+  ],
+  [
+   "Control room for the craft, ten years",
+   20,
+   50,
+   120,
+   "15 to 40 people in shifts. The software is free. G"
+  ],
+  [
+   "One spare panel with its rocket",
+   119,
+   265,
+   570,
+   "The 10th copy costs 58% of the first. We take a spare and no insurance. Insurance for the launch and the first year costs about 5 to 12% of the value (D). C from G"
+  ],
+  [
+   "Reserve for the relay",
+   413,
+   1501,
+   4996,
+   "20, 30 and 40%. The collector plan has 20 and 40. G"
+  ],
+  [
+   "Relay alone, ten years",
+   2476,
+   6504,
+   17486,
+   "Sum of the lines above. C from G"
+  ],
+  [
+   "Field on the ground, half size, with battery",
+   260,
+   371,
+   640,
+   "319 million euro from ground.md, at 0.86 euro for a dollar. Low: 30% less. High: diodes at 0.40 euro and a net twice as dear. With the diode price of a shop today the diodes alone would cost US$2,200 million. C from G"
+  ],
+  [
+   "Upkeep of the field, ten years",
+   37,
+   55,
+   160,
+   "1% of the price each year, 1.5% and 2.5%. G"
+  ],
+  [
+   "Reserve for the field",
+   59,
+   128,
+   320,
+   "20, 30 and 40%. G"
+  ],
+  [
+   "Relay with field, ten years",
+   2832,
+   7058,
+   18606,
+   "Sum of \"Relay alone\" and the three field lines. Money of 2026, no interest, no inflation. The collectors are not in it. No maker has been asked. C from G"
+  ],
+  [
+   "To compare: power sold in ten years (not in the sum)",
+   36,
+   54,
+   72,
+   "76 GWh a year at US$48 to 95 for each MWh is US$3.6 to 7.2 million a year, before the film gets old. 24 collectors give one fifth of this power. So each MWh would cost about US$3,700 to 24,500, in the middle 9,300. The middle sum is about 100 to 200 times what the power sells for. C"
+  ],
+  [
+   "Check: one panel at prices of real antennas in orbit (not in the sum)",
+   49,
+   null,
+   4100,
+   "A BlueBird satellite costs US$21 to 23 million with its launch (D), weighs 6,100 kg and has 223 m² (D). By weight our panel would cost US$49 million. By area it would cost US$4,100 million. Our sheet is much lighter for each m² than anything on sale, so nobody can say which one is right. C from D"
+  ]
+ ],
+ "people": [
+  [
+   "Leaders and whole-system engineers",
+   25,
+   "about 20 years, from the first small steps",
+   "They keep one set of numbers, one weight list and one time plan"
+  ],
+  [
+   "Sheet and solar cells",
+   80,
+   "about 12 years",
+   "They make the layers, roll them, and test 1,400 cold rounds"
+  ],
+  [
+   "Chips and antennas",
+   60,
+   "about 12 years",
+   "They make each tile light and keep the common beat of all tiles"
+  ],
+  [
+   "Booms, core and springs",
+   45,
+   "about 10 years",
+   "They build the boom of 145 m and prove that it comes out straight"
+  ],
+  [
+   "Engines, argon, electricity, heat",
+   40,
+   "about 10 years",
+   "They buy engines and bottles, and join them to the panel"
+  ],
+  [
+   "Joining and robots",
+   35,
+   "about 8 years",
+   "Ropes, hooks, helper ball, refuelling, changing a panel"
+  ],
+  [
+   "Software and control",
+   40,
+   "about 12 years",
+   "Control room, practice craft, tile map, stop chain"
+  ],
+  [
+   "Safety checkers",
+   20,
+   "the whole time",
+   "They look for danger and can say no. They do not work for the people who are in a hurry"
+  ],
+  [
+   "Permits, law, neighbours",
+   12,
+   "from year 1 to the end",
+   "Place in the sky, radio, land, talks with the villages"
+  ],
+  [
+   "Workshop for nine panels",
+   140,
+   "about 3 years",
+   "One panel every two months, and testing"
+  ],
+  [
+   "Building half a field",
+   300,
+   "about 3 years",
+   "1.1 million modules, about 1.4 hours of work for each"
+  ],
+  [
+   "Running it",
+   40,
+   "ten years, in shifts",
+   "Three people at work at any hour at the field, two or three for the craft, plus repair, sheep fences and grass"
+  ],
+  [
+   "Basis",
+   "",
+   "",
+   "All numbers are our guess. Only the builders of the field are a sum: 6 euro of work for each m² of net is 61 million euro, at 40 euro an hour that is 1.5 million hours, or about 900 work years. Not all groups are busy at the same time. At the peak it is about 400 people for the craft and 300 on the field. For one collector we guessed 118."
+  ]
+ ],
+ "time": [
+  [
+   "Table model, Sun to a small lamp",
+   "year 1",
+   "three weekends",
+   "The lamp blinks for 30 minutes and stops when the light is blocked"
+  ],
+  [
+   "Asking for permits: place in the sky, radio, land",
+   "year 1",
+   "many years, to the end",
+   "A clear yes for a plate that swings 3.9 degrees each way. Without it we do not fly the first large panel"
+  ],
+  [
+   "One real tile, 100 mm",
+   "year 1",
+   "9 to 15 months",
+   "50 W of microwaves for each kg, also after ten hot and cold rounds"
+  ],
+  [
+   "Small film satellite, 7 x 7 m",
+   "year 3",
+   "3 to 4 years",
+   "The film opens, and its own cells feed one tile that we hear on three passes"
+  ],
+  [
+   "Large pieces on the ground: a boom of 40 m, then 145 m, a strip of 205 m",
+   "year 3",
+   "about 6 years",
+   "The boom tip is less than 1.1 m off after 90 days in the roll. The sheet weighs 200 g/m² and lives through 1,400 cold rounds"
+  ],
+  [
+   "Test panel of 20 m in a low orbit",
+   "year 7",
+   "about 3 years",
+   "It lights a small lamp on the ground, and all tiles keep one beat"
+  ],
+  [
+   "Test panel of 49 m",
+   "year 10",
+   "about 4 years",
+   "Many strips come out side by side. The boom of 35 m stays straight"
+  ],
+  [
+   "Test field of 100 x 100 m on the ground",
+   "year 11",
+   "about 2 years",
+   "The net keeps half of a wave of 0.3 to 4 W/m², dry, wet and with ice. The diode costs a few cents"
+  ],
+  [
+   "First panel of 205 m, 36,000 km up",
+   "year 14",
+   "about 5 years, with 6 months of tests in orbit",
+   "It opens, stays below 125 °C on the lit side, turns by a quarter and goes dark without the guide signal"
+  ],
+  [
+   "Second panel, first joining",
+   "year 19",
+   "6 months after the first one opened",
+   "Two soft sheets meet at 2 mm a second and hold through one season of shadows"
+  ],
+  [
+   "Four panels, 2 x 2",
+   "year 20",
+   "4 months, a flight every 2 months",
+   "The bend stays small in the turn. New argon flows in orbit"
+  ],
+  [
+   "Half of the field",
+   "year 19, first blocks. The rest after 2 x 2 works",
+   "about 3 years",
+   "People outside the fence get less than 1 W/m². The stop works by wire"
+  ],
+  [
+   "Full plate, 3 x 3",
+   "year 21",
+   "10 months after 2 x 2",
+   "All of the above. Full power with the field in about year 22"
+  ],
+  [
+   "Basis",
+   "",
+   "",
+   "These years are our guess. Only the 20 months from the first to the ninth panel come from assembly.md, and they are a guess too. Such plans are nearly always late. After each step people can stop."
+  ]
+ ],
+ "risks": [
+  [
+   "The sheet is too heavy or dies early",
+   "very likely",
+   "ends the project",
+   "One panel is flown alone first. Small tiles are tested before anything else",
+   "200 g/m² has never been made. The best tile with cells that was measured weighs 1,500. It must live through about 80 cold shocks a year"
+  ],
+  [
+   "The boom of 145 m comes out crooked or weak",
+   "likely",
+   "that panel is lost",
+   "90 days in the roll at most, a screw at each boom root, a silver roof",
+   "The longest that a maker names is 38 m. If the shell goes flat in the roll, only 1.1 times the needed strength is left"
+  ],
+  [
+   "The film does not open",
+   "middle",
+   "that panel is lost",
+   "Loose strips on four spools. No glued folds",
+   "Nobody has rolled out 156 strips together. There is no way to repair it"
+  ],
+  [
+   "Two panels hit each other",
+   "middle",
+   "two panels are lost",
+   "2 mm a second, ropes, a winch that slips at 2 N, a way back until the last 0.27 m",
+   "The boom tips may be 1.1 m off, the ropes allow 0.15 m. Joining the third side was never simulated"
+  ],
+  [
+   "No rocket for 14 t",
+   "middle",
+   "years of waiting",
+   "The panel weighs 13.6 t with its reserve",
+   "The New Glenn 9x4 has not flown and has no date. By our sum a Falcon Heavy is too weak"
+  ],
+  [
+   "No permit for the place",
+   "likely",
+   "no start",
+   "The ring leans by 3 degrees and stays away from the lane of others on most days",
+   "The plate swings 3.9 degrees to each side. Normal is 0.1. We know of no such permit"
+  ],
+  [
+   "New argon does not come",
+   "middle",
+   "the beam is lost after 3 years",
+   "Argon for 3 years on board. A closed bottle for the end",
+   "We know of nobody who has moved argon between two craft. At the only public price it costs US$1,590 million in ten years"
+  ],
+  [
+   "Someone gets more microwaves than allowed",
+   "unlikely",
+   "very bad for people and for trust",
+   "4 W/m² in the middle, 10 is the public limit. Fence, gates and a beam that spreads out without the guide signal",
+   "People with a pacemaker stay outside until a doctor says yes. Wave throwback of 16 W/m² in small spots was only calculated"
+  ],
+  [
+   "The diodes stay dear or break in a storm",
+   "likely",
+   "at the shop price the field is more than seven times dearer",
+   "One diode for 16 antennas. The cells work in small groups",
+   "A shop asks 3.86 euro, we need 0.04. About 41 lightning strikes a year hit half a field (guess)"
+  ],
+  [
+   "The common beat of 105 million tiles fails",
+   "middle",
+   "no beam, only a weak glow of radio",
+   "Each tile corrects itself with the guide signal. Dead tiles do not matter",
+   "Shown with a few antennas in orbit, never with millions"
+  ],
+  [
+   "The dead plate swings through the lane of others",
+   "unlikely",
+   "bad for all satellites up there",
+   "80 kg of argon for the end. Later a push by sunlight",
+   "If it can not turn any more, it crosses the lane twice a day for 40 years and more"
+  ],
+  [
+   "Nobody pays",
+   "very likely",
+   "the project stops on paper",
+   "Small steps, each one useful alone",
+   "The power sold in ten years pays about 1% of the cost. Solar panels do the same work for about 46 million euro"
+  ]
+ ],
+ "suppliers": [
+  [
+   "Rollable solar cells",
+   "Ascent Solar (USA)",
+   "About 7 times too heavy: 500 to 600 W for each kg, we need about 3,700. They are not made for laser light",
+   "Ascent Solar, Semiconductor Today, August 2026",
+   "https://semiconductor-today.com/news_items/2026/aug/ascent-solar-050826.shtml"
+  ],
+  [
+   "Best space cells of today",
+   "Rocket Lab, former SolAero (USA); AZUR SPACE (Germany)",
+   "Sold today. With glass they weigh three times our whole sheet",
+   "IMM Alpha data sheet",
+   "https://rocketlabcorp.com/assets/Uploads/RL-SolAero-Data-Sheet-IMM-Alpha.pdf"
+  ],
+  [
+   "Clear film against oxygen and light",
+   "NeXolve (USA)",
+   "Near. The film is sold in our thickness. The conducting skin is missing",
+   "CORIN XLS Polyimide",
+   "https://www.knowde.com/stores/nexolve/products/corin-xls-polyimide"
+  ],
+  [
+   "Tiles that take light and send microwaves",
+   "Caltech (USA), Naval Research Laboratory (USA)",
+   "7 to 110 times too heavy, and only small pieces",
+   "Caltech tile, 1,500 g/m²",
+   "https://chic.caltech.edu/publication/a-lightweight-tile-structure-integrating-photovoltaic-conversion-and-rf-power-transfer-for-space-solar-power-applications/"
+  ],
+  [
+   "A whole small power satellite",
+   "Japan Space Systems, project OHISAMA",
+   "A test craft of about 180 kg, being put together now. Ours is 9 times 13.6 t",
+   "OHISAMA, IAC 2026",
+   "https://iafastro.directory/iac/paper/id/108811/abstract-pdf/IAC-26,C3,1,2,x108811.brief.pdf"
+  ],
+  [
+   "Very large flat antennas",
+   "AST SpaceMobile (USA)",
+   "223 m² flies. Our plate has 378,000 m². Theirs has thick, stiff plates",
+   "BlueBird 6 unfolds, Via Satellite",
+   "https://www.satellitetoday.com/connectivity/2026/02/11/ast-spacemobiles-bluebird-6-array-successfully-unfolds-in-leo/"
+  ],
+  [
+   "Rolled carbon booms",
+   "Opterus (USA), DLR (Germany), Redwire (USA)",
+   "38 m can be made, we need 145 m, so 4 times longer",
+   "Opterus installs 140-foot oven",
+   "https://www.compositesworld.com/news/opterus-installs-140-foot-composite-curing-oven-for-large-solar-arrays"
+  ],
+  [
+   "Solar wings that roll out",
+   "Redwire with Boeing (USA)",
+   "19 x 6 m, flies. Six cost US$103 million as a contract. At that price for each m² one of our panels costs US$6.3 billion",
+   "New solar arrays for the space station, Space.com",
+   "https://www.space.com/space-station-new-solar-arrays"
+  ],
+  [
+   "Electric engines",
+   "K2 Space, SpaceX and others (USA)",
+   "Near. Argon engines fly on Starlink, but we found none for sale with a price",
+   "K2 hotfire, Payload",
+   "https://payloadspace.com/k2-hotfire-paves-a-path-to-multi-orbit-missions"
+  ],
+  [
+   "Gas bottles",
+   "ARDE, part of L3Harris (USA)",
+   "Near. The bottle on sale holds 52 litres, we need four of about 208",
+   "ARDE COPV 4929",
+   "https://www.l3harris.com/sites/default/files/2024-10/arde-copv-part-4929-spec-sheet.pdf"
+  ],
+  [
+   "Star cameras",
+   "Rocket Lab (USA)",
+   "Ready to buy",
+   "Rocket Lab star tracker",
+   "https://www.militaryaerospace.com/sensors/product/55375858/rocket-lab-introduces-radiation-hardened-star-tracker-for-high-precision-spacecraft-pointing"
+  ],
+  [
+   "Release rings for the rocket",
+   "Beyond Gravity (Switzerland, Sweden)",
+   "Near. Rings up to 3.1 m wide are sold. The cradle for our spools is new",
+   "Payload adapters, June 2026",
+   "https://www.beyondgravity.com/sites/default/files/media_document/2026-06/Payload_Adapters_and_Separation_Systems.pdf"
+  ],
+  [
+   "Refuelling in high orbit",
+   "Orbit Fab, Northrop Grumman (USA)",
+   "Far. A price for liquid fuel exists since 2022. Nobody offers argon",
+   "Orbit Fab prices, Payload",
+   "https://payloadspace.com/orbit-fab-announces-in-space-refueling-prices/"
+  ],
+  [
+   "Rocket",
+   "Blue Origin (USA)",
+   "Planned. The maker says over 14 t. No date and no price",
+   "New Glenn 9x4",
+   "https://www.blueorigin.com/news/new-glenn-upgraded-engines-subcooled-components-drive-enhanced-performance"
+  ],
+  [
+   "Antenna net for the ground",
+   "Makers of radio labels such as Avery Dennison",
+   "The way of making is near. Our piece is 3 x 3 m and not a few cm, and must live 25 years in the rain",
+   "AD Web U9 Pure",
+   "https://rfid.averydennison.com/en/home/product-finder/web-u9-pure.html"
+  ],
+  [
+   "Microwave power on the ground",
+   "Emrod (New Zealand)",
+   "550 W inside a hall. Our field must take 23 MW over 10 km²",
+   "Emrod beams 550 W, TechCrunch",
+   "https://techcrunch.com/2022/10/04/wireless-power-company-emrod-beams-550-w-across-an-airbus-warehouse"
+  ],
+  [
+   "Steel frames and posts",
+   "Schletter (Germany) and many others",
+   "Ready to buy",
+   "Schletter, open area systems",
+   "https://schletter-group.com/open-area-systems/?lang=en"
+  ]
+ ],
+ "sources": [
+  [
+   "AST SpaceMobile, talk on the first quarter of 2026, The Motley Fool",
+   "https://www.fool.com/earnings/call-transcripts/2026/05/11/ast-spacemobile-asts-q1-2026-earnings-transcript/",
+   "Price of one BlueBird with launch, US$21 to 23 million",
+   "opened"
+  ],
+  [
+   "AST BlueBirds, KeepTrack",
+   "https://www.keeptrack.space/deep-dive/ast-spacemobile-bluebirds",
+   "Weight 6,100 kg and 223 m²",
+   "opened"
+  ],
+  [
+   "Falcon 9 launch cost, KeepTrack",
+   "https://keeptrack.space/deep-dive/how-much-does-a-falcon-9-launch-cost",
+   "List price of a Falcon Heavy, US$97 million, from 2022",
+   "opened"
+  ],
+  [
+   "New Glenn 9x4 and the launch market, New Space Economy",
+   "https://newspaceeconomy.ca/2026/10/11/how-could-blue-origins-new-glenn-94-change-the-super-heavy-launch-market/",
+   "14 t to high orbit. No price, no date, not flown",
+   "opened"
+  ],
+  [
+   "New Glenn 9x4, Blue Origin",
+   "https://www.blueorigin.com/news/new-glenn-upgraded-engines-subcooled-components-drive-enhanced-performance",
+   "Weight that the rocket lifts, size of the nose cone (opened by another report of ours)",
+   "opened"
+  ],
+  [
+   "New Glenn, copy of Wikipedia",
+   "https://wikiwand.com/en/articles/New_Glenn",
+   "US$68 million for a small New Glenn. Taken over from our design book",
+   "title only"
+  ],
+  [
+   "Orbit Fab prices, Payload",
+   "https://payloadspace.com/orbit-fab-announces-in-space-refueling-prices/",
+   "US$20 million for up to 100 kg in high orbit",
+   "opened"
+  ],
+  [
+   "Orbit Fab port, TechCrunch",
+   "https://techcrunch.com/2024/03/29/orbit-fab-unveils-30k-port-to-refuel-satellites",
+   "Port for US$30,000, same fuel price",
+   "opened"
+  ],
+  [
+   "Space insurance market, Orbital Radar",
+   "https://orbitalradar.com/space-economy/space-insurance-market",
+   "Insurance of 5 to 12% of the value",
+   "opened"
+  ],
+  [
+   "Space insurance update, second quarter of 2026, Gallagher",
+   "https://specialty.ajg.com/plane-talking/space-insurance-update-q2-2026",
+   "Looked for prices, found none",
+   "opened"
+  ],
+  [
+   "New solar arrays for the space station, Space.com",
+   "https://www.space.com/space-station-new-solar-arrays",
+   "US$103 million for six wings of 19 x 6 m",
+   "opened"
+  ],
+  [
+   "K2 hotfire, Payload",
+   "https://payloadspace.com/k2-hotfire-paves-a-path-to-multi-orbit-missions",
+   "Class of electric engines, krypton",
+   "opened"
+  ],
+  [
+   "Opterus installs 140-foot oven, CompositesWorld",
+   "https://www.compositesworld.com/news/opterus-installs-140-foot-composite-curing-oven-for-large-solar-arrays",
+   "Booms of 38 m can be made",
+   "opened"
+  ],
+  [
+   "ARDE COPV 4929, L3Harris",
+   "https://www.l3harris.com/sites/default/files/2024-10/arde-copv-part-4929-spec-sheet.pdf",
+   "Volume, pressure and weight of a gas bottle on sale",
+   "opened"
+  ],
+  [
+   "Rocket Lab star tracker, Military Aerospace",
+   "https://www.militaryaerospace.com/sensors/product/55375858/rocket-lab-introduces-radiation-hardened-star-tracker-for-high-precision-spacecraft-pointing",
+   "Star camera on sale. The page gives no weight",
+   "opened"
+  ],
+  [
+   "CORIN XLS Polyimide, NeXolve",
+   "https://www.knowde.com/stores/nexolve/products/corin-xls-polyimide",
+   "Thickness and width of the clear film",
+   "opened"
+  ],
+  [
+   "Ascent Solar, Semiconductor Today, August 2026",
+   "https://semiconductor-today.com/news_items/2026/aug/ascent-solar-050826.shtml",
+   "500 to 600 W for each kg",
+   "opened"
+  ],
+  [
+   "OHISAMA, IAC 2026",
+   "https://iafastro.directory/iac/paper/id/108811/abstract-pdf/IAC-26,C3,1,2,x108811.brief.pdf",
+   "State of the Japanese test craft",
+   "opened"
+  ],
+  [
+   "Payload adapters, Beyond Gravity, June 2026",
+   "https://www.beyondgravity.com/sites/default/files/media_document/2026-06/Payload_Adapters_and_Separation_Systems.pdf",
+   "Release rings. The page gives no weights",
+   "opened"
+  ],
+  [
+   "Sungrow SG125HV, PV Tech",
+   "https://www.pv-tech.org/sungrows-1500vdc-sg125hv-string-inverter-enables-5mw-pv-power-block-designs",
+   "Inverter of 125 kW for 1,500 V",
+   "title only"
+  ],
+  [
+   "Schletter, open area systems",
+   "https://schletter-group.com/open-area-systems/?lang=en",
+   "Maker of driven posts and frames",
+   "title only"
+  ],
+  [
+   "3.7 m C-band antenna, Norsat",
+   "https://www.norsat.com/products/custom-es-100061",
+   "Class of the guide dishes",
+   "title only"
+  ],
+  [
+   "AD Web U9 Pure, Avery Dennison",
+   "https://rfid.averydennison.com/en/home/product-finder/web-u9-pure.html",
+   "Example of a radio label",
+   "title only"
+  ],
+  [
+   "Emrod beams 550 W, TechCrunch",
+   "https://techcrunch.com/2022/10/04/wireless-power-company-emrod-beams-550-w-across-an-airbus-warehouse",
+   "Company with microwave power on the ground",
+   "title only"
+  ],
+  [
+   "MA4E1317, DigiKey",
+   "https://www.digikey.de/en/products/detail/macom-technology-solutions/MA4E1317/4429528",
+   "Price of the diode (opened by another report of ours)",
+   "opened"
+  ],
+  [
+   "Battery prices 2026, Energy-Storage.news",
+   "https://www.energy-storage.news/global-energy-storage-cost-reductions-slow-sharply-in-2026-as-lithium-ion-prices-rise-bnef/",
+   "Battery beside the field (opened by another report of ours)",
+   "opened"
+  ],
+  [
+   "Caltech array, 1,000 g/m²",
+   "https://authors.library.caltech.edu/records/aprqe-vd583",
+   "Weight of an antenna sheet of today (opened by another report of ours)",
+   "opened"
+  ],
+  [
+   "Caltech tile, 1,500 g/m²",
+   "https://chic.caltech.edu/publication/a-lightweight-tile-structure-integrating-photovoltaic-conversion-and-rf-power-transfer-for-space-solar-power-applications/",
+   "Lightest tile with cells that was measured (opened by another report of ours)",
+   "opened"
+  ],
+  [
+   "GaN amplifiers at 5.8 GHz, IEICE",
+   "https://global.ieice.org/en_transactions/electronics/10.1587/transele.2024MMI0004/_pdf",
+   "What amplifier chips can do (opened by another report of ours)",
+   "opened"
+  ],
+  [
+   "IMM Alpha data sheet, Rocket Lab",
+   "https://rocketlabcorp.com/assets/Uploads/RL-SolAero-Data-Sheet-IMM-Alpha.pdf",
+   "Best space cells of today (opened by another report of ours)",
+   "opened"
+  ],
+  [
+   "DuPont Kapton, summary of properties",
+   "https://static.elitesecurity.org/uploads/4/0/4056124/DEC-Kapton-summary-of-properties.pdf",
+   "Film (opened by another report of ours)",
+   "opened"
+  ],
+  [
+   "Designing for dimensional stability in space, CompositesWorld",
+   "https://compositesworld.com/articles/designing-for-dimensional-stability-in-space",
+   "M55J carbon fibre (opened by another report of ours)",
+   "opened"
+  ],
+  [
+   "DLR, lightweight deployable booms",
+   "https://scispace.com/pdf/lightweight-deployable-booms-design-manufacture-verification-3mngcu5x3w.pdf",
+   "Booms of 14 m and their machine (opened by another report of ours)",
+   "opened"
+  ],
+  [
+   "NASA tests of Vectran",
+   "https://ntrs.nasa.gov/api/citations/20050040773/downloads/20050040773.pdf",
+   "Rope (opened by another report of ours)",
+   "opened"
+  ],
+  [
+   "MEV success, NASASpaceflight",
+   "https://www.nasaspaceflight.com/2021/05/mev-success-ng-future-servicing/",
+   "Joining of stiff satellites in high orbit (opened by another report of ours)",
+   "opened"
+  ],
+  [
+   "Orbital Express, Boeing",
+   "https://boeing.mediaroom.com/2007-04-17-Boeing-Orbital-Express-Conducts-First-Autonomous-Spacecraft-to-Spacecraft-Fluid-and-Component-Transfer?asPDF=1",
+   "Fuel and a battery moved in 2007 (opened by another report of ours)",
+   "opened"
+  ],
+  [
+   "BlueBird 6 unfolds, Via Satellite",
+   "https://www.satellitetoday.com/connectivity/2026/02/11/ast-spacemobiles-bluebird-6-array-successfully-unfolds-in-leo/",
+   "Largest flat antenna of its kind (opened by another report of ours)",
+   "opened"
+  ],
+  [
+   "AERCam Sprint, Wikipedia",
+   "https://en.wikipedia.org/wiki/AERCam_Sprint",
+   "Helper ball (opened by another report of ours)",
+   "opened"
+  ]
+ ],
+ "notes": [
+  "The four argon bottles are drawn too small. In the 3D model (craft-relay-parts.js) each ball has a radius of 200 mm. Four of them hold 134 litres, about 66 kg of argon at 290 bar. That is 8 months. Three years, the ride and the end need 407 kg, so about 830 litres: four balls of about 740 mm inside. Argon weighs about 0.49 kg a litre at 290 bar (from memory).",
+  "The bottles are also too light on paper. assembly.md takes 20% of the argon, 81 kg. The ARDE bottle on sale holds 52.4 litres and weighs 10.2 kg: 10.2 / (52.4 x 0.49) = 40%. That is 81 kg more, 94 kg with reserve. The panel then weighs 13.66 t, not 13.56. It still fits under 14 t.",
+  "DESIGN.md says 40 kg of argon a panel each year. That is only for the lean of the ring. All jobs together need 98 kg: 55 for turns, 40 for the lean, 3 for the place.",
+  "newplan.json, ladder step 4, counts \"about 5\" rockets for the relay, so 29, and 31 with steps 2 and 3. DESIGN.md has nine flights: 24 + 9 = 33, and 35. With three argon visits and one spare panel in ten years it is 39.",
+  "newplan.json, page \"Transmission and storage\", still has the old relay: nine panels of 245 m, 146 t, five flights, a field 5.2 km wide, a battery of 25 MWh, 69 minutes of shadow. New: 205 m, 9 x 13.6 = 122 t, nine flights, field 3.2 x 5.2 km (half), 19 MWh, 72 minutes.",
+  "century.json says that the field has no price yet and gives US$2.8 to 9.9 billion for a relay of sixteen panels. New: nine panels with rockets, ten years of argon and a half field are US$2.8 to 18.6 billion, middle 7.1. Both are guesses.",
+  "structure.md says that our booms are ten times longer than the longest one we read about, 14 m. Opterus has an oven for booms of 38.4 m. 145 / 38.4 = 3.8 times. That is better, but the cross-section is another one.",
+  "Hours without beam: power.md has 3.7 a day, because the beam ends at 45 degrees. assembly.json has 2.2, because it lets the beam go on to 50 degrees. So the turn costs 12% of the power in one report (78.2 / 88.7) and 6% in the other. We use 3.7 hours, as DESIGN.md does.",
+  "Argon for the turns of the plate: structure.md has 0.47 t in its table and 1.1 t in chapter 5. assembly.md has 0.50. We use 0.50.",
+  "A strip of 2,500 mm does not take whole tiles of 60 mm: 2,500 / 60 = 41.7. With 41 tiles (2,460 mm) the two carbon tapes of 10 mm find room, and 20 mm stay free. 1.6% of the sheet is then empty. A strip of 2,520 would take 42.",
+  "Dollar and euro: ground.md uses 0.88 euro for a dollar, small.md 0.86. Half a field is US$359 or 367 million. We use 0.86.",
+  "small.md says that collectors keep 0.24% from sunlight to socket. chain.json, which is newer, has 0.17% in the best hour. The table in small.md is old.",
+  "assembly.md still has 21 MW at the socket for the full plate and \"first useful power\" of 12 MW on the field for 2 x 2, both for the full field. We build half. The full plate gives 11.6 MW there in the best hour.",
+  "small.md guesses US$480 to 1,120 million for the first panel with its rocket. We get US$155 to 871 million without reserve, because we take a lower price for each kg of film. The high ends are near each other, the low ends are not.",
+  "The layers add up to 200.3 g/m², not 200. One panel is 13.57 t here and 13.56 in assembly.md. The number 13.7 in DESIGN.md is the older sum. The core of 900 kg, the 600 kg for engines and computers and the 4 kg of a corner head were not split in the reports. The split in our parts list is a guess.",
+  "How sure the parts lists are: sizes come from DESIGN.md. Weights of the sheet layers, booms, tapes and roofs are calculated from guessed or known thickness (C). Weights of the core, drives, engines, computers, corner heads and holder are guesses (G). Weights and numbers on the field are calculated (C). Sources with \"No page opened\" are from memory."
+ ]
+}

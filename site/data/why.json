@@ -43,11 +43,12 @@
   "gathering": 0.91,
   "fibre": 0.97,
   "laser": 0.85,
-  "lands_on_relay": 0.75,
-  "relay_cells": 0.5,
-  "microwave_maker": 0.6,
-  "down_to_earth": 0.82,
-  "ground_station": 0.74
+  "lands_on_relay": 0.645,
+  "relay_cells": 0.213,
+  "microwave_maker": 0.63,
+  "down_to_earth": 0.815,
+  "half_field": 0.735,
+  "ground_station": 0.509
  },
  "sources": [
   [

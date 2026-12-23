@@ -200,7 +200,7 @@ const MAKE = {
     await rest(); await rehearse('craft', craft); Object.assign(W, { leaf, steward, figure, rig, craft }); craft.visible = false; scene.add(craft); await rest();
     if (m.createControlRoom) { const room = m.createControlRoom(THREE); await rest(); const adam = await m.createAdamAsync(THREE, { pose: 'console' }, rest); adam.object3D.position.set(...arr(room.adamPos)); if (room.adamQuat) adam.object3D.quaternion.copy(room.adamQuat);
       room.object3D.add(adam.object3D); room.setDelay?.(world.delay()); await rest(); await rehearse('craft', room.object3D); Object.assign(W, { room, adam }); room.object3D.visible = false; scene.add(room.object3D); await rest(); }
-    const relay = m.createRelay?.(THREE); if (relay) { relay.object3D.scale.setScalar(1 / 3); await rehearse('craft', relay.object3D); relay.object3D.visible = false; W.relay = relay; scene.add(relay.object3D); }      // the model of the relay is 3 km wide, the relay of today 1 km
+    const relay = m.createRelay?.(THREE); if (relay) { relay.object3D.scale.setScalar(616 / 3000); await rehearse('craft', relay.object3D); relay.object3D.visible = false; W.relay = relay; scene.add(relay.object3D); }      // far away it is a few pixels: the old model, made as large as the plate of 616 m. Close up: craft-relay.js
   },
   async launch() { const m = await import('./launch.js'), beach = compiled(W.earth.beachMesh()); await piece('launch'); const l = m.createLaunchAsync ? await m.createLaunchAsync(THREE, { earth: W.earth }) : m.createLaunch(THREE, { earth: W.earth }); await rehearse('launch', l.object3D); await beach;  l.object3D.visible = false; W.launch = l; scene.add(l.object3D); scenes.forEach(s => s.ready?.(world)); },
   async field() { const m = await import('./craft.js'); await piece('field'); const f = m.createRectenna(THREE, { quality }); f.object3D.scale.setScalar(3.6 / 6.4); await rehearse('field', f.object3D); f.object3D.visible = false; W.field = f; scene.add(f.object3D); },
@@ -273,25 +273,26 @@ function update(now, rdt) {
 }
 
 // ---------- readings that hold at the camera, wherever it is ----------
-let hudT = 0;
+let hudT = 0, hudAll = false; $('hud').onclick = () => { hudAll = !hudAll; hudT = 0; }; $('hud').title = 'More numbers';
 function hud(d) {
   if (ctx.now - hudT < 0.15) return; hudT = ctx.now;
-  const h = d - C.sun.R; $('hud').innerHTML = cur.closed ? '' : [['Altitude above photosphere', metres(h)], ['Solar irradiance', watts(M.flux(d)) + '/m²'], ['Solar gravitational acceleration', num(M.gSun(d)) + ' m/s²'], ['Escape velocity from the Sun', num(M.vEsc(d) / 1e3) + ' km/s'], ['One-way light time', seconds(d / C.c)]].map(([a, b]) => `<span>${a} <b>${b}</b></span>`).join('');
+  const h = d - C.sun.R; $('hud').innerHTML = cur.closed ? '' : [['Height above the Sun', metres(h)], ['Sunlight here', watts(M.flux(d)) + '/m²'], ['Pull of the Sun', num(M.gSun(d)) + ' m/s²'], ['Speed to escape the Sun', num(M.vEsc(d) / 1e3) + ' km/s'], ['Light needs', seconds(d / C.c)]].slice(0, hudAll ? 5 : 1).map(([a, b]) => `<span>${a} <b>${b}</b></span>`).join('');
   ui.live();
 }
 const pool = [];
 function labels(E) {
   const list = travel ? [] : (cur.labels?.(world, cam) ?? []); let n = 0; const v = new THREE.Vector3(), used = [];
-  for (const [text, p] of list) {
+  for (const [text, p, act] of list) {
     const d = V.sub(p, cam.pos), l = V.len(d); v.set(d[0] / l, d[1] / l, d[2] / l).applyMatrix4(camera.matrixWorldInverse); if (v.z > -0.01) continue;
     let hid = false; for (const [q, r] of [[[0, 0, 0], C.sun.R], [E, C.earth.R]]) { if (V.len(V.sub(p, q)) < r) continue;      /* the name of the body itself is never behind it */ const o = V.sub(q, cam.pos), u = V.mul(d, 1 / l), tca = V.dot(o, u), m2 = V.dot(o, o) - tca * tca; if (tca > 0 && m2 < r * r * 0.98 && tca - Math.sqrt(r * r - m2) < l * 0.999 && !(S.cutaway > 0.5)) hid = true; }
     if (hid) continue; v.applyMatrix4(camera.projectionMatrix); const x = (v.x * 0.5 + 0.5) * innerWidth; let y = (0.5 - v.y * 0.5) * innerHeight; if (x < 0 || x > innerWidth - 60 || y < 50 || y > innerHeight - 80) continue;
     const el = pool[n] ??= $('labels').appendChild(document.createElement('span')); if (el.textContent !== text || el.vw !== innerWidth) { el.textContent = text; el.vw = innerWidth; el.w = el.offsetWidth; el.h = el.offsetHeight; }
+    if (el.act !== act) { el.act = act; el.className = act ? 'go' : ''; el.onclick = act ?? null; }
     const X = Math.max(4, Math.min(x, innerWidth - el.w - 6)); if (y > off.top - 8 && X < off.right) continue;                     // never under the panel
     for (let i = 0; i < 6; i++) { const u = used.find(([a, b, w, h]) => X < a + w + 6 && X + el.w + 6 > a && y < b + h + 2 && y + el.h + 2 > b); if (!u) break; y = u[1] + u[3] + 3; } used.push([X, y, el.w, el.h]);
     el.style.opacity = 1; el.style.transform = `translate(${X.toFixed(1)}px,${(y - 9).toFixed(1)}px)`; n++;
   }
-  for (; n < pool.length; n++) pool[n].style.opacity = 0;
+  for (; n < pool.length; n++) { pool[n].style.opacity = 0; if (pool[n].act) { pool[n].act = null; pool[n].className = ''; pool[n].onclick = null; } }
 }
 
 // ---------- interface ----------
@@ -383,12 +384,16 @@ function syncFlight() { const f = !booting && !loading && intro.hidden && !tour?
 new ResizeObserver(() => { const h = innerHeight - $('rail').getBoundingClientRect().top; if (h > 0 && h < 200) document.documentElement.style.setProperty('--bar', h + 'px'); }).observe($('rail'));
 for (const n of ['gesturestart', 'gesturechange']) canvas.addEventListener(n, e => e.preventDefault());
 addEventListener('resize', () => { if (flightAt) $('flight').style.bottom = Math.round(innerHeight - $('rail').getBoundingClientRect().top) + 'px'; });
-const covered = () => booting || document.hidden || !!flightAt || !!story || (!$('plan').hidden && innerWidth < 1100) || (!intro.hidden && !!tour?.covered);
+const covered = () => booting || document.body.classList.contains('looking') || document.hidden || !!flightAt || !!story || (!$('plan').hidden && innerWidth < 1100) || (!intro.hidden && !!tour?.covered);
 let introY = 0;
 const closeIntro = () => { world.scrolling = false; if (nearPics) nearPics.visible = false; world.nearOff = null; document.body.classList.remove('near');      /* the small pictures of the trip belong to the start page only */ if (!intro.hidden) introY = intro.scrollTop; intro.hidden = true; document.body.classList.remove('intro'); };
 const openIntro = () => { intro.hidden = false; document.body.classList.add('intro'); world.scrolling = true; intro.scrollTop = introY;      // back to the line where the reader was
   const sec = [...intro.querySelectorAll('.live')].find(x => { const r = x.getBoundingClientRect(); return r.top <= innerHeight * 0.45 && r.bottom > innerHeight * 0.45; }); goId(sec?.dataset.live ?? 'sun'); keep(); };
 const goId = id => { const i = scenes.findIndex(s => s.id === id); if (i >= 0) go(i); else console.warn('No place called', id); }; world.goId = goId;
+// The close view of one machine, from "Power to Earth"
+world.look = (kind, view) => { hold.textContent = 'Getting the model ready'; import('./detail.js').then(m => m.api.open(kind, view, { weak: level > 2, collector: () => goId('collector') })).catch(e => console.error(e)); };
+world.theory = id => import('./theory.js').then(m => m.api.open(id, { weak: level > 2 })).catch(e => console.error(e));
+if (/^#theories/.test(location.hash)) world.theory(location.hash.split('/')[1]);
 $('home').onclick = openIntro; nameInputs($('sheet')); nameInputs(intro);
 let asked = 0;                                                            // a second press while the film still loads must not open two films; Back while it loads cancels it
 async function openSimple(which) {

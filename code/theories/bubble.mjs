@@ -1,0 +1,10 @@
+import { bubbleSim } from './theory-bubble.js';
+const T = 2 * Math.PI, run = (S, y) => { for (let i = 0, n = Math.round(y * T / .01); i < n; i++) S.step(.01); return S.size(); };
+let S = bubbleSim(4, 48); S.set(.001); console.log('all out 0.1%: 0.25 year', run(S, .25).toFixed(4), '(python 0.009)', '0.5 year', run(S, .25).toFixed(3), '(python 0.13 to 0.15)', '1 year', run(S, .5).toFixed(2));
+S.set(-.001); console.log('all in: 0.7 year, fell into the star', (run(S, .7), S.gone), 'of', S.N);
+S.set(); S.push1(.02); let mx = 0, mn = 9; for (let i = 0; i < 3000; i++) { S.step(.01); mx = Math.max(mx, S.one.r); mn = Math.min(mn, S.one.r); } console.log('one mirror moved 2%, 4.8 years: between', (mn / .72 - 1).toFixed(3), (mx / .72 - 1).toFixed(3), 'cloud', S.size().toExponential(1));
+for (const p of [.002, .01, .03]) { S.set(.001); S.steer = p; console.log('steer', p, 'push 0.1%, 5 years:', run(S, 5).toExponential(2)); S.set(0, .01); console.log('   random 1%:', run(S, 5).toExponential(2)); }
+S = bubbleSim(420, 48); S.set(.001); const t = performance.now(); run(S, .1); console.log('ms for one step of 20,160 mirrors', ((performance.now() - t) / 63).toFixed(2));
+// the second law: mirrors, no light lost. One weak spot of many must grow with rate sqrt(2 tau / (1 + tau)) = 1 for tau 1
+S = bubbleSim(400, 48); S.steer = 0; S.set(0, 0, 'mirror'); for (let i = 0; i < 48; i++) S.r[7 * 48 + i] = S.r0[7 * 48 + i] + 1e-6; let w = [], g = () => { let e = 0; for (let i = 0; i < 48; i++) e += S.r[7 * 48 + i] - S.r0[7 * 48 + i]; return e / 48; }; for (let i = 0; i < 900; i++) { S.step(.01); if (i === 499 || i === 799) w.push(g()); } console.log('weak spot grows with rate', (Math.log(w[1] / w[0]) / 3).toFixed(3), '(formula near 1 for a thin shell; this one is thick, 0.3 to 1, so the inner part is faster)');
+for (const p of [0, .0003, .001]) { S.set(0, 0, 'mirror'); S.steer = p; S.kick(3.3e-4, () => [Math.random(), Math.random(), Math.random()]); console.log('mirrors, steer', p, 'after 1, 2, 5 years', run(S, 1).toExponential(1), run(S, 1).toExponential(1), run(S, 3).toExponential(1)); }

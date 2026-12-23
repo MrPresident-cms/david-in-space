@@ -1,0 +1,1774 @@
+{
+ "laser light on 3x3 plate": {
+  "value": [
+   64.5,
+   56.2,
+   148.5,
+   287.5,
+   95.0,
+   23.33
+  ],
+  "unit": "% that lands, MW, mean W/m2, middle, edge, corner W/m2",
+  "label": "C"
+ },
+ "laser light on 4x4 plate": {
+  "value": [
+   75.5,
+   65.8,
+   97.8,
+   287.5,
+   33.5,
+   0.62
+  ],
+  "unit": "% that lands, MW, mean W/m2, middle, edge, corner W/m2",
+  "label": "C"
+ },
+ "laser light on 5x5 plate": {
+  "value": [
+   78.0,
+   68.0,
+   64.7,
+   287.5,
+   5.3,
+   0.84
+  ],
+  "unit": "% that lands, MW, mean W/m2, middle, edge, corner W/m2",
+  "label": "C"
+ },
+ "one collector on one single panel, kW of light": {
+  "value": 464.93883553974473,
+  "unit": "kW",
+  "label": "C"
+ },
+ "silicon 20 um: most of the laser light it can absorb": {
+  "value": 50.20416293197889,
+  "unit": "%",
+  "label": "C"
+ },
+ "silicon 50 um: most of the laser light it can absorb": {
+  "value": 71.5949439000142,
+  "unit": "%",
+  "label": "C"
+ },
+ "silicon 100 um: most of the laser light it can absorb": {
+  "value": 83.446449263367,
+  "unit": "%",
+  "label": "C"
+ },
+ "silicon 150 um: most of the laser light it can absorb": {
+  "value": 88.31980377270338,
+  "unit": "%",
+  "label": "C"
+ },
+ "cells": {
+  "value": [
+   [
+    "silicon 100 um, glass 50 um",
+    17.1,
+    32.1,
+    232,
+    47.7,
+    245,
+    430,
+    224,
+    415
+   ],
+   [
+    "silicon 50 um, lacquer 25 um",
+    15.8,
+    28.7,
+    215,
+    42.7,
+    130,
+    165,
+    193,
+    702
+   ],
+   [
+    "one layer GaAs, thin",
+    20.0,
+    0.0,
+    272,
+    0.0,
+    100,
+    135,
+    204,
+    832
+   ],
+   [
+    "layered IMM Alpha on sale, glass 50 um",
+    28.5,
+    0.0,
+    388,
+    0.0,
+    490,
+    706,
+    338,
+    414
+   ],
+   [
+    "layered IMM4J thin, laboratory, lacquer 10 um",
+    27.5,
+    0.0,
+    375,
+    0.0,
+    140,
+    155,
+    300,
+    1131
+   ],
+   [
+    "CIGS with a low gap (1.0 eV), lacquer 10 um",
+    14.5,
+    25.9,
+    197,
+    38.5,
+    35,
+    50,
+    200,
+    1253
+   ],
+   [
+    "layered IMM4J plus own laser cell behind it (4 wires)",
+    27.5,
+    31.7,
+    375,
+    47.0,
+    175,
+    190,
+    329,
+    1096
+   ]
+  ],
+  "columns": [
+   "cell",
+   "sun % at 70 C",
+   "laser % at 70 C",
+   "W/m2 from sun",
+   "W/m2 from laser (3x3)",
+   "g/m2 bare",
+   "g/m2 covered",
+   "W/m2 after 10 years",
+   "W/kg of sheet"
+  ],
+  "label": "C from D and G inputs, see power.py"
+ },
+ "laser light needed before a low gap cell beats the layered cell, W/m2 [CIGS, silicon 50 um]": {
+  "value": [
+   684.0,
+   556.0
+  ],
+  "unit": "W/m2",
+  "label": "C"
+ },
+ "  in collectors for the 3x3 plate": {
+  "value": [
+   111.0,
+   90.0
+  ],
+  "unit": "",
+  "label": "C"
+ },
+ "proton energy stopped by 10 / 25 / 50 um of cover (about as dense as silicon)": {
+  "value": [
+   0.56,
+   0.95,
+   2.01
+  ],
+  "unit": "MeV",
+  "label": "C"
+ },
+ "sheet_hoped": {
+  "value": [
+   [
+    "Lacquer: clear polyimide with silicon in it (CORIN class), with a slightly conducting skin",
+    10,
+    15.0,
+    "D nasa_thin_cells for the class, thickness G",
+    "tested on the ground"
+   ],
+   [
+    "Cell: low gap CIGS class, with clear and back contact",
+    3.6,
+    22.2,
+    "G",
+    "must be invented (1.0 eV, this thin, this large)"
+   ],
+   [
+    "Film that carries the cell: polyimide (Kapton class)",
+    12.5,
+    17.8,
+    "H density",
+    "flies today"
+   ],
+   [
+    "Front antenna metal, inner side of that film: aluminium",
+    4,
+    9.7,
+    "C from depth of current",
+    "flies today as coated film"
+   ],
+   [
+    "Middle film: polyimide",
+    7.5,
+    10.6,
+    "H density",
+    "flies today"
+   ],
+   [
+    "Middle metal, both sides: aluminium",
+    8,
+    21.6,
+    "C from depth of current",
+    "flies today as coated film"
+   ],
+   [
+    "Wires for direct current: copper",
+    9,
+    6.5,
+    "G",
+    "flies today"
+   ],
+   [
+    "Graphite sheet under each chip, 30 mm round",
+    25,
+    9.8,
+    "H, share C",
+    "flies today"
+   ],
+   [
+    "Back antenna metal: aluminium",
+    4,
+    7.0,
+    "G share",
+    "flies today as coated film"
+   ],
+   [
+    "Back film, outside, dark for heat: polyimide",
+    25,
+    35.5,
+    "H density",
+    "flies today"
+   ],
+   [
+    "Chips: 1 amplifier, 1 control chip, small parts, for each tile of 60 mm",
+    300,
+    27.8,
+    "G 100 mg a tile",
+    "must be invented at this weight"
+   ],
+   [
+    "Spring ribs, 2 x 1 mm high: glass or quartz fibre strip, metal coated, one line each 30 mm",
+    30,
+    8.0,
+    "C",
+    "tested on the ground (Caltech tiles)"
+   ],
+   [
+    "Glue and seams",
+    4,
+    8.8,
+    "G",
+    "flies today"
+   ]
+  ],
+  "columns": [
+   "part",
+   "um",
+   "g/m2",
+   "label",
+   "state"
+  ]
+ },
+ "sheet_today": {
+  "value": [
+   [
+    "Layered cell with 50 um glass (IMM Alpha), 90% of the area",
+    null,
+    635,
+    "D imm_alpha",
+    "on sale, flown state not checked"
+   ],
+   [
+    "Polyimide 50 um and glue 50 um under it",
+    100,
+    125,
+    "H",
+    "flies today"
+   ],
+   [
+    "Antenna, chips and springs of one face: measured array of Caltech",
+    null,
+    1000,
+    "D caltech_array_1000 (0.1 g/cm2, 10 GHz)",
+    "tested on the ground, a small brother flew (MAPLE)"
+   ],
+   [
+    "Second antenna face",
+    null,
+    250,
+    "G",
+    "tested on the ground"
+   ]
+  ],
+  "columns": [
+   "part",
+   "um",
+   "g/m2",
+   "label",
+   "state"
+  ]
+ },
+ "hoped sheet with the thin layered cell instead, g/m2, t for one panel": {
+  "value": [
+   318,
+   13.4
+  ],
+  "unit": "",
+  "label": "C"
+ },
+ "sheet hoped / today": {
+  "value": [
+   200,
+   2010
+  ],
+  "unit": "g/m2",
+  "label": "C"
+ },
+ "sheet of one panel, hoped / today": {
+  "value": [
+   8.4,
+   84.5
+  ],
+  "unit": "t",
+  "label": "C"
+ },
+ "booms, core, half the engines, control, tanks, spools (book/model.json)": {
+  "value": 3.295,
+  "unit": "t",
+  "label": "P"
+ },
+ "room for the sheet: 14 t, 15% reserve, 0.5 t argon": {
+  "value": [
+   8.4,
+   199
+  ],
+  "unit": "t, g/m2",
+  "label": "C"
+ },
+ "today is too heavy by": {
+  "value": 10.081289728355342,
+  "unit": "times",
+  "label": "C"
+ },
+ "thickness of the sheet pressed flat, chips in gaps": {
+  "value": [
+   125,
+   6.6
+  ],
+  "unit": "um, m3 for one panel",
+  "label": "C with 25% air"
+ },
+ "with chips of 300 um under each other (worst)": {
+  "value": 17.8648275,
+  "unit": "m3",
+  "label": "C"
+ },
+ "thickness in use": {
+  "value": 2.1,
+  "unit": "mm",
+  "label": "C"
+ },
+ "depth of the current in aluminium at 5.8 GHz": {
+  "value": 1.1097641444659352,
+  "unit": "um",
+  "label": "C"
+ },
+ "share of the microwaves that leaves an antenna patch 0.1 mm over its metal": {
+  "value": 41.083839814118555,
+  "unit": "%",
+  "label": "C simple patch formula"
+ },
+ "share of the microwaves that leaves an antenna patch 0.5 mm over its metal": {
+  "value": 94.57499993113346,
+  "unit": "%",
+  "label": "C simple patch formula"
+ },
+ "share of the microwaves that leaves an antenna patch 1 mm over its metal": {
+  "value": 98.58622709706498,
+  "unit": "%",
+  "label": "C simple patch formula"
+ },
+ "share of the microwaves that leaves an antenna patch 2 mm over its metal": {
+  "value": 99.64276894739935,
+  "unit": "%",
+  "label": "C simple patch formula"
+ },
+ "compare": {
+  "value": [
+   [
+    "Caltech array, measured 2019",
+    1000,
+    "D"
+   ],
+   [
+    "Caltech tile with cells, measured",
+    1500,
+    "D"
+   ],
+   [
+    "Caltech design, paper",
+    160,
+    "P/D"
+   ],
+   [
+    "Naval Research Lab tile by Jaffe, 2013, 8% sun to microwaves, 4.5 W/kg",
+    21900,
+    "D"
+   ],
+   [
+    "PRAM in orbit 2020 to 2022: page gives no weight",
+    null,
+    "D"
+   ],
+   [
+    "Japan panel of 2015, project file, page not seen",
+    45000,
+    "P"
+   ],
+   [
+    "NASA 2024 design RD1: 5.9e6 kg on 11.473 km2",
+    514,
+    "C from D"
+   ],
+   [
+    "NASA 2024 design RD2: 1e7 kg on 19 km2",
+    526,
+    "C from D"
+   ],
+   [
+    "ours, parts of today",
+    2010,
+    "C"
+   ],
+   [
+    "ours, hoped",
+    200,
+    "C"
+   ]
+  ],
+  "columns": [
+   "what",
+   "g/m2",
+   "label"
+  ]
+ },
+ "heat across one gap: bare glass fibre ribs / ribs with 3 um aluminium on each side": {
+  "value": [
+   2.0,
+   72.0
+  ],
+  "unit": "W/m2K",
+  "label": "C"
+ },
+ "extra from the middle of a 30 mm field to the ribs, for each 100 W/m2": {
+  "value": 9.2125,
+  "unit": "K",
+  "label": "C"
+ },
+ "  both together": {
+  "value": 9.432726319926635,
+  "unit": "W/m2K",
+  "label": "C"
+ },
+ "temperatures": {
+  "value": [
+   [
+    "no ribs, shiny inside (h 0.5)",
+    157.0,
+    112.0,
+    -40.0,
+    152
+   ],
+   [
+    "glass fibre ribs",
+    143.0,
+    111.0,
+    12.0,
+    162
+   ],
+   [
+    "metal coated ribs, thin film",
+    123.0,
+    96.0,
+    53.0,
+    177
+   ],
+   [
+    "chosen: sunlight only, at work",
+    113.0,
+    86.0,
+    47.0,
+    150
+   ],
+   [
+    "chosen: laser light only (does not happen in this orbit)",
+    -68.0,
+    -72.0,
+    -78.0,
+    35
+   ],
+   [
+    "chosen: both, at work",
+    123.0,
+    96.0,
+    53.0,
+    177
+   ],
+   [
+    "chosen: both, tilted 45 degrees",
+    85.0,
+    64.0,
+    31.0,
+    145
+   ],
+   [
+    "chosen: both, nobody takes the power",
+    133.0,
+    99.0,
+    56.0,
+    0
+   ],
+   [
+    "chosen: edge on to the Sun",
+    -160.0,
+    -160.0,
+    -161.0,
+    4
+   ],
+   [
+    "glass 50 um outside, dark paint behind (0.85 / 0.85), both",
+    92.0,
+    66.0,
+    27.0,
+    201
+   ],
+   [
+    "layered cell, thin film, both",
+    116.0,
+    93.0,
+    52.0,
+    298
+   ],
+   [
+    "middle of the plate, laser light 288 W/m2",
+    132.0,
+    104.0,
+    59.0,
+    204
+   ],
+   [
+    "five times the laser light (120 collectors)",
+    159.0,
+    128.0,
+    74.0,
+    292
+   ],
+   [
+    "cure A: lacquer 25 um in place of 10 (0.75), +22 g/m2",
+    106.0,
+    82.0,
+    44.0,
+    190
+   ],
+   [
+    "cure B: aluminium 12 um under the cells and behind, +37 g/m2",
+    111.0,
+    93.0,
+    71.0,
+    187
+   ],
+   [
+    "cure A and B, +59 g/m2",
+    96.0,
+    81.0,
+    61.0,
+    198
+   ]
+  ],
+  "columns": [
+   "case",
+   "lit face C",
+   "middle C",
+   "dark face C",
+   "electric W/m2"
+  ],
+  "label": "C"
+ },
+ "heat of one amplifier chip at full sun": {
+  "value": 0.181854,
+  "unit": "W",
+  "label": "C"
+ },
+ "chip foot above the middle layer, with graphite disc": {
+  "value": 7.186429099594205,
+  "unit": "K",
+  "label": "C"
+ },
+ "chip foot above the middle layer, without": {
+  "value": 39.69460480673812,
+  "unit": "K",
+  "label": "C"
+ },
+ "hottest chip foot, both kinds of light / nobody takes the power (chip off)": {
+  "value": [
+   103.0,
+   99.0
+  ],
+  "unit": "C",
+  "label": "C"
+ },
+ "  inside the chip, with 20 K for each W more": {
+  "value": 106.347,
+  "unit": "C",
+  "label": "C, G for 20 K/W"
+ },
+ "hottest chip, inside, in the middle of the plate (laser 288 W/m2)": {
+  "value": 116.292,
+  "unit": "C",
+  "label": "C"
+ },
+ "shadow of the Earth: after 2, 5, 10, 30, 72 minutes": {
+  "value": [
+   -17.0,
+   -115.0,
+   -150.0,
+   -180.0,
+   -188.0
+  ],
+  "unit": "C",
+  "label": "C"
+ },
+ "  fastest fall": {
+  "value": 1.402674950489697,
+  "unit": "K/s",
+  "label": "C"
+ },
+ "  the same with laser light still on: end temperature": {
+  "value": -77.529,
+  "unit": "C",
+  "label": "C"
+ },
+ "after the shadow: time until the plate is over 0 C": {
+  "value": 1.6916666666666667,
+  "unit": "min",
+  "label": "C"
+ },
+ "collectors must circle this wide around their place to shine past the Earth, km": {
+  "value": [
+   229541,
+   298403
+  ],
+  "unit": "km (just past the edge, with 30% more)",
+  "label": "C"
+ },
+ "way to the field at 35 degrees north, km / height over the horizon there": {
+  "value": [
+   37120,
+   49.3
+  ],
+  "unit": "",
+  "label": "C"
+ },
+ "largest distance between antennas for a slant of 45 / 50 degrees": {
+  "value": [
+   30.3,
+   29.3
+  ],
+  "unit": "mm",
+  "label": "C"
+ },
+ "cells on one face, antennas on both, turn in 0 h: mean of the day at tilt of season 0, 12, 23.4 degrees": {
+  "value": [
+   88.7,
+   88.3,
+   87.2
+  ],
+  "unit": "% of the best hour",
+  "label": "C"
+ },
+ "cells on one face, antennas on both, turn in 1 h: mean of the day at tilt of season 0, 12, 23.4 degrees": {
+  "value": [
+   84.0,
+   83.6,
+   82.5
+  ],
+  "unit": "% of the best hour",
+  "label": "C"
+ },
+ "cells on one face, antennas on both, turn in 2 h: mean of the day at tilt of season 0, 12, 23.4 degrees": {
+  "value": [
+   78.2,
+   77.8,
+   77.0
+  ],
+  "unit": "% of the best hour",
+  "label": "C"
+ },
+ "cells on one face, antennas on both, turn in 3 h: mean of the day at tilt of season 0, 12, 23.4 degrees": {
+  "value": [
+   72.8,
+   72.5,
+   71.0
+  ],
+  "unit": "% of the best hour",
+  "label": "C"
+ },
+ "one job on each face, best tilt": {
+  "value": [
+   52.4,
+   52.4,
+   52.5
+  ],
+  "unit": "%",
+  "label": "C"
+ },
+ "simple rule of the old sum (half way tilt, no turn time)": {
+  "value": 90.0366,
+  "unit": "%",
+  "label": "C"
+ },
+ "shadow of the Earth, ring over the equator: % of the year / longest minutes / days": {
+  "value": [
+   0.94,
+   70,
+   91
+  ],
+  "unit": "",
+  "label": "C"
+ },
+ "mean over the year against the best hour, shadow counted": {
+  "value": 76.8952,
+  "unit": "%",
+  "label": "C"
+ },
+ "air x field to direct current x grid": {
+  "value": 0.68796,
+  "unit": "",
+  "label": "D nasa2024"
+ },
+ "sizes": {
+  "value": {
+   "hoped 3x3": {
+    "width": 615.0,
+    "sun_light": 514.764225,
+    "laser_light": 56.16058587815977,
+    "el_sun": 48.318741492215054,
+    "el_las": 12.054099262904156,
+    "rf_sun": 30.440807140095483,
+    "rf_las": 7.594082535629618,
+    "field_km": 6.239608634187043,
+    "full": {
+     "share": 0.8150899716570721,
+     "sun_best": 17.06966120091355,
+     "las_best": 4.258376442463985,
+     "both_best": 21.328037643377538,
+     "sun_mean": 13.131597412835468,
+     "las_mean": 3.2759458091497926,
+     "both_mean": 16.407543221985264,
+     "land_km2": 51.319285662415794
+    },
+    "half": {
+     "share": 0.5986035502594795,
+     "sun_best": 12.535990077046712,
+     "las_best": 3.1273593657618117,
+     "both_best": 15.663349442808526,
+     "sun_mean": 9.387200689084365,
+     "las_mean": 2.3418293898498215,
+     "both_mean": 11.729030078934187,
+     "land_km2": 12.829821415603949
+    },
+    "middle_sun": 3.127529783657347,
+    "middle_las": 0.7802263323842745,
+    "middle_both": 3.9077561160416217,
+    "sidelobe": 0.18444608867716453,
+    "where_10W_km": 0.0,
+    "where_1W_km": 1.869387058938938
+   },
+   "hoped 4x4": {
+    "width": 820.0,
+    "sun_light": 915.1364,
+    "laser_light": 65.77988104086302,
+    "el_sun": 85.899984875049,
+    "el_las": 14.118748997541116,
+    "rf_sun": 54.11699047128087,
+    "rf_las": 8.894811868450903,
+    "field_km": 4.679706475640282,
+    "full": {
+     "share": 0.8150899716570721,
+     "sun_best": 30.346064357179653,
+     "las_best": 4.987759501302287,
+     "both_best": 35.33382385848194,
+     "sun_mean": 23.34506206726306,
+     "las_mean": 3.83705622462157,
+     "both_mean": 27.18211829188463,
+     "land_km2": 28.86709818510888
+    },
+    "half": {
+     "share": 0.5986035502594795,
+     "sun_best": 22.286204581416385,
+     "las_best": 3.6630196041427334,
+     "both_best": 25.949224185559117,
+     "sun_mean": 16.688356780594432,
+     "las_mean": 2.7429425151745894,
+     "both_mean": 19.43129929576902,
+     "land_km2": 7.21677454627722
+    },
+    "middle_sun": 9.884538575509643,
+    "middle_las": 1.6246489368669244,
+    "middle_both": 11.509187512376569,
+    "sidelobe": 0.543233650584174,
+    "where_10W_km": 0.48059930018175784,
+    "where_1W_km": 1.764536116725724
+   },
+   "hoped 5x5": {
+    "width": 1025.0,
+    "sun_light": 1429.900625,
+    "laser_light": 67.9509062686369,
+    "el_sun": 134.21872636726405,
+    "el_las": 14.584729777275692,
+    "rf_sun": 84.55779761137636,
+    "rf_las": 9.188379759683686,
+    "field_km": 3.743765180512226,
+    "full": {
+     "share": 0.8150899716570721,
+     "sun_best": 47.41572555809321,
+     "las_best": 5.152377489903838,
+     "both_best": 52.568103047997035,
+     "sun_mean": 36.47665948009853,
+     "las_mean": 3.9636959468622552,
+     "both_mean": 40.44035542696078,
+     "land_km2": 18.474942838469687
+    },
+    "half": {
+     "share": 0.5986035502594795,
+     "sun_best": 34.8221946584631,
+     "las_best": 3.783915352882139,
+     "both_best": 38.60611001134524,
+     "sun_mean": 26.075557469678795,
+     "las_mean": 2.833471675528015,
+     "both_mean": 28.909029145206812,
+     "land_km2": 4.618735709617422
+    },
+    "middle_sun": 24.132174256615336,
+    "middle_las": 2.622296083392927,
+    "middle_both": 26.75447034000826,
+    "sidelobe": 1.2628110000483899,
+    "where_10W_km": 0.9728920139932421,
+    "where_1W_km": 1.5566272223891875
+   },
+   "today 3x3": {
+    "width": 615.0,
+    "sun_light": 514.764225,
+    "laser_light": 56.16058587815977,
+    "el_sun": 100.4059960913077,
+    "el_las": 0.0,
+    "rf_sun": 35.242504628049,
+    "rf_las": 0.0,
+    "field_km": 6.239608634187043,
+    "full": {
+     "share": 0.8150899716570721,
+     "sun_best": 19.762209691215737,
+     "las_best": 0.0,
+     "both_best": 19.762209691215737,
+     "sun_mean": 15.202960304753555,
+     "las_mean": 0.0,
+     "both_mean": 15.202960304753555,
+     "land_km2": 51.319285662415794
+    },
+    "half": {
+     "share": 0.5986035502594795,
+     "sun_best": 14.513402561050137,
+     "las_best": 0.0,
+     "both_best": 14.513402561050137,
+     "sun_mean": 10.867926799934477,
+     "las_mean": 0.0,
+     "both_mean": 10.867926799934477,
+     "land_km2": 12.829821415603949
+    },
+    "middle_sun": 3.620862691571831,
+    "middle_las": 0.0,
+    "middle_both": 3.620862691571831,
+    "sidelobe": 0.17090471904219043,
+    "where_10W_km": 0.0,
+    "where_1W_km": 1.8241725262373287
+   },
+   "today 4x4": {
+    "width": 820.0,
+    "sun_light": 915.1364,
+    "laser_light": 65.77988104086302,
+    "el_sun": 178.49954860676922,
+    "el_las": 0.0,
+    "rf_sun": 62.653341560975996,
+    "rf_las": 0.0,
+    "field_km": 4.679706475640282,
+    "full": {
+     "share": 0.8150899716570721,
+     "sun_best": 35.13281722882798,
+     "las_best": 0.0,
+     "both_best": 35.13281722882798,
+     "sun_mean": 27.027484986228544,
+     "las_mean": 0.0,
+     "both_mean": 27.027484986228544,
+     "land_km2": 28.86709818510888
+    },
+    "half": {
+     "share": 0.5986035502594795,
+     "sun_best": 25.80160455297802,
+     "las_best": 0.0,
+     "both_best": 25.80160455297802,
+     "sun_mean": 19.32075875543907,
+     "las_mean": 0.0,
+     "both_mean": 19.32075875543907,
+     "land_km2": 7.21677454627722
+    },
+    "middle_sun": 11.443714185708501,
+    "middle_las": 0.0,
+    "middle_both": 11.443714185708501,
+    "sidelobe": 0.5401433095654412,
+    "where_10W_km": 0.4712445692779766,
+    "where_1W_km": 1.7633667753627513
+   },
+   "today 5x5": {
+    "width": 1025.0,
+    "sun_light": 1429.900625,
+    "laser_light": 67.9509062686369,
+    "el_sun": 278.90554469807694,
+    "el_las": 0.0,
+    "rf_sun": 97.895846189025,
+    "rf_las": 0.0,
+    "field_km": 3.743765180512226,
+    "full": {
+     "share": 0.8150899716570721,
+     "sun_best": 54.89502692004372,
+     "las_best": 0.0,
+     "both_best": 54.89502692004372,
+     "sun_mean": 42.2304452909821,
+     "las_mean": 0.0,
+     "both_mean": 42.2304452909821,
+     "land_km2": 18.474942838469687
+    },
+    "half": {
+     "share": 0.5986035502594795,
+     "sun_best": 40.315007114028155,
+     "las_best": 0.0,
+     "both_best": 40.315007114028155,
+     "sun_mean": 30.188685555373542,
+     "las_mean": 0.0,
+     "both_mean": 30.188685555373542,
+     "land_km2": 4.618735709617422
+    },
+    "middle_sun": 27.938755336202398,
+    "middle_las": 0.0,
+    "middle_both": 27.938755336202398,
+    "sidelobe": 1.318709251868753,
+    "where_10W_km": 0.9916014758008044,
+    "where_1W_km": 1.5631755340218343
+   },
+   "hoped, layered cell 3x3": {
+    "width": 615.0,
+    "sun_light": 514.764225,
+    "laser_light": 56.16058587815977,
+    "el_sun": 99.10908530846163,
+    "el_las": 0.0,
+    "rf_sun": 62.43872374433083,
+    "rf_las": 0.0,
+    "field_km": 6.239608634187043,
+    "full": {
+     "share": 0.8150899716570721,
+     "sun_best": 35.01247043904173,
+     "las_best": 0.0,
+     "both_best": 35.01247043904173,
+     "sun_mean": 26.93490285616754,
+     "las_mean": 0.0,
+     "both_mean": 26.93490285616754,
+     "land_km2": 51.319285662415794
+    },
+    "half": {
+     "share": 0.5986035502594795,
+     "sun_best": 25.7132216527665,
+     "las_best": 0.0,
+     "both_best": 25.7132216527665,
+     "sun_mean": 19.254575867875367,
+     "las_mean": 0.0,
+     "both_mean": 19.254575867875367,
+     "land_km2": 12.829821415603949
+    },
+    "middle_sun": 6.415039104095691,
+    "middle_las": 0.0,
+    "middle_both": 6.415039104095691,
+    "sidelobe": 0.30278984571331663,
+    "where_10W_km": 0.0,
+    "where_1W_km": 2.1235239151583265
+   },
+   "hoped, layered cell 4x4": {
+    "width": 820.0,
+    "sun_light": 915.1364,
+    "laser_light": 65.77988104086302,
+    "el_sun": 176.1939294372651,
+    "el_las": 0.0,
+    "rf_sun": 111.00217554547702,
+    "rf_las": 0.0,
+    "field_km": 4.679706475640282,
+    "full": {
+     "share": 0.8150899716570721,
+     "sun_best": 62.24439189162974,
+     "las_best": 0.0,
+     "both_best": 62.24439189162974,
+     "sun_mean": 47.88427174429785,
+     "las_mean": 0.0,
+     "both_mean": 47.88427174429785,
+     "land_km2": 28.86709818510888
+    },
+    "half": {
+     "share": 0.5986035502594795,
+     "sun_best": 45.712394049362665,
+     "las_best": 0.0,
+     "both_best": 45.712394049362665,
+     "sun_mean": 34.2303570984451,
+     "las_mean": 0.0,
+     "both_mean": 34.2303570984451,
+     "land_km2": 7.21677454627722
+    },
+    "middle_sun": 20.274691489487616,
+    "middle_las": 0.0,
+    "middle_both": 20.274691489487616,
+    "sidelobe": 0.9569654383038154,
+    "where_10W_km": 1.046560519860519,
+    "where_1W_km": 1.8931636666527152
+   },
+   "hoped, layered cell 5x5": {
+    "width": 1025.0,
+    "sun_light": 1429.900625,
+    "laser_light": 67.9509062686369,
+    "el_sun": 275.3030147457267,
+    "el_las": 0.0,
+    "rf_sun": 173.44089928980785,
+    "rf_las": 0.0,
+    "field_km": 3.743765180512226,
+    "full": {
+     "share": 0.8150899716570721,
+     "sun_best": 97.25686233067147,
+     "las_best": 0.0,
+     "both_best": 97.25686233067147,
+     "sun_mean": 74.81917460046539,
+     "las_mean": 0.0,
+     "both_mean": 74.81917460046539,
+     "land_km2": 18.474942838469687
+    },
+    "half": {
+     "share": 0.5986035502594795,
+     "sun_best": 71.42561570212916,
+     "las_best": 0.0,
+     "both_best": 71.42561570212916,
+     "sun_mean": 53.484932966320464,
+     "las_mean": 0.0,
+     "both_mean": 53.484932966320464,
+     "land_km2": 4.618735709617422
+    },
+    "middle_sun": 49.498758519256874,
+    "middle_las": 0.0,
+    "middle_both": 49.498758519256874,
+    "sidelobe": 2.3363414021089244,
+    "where_10W_km": 1.1992765018647464,
+    "where_1W_km": 1.6342714888905712
+   }
+  },
+  "unit": "MW, km, W/m2",
+  "label": "C"
+ },
+ "day": {
+  "value": [
+   [
+    0,
+    3,
+    11,
+    "front (cell side)",
+    100,
+    16.9,
+    4.23,
+    21.2,
+    30.1,
+    4.95,
+    35.1,
+    47.1,
+    5.11,
+    52.2
+   ],
+   [
+    1,
+    6,
+    19,
+    "front (cell side)",
+    99,
+    16.7,
+    4.16,
+    20.8,
+    29.6,
+    4.87,
+    34.5,
+    46.3,
+    5.03,
+    51.3
+   ],
+   [
+    2,
+    11,
+    29,
+    "front (cell side)",
+    98,
+    16.1,
+    4.02,
+    20.1,
+    28.6,
+    4.7,
+    33.3,
+    44.7,
+    4.86,
+    49.6
+   ],
+   [
+    3,
+    17,
+    37,
+    "front (cell side)",
+    96,
+    15.2,
+    3.78,
+    18.9,
+    27.0,
+    4.43,
+    31.4,
+    42.1,
+    4.58,
+    46.7
+   ],
+   [
+    4,
+    25,
+    43,
+    "front (cell side)",
+    91,
+    13.8,
+    3.44,
+    17.2,
+    24.5,
+    4.03,
+    28.5,
+    38.3,
+    4.16,
+    42.5
+   ],
+   [
+    5,
+    22,
+    62,
+    "turning",
+    92,
+    1.1,
+    0.27,
+    1.3,
+    1.9,
+    0.31,
+    2.2,
+    3.0,
+    0.32,
+    3.3
+   ],
+   [
+    6,
+    22,
+    62,
+    "turning",
+    92,
+    1.1,
+    0.27,
+    1.3,
+    1.9,
+    0.31,
+    2.2,
+    3.0,
+    0.32,
+    3.3
+   ],
+   [
+    7,
+    25,
+    43,
+    "back",
+    91,
+    13.8,
+    3.44,
+    17.2,
+    24.5,
+    4.03,
+    28.5,
+    38.3,
+    4.16,
+    42.5
+   ],
+   [
+    8,
+    17,
+    37,
+    "back",
+    96,
+    15.2,
+    3.78,
+    18.9,
+    27.0,
+    4.43,
+    31.4,
+    42.1,
+    4.58,
+    46.7
+   ],
+   [
+    9,
+    11,
+    29,
+    "back",
+    98,
+    16.1,
+    4.02,
+    20.1,
+    28.6,
+    4.7,
+    33.3,
+    44.7,
+    4.86,
+    49.6
+   ],
+   [
+    10,
+    6,
+    19,
+    "back",
+    99,
+    16.7,
+    4.16,
+    20.8,
+    29.6,
+    4.87,
+    34.5,
+    46.3,
+    5.03,
+    51.3
+   ],
+   [
+    11,
+    3,
+    11,
+    "back",
+    100,
+    16.9,
+    4.23,
+    21.2,
+    30.1,
+    4.95,
+    35.1,
+    47.1,
+    5.11,
+    52.2
+   ],
+   [
+    12,
+    3,
+    11,
+    "back",
+    100,
+    16.9,
+    4.23,
+    21.2,
+    30.1,
+    4.95,
+    35.1,
+    47.1,
+    5.11,
+    52.2
+   ],
+   [
+    13,
+    6,
+    19,
+    "back",
+    99,
+    16.7,
+    4.16,
+    20.8,
+    29.6,
+    4.87,
+    34.5,
+    46.3,
+    5.03,
+    51.3
+   ],
+   [
+    14,
+    11,
+    29,
+    "back",
+    98,
+    16.1,
+    4.02,
+    20.1,
+    28.6,
+    4.7,
+    33.3,
+    44.7,
+    4.86,
+    49.6
+   ],
+   [
+    15,
+    17,
+    37,
+    "back",
+    96,
+    15.2,
+    3.78,
+    18.9,
+    27.0,
+    4.43,
+    31.4,
+    42.1,
+    4.58,
+    46.7
+   ],
+   [
+    16,
+    25,
+    43,
+    "back",
+    91,
+    13.8,
+    3.44,
+    17.2,
+    24.5,
+    4.03,
+    28.5,
+    38.3,
+    4.16,
+    42.5
+   ],
+   [
+    17,
+    22,
+    62,
+    "turning",
+    92,
+    1.1,
+    0.27,
+    1.3,
+    1.9,
+    0.31,
+    2.2,
+    3.0,
+    0.32,
+    3.3
+   ],
+   [
+    18,
+    22,
+    62,
+    "turning",
+    92,
+    1.1,
+    0.27,
+    1.3,
+    1.9,
+    0.31,
+    2.2,
+    3.0,
+    0.32,
+    3.3
+   ],
+   [
+    19,
+    25,
+    43,
+    "front (cell side)",
+    91,
+    13.8,
+    3.44,
+    17.2,
+    24.5,
+    4.03,
+    28.5,
+    38.3,
+    4.16,
+    42.5
+   ],
+   [
+    20,
+    17,
+    37,
+    "front (cell side)",
+    96,
+    15.2,
+    3.78,
+    18.9,
+    27.0,
+    4.43,
+    31.4,
+    42.1,
+    4.58,
+    46.7
+   ],
+   [
+    21,
+    11,
+    29,
+    "front (cell side)",
+    98,
+    16.1,
+    4.02,
+    20.1,
+    28.6,
+    4.7,
+    33.3,
+    44.7,
+    4.86,
+    49.6
+   ],
+   [
+    22,
+    6,
+    19,
+    "front (cell side)",
+    99,
+    16.7,
+    4.16,
+    20.8,
+    29.6,
+    4.87,
+    34.5,
+    46.3,
+    5.03,
+    51.3
+   ],
+   [
+    23,
+    3,
+    11,
+    "front (cell side)",
+    100,
+    16.9,
+    4.23,
+    21.2,
+    30.1,
+    4.95,
+    35.1,
+    47.1,
+    5.11,
+    52.2
+   ]
+  ],
+  "columns": [
+   "hour at the field (sun time)",
+   "tilt from Sun deg",
+   "beam slant deg",
+   "antenna face",
+   "light caught %",
+   "3x3 sun MW",
+   "3x3 laser MW",
+   "3x3 both MW",
+   "4x4 sun MW",
+   "4x4 laser MW",
+   "4x4 both MW",
+   "5x5 sun MW",
+   "5x5 laser MW",
+   "5x5 both MW"
+  ],
+  "label": "C, hoped parts, new cells, day without shadow"
+ },
+ "hours a day without any beam because the plate turns": {
+  "value": 3.666666666666667,
+  "unit": "h",
+  "label": "C"
+ },
+ "battery on the ground for one turn, 3x3, MWh": {
+  "value": 36.9291,
+  "unit": "MWh",
+  "label": "C"
+ },
+ "push at the edge of 3x3 for the turn of 90 degrees in 1 h": {
+  "value": 2.615239530265691,
+  "unit": "N",
+  "label": "C"
+ },
+ "push at the edge of 3x3 for the turn of 90 degrees in 2 h": {
+  "value": 0.6538098825664227,
+  "unit": "N",
+  "label": "C"
+ },
+ "laser light alone in the shadow, if the collectors circle wide: 3x3 socket MW (cells taken as good as when warm)": {
+  "value": 4.25838,
+  "unit": "MW",
+  "label": "C"
+ },
+ "cables": {
+  "value": [
+   [
+    "one panel: all power to its middle",
+    40,
+    167702,
+    167.5,
+    3986
+   ],
+   [
+    "one panel: all power to its middle",
+    100,
+    67081,
+    26.8,
+    638
+   ],
+   [
+    "one panel: all power to its middle",
+    400,
+    16770,
+    1.67,
+    40
+   ],
+   [
+    "one panel: all power to its middle",
+    1000,
+    6708,
+    0.27,
+    6
+   ],
+   [
+    "one panel: all power to its middle",
+    5000,
+    1342,
+    0.01,
+    0
+   ],
+   [
+    "3x3 plate: all power to one joint in the middle",
+    40,
+    1509321,
+    13656.19,
+    36106
+   ],
+   [
+    "3x3 plate: all power to one joint in the middle",
+    100,
+    603728,
+    2184.99,
+    5777
+   ],
+   [
+    "3x3 plate: all power to one joint in the middle",
+    400,
+    150932,
+    136.56,
+    361
+   ],
+   [
+    "3x3 plate: all power to one joint in the middle",
+    1000,
+    60373,
+    21.85,
+    58
+   ],
+   [
+    "3x3 plate: all power to one joint in the middle",
+    5000,
+    12075,
+    0.87,
+    2
+   ]
+  ],
+  "columns": [
+   "case",
+   "volt",
+   "ampere",
+   "t",
+   "g/m2"
+  ],
+  "label": "C, 3% loss, aluminium"
+ },
+ "one tile 60 x 60 mm: electric W, volt, ampere": {
+  "value": [
+   0.64,
+   30,
+   21
+  ],
+  "unit": "W, V, mA",
+  "label": "C, volt G"
+ },
+ "  weight of its own wires for 1% loss, g/m2": {
+  "value": 0.00204187,
+  "unit": "g/m2",
+  "label": "C"
+ },
+ "tiles in one panel / in the 3x3 plate, million": {
+  "value": [
+   11.7,
+   105.1
+  ],
+  "unit": "",
+  "label": "C"
+ },
+ "failures": {
+  "value": {
+   "middle panel dead": [
+    69.2,
+    79.0,
+    8.5
+   ],
+   "corner panel dead": [
+    88.1,
+    79.0,
+    2.2
+   ],
+   "side panel dead": [
+    80.4,
+    79.0,
+    8.5
+   ],
+   "a row of three panels dead": [
+    64.1,
+    44.4,
+    7.3
+   ],
+   "one strip of 10 m across all three panels dead": [
+    95.7,
+    96.7,
+    5.5
+   ],
+   "10% of all blocks dead, anywhere": [
+    81.2,
+    81.0,
+    3.9
+   ],
+   "nothing dead": [
+    100.0,
+    100.0,
+    4.7
+   ]
+  },
+  "columns": [
+   "power on the field %",
+   "strongest place %",
+   "strongest outside, % of full middle"
+  ],
+  "label": "C"
+ },
+ "one tile dead changes the power of the plate by": {
+  "value": 1.9036287923854848e-06,
+  "unit": "%",
+  "label": "C"
+ },
+ "current through one turning joint for 3x3 at 100 V / 400 V": {
+  "value": [
+   604.0,
+   151.0
+  ],
+  "unit": "kA",
+  "label": "C"
+ },
+ "two plates with a joint: year mean against ours, % more energy": {
+  "value": 28.827,
+  "unit": "%",
+  "label": "C"
+ },
+ "  cables for it at 400 V, both plates, g/m2 of plate": {
+  "value": 722.12,
+  "unit": "g/m2",
+  "label": "C"
+ },
+ "mirror beside an Earth facing plate: push of sunlight gives a loose mirror of 15 g/m2, m/s each day": {
+  "value": 32.949504,
+  "unit": "m/s",
+  "label": "C"
+ },
+ "charge on plain polyimide or silicone, 1e18 ohm cm, 10 um: volt it wants / volt where it breaks": {
+  "value": [
+   5000000.0,
+   200.0
+  ],
+  "unit": "V",
+  "label": "C from D charging"
+ },
+ "charge on 10 um lacquer at 2e12 ohm cm: volt it wants / volt where it breaks": {
+  "value": [
+   10.0,
+   200.0
+  ],
+  "unit": "V",
+  "label": "C from D charging"
+ },
+ "lacquer 10 um may have at most, ohm cm": {
+  "value": 2000000000000.0,
+  "unit": "",
+  "label": "C from D charging"
+ },
+ "skin on top, grounded each 30 mm / each 1 m: at most ohm for a square": {
+  "value": [
+   1777777777.7777777,
+   1600000.0
+  ],
+  "unit": "",
+  "label": "C from D charging"
+ },
+ "microwaves eaten by such a skin at 1e3, 1e4, 1e5, 1e6 ohm a square": {
+  "value": [
+   26.69,
+   3.632,
+   0.376,
+   0.038
+  ],
+  "unit": "%",
+  "label": "C"
+ },
+ "time for the signal, up and down": {
+  "value": 0.2476390069810391,
+  "unit": "s",
+  "label": "C"
+ },
+ "power spread evenly, on the ground: 3x3, W/m2": {
+  "value": 8.78644e-09,
+  "unit": "",
+  "label": "C"
+ },
+ "  against the middle of the beam, times weaker": {
+  "value": 444749000.0,
+  "unit": "",
+  "label": "C"
+ },
+ "warming of the plate when the power stops: K/s at first": {
+  "value": 0.528146,
+  "unit": "K/s",
+  "label": "C"
+ },
+ "sources": {
+  "caltech_array_1000": "https://authors.library.caltech.edu/records/aprqe-vd583",
+  "caltech_tile_1500": "https://chic.caltech.edu/publication/a-lightweight-tile-structure-integrating-photovoltaic-conversion-and-rf-power-transfer-for-space-solar-power-applications/",
+  "caltech_design_160": "https://arxiv.org/abs/2206.08373 (read by the project earlier, research/power.json)",
+  "maple": "https://arxiv.org/html/2401.15267v1",
+  "jaffe": "https://drum.lib.umd.edu/handle/1903/14811",
+  "pram": "https://iafastro.directory/iac/paper/id/87673/abstract-pdf/IAC-24,C3,2,1,x87673.brief.pdf",
+  "nasa2024": "https://www.nasa.gov/wp-content/uploads/2024/01/otps-sbsp-report-final-tagged-approved-1-8-24-tagged-v2.pdf",
+  "imm_alpha": "https://rocketlabcorp.com/assets/Uploads/RL-SolAero-Data-Sheet-IMM-Alpha.pdf",
+  "imm4j": "https://www.epj-pv.org/articles/epjpv/full_html/2022/01/pv220066/pv220066.html",
+  "nasa_thin_cells": "https://ntrs.nasa.gov/api/citations/20170005334/downloads/20170005334.pdf",
+  "laser1070": "https://mdpi.com/2304-6732/12/5/406",
+  "silicon1064": "https://ouci.dntb.gov.ua/works/4Y3d6KQ9",
+  "gan58": "https://global.ieice.org/en_transactions/electronics/10.1587/transele.2024MMI0004/_pdf",
+  "japan351": "https://alert5.com/wp-content/uploads/2021/04/09318744.pdf (read by the project earlier, research/power.json)",
+  "charging": "https://standards.nasa.gov/sites/default/files/standards/NASA/B/0/2022-06-07-NASA-HDBK-4002B-Approved.pdf",
+  "icnirp": "https://www.icnirp.org/cms/upload/publications/ICNIRPrfgdl2020.pdf (read by the project earlier, research/power.json)"
+ }
+}

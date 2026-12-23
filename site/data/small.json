@@ -1,0 +1,360 @@
+{
+ "lead": "The big plan needs one thing that nobody has: a sheet that makes power and sends it, and weighs almost nothing. So the best first step is not a rocket. It is one tile of 10 by 10 cm, really made and really measured.",
+ "one": [
+  [
+   "100 mm",
+   "one tile, the smallest useful thing"
+  ],
+  [
+   "50 W for each kg",
+   "our goal for the microwaves it sends"
+  ],
+  [
+   "5 W for each kg",
+   "the only tested tile we found that does both jobs"
+  ],
+  [
+   "400 W for each kg",
+   "what the big relay station would need"
+  ]
+ ],
+ "steps": [
+  [
+   "A",
+   "On your table",
+   "The whole chain in small: sunlight, a cell, light through the air, a second cell, a weak radio, a lamp",
+   "The lamp blinks once a minute for 30 minutes, fed only by the light",
+   "180 to 650 euro",
+   "3 weekends",
+   "You can start now"
+  ],
+  [
+   "B",
+   "One real tile, 10 cm",
+   "Light on one side, microwaves out of the other, and very light",
+   "50 W for each kg, also after ten rounds of hot and cold",
+   "4,000 to 23,000 euro",
+   "9 to 15 months",
+   "Needs a university lab"
+  ],
+  [
+   "C",
+   "A film in orbit",
+   "A film of 7 by 7 m opens in space. Its own cells feed one tile, and we hear it on the ground",
+   "A clear signal on three passes",
+   "3.6 to 8.5 million euro",
+   "3 to 4 years",
+   "Only if B worked"
+  ],
+  [
+   "D",
+   "A panel of 20 m",
+   "The first lamp lit from orbit. Booms of 14 m for this size were already built by the German space agency DLR",
+   "0.04 W on the ground, enough for a small LED",
+   "28 to 160 million euro",
+   "After C",
+   "A dream with numbers"
+  ]
+ ],
+ "stepsNote": "All prices and times are our guesses of 23 December 2026. We asked nobody for an offer yet. The booms of 14 m stand in a DLR report.",
+ "table": {
+  "title": "Step A: the table model",
+  "text": "No lasers, no mains power, no parts of a microwave oven. The light comes from the Sun and a red LED. The radio is a bought board with a CE mark, and it may be used without a licence at this low power. Check the rules in your country first.",
+  "parts": [
+   [
+    "2 small solar cells, 6 V, 1 W, 110 x 60 mm",
+    "16"
+   ],
+   [
+    "Red LED with a lens, resistor, card tube",
+    "15"
+   ],
+   [
+    "Charge board and a supercapacitor",
+    "20"
+   ],
+   [
+    "2 radio boards for 868 MHz with CE mark (LoRa)",
+    "60"
+   ],
+   [
+    "2 multimeters",
+    "40"
+   ],
+   [
+    "Wire, clamps, black card",
+    "25"
+   ],
+   [
+    "Together",
+    "176"
+   ]
+  ],
+  "loss": [
+   [
+    "Sunlight to electricity",
+    "14%",
+    "898"
+   ],
+   [
+    "Electricity to LED light",
+    "34%",
+    "305"
+   ],
+   [
+    "Light that lands on cell 2",
+    "40%",
+    "122"
+   ],
+   [
+    "Light to electricity",
+    "18%",
+    "22"
+   ],
+   [
+    "Store",
+    "60%",
+    "13"
+   ],
+   [
+    "Electricity to radio",
+    "17%",
+    "2.2"
+   ],
+   [
+    "Radio over 10 cm",
+    "19%",
+    "0.42"
+   ],
+   [
+    "Radio to electricity",
+    "45%",
+    "0.19"
+   ]
+  ],
+  "lossNote": "This is our prediction, written down before the test. Measure each step and tell us where we are wrong. The table should keep about 0.003% of the light. Our big chain keeps about 0.2 to 0.9% from the far collectors, and 2.6% from the sunlight on the relay station itself.",
+  "do": [
+   "Measure volts and amperes at both cells in the Sun.",
+   "Write down the current of cell 2 in full sun, and then under the LED.",
+   "Let the store fill, then send for 2 seconds.",
+   "Read the signal strength at 1, 2 and 4 metres.",
+   "Block the light. The blinking must stop when the store is empty.",
+   "Do all of it three times."
+  ],
+  "proof": "It shows how a loss table works. It shows nothing about weight, heat or a wide beam."
+ },
+ "tile": {
+  "title": "Step B: the tile that decides everything",
+  "text": "Of all our open questions this one weighs the most. If a tile of 10 cm stays at 200 grams, the relay station can never fly. If it gets down to 15 grams and still sends 0.7 W, the first door is open.",
+  "rows": [
+   [
+    "Tested tile, thesis of Paul Jaffe, 2013",
+    "219 g",
+    "5 W"
+   ],
+   [
+    "Our goal, as light as the tile of Caltech",
+    "15 g",
+    "50 W"
+   ],
+   [
+    "What the big relay station needs",
+    "2 g",
+    "400 W"
+   ]
+  ],
+  "why": "Not 6 cm: space solar cells are sold in pieces of 80 by 40 mm. Two of them fit on 10 cm. The test: weigh it, put it in the light, measure the microwaves in a closed test room, then ten rounds of hot and cold in a vacuum chamber, and measure again.",
+  "who": "A lecturer for electronics and two or three master students can do this. Test places with vacuum chambers exist at universities and at the European Space Agency, which lends them to students for up to 20 working days."
+ },
+ "never": {
+  "title": "What can never work in small",
+  "text": "A small sender makes a wide spot. A panel of 20 m in the high orbit would spread its power over 192 km. A dish of 10 m would catch 0.0003 W of it. So a small satellite can show that the tile works. It can not bring power. Only the full plate of 616 m can do that.",
+  "rows": [
+   [
+    "Tile of 10 cm",
+    "0.8 W",
+    "almost nothing"
+   ],
+   [
+    "Panel of 20 m",
+    "32 kW",
+    "0.0003 W"
+   ],
+   [
+    "Panel of 205 m",
+    "3.4 MW",
+    "3 W"
+   ]
+  ]
+ },
+ "rocket": {
+  "title": "Use rockets that already exist",
+  "text": "This was David's own question on GitHub, and the answer is yes. We never build a rocket. A small satellite can share a flight with others. In February 2026 such a place cost 350,000 dollars for up to 50 kg. Newspapers write that shared flights after late 2028 are not sold at the moment. The company did not confirm it. So a small mission should ask early."
+ },
+ "next": [
+  "January: build the table model and put the loss table on GitHub.",
+  "January: write one page about the tile for the electronics faculty in Cluj.",
+  "June 2027: the next chance for a student balloon of the European programme REXUS/BEXUS, by our guess. A university must lead."
+ ],
+ "src": [
+  {
+   "source": "Jaffe 2013, a tile that turns sunlight into microwaves (University of Maryland)",
+   "url": "https://drum.lib.umd.edu/handle/1903/14811"
+  },
+  {
+   "source": "Caltech, a lightweight tile",
+   "url": "https://chic.caltech.edu/publication/a-lightweight-tile-structure-integrating-photovoltaic-conversion-and-rf-power-transfer-for-space-solar-power-applications/"
+  },
+  {
+   "source": "DLR, booms of 14 m",
+   "url": "https://scispace.com/pdf/lightweight-deployable-booms-design-manufacture-verification-3mngcu5x3w.pdf"
+  },
+  {
+   "source": "Prices for shared flights, February 2026",
+   "url": "https://newspaceeconomy.ca/2026/02/27/spacex-rideshare-pricing-as-of-february-2026-what-it-costs-whats-included-and-how-buyers-budget-a-mission/"
+  },
+  {
+   "source": "SpaceQ on shared flights after 2028",
+   "url": "https://spaceq.ca/spacexs-rideshare-freeze-what-it-means-for-the-smallsat-market-and-canada/"
+  },
+  {
+   "source": "European Space Agency, test chambers for students",
+   "url": "https://education.esa.int/test_opportunities_timeline/"
+  },
+  {
+   "source": "REXUS/BEXUS schedule",
+   "url": "https://education.esa.int/rexus_bexus_schedule/"
+  },
+  {
+   "source": "Caltech sent power without wires in orbit, 2023",
+   "url": "https://arxiv.org/html/2401.15267v1"
+  }
+ ],
+ "soft": {
+  "lead": "A control room needs programs for four jobs: talk to the craft, show how it is, know where it flies, and practise with a pretend craft. Most of them exist and are free. We have not installed them yet.",
+  "rows": [
+   [
+    "Yamcs",
+    "The main server: receive, store, warn, send commands",
+    "Made by Space Applications Services in Belgium. We would start with this one",
+    "https://github.com/yamcs/Yamcs"
+   ],
+   [
+    "OpenC3 COSMOS",
+    "The same job, also for a lab bench",
+    "Satellite teams",
+    "https://github.com/OpenC3/cosmos"
+   ],
+   [
+    "NASA Open MCT",
+    "Screens in the browser",
+    "NASA",
+    "https://github.com/nasa/openmct"
+   ],
+   [
+    "NASA cFS",
+    "Software on board",
+    "NASA missions",
+    "https://github.com/nasa/cFS"
+   ],
+   [
+    "F Prime",
+    "Software on board, easier for a small satellite",
+    "NASA JPL, the Mars helicopter",
+    "https://github.com/nasa/fprime"
+   ],
+   [
+    "NOS3",
+    "A whole pretend satellite to practise with",
+    "NASA small satellites",
+    "https://www.github.com/nasa/nos3"
+   ],
+   [
+    "GMAT",
+    "Plan a path in space",
+    "NASA",
+    "https://www.nasa.gov/smallsat-institute/space-mission-design-tools"
+   ],
+   [
+    "Orekit",
+    "Paths inside our own programs",
+    "European agencies and companies",
+    "https://www.orekit.org"
+   ],
+   [
+    "Basilisk",
+    "Turning, engines, push of sunlight",
+    "University of Colorado",
+    "https://www.hanspeterschaub.info/bskMain.html"
+   ],
+   [
+    "SatNOGS",
+    "Hear real satellites with a small antenna",
+    "Volunteers all over the world",
+    "https://wiki.satnogs.org/"
+   ]
+  ],
+  "note": "Who uses what is partly from memory. Read the licence of each program before you use it.",
+  "missing": [
+   [
+    "A map of the tiles",
+    "No screen shows millions of tiles. We need one picture for each panel."
+   ],
+   [
+    "The page of the guide signal",
+    "Do all tiles keep the same beat? How much power lands inside the fence?"
+   ],
+   [
+    "The stop chain",
+    "The field ends its signal and the beam ends. This must work without the control room."
+   ],
+   [
+    "Nine panels as one craft",
+    "Gaps, ties, small engines and the two turns each day."
+   ],
+   [
+    "A model of the loose film",
+    "The free programs know stiff bodies, not a soft sheet of 205 m."
+   ],
+   [
+    "The electricity side",
+    "Companies that run the power grid use other programs. Somebody must join the two."
+   ],
+   [
+    "Protection from intruders",
+    "Signed commands, and two people for each risky one."
+   ]
+  ],
+  "home": [
+   [
+    "Install Java, Python and Git",
+    "2"
+   ],
+   [
+    "Start the Yamcs example with its small simulator",
+    "2"
+   ],
+   [
+    "Learn: one chart, one warning, one command",
+    "3"
+   ],
+   [
+    "Write down our craft: about 30 values for each of 9 panels",
+    "6"
+   ],
+   [
+    "Feed the simulator with our table of one day, 24 hours in 24 minutes",
+    "8"
+   ],
+   [
+    "Make three screens: plate, field, orbit",
+    "5"
+   ],
+   [
+    "Practise three faults: a dead panel, no guide signal, the shadow of the Earth",
+    "4"
+   ]
+  ],
+  "homeNote": "About 30 hours for a beginner, by our guess, on a normal laptop and for no money. The test: a person who did not build it finds all three faults, each within one minute."
+ }
+}

@@ -1,0 +1,36 @@
+{
+ "steps": {
+  "film": 0.925,
+  "cells": 0.2,
+  "works": 0.85,
+  "electronics": 0.9,
+  "small_lasers": 0.6,
+  "threads": 0.91,
+  "fibres": 0.97,
+  "frame_lasers": 0.85,
+  "lands": 0.645,
+  "relay_cells": 0.213,
+  "microwave_maker": 0.63,
+  "down_to_earth": 0.815,
+  "half_field": 0.735,
+  "ground_station": 0.509
+ },
+ "light_MW": 3.631544095725,
+ "one_best_MW": 0.09567216981132078,
+ "one_mean_MW": 0.07155188679245283,
+ "lasers24_best_MW": 2.2961320754716987,
+ "lasers24_mean_MW": 1.7172452830188678,
+ "relay_all_best_MW": 11.59,
+ "relay_all_mean_MW": 8.668,
+ "own_cells_mean_MW": 6.950754716981131,
+ "laser_share": 0.19811320754716982,
+ "kept": 0.0016784591194968558,
+ "full_field": {
+  "best": 15.64,
+  "mean": 11.98
+ },
+ "old": {
+  "one_MW": 0.5,
+  "n24_MW": 12
+ }
+}
