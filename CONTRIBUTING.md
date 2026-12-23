@@ -24,6 +24,9 @@ You do not have to be an expert. Most big ideas start with a simple question.
 - **A lighter cooling system.** Lose 1.1 MW at 120 °C with less than 3 tonnes.
 - **A trip with engines that turn only a little.** Find the shortest climb if the engine arms move 45 degrees and the film must face the Sun.
 
+### A kitchen table
+- **The roll that rolls down a board.** Five rescue blankets, card tubes, a small scale and a board, about €40. It shows how much a rolled film sticks, see F-09 and problem P-05. Nothing hot, no chemicals.
+
 ### A small lab
 - **The heat film test.** Nine films with small heaters in a vacuum chamber. Our guess is €500 to €4,000. It checks F-01 and F-02.
 - **A film in a roll.** Leave coated film in a tight roll for four months and measure how much it sticks. Nobody could tell us this number, and it ends about 8 of 100 flights.

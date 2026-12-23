@@ -8,7 +8,7 @@
    "definition": "Total change of velocity that propulsion must supply for a manoeuvre or mission, including losses. It measures propulsive effort, not the speed finally reached.",
    "usedFor": "Argon needed for the trip from 2,000 km to the balance point.",
    "source": "Wikipedia, Spacecraft flight dynamics",
-   "url": "https://wikipedia.com/wiki/Spacecraft_flight_dynamics",
+   "url": "https://en.wikipedia.org/wiki/Spacecraft_flight_dynamics",
    "sourceRead": false
   },
   {
@@ -17,7 +17,7 @@
    "definition": "Temporary orbit in which a spacecraft waits, is checked out or is deployed before the next manoeuvre.",
    "usedFor": "The round orbit at 350 km, where the rocket lets the package go and we check it.",
    "source": "Wikipedia, Spacecraft flight dynamics",
-   "url": "https://wikipedia.com/wiki/Spacecraft_flight_dynamics",
+   "url": "https://en.wikipedia.org/wiki/Spacecraft_flight_dynamics",
    "sourceRead": false
   },
   {
@@ -56,7 +56,7 @@
    "definition": "Least speed at a given distance for an unpowered body to recede without limit from one attracting mass, ignoring other forces.",
    "usedFor": "Readout of escape speed from the Sun at the camera distance.",
    "source": "Wikipedia, Spacecraft flight dynamics",
-   "url": "https://wikipedia.com/wiki/Spacecraft_flight_dynamics",
+   "url": "https://en.wikipedia.org/wiki/Spacecraft_flight_dynamics",
    "sourceRead": false
   },
   {
@@ -67,7 +67,7 @@
    "definition": "Speed of a body in circular orbit at a given radius: the square root of gravitational parameter divided by radius.",
    "usedFor": "Orbital speed readout and collector motion along Earth's orbit.",
    "source": "Wikipedia, Spacecraft flight dynamics",
-   "url": "https://wikipedia.com/wiki/Spacecraft_flight_dynamics",
+   "url": "https://en.wikipedia.org/wiki/Spacecraft_flight_dynamics",
    "sourceRead": false
   },
   {
@@ -78,7 +78,7 @@
    "definition": "Speed remaining relative to a body after escape, as the distance from it becomes very large. Zero for a parabolic escape.",
    "usedFor": "Only for the arc, a later step. A collector for the balance point never fully leaves the Earth.",
    "source": "Wikipedia, Spacecraft flight dynamics",
-   "url": "https://wikipedia.com/wiki/Spacecraft_flight_dynamics",
+   "url": "https://en.wikipedia.org/wiki/Spacecraft_flight_dynamics",
    "sourceRead": false
   },
   {
@@ -89,7 +89,7 @@
    "definition": "Approximate region around a body within which its gravity is treated as dominant when a trajectory is split into two-body arcs.",
    "usedFor": "Marks the change from Earth-centred to Sun-centred trajectory analysis.",
    "source": "Wikipedia, Spacecraft flight dynamics",
-   "url": "https://wikipedia.com/wiki/Spacecraft_flight_dynamics",
+   "url": "https://en.wikipedia.org/wiki/Spacecraft_flight_dynamics",
    "sourceRead": false
   },
   {
@@ -116,7 +116,7 @@
    "definition": "Small change of orbital period that lets a spacecraft drift to a chosen angular position, followed by a manoeuvre that stops the drift.",
    "usedFor": "Moving a collector to its place in the arc, a later step.",
    "source": "Wikipedia, Spacecraft flight dynamics",
-   "url": "https://wikipedia.com/wiki/Spacecraft_flight_dynamics",
+   "url": "https://en.wikipedia.org/wiki/Spacecraft_flight_dynamics",
    "sourceRead": false
   },
   {
@@ -311,7 +311,7 @@
    "definition": "Product of the gravitational constant and a body's mass, usually known far more accurately than either factor.",
    "usedFor": "Input to gravity, orbital speed and escape speed calculations.",
    "source": "Wikipedia, Spacecraft flight dynamics",
-   "url": "https://wikipedia.com/wiki/Spacecraft_flight_dynamics",
+   "url": "https://en.wikipedia.org/wiki/Spacecraft_flight_dynamics",
    "sourceRead": false
   },
   {
@@ -612,7 +612,7 @@
    "definition": "Ratio of solar radiation pressure acceleration to local solar gravitational acceleration. It does not depend on distance from the Sun.",
    "usedFor": "Shows that the collector orbits, and is not held up by light.",
    "source": "Wikipedia, Solar sail",
-   "url": "https://Wikipedia.com/wiki/Solar_sail",
+   "url": "https://en.wikipedia.org/wiki/Solar_sail",
    "sourceRead": false
   },
   {
@@ -1021,7 +1021,7 @@
    "term": "Argon engine",
    "discipline": "Words on this site",
    "definition": "A small electric engine. It makes argon gas electric and shoots it out very fast. The push is tiny but lasts for months.",
-   "usedFor": "Each collector has 88 of them, together 15 N. That is like the weight of 1.5 litres of water.",
+   "usedFor": "Each collector has 88 of them. 74 work at one time, together 15 N. That is like the weight of 1.5 litres of water.",
    "source": "Our own words",
    "url": null,
    "sourceRead": false

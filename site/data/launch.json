@@ -25,13 +25,13 @@
   {
    "id": "launches2024",
    "label": "Orbital launches worldwide, 2024",
-   "value": 260,
+   "value": 259,
    "unit": "launches",
-   "kind": "calculated",
-   "source": "2025 total divided by the 25% yearly rise reported by Aviation Week",
-   "url": "https://aviationweek.com/space/launch-vehicles-propulsion/brycetech-annual-launch-rates-increased-25-2025",
+   "kind": "sourced",
+   "source": "Seradata, launch failures in 2024",
+   "url": "https://www.seradata.com/annual-launch-failure-rate-for-2024-remains-low-despite-kairos-and-jilian-1-failures-in-december",
    "date": "2026",
-   "note": "Rounded. The 25% growth rate is taken from the article headline; the article body was not accessed. No 2024 upmass figure was found in an accessed source."
+   "note": "Orbital attempts, without four suborbital Starship tests. 8 of them failed. BryceTech may count a little differently."
   },
   {
    "id": "launchesQ2_2026",
@@ -75,7 +75,7 @@
    "source": "TechSpot on Flight 14; New Space Economy on Flight 15",
    "url": "https://newspaceeconomy.ca/2026/11/14/starship-flight-15-historic-spacecraft-catch-successful-satellite-deployment-and-a-lost-booster/?amp=1",
    "date": "2026-11-14",
-   "note": "28 September and 13 November 2026, both to an altitude of about 275 km."
+   "note": "28 September and 13 November 2026, planned for an altitude of about 275 km."
   },
   {
    "id": "starshipFlown",
@@ -258,11 +258,11 @@
    "label": "X3 nested-channel Hall thruster, thrust at about 100 kW on xenon",
    "value": 5.4,
    "unit": "N",
-   "kind": "assumption",
+   "kind": "sourced",
    "source": "University of Michigan and NASA, IEPC-2017-228",
    "url": "https://pepl.engin.umich.edu/pdf/IEPC-2017-228.pdf",
    "date": "2017",
-   "note": "Unverified: cited from memory, source not accessed in this study. Verify before publication. Single laboratory unit, mass about 230 kg."
+   "note": "Read on 23 December 2026. One laboratory engine, about 230 kg. Measured at 98.4 kW and 400 V; total efficiency 54 to 67% over all runs."
   },
   {
    "id": "aeps",
@@ -280,11 +280,11 @@
    "label": "Argon Hall thruster on second-generation Starlink satellites, input power",
    "value": 4.2,
    "unit": "kW",
-   "kind": "assumption",
-   "source": "SpaceX",
-   "url": null,
+   "kind": "sourced",
+   "source": "SpaceX figures, reported by Tesla North",
+   "url": "https://teslanorth.com/2023/02/26/spacex-unveils-starlink-v2-mini-satellites-with-step-forward-improvements",
    "date": "2023",
-   "note": "Unverified: cited from memory, source not accessed in this study. Verify before publication. Thrust about 0.17 N, specific impulse 2,500 s, efficiency 50%. The cumulative number produced was not found."
+   "note": "Thrust 0.17 N, specific impulse 2,500 s, efficiency 50%, 2.1 kg. The maker’s own figures, not tested by others as far as we found. The number produced was not found."
   },
   {
    "id": "thrusters_crash",
@@ -485,18 +485,18 @@
    "source": "Larson and others, Earth’s Future, 2017",
    "url": "https://doi.org/10.1002/2016EF000399",
    "date": "2017",
-   "note": "Unverified: cited from memory, source not accessed in this study. Verify before publication. Hydrogen-fuelled vehicles deploying space-based solar power. Recalled results: more than 2% loss at polar latitudes and about 10% more stratospheric water vapour."
+   "note": "Unverified: cited from memory. We tried to open the source on 23 December 2026 and could not. Verify before publication. Hydrogen-fuelled vehicles deploying space-based solar power. Recalled results: more than 2% loss at polar latitudes and about 10% more stratospheric water vapour."
   },
   {
    "id": "revell",
    "label": "Modelled global column ozone loss at about 2,000 launches a year, current propellant mix",
-   "value": 0.3,
+   "value": 0.29,
    "unit": "% of global column ozone",
-   "kind": "assumption",
+   "kind": "sourced",
    "source": "Revell and others, npj Climate and Atmospheric Science, 2025",
-   "url": null,
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12148926/",
    "date": "2025",
-   "note": "Unverified: cited from memory, source not accessed in this study. Verify before publication. Driven mainly by solid-motor chlorine and black carbon, so it does not scale to methane–oxygen vehicles."
+   "note": "2,040 launches a year in 2030, with 4,250 t of soot and 10,130 t of chlorine compounds. The likely range is 0.04 to 0.54%. Driven mainly by solid-motor chlorine and soot, so it does not scale to methane–oxygen vehicles."
   },
   {
    "id": "sootLimit",
@@ -735,7 +735,7 @@
  "limits": [
   {
    "title": "Launch vehicle maturity",
-   "text": "The current Starship version reached orbit twice in 2026. The one flight with a known payload mass carried about 52 t. One second stage has been recovered by tower catch. The programme requires 107.8 t delivered to a polar orbit and about 110 launches a day in year 10, with both stages reused."
+   "text": "The current Starship version reached orbit twice in 2026. Both flights carried 26 satellites, about 52 t at 2 t each. One second stage has been recovered by tower catch. The programme requires 107.8 t delivered to a polar orbit and about 110 launches a day in year 10, with both stages reused."
   },
   {
    "title": "Launch into one orbital plane",

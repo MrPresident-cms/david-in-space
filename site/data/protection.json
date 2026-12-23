@@ -182,7 +182,7 @@
    "effect": "Penetration of the opened membrane, or loss of the collector if the hub is struck. New fragments.",
    "protection": "Avoid catalogued objects; keep 96% stowed; agree corridors with other operators.",
    "kind": "calculated",
-   "note": "0.28% per climb. 54,000 objects, uniform density from 300 to 2,000 km, 10 km/s. About 17% of objects are active satellites.",
+   "note": "0.28% per climb. Counts 54,000 objects as if all were in low orbit, which is too many: that is ESA’s number for all orbits. Uniform density from 300 to 2,000 km, 10 km/s. About 17% of objects are active satellites.",
    "ratePerClimb": 0.00276
   },
   {
@@ -654,11 +654,11 @@
    "url": "https://sdup.esoc.esa.int/discosweb/statistics/"
   },
   {
-   "label": "Objects larger than 10 cm in low Earth orbit",
+   "label": "Objects larger than 10 cm, all Earth orbits, older count for August 2024",
    "value": "54,000",
    "unit": "objects",
    "kind": "sourced",
-   "source": "ESA Space Environment Report 2026, from logistics.json; not reopened",
+   "source": "ESA Space Environment Report 2026. We first took this for low orbit only, which was wrong",
    "url": "https://www.sdo.esoc.esa.int/publications/Space_Environment_Report_I10R0_20260501.pdf"
   },
   {

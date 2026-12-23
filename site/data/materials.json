@@ -170,11 +170,11 @@
    "pctPeak": 120.0,
    "verdict": "needs new factories",
    "use": "Four 495 m deployable booms, perimeter tendons and tank overwraps.",
-   "fix": "The share compares with 2025 factory capacity. One estimate of 2025 demand is only 148,500 t, which would make it 263%. Deeper booms, 1.7 m instead of 1.2 m, need half the rail material for the same stiffness.",
+   "fix": "The share compares with 2025 factory capacity. One estimate of 2025 demand (Composites United) is only 148,500 t, which would make it 263%. Deeper booms, 1.7 m instead of 1.2 m, need half the rail material for the same stiffness.",
    "kind": "sourced",
    "needKind": "assumption",
-   "source": "Composites United, market report 2025 (global demand)",
-   "url": "https://composites-united.com/wp-content/uploads/2026/03/CU-Marktbericht_2025_ENG_Kurzfassung.pdf",
+   "source": "CompositesWorld, on the ATA 2025 carbon fibre market report (world capacity)",
+   "url": "https://www.compositesworld.com/news/ata-2025-global-carbon-fiber-composites-market-report-documents-record-demand",
    "pctPeakSteady": 6.58
   },
   {
@@ -572,7 +572,7 @@
    "fix": "Argon comes with the oxygen for the rockets: the air processed for that oxygen holds about eight times the argon needed. Fit argon columns to the oxygen plants.",
    "kind": "sourced",
    "needKind": "calculated",
-   "source": "IndexBox: Argon, world market overview 2024",
+   "source": "IndexBox: Argon, world market overview 2024. It says 5 billion m³; the tonnes are our conversion, as gas at 1.67 kg/m³",
    "pctPeakSteady": 2.9,
    "url": "https://www.indexbox.io/blog/argon-world-market-overview-2024-5/"
   },

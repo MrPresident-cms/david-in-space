@@ -18,7 +18,7 @@ If any two countries can stop it, friends act together and stop it far too often
 A game of chance on the computer, with countries that agree more often with their friends.
 
 ## Limits
-How often friends vote together is a guess.
+How often friends vote together is a guess: here a friend copies 5 of 100 wrong stops. If a whole group of friends walks out together, three votes fail just like two. With five groups that each do this in 5% of years, the beam stops in 23% of years. Then the votes must come from different groups.
 
 ## What would prove it wrong
 Voting records of a real body that show friends vote no more alike than strangers.

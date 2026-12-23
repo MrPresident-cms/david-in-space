@@ -7,11 +7,11 @@
    "label": "Maybe new",
    "q": "How much extra metal does a thin power antenna need to spread the heat of its chips?",
    "known": "Caltech built and planned thin antenna tiles for power from space, and saw that smaller chips that stand closer together stay cooler. We found no rule that connects the distance between the antennas with the thickness of the metal.",
-   "found": "The antennas must stand closer together at a higher frequency anyway. Above about 10.7 GHz that is close enough to spread the heat, so a metal layer of 1 micrometre is enough for 70 °C. At 5.8 GHz the same antenna needs 4.4 micrometres, or 11.8 g for each m².",
-   "how": "We put the distance between antennas (0.57 wavelengths, to steer 50 degrees) into the heat formula of F-02 and solved for the metal thickness.",
-   "limits": "Efficiency of the chips is held at 60% for every frequency. Real chips lose efficiency at higher frequency. Rain and permits are not in it.",
-   "wrong": "Two test films with the same heat for each area. The one with 17 mm between heaters must stay within 65 K of its average, and the one with 29 mm must go above 140 K.",
-   "code": "code/unique_calc.py",
+   "found": "The antennas must stand closer together at a higher frequency anyway. Above a certain frequency that is close enough to spread the heat, so a metal layer of 1 micrometre is enough for 70 °C. For a film that is tilted 45 degrees to the Sun this is about 10.7 GHz. At 5.8 GHz the same film needs 4.4 micrometres, or 11.8 g for each m². A film that faces the Sun is hotter: there it is about 17 GHz, and at 5.8 GHz it needs 14 micrometres, or 38 g.",
+   "how": "We put the distance between antennas (0.57 wavelengths, to steer 50 degrees) into the full calculation behind F-02 and solved for the metal thickness. The film turns 19% of the sunlight into power. 46% of that becomes heat at the chips. The metal carries 160 W/mK, and each chip warms a spot of 0.5 mm radius. A second program, written without looking at the first one, gave the same numbers.",
+   "limits": "It counts one chip for each antenna. If one chip feeds four antennas, the frequency doubles, to about 21 GHz tilted and 35 GHz facing the Sun. Efficiency of the chips is held at 60% for every frequency. Real chips lose efficiency at higher frequency. Rain and permits are not in it.",
+   "wrong": "Two test films with the same heat for each area. The one with 17 mm between heaters must stay within 65 K of its average, and the one with 29 mm must go above 140 K. Both get 84 W on each m², on 1 micrometre of aluminium.",
+   "code": "code/novelty_calc.py",
    "sources": [
     {
      "source": "Caltech, light solar power satellite, 2022",
@@ -30,11 +30,11 @@
    "label": "New use of known science",
    "q": "How many small heat sources does a thin film in space need on each m², so that no point gets too hot?",
    "known": "How heat spreads from a small source is well known in electronics, and good formulas exist. Caltech solved one space tile by computer. We found no tested chart for a bare film in vacuum that cools only by its own glow.",
-   "found": "Rise above the average = q ÷ (2π · N · k · t) × [ln(R ÷ r) − ¼]. In 89 cases with rises of 3 to 60 K, it was between 2% too low and 18% too high against the full calculation.",
-   "how": "We compared the formula with a full calculation of heat flow and glow for 89 different films.",
-   "limits": "Wrinkles, bad contact and metal that is thinner than ordered are not in it. Very thin metal carries heat worse than thick metal.",
-   "wrong": "Nine films with small heaters in a vacuum chamber. A repeatable miss of more than 20% proves the chart wrong.",
-   "code": "code/unique_calc.py",
+   "found": "Rise of the hottest point above the average = q ÷ (2π · N · k · t) × [ln(R ÷ r) − ¼]. Here q is the heat on each m², N the number of heat sources on each m², k how well the metal carries heat, t its thickness, r the radius of a source, and R = 1 ÷ √(π · N) the radius of its share of the film. In 89 cases with rises of 3 to 60 K, it was between 2% too low and 18% too high against the full calculation. There is a simple check: when N · k · t is above 2 W/K for each m², the formula is right within about 7%.",
+   "how": "We compared the formula with a full calculation of heat flow and glow for 89 different films. A second program tried 241 more, at random, and found the limit below.",
+   "limits": "With few sources on very thin metal it fails: below 0.3 W/K for each m² it can be 60% too high, and more for very hot points. The film then cools itself close to each source. The formula errs on the hot side. The ¼ belongs to a source that gives off its heat evenly. For a stiff chip that has one temperature it is ¾. Wrinkles, bad contact and metal that is thinner than ordered are not in it. Very thin metal carries heat worse than thick metal.",
+   "wrong": "Nine films with small heaters in a vacuum chamber. A miss of more than 20% against the full calculation, on the same film twice, proves it wrong. The short formula itself only counts on films above 1 W/K for each m².",
+   "code": "code/novelty_calc.py",
    "sources": [
     {
      "source": "University of Waterloo, spreading of heat, 1998",
@@ -53,11 +53,11 @@
    "label": "Maybe new",
    "q": "If a tiny stone kills one cell, how big should a cell be?",
    "known": "NASA calculated how much power a solar array loses to small stones. Toyota and others shot particles at new thin cells. We found no rule that gives the best cell size from the number of holes.",
-   "found": "If a hit cell is lost but bypassed, the best side of a cell is the cube root of (gap between cells ÷ holes on each m²). Small cells waste area in gaps, large cells lose more with each hole. Also: with 134 cells in a chain, 99.9% of chains contain a hit cell after ten years. So a bypass is not a luxury.",
+   "found": "If a hit cell is lost but bypassed, the best side of a cell is the cube root of (gap between cells ÷ holes on each m²). With gaps of 0.1 mm and the holes of ten years, 510 on each m², this gives 5.8 mm, and about 5% of the power is lost. Small cells waste area in gaps, large cells lose more with each hole. Also: with 134 cells in a chain, 99.9% of chains contain a hit cell after ten years. So a bypass is not a luxury.",
    "how": "We wrote down both losses, gaps and holes, and looked for the size where their sum is smallest.",
-   "limits": "It assumes 51 holes on each m² in a year, only from grains above 25 micrometres. Smaller grains are more common.",
+   "limits": "It assumes 51 holes on each m² in a year, both faces together, only from grains above 25 micrometres. Smaller grains are more common. The rule needs square cells with the same gap on all sides, and every hole must kill its cell. If only some holes do, count only those. It is right within 3% as long as less than 20% is lost in all. Counted for the most energy over the whole life, and not for the last day, the best cell is about a quarter larger.",
    "wrong": "Pierce 60 small cells and leave 60 whole. If pierced cells in dry nitrogen do not fail open, the bypass matters less than we say.",
-   "code": "code/unique_calc.py",
+   "code": "code/novelty_calc.py",
    "sources": [
     {
      "source": "NASA, stones and the solar array of a space station, 1989",
@@ -76,15 +76,15 @@
    "label": "Maybe new",
    "q": "A film that sends out a power beam gets pushed back a little. Can this push hold it in place against sunlight?",
    "known": "A thesis from Kyoto already showed that the push of a microwave beam moves the balance point of a power satellite. Solar sail papers study how wrinkles and shine change the push of sunlight. We found no limit for shine on a film that also sends a beam.",
-   "found": "For our old film, the balance only exists while less than 16.9% of the reflected light is mirror-like. When the beam falls to 90% of its first strength, the limit drops to 6.0%. Smooth glass alone reflects about 4.5% at 45 degrees.",
+   "found": "Our old film sends back 15% of all light. The balance only exists while less than 17% of this reflected light is mirror-like. That is 2.5% of all light. A smooth glass surface alone already mirrors about 4.5% at 45 degrees, so a smooth glass coat ends the balance. When the beam falls to 90% of its first strength, the limit drops from 17% to 6.1%.",
    "how": "We solved the balance of gravity, sunlight and beam push, and raised the shine until no answer was left.",
-   "limits": "It belongs to our old plan, with a tilted film far along the orbit of the Earth. Our first collectors do not need it.",
-   "wrong": "Measure the shine of a coated film, flat and crumpled. Above 17% the idea is dead for this film.",
+   "limits": "The numbers belong to one tilt (45 degrees), one reflection (15%) and one beam (9% of the light on the cells). At a tilt of 30 degrees the limit is 43%, at 55 degrees 3%. A film that sends back less than about 8% of all light may be as shiny as a mirror. It belongs to our old plan, with a tilted film far along the orbit of the Earth. Our first collectors do not need it.",
+   "wrong": "Measure the shine of a coated film, flat and crumpled. Above 17% of the reflected light the idea is dead for this film.",
    "code": "code/unique_calc.py",
    "sources": [
     {
-     "source": "Kyoto University, push of sunlight and microwaves on a power satellite",
-     "url": "https://repository.kulib.kyoto-u.ac.jp/dspace/bitstream/2433/51069/3/KJ00004828848.pdf"
+     "source": "Teppei Oyama, Kyoto University, master’s thesis: how the push of sunlight and microwaves changes the path of a power satellite",
+     "url": "https://repository.kulib.kyoto-u.ac.jp/server/api/core/bitstreams/9dbce91c-02f0-4277-a2ca-69f47a8c0d8d/content"
     },
     {
      "source": "University of Pisa, wrinkled solar sail, 2021",
@@ -99,9 +99,9 @@
    "label": "New use of known science",
    "q": "Where should a large thin craft lose its waste heat?",
    "known": "That a large area cools well is school physics. We did not search for this exact comparison yet.",
-   "found": "On our film of 245 m, 1 MW more heat makes it only 1.3 degrees warmer and costs no weight. The same 1 MW in the small laser frame needs cooling wings of 4 to 5 tonnes. So every step that makes heat should sit on the film when it can.",
+   "found": "On our film of 245 m, 1 MW more heat makes it only 1.3 degrees warmer. The film itself does not get heavier, but graphite must spread the heat, about 0.2 t for each MW. The same 1 MW in the small laser frame needs cooling wings of 4 to 5 tonnes. So every step that makes heat should sit on the film when it can.",
    "how": "We compared the glow of the whole film with eight different ways to cool the frame.",
-   "limits": "Not every part can sit on the film. Lasers that must work in step need the stiff frame.",
+   "limits": "Both faces of the film must glow well (85% of the best possible), and the heat must be spread evenly over all 59,987 m². Warmer solar cells give a little less power. Not every part can sit on the film. Lasers that must work in step need the stiff frame.",
    "wrong": "A design that cools 1 MW in a frame at 120 °C with less than 2 tonnes, parts included.",
    "code": "code/heat2.py",
    "sources": [],
@@ -113,9 +113,9 @@
    "label": "New use of known science",
    "q": "Can the well-known Hall engines run on cheap argon in place of xenon?",
    "known": "NASA and others have run such engines on argon and measured the results. That argon works worse at low flow is known.",
-   "found": "With the first settings only 6% of our runs were efficient enough. With 2.4 times the gas flow, 220 V and 2.1 times the cooling area, 94% passed. The largest unknown is not the gas. It is the other losses in the engine.",
+   "found": "With the first settings only 6% of our runs were efficient enough. With 2.4 times the gas flow and 220 V, 94% passed. With 2.1 times the cooling area as well, 91% were efficient and cool enough at the same time. The largest unknown is not the gas. It is the other losses in the engine.",
    "how": "We matched a model to published tests first. Then we ran it a million times with random losses.",
-   "limits": "Nobody has published how fast argon wears the walls of such an engine. We use a guess for it.",
+   "limits": "At 220 V an argon atom with one charge can leave with 32.6 km/s at most. The trip needs 24.5 km/s, counted over all the gas. So there is little room for other losses. Nobody has published how fast argon wears the walls of such an engine. We use a guess for it.",
    "wrong": "One engine test at the new flow that stays below 50% efficiency.",
    "code": "code/simlab.js",
    "sources": [],
@@ -129,7 +129,7 @@
    "known": "Voting rules are an old subject. We did not search for this exact case yet.",
    "found": "If any two countries can stop it, friends act together and stop it far too often. Three votes, or the safety authority alone, give far fewer wrong stops. The automatic safety stop stays separate and never waits for a vote.",
    "how": "A game of chance on the computer, with countries that agree more often with their friends.",
-   "limits": "How often friends vote together is a guess.",
+   "limits": "How often friends vote together is a guess: here a friend copies 5 of 100 wrong stops. If a whole group of friends walks out together, three votes fail just like two. With five groups that each do this in 5% of years, the beam stops in 23% of years. Then the votes must come from different groups.",
    "wrong": "Voting records of a real body that show friends vote no more alike than strangers.",
    "code": "code/supply_business_calc.py",
    "sources": [],
@@ -143,11 +143,30 @@
    "known": "That a small area is hit less often is known. We did not search for this exact plan yet.",
    "found": "Do not open the film low down. A kick stage carries the folded package from 350 to 2,000 km in under an hour. Then only a small sail opens for the climb, and the large film opens at the end.",
    "how": "We compared the chance of being hit for the open film, the folded package and the small sail.",
-   "limits": "Our new sum says that the kick stage makes the stack sway too much when two collectors fly together. One alone is fine.",
+   "limits": "The kick stage can fail too. In our test flights that ends about 2.4% of missions. The hit that it avoids is rarer: about 1 in 1,800 for a slow climb with only the small sail open, and 1 in 73 with the whole film open. So the gain is mostly for others, because a hit makes new junk. There is a second reason to stay folded: at 350 km the thin air can push back an open film with 10 to 80 N when it stands across the path, and our engines give 15 N. Our new sum says that the kick stage makes the stack sway too much when two collectors fly together. One alone is fine.",
    "wrong": "A junk model from a space agency that gives more hits for the folded path than for the open one.",
    "code": "code/engineering_calc.py",
    "sources": [],
    "need": "Only a laptop"
+  },
+  {
+   "id": "F-09",
+   "title": "A folded film must be peeled along a line that is 100 times longer than the roll",
+   "label": "Maybe new",
+   "q": "How hard must a motor pull to open a large film that was folded in many layers and then rolled up?",
+   "known": "The stick between two plastic films has been measured. Roll-out solar wings have flown, but they roll one single blanket. We found no published number for coated plastic that was rolled tight, kept warm for months, in vacuum. We also found no sum for a pack of many layers.",
+   "found": "The roll is only 1.25 m wide, but 78 layers lie on each other inside it, and every square metre must come loose once. So one boom pays for about 166 m of peel line. For clean, smooth plastic that is about 20 N, on top of the normal pull. In our tries 36% of the booms need more than the 40 N where the motor slips. Hard printed dots of 0.02 mm between the layers and a wire against static charge bring that down to a few percent, for about 28 kg.",
+   "how": "We divided the area that must part by the way that a boom moves, and added random grains, glue and charge. 100,000 tries.",
+   "limits": "How much of the film really clings, how much glue is open and how high the charge gets are guesses. One bad spot of glue is not in the sum.",
+   "wrong": "Pull a tight, warm, aged pack of coated film open in vacuum. If it needs less than 0.03 J for each m² without dots, the dots are not needed.",
+   "code": "code/stick.py",
+   "sources": [
+    {
+     "source": "University of Minnesota, the stick between polyester films",
+     "url": "https://experts.umn.edu/en/publications/direct-measurement-of-molecular-level-adhesion-between-poly-ethyl/"
+    }
+   ],
+   "need": "A kitchen table, then a small vacuum oven"
   }
  ],
  "fails": [
@@ -203,7 +222,7 @@
    "id": "X-07",
    "title": "The converter rule was not new",
    "tried": "A rule for when a power converter is not worth its weight.",
-   "why": "NASA wrote about leaving out the converter in 1995. We found that only in our second search.",
+   "why": "NASA wrote about leaving out the converter in 1995 (John Hamley, for electric engines). We found that only in our second search.",
    "skip": "Search twice, with other words, before you call something new.",
    "now": "Moved from the ideas to the fails."
   },
@@ -227,9 +246,9 @@
    "id": "X-10",
    "title": "Small lasers with too much space between them",
    "tried": "400 heat points on each m².",
-   "why": "They reach 82 °C, and the limit is 70 °C.",
+   "why": "With ordinary graphite they reach about 80 °C, and the limit is 70 °C. Only with perfect graphite would they stay just under it.",
    "skip": "Use formula F-02 before you choose the number.",
-   "now": "1,600 on each m², about 57 °C."
+   "now": "1,600 on each m², about 53 to 60 °C."
   },
   {
    "id": "X-11",
@@ -246,6 +265,22 @@
    "why": "We had left out shaking, coatings and gaps.",
    "skip": "A result without losses is not a result.",
    "now": "19 lasers in one stiff frame and a correcting mirror. Works in the simulation."
+  },
+  {
+   "id": "X-14",
+   "title": "A number we did not have",
+   "tried": "A guess of 22 N for the pull on a boom.",
+   "why": "We looked for a measured value and found none. Our own sum then gave 31 N, and more missions were lost.",
+   "skip": "When a guess decides something, calculate it before you go on.",
+   "now": "See F-09, and the home test in the list below."
+  },
+  {
+   "id": "X-15",
+   "title": "Light from far away for the grid",
+   "tried": "24 collectors at 1.5 million km that send light to a relay near the Earth.",
+   "why": "The relay already stands in sunlight that is about 9 times stronger than all their beams. Panels near the Earth give more power for the same film.",
+   "skip": "Before you plan a long road for power, look at what the end of the road already has.",
+   "now": "Open. See “Are we on the right road?”."
   },
   {
    "id": "X-13",
@@ -279,6 +314,15 @@
     [
      "A trip with engines that turn only a little",
      "Find the shortest climb if the engine arms move 45 degrees and the film must face the Sun."
+    ]
+   ]
+  },
+  {
+   "need": "A kitchen table",
+   "items": [
+    [
+     "The roll that rolls down a board",
+     "Five rescue blankets, card tubes, a small scale and a board, about €40. It shows how much a rolled film sticks, see F-09 and problem P-05. Nothing hot, no chemicals."
     ]
    ]
   },

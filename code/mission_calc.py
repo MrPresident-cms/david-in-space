@@ -3,7 +3,7 @@ import json,math,bisect
 import numpy as np
 from scipy.linalg import eigh
 from scipy.optimize import brentq
-C=json.load(open('./calc.json')); PATH=json.load(open('./path.json'))['s']
+C=json.load(open('./design.json')); PATH=json.load(open('./path.json'))['s']
 g0=9.80665; pi=math.pi; GM=3.986004418e14; Re=6378137.; R={}
 M=C['mass']; RES=1.2
 def rho(h):

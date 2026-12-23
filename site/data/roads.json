@@ -1,0 +1,76 @@
+{
+ "date": "24 December 2026",
+ "lead": "We asked somebody who did not know our plan to look at it with fresh eyes, and then somebody else to attack the answer. Both found the same weak place. We show it here, because an honest plan must also show this.",
+ "why": [
+  [
+   "The Sun beats our own beam",
+   "The relay near the Earth stands in sunlight. That light is about 9 times stronger than the laser light of our first 24 collectors. So 16 flat panels near the Earth would give about 3 times more power than all 24."
+  ],
+  [
+   "More collectors do not repair it",
+   "One more film near the Earth adds 3.3 to 5.1 MW on the ground. One more collector at the balance point adds about 0.9 MW. The far place has only 2% more sunlight."
+  ],
+  [
+   "But the machine is still useful",
+   "Film, folding, booms, the small sail, engines and the trip are the hard parts of any swarm. All of them stay useful. What becomes doubtful is the last part: the laser frame, the relay and the field on the ground."
+  ]
+ ],
+ "roads": [
+  [
+   "A. The plan of today",
+   "24 collectors of 245 m, or smaller, send laser light to a relay near the Earth",
+   "About 21 MW on the ground",
+   "The dream as we drew it. Everything on this site shows it",
+   "The panels near the Earth would do it better. The laser frame is too heavy and too hot"
+  ],
+  [
+   "B. Panels near the Earth first",
+   "The same film without laser, 16 of them, send radio waves to the ground",
+   "About 66 MW, by our sum",
+   "Simple, and three times more power",
+   "It is a power station near the Earth, and not yet a swarm around the Sun. Others already plan such stations"
+  ],
+  [
+   "C. A storm ring",
+   "4 to 6 small craft with a sheet of 10 m, each on its own path around the Sun, 10 to 20 million km away. They warn the Earth of solar storms",
+   "2.5 to 3.5 hours of warning, and data on how thin film ages",
+   "It is small, and it really is a swarm around the Sun. Each country can own one craft",
+   "A European craft of 29 kg flies early in 2027. If it is enough, our sheet is only a guest"
+  ],
+  [
+   "D. Leaves that compute",
+   "Later, larger films carry computer chips on their back and send home only answers",
+   "1 to 7 MW for the chips in one flight",
+   "Data can cross millions of km, power cannot",
+   "Chips on a bare film may die from radiation, and it costs several times more than on the ground"
+  ]
+ ],
+ "keep": [
+  "Film, folding and spools",
+  "Booms",
+  "The small sail",
+  "Engines and the trip",
+  "The simulator and the tests",
+  "One shared fund of all countries"
+ ],
+ "doubt": [
+  "The laser frame and most cooling wings",
+  "The relay station",
+  "The large field on the ground"
+ ],
+ "state": "Nothing is decided. The rest of this site still shows road A. If you have a good reason for one of the roads, or a fifth one, tell us.",
+ "sources": [
+  {
+   "source": "NOAA: the US solar storm craft",
+   "url": "https://www.nesdis.noaa.gov/our-satellites/future-programs/swfo/solar-1-press-kit"
+  },
+  {
+   "source": "ESA: HENON, a small craft that warns of solar storms",
+   "url": "https://www.esa.int/articles/deep-space-pioneer-henon-signs-to-launch-with-plato"
+  },
+  {
+   "source": "IEEE Spectrum: the cost of computers in space",
+   "url": "https://spectrum.ieee.org/orbital-data-centers"
+  }
+ ]
+}

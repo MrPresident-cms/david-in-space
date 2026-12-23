@@ -781,7 +781,7 @@
   {
    "q": "What do the radiation belts do to bare solar film?",
    "seat": "astro",
-   "answer": "We do not know well enough. The transit takes about 32 days. One review cites perovskite cells retaining over 90% of performance up to 1e14 protons/cm2, but the belt dose on bare film was not calculated.",
+   "answer": "We do not know well enough. The transit takes about 32 days. One paper cites perovskite cells retaining over 90% of performance up to 1e14 protons/cm2. Another lists a cell with only about 20% left at the same dose and 0.15 MeV. And the belt dose on bare film was not calculated.",
    "verdict": "Open",
    "action": "Calculate the fluence, then test film. Keep 96% stowed through the belts.",
    "kind": "sourced + unverified"
@@ -958,7 +958,7 @@
    "value": "Over 90% of performance up to 1e14 protons/cm2, 0.05 to 68 MeV",
    "kind": "sourced",
    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7238692",
-   "note": "Earlier work cited by this paper; not belt-specific."
+   "note": "Earlier work cited by this paper; not belt-specific. It does not hold for every energy: another review lists a cell with only about 20% left after 1e14 protons at 0.15 MeV (see radiation.json)."
   },
   {
    "id": "spiral",

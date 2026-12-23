@@ -526,7 +526,7 @@
    "source": "Fraunhofer ISE press release 12/2021",
    "url": "https://www.ise.fraunhofer.de/en/press-media/press-releases/2021/record-efficiency-68-9-percent-for-gaas-thin-film-photovoltaic-cell.html",
    "date": "2021",
-   "note": "Taken from the press release title only. The corresponding wavelength (about 860 nm) and small cell area are recalled; verify before publication."
+   "note": "Measured with laser light of 858 nm on a thin gallium arsenide cell. The press release does not give the area of the cell."
   },
   {
    "id": "caltech_lcoe",
@@ -679,7 +679,7 @@
    "eff": 0.5,
    "recommendedEff": 0.5,
    "demonstrated": 0.689,
-   "demoText": "A gallium arsenide laser power converter reached 68.9% in the laboratory. That cell was small and suited to wavelengths near 860 nm (recalled), not the baseline 1,064 nm. Efficiency falls with temperature, so 50% must be demonstrated at approximately 90 °C.",
+   "demoText": "A gallium arsenide laser power converter reached 68.9% in the laboratory. That was measured at 858 nm, not at our 1,064 nm. The size of the cell is not stated. Efficiency falls with temperature, so 50% must be demonstrated at approximately 90 °C.",
    "source": "Fraunhofer ISE",
    "url": "https://www.ise.fraunhofer.de/en/press-media/press-releases/2021/record-efficiency-68-9-percent-for-gaas-thin-film-photovoltaic-cell.html",
    "readiness": 4
@@ -712,7 +712,7 @@
    "eff": 0.74,
    "recommendedEff": 0.74,
    "demonstrated": 0.82,
-   "demoText": "The highest reported 5.8 GHz RF-to-DC efficiency in the review is 82%. The model value of 74% includes DC-to-AC inversion at 90%. A 1975 test at Goldstone, California, delivered 30 kW DC over 1.54 km at 2.4 GHz.",
+   "demoText": "The review lists 82% for turning 5.8 GHz radio power into direct current (2002). The model value of 74% includes DC-to-AC inversion at 90%. A 1975 test at Goldstone, California, delivered 30 kW DC over 1.54 km at 2.4 GHz.",
    "source": "Rodenbeck et al., Microwave and Millimeter Wave Power Beaming, IEEE Journal of Microwaves",
    "url": "https://alert5.com/wp-content/uploads/2021/04/09318744.pdf",
    "readiness": 5

@@ -15,8 +15,8 @@ const PART = ['Part 1: the idea', 'Part 2: our plan'];
 export const SCENES = [
   { part: 0, dur: 7, still: 5, text: 'The Sun shines all the time. Its light flies out in every direction.', note: 'Not to scale' },
   { part: 0, dur: 8, still: 6, text: 'Earth is small and far away. Out of every two billion bits of sunlight, it catches about one.', note: 'Not to scale', more: 'the real Earth would be too small to see here' },
-  { part: 0, dur: 9, still: 7.4, text: 'What if one giant shell caught it all? It would crack, and nothing would hold it in place.', note: 'Not to scale' },
-  { part: 0, dur: 8, still: 6, text: 'So picture a swarm: lots of separate collectors, each circling the Sun. That is a Dyson sphere.', note: 'Not to scale', more: 'the collectors are drawn much too big' },
+  { part: 0, dur: 9.6, still: 7.4, text: 'That light is energy we could use. What if one giant shell caught it all? It would crack, and nothing would hold it in place.', note: 'Not to scale' },
+  { part: 0, dur: 9.6, still: 7, text: 'So picture a swarm: lots of thin sheets that catch sunlight, each circling the Sun. We call them collectors. Together they are a Dyson swarm.', note: 'Not to scale', more: 'the collectors are drawn much too big' },
   { part: 1, dur: 10.6, still: 4.9, text: 'Here is our plan. It is called Arc One, and nothing is built yet. A factory folds up one collector, and a rocket carries it to space.', note: 'Not to scale' },
   { part: 1, dur: 11.6, still: 8.7, text: 'Up there the lid opens, and the package comes out. A small engine stage lifts it higher. Then a small sail opens, and the hooks let go.', note: 'Not to scale' },
   { part: 1, dur: 10, still: 10, text: 'Little electric engines push it round the Earth, in bigger and bigger circles, out past the Moon. The trip takes about four months.', note: 'Not to scale', more: 'the real path has about 276 turns' },
@@ -24,7 +24,7 @@ export const SCENES = [
   { part: 1, dur: 9.6, still: 8.4, text: 'Collectors turn sunlight into beams of light. A station near Earth sends the power down to a field, and lamps come on.', note: 'Not to scale', more: 'and real beams cannot be seen' },
   { part: 1, dur: 10, still: 6.6, text: 'Nobody is on board. Robots change worn parts. David, who started this, watches from Earth. A message takes five seconds each way.', note: 'Not to scale', more: 'the robot is really 1.5 million kilometres away' },
   { part: 1, dur: 10.4, still: 10, text: 'First we test one. Then 24 could power a town. About 5,000 could make one part in a thousand of the world\u2019s electricity.', note: 'Not to scale. Only ideas, nothing is agreed' },
-  { part: 1, dur: 9, still: 7, text: 'That is only a tiny start. A full Dyson sphere would use up more than half of a planet like Mercury.', note: 'Not to scale' },
+  { part: 1, dur: 9, still: 7, text: 'That is only a tiny start. A full swarm, called a Dyson sphere, would use up more than half of a planet like Mercury.', note: 'Not to scale' },
 ];
 
 // ---------- small maths ----------
@@ -540,7 +540,7 @@ function makePainter(g, A, getB) {
     const u0 = 6; for (const [x, y, s, r] of B.windows) { const k = seg(t, u0 + r * 1.9, u0 + .25 + r * 1.9); if (k <= 0 || r > .9) continue; g.globalAlpha = k * (.92 + .08 * sin(now * 3 + r * 50)); g.fillStyle = r < .25 ? '#fff0b0' : '#ffc95c'; g.fillRect(x - s, y - s * 1.25, s * 2, s * 2.5); g.globalAlpha = k; g.fillStyle = '#8a4a40'; g.fillRect(x - .6, y - s * 1.25, 1.2, s * 2.5); } g.globalAlpha = 1;
     g.save(); for (const [x, y, s, r] of B.windows) if (r <= .9) put(g, A.warm, x, y, s / 13, 0, .3 * seg(t, u0 + r * 1.9, u0 + .4 + r * 1.9)); for (const [x, y, f] of B.lamps) { const k = seg(t, u0 + f * 1.4, u0 + .2 + f * 1.4); put(g, A.warm, x, y, S * .00085, 0, k); if (k > 0) { g.globalAlpha = k; disc(g, x, y, S * .0055, '#fff3c4'); } } g.restore();
     put(g, B.station, st[0], st[1] + sin(now * .8) * 2, L(.62, 1)); g.restore();
-    leaf(m, 1, false); const b1 = seg(t, 2.7, 3.6); if (b1 > 0 && shift < .5) { const A0 = [m[4], m[5]], P = [mix(A0[0], st[0] + shift * W, b1), mix(A0[1], st[1] - 3 * L(.62, 1), b1)]; g.save(); g.globalAlpha = 1 - shift * 2; line(g, [A0, P], '#f2664a', S * .017, .5); line(g, [A0, P], '#ffb0b8', S * .008, .9); line(g, [A0, P], '#fff', S * .003, .9); put(g, A.rose, ...A0, S * .0012, 0, 1); put(g, A.rose, ...P, S * .0011 * (1 + .15 * sin(now * 8)), 0, 1); g.restore(); }
+    const b1 = seg(t, 2.7, 3.6); if (b1 > 0 && shift < .5) { const A0 = [m[4], m[5]], P = [mix(A0[0], st[0] + shift * W, b1), mix(A0[1], st[1] - 3 * L(.62, 1), b1)]; g.save(); g.globalAlpha = 1 - shift * 2; line(g, [A0, P], '#f2664a', S * .017, .5); line(g, [A0, P], '#ffb0b8', S * .008, .9); line(g, [A0, P], '#fff', S * .003, .9); put(g, A.rose, ...P, S * .0011 * (1 + .15 * sin(now * 8)), 0, 1); g.restore(); } leaf(m, 1, false); // the lasers are on the back of the sheet, so the beam comes out behind it
   }
 
   // ---- Zoom between a globe and its ground ----

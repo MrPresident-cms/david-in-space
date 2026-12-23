@@ -3,7 +3,7 @@ const S = 5.670374e-8, G0 = 1361, AL = 0.85, EM = 1.7, ETA = 0.19, LAS = 0.45, L
 const lerp = (a, b, t) => a + (b - a) * t, clamp = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x));
 const RAMP = [[-140, 12, 16, 60], [-40, 30, 60, 170], [10, 40, 130, 200], [40, 90, 190, 150], [60, 250, 210, 80], [75, 255, 120, 40], [110, 235, 40, 30], [200, 255, 225, 200]];
 const colour = t => { let i = 0; while (i < RAMP.length - 2 && t > RAMP[i + 1][0]) i++; const a = RAMP[i], b = RAMP[i + 1], u = clamp((t - a[0]) / (b[0] - a[0])); return [lerp(a[1], b[1], u), lerp(a[2], b[2], u), lerp(a[3], b[3], u)]; };
-// A thin graphite pad under each laser spreads the heat about 20 times better than the bare metal. From the design book: +8 degrees for 1,600 lasers, +33 for 400.
+// A thin graphite pad under each laser spreads the heat about 20 times better than the bare metal. About +8 degrees for 1,600 lasers and +30 for 400: ordinary graphite. Perfect graphite would give half of that (design book 7.5).
 const PAD = 0.047;
 export function sunOn(st) { return st.shadow ? 0 : G0 / st.au ** 2 * Math.cos(st.tilt * Math.PI / 180); }
 export function balance(st) { const g = sunOn(st), out = st.link ? g * ETA * LAS : 0; return { g, out, T: ((AL * g - out) / (EM * S)) ** 0.25 }; }

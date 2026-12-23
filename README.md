@@ -7,7 +7,7 @@
 **[See it in 3D](https://davidinspace.com)** · **[Pick a problem](#pick-a-problem)** · **[Findings](#findings)** · **[Fails](#fails)** · **[Scoreboard](SCOREBOARD.md)**
 
 ## Where we are
-It does not work yet. We flew the full mission 20,000 times on the computer, with random bad luck. As drawn, 75.4% of the flights were lost and none reached the plan. With our fixes, 33.8% came close. Nothing was tested in a lab, and no expert has reviewed it.
+It does not work yet. We flew the full mission 10,000 times on the computer, with random bad luck. As drawn, 76.9% of the flights were lost and none reached the plan. With our fixes, 37.2% came close. Nothing was tested in a lab, and no expert has reviewed it.
 
 ## How it works
 1. **Pick a problem.** Each page says what is broken, what we tried, and the number you must reach.
@@ -23,10 +23,10 @@ It does not work yet. We flew the full mission 20,000 times on the computer, wit
 | P-02 | [The engines can only push one way](problems/P-02-the-engines-can-only-push-one-way.md) | From 2,000 km high to the balance point with at most 4.7 t of argon and at most 100 days of push. | robot |
 | P-03 | [The argon boils away](problems/P-03-the-argon-boils-away.md) | At least 100 kg of argon left on day 119, with at most 60 kg of extra parts. | robot |
 | P-04 | [The cooling is too heavy and too hot](problems/P-04-the-cooling-is-too-heavy-and-too-hot.md) | Lose 1.1 MW with a plate of 120 °C or less and with at most 3 t for everything: wings, pipes, liquid and pumps. | robot |
-| P-05 | [The film may stick after four months in its roll](problems/P-05-the-film-may-stick-after-four-months-in-its-roll.md) | A measured number: how many newtons does it take to pull one metre of width from the roll after four months at 40 to 60 °C? | people |
+| P-05 | [The film may stick after four months in its roll](problems/P-05-the-film-may-stick-after-four-months-in-its-roll.md) | A measured number for the stick after a long, warm, tight time in the roll. At or below 0.03 J for each m² is good. Above 0.12 is bad. | people |
 | P-06 | [9,540 light threads must become one](problems/P-06-9-540-light-threads-must-become-one.md) | A way to bring the power from the film to the frame that loses less than 5% and stays below 1 g for each kW and metre. | people |
 | P-07 | [The mirror that corrects the light must work while it is hot](problems/P-07-the-mirror-that-corrects-the-light-must-work-while-it-is-hot.md) | Proof from a real test, or an older paper, that such a mirror corrects at its working heat. | people |
-| P-08 | [Is the far collector worth it at all?](problems/P-08-is-the-far-collector-worth-it-at-all.md) | A good reason, with numbers, to send light from 1.5 million km. Or a proof that we should not. | people |
+| P-08 | [Is the far collector worth it at all?](problems/P-08-is-the-far-collector-worth-it-at-all.md) | A job that only a swarm far from the Earth can do, with a customer and with numbers. Or a proof that there is none. | people |
 | P-09 | [A dead collector cannot come down](problems/P-09-a-dead-collector-cannot-come-down.md) | A way to clean up a dead collector that needs no working computer on board, with at most 100 kg. | people |
 | P-10 | [Who pays for the first step?](problems/P-10-who-pays-for-the-first-step.md) | One real organisation, one real programme, and the sentence that makes them say yes. | people |
 
@@ -43,6 +43,7 @@ Small answers that can help others. “Maybe new” means that we searched for o
 | F-06 | [Argon engines need far more gas flow than the first test suggests](findings/F-06-argon-engines-need-far-more-gas-flow-than-the-first-test-sug.md) | New use of known science | A real space lab |
 | F-07 | [Two votes are not enough to switch off a power beam](findings/F-07-two-votes-are-not-enough-to-switch-off-a-power-beam.md) | New use of known science | Only a laptop |
 | F-08 | [Carry the film folded through the crowded part of space](findings/F-08-carry-the-film-folded-through-the-crowded-part-of-space.md) | New use of known science | Only a laptop |
+| F-09 | [A folded film must be peeled along a line that is 100 times longer than the roll](findings/F-09-a-folded-film-must-be-peeled-along-a-line-that-is-100-times-.md) | Maybe new | A kitchen table, then a small vacuum oven |
 
 The same as a paper: [paper/arc-one-findings.pdf](paper/arc-one-findings.pdf)
 
@@ -63,6 +64,8 @@ What did not work, so that you can skip it.
 | X-10 | [Small lasers with too much space between them](fails/X-10-small-lasers-with-too-much-space-between-them.md) | Use formula F-02 before you choose the number. |
 | X-11 | [Argon that looked too good](fails/X-11-argon-that-looked-too-good.md) | Never take two numbers from two rows of a table. |
 | X-12 | [68% that was really 60%](fails/X-12-68-that-was-really-60.md) | A result without losses is not a result. |
+| X-14 | [A number we did not have](fails/X-14-a-number-we-did-not-have.md) | When a guess decides something, calculate it before you go on. |
+| X-15 | [Light from far away for the grid](fails/X-15-light-from-far-away-for-the-grid.md) | Before you plan a long road for power, look at what the end of the road already has. |
 | X-13 | [1,000 full missions, and none reached the plan](fails/X-13-1-000-full-missions-and-none-reached-the-plan.md) | Test the whole chain, not only the parts. Every part passed alone. |
 
 ## Run it yourself
