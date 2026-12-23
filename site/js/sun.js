@@ -105,8 +105,8 @@ export function createSun(THREE, renderer) {
   let cutPhi = null, cutNow = 0, deep = 1; const WIDE = 50 * Math.PI / 180, CORE = 0.2;
   const toWorld = v => [0, 1, 2].map(k => AX.X[k] * v[0] + AX.Y[k] * v[1] + AX.Z[k] * v[2]);
   const toSun = v => [dot(AX.X, v), dot(AX.Y, v), dot(AX.Z, v)];
-  function setCut(cam, a) {
-    if (a > 0 && cutPhi === null) { const c = toSun(cam); cutPhi = Math.atan2(c[1], c[0]) + 0.10; }
+  function setCut(cam, a, dir) {
+    if (a > 0 && (cutPhi === null || dir)) { const c = toSun(dir ?? cam); cutPhi = Math.atan2(c[1], c[0]) + 0.10; }
     if (a <= 0) { cutPhi = null; cutNow = 0; deep = 1; return; }
     const b = cutNow = WIDE, A = cutPhi + b, B = cutPhi - b; uniforms.uDeep.value = deep = 1 - (1 - CORE) * a;
     uniforms.uCutA.value.set(Math.sin(A), -Math.cos(A), 0); uniforms.uCutB.value.set(-Math.sin(B), Math.cos(B), 0);
@@ -133,7 +133,7 @@ export function createSun(THREE, renderer) {
     const o = { ...DEFAULTS, ...options }, q = Math.max(0, Math.min(2, ctx.quality ?? 1)) | 0, mode = Math.max(0, MODES.indexOf(o.mode));
     if (texQ !== q) paint(q);
     clocks(ctx); cam[0] = ctx.cam[0]; cam[1] = ctx.cam[1]; cam[2] = ctx.cam[2];
-    const u = uniforms, cut = Math.max(0, Math.min(1, o.cutaway)); setCut(cam, cut);
+    const u = uniforms, cut = Math.max(0, Math.min(1, o.cutaway)); setCut(cam, cut, o.cutDir);
     pass.material = now = material(mode, q, cut > 0);
     u.uSunGain.value = o.sunGain; u.uCoronaGain.value = o.coronaGain; u.uFlat.value = o.coronaFlatten;
     u.uGranK.value = 900 * o.granuleContrast;

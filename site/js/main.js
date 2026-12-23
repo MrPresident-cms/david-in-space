@@ -250,7 +250,7 @@ function update(now, rdt) {
   if (dEarth < 1e8) fill.position.set(...V.norm(V.sub(E, cam.pos)));
   sky.material.uniforms.gain.value = cur.stars ?? 1; sky.material.uniforms.px.value = px;
 
-  ctx.exposure = cam.ex; W.sun?.update(ctx, { mode: S.mode, cutaway: S.cutaway, sunGain: cam.sunGain, coronaGain: cam.coronaGain, wind: S.wind, loops: S.loops, photons: S.photons });
+  ctx.exposure = cam.ex; W.sun?.update(ctx, { mode: S.mode, cutaway: S.cutaway, cutDir: S.cutaway > 0 && cur.id === 'interior' ? dirFrom(cam.basis, cur.az, cur.el) : null, sunGain: cam.sunGain, coronaGain: cam.coronaGain, wind: S.wind, loops: S.loops, photons: S.photons });
   if (W.earth) { W.earth.object3D.visible = dEarth < 2e11; if (W.earth.object3D.visible) { place(W.earth.object3D, E); W.earth.update(ctx, E); } }
   if (W.moon) { const on = dEarth < 6e10; W.moon.object3D.visible = on; if (on) { const p = world.moon(); place(W.moon.object3D, p); W.moon.update?.(ctx, p); } }
   const show = cur.show ?? {};
@@ -404,10 +404,12 @@ world.openSimple = w => openSimple(w).catch(console.error);
 $('openStory').onclick = () => openSimple().catch(e => { console.error(e); fail('The simple story could not be loaded.'); });
 if (FILM.test(location.hash)) openSimple(FILM.exec(location.hash)[1]).catch(console.error);
 let pace = 0.016, tries = [], fixed = !!want, due = 0, owed = 0, seen = 0, since = 0, late = 0, rest = 0;
+let calm = 0; const cost = ms => { const gl = renderer.getContext(), dot = new Uint8Array(4); let best = 1e9; for (let i = 0; i < 2; i++) { const t = performance.now(); render(ms); gl.readPixels(0, 0, 1, 1, gl.RGBA, gl.UNSIGNED_BYTE, dot); best = Math.min(best, performance.now() - t); } return best; };
 // Every second: are the pictures late? Then go down one level or more. If two steps down did not help, the picture was not the reason: take it back and draw 30 a second, evenly.
 function judge(ms) {
   if (document.hidden || travel || fixed || booting || working || ms - due > 3000) { seen = 0; since = ms; return; } seen++; if (ms - since < 900) return; const mean = (ms - since) / seen, most = LEVEL[level][3] > 20 ? 42 : 22; seen = 0; since = ms;
-  if (mean < most) { late = 0; return; } if (++late < 2 && mean < most * 2.5) return; late = 0; tries.push([level, mean]); const was = tries.at(-3);
+  if (mean < most) { late = 0; return; } if (ms < calm) return; if (++late < 2 && mean < most * 2.5) return; late = 0;
+  if (cost(ms) < most * 0.6) { calm = ms + 8000; return; }                 // the picture itself is quick: the browser holds the page back (window covered, battery). Fewer points would not help tries.push([level, mean]); const was = tries.at(-3);
   if (was && mean > was[1] * 0.93) { fixed = true; if (mean > 28) rest = 33; setLevel(was[0]); } else if (level < 5) setLevel(Math.min(5, level + (mean > most * 3 ? 3 : mean > most * 1.8 ? 2 : 1))); else fixed = true; }
 function frame(ms) {
   const raw = Math.min(0.1, (ms - last) / 1000 || 0.016); last = ms; pace = mix(pace, raw, raw > 0.09 ? 1 : 0.22); const rdt = pace; owed = Math.min(0.1, owed + rdt);   // even steps: one late frame must not make the motion lurch
