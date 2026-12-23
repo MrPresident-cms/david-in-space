@@ -50,38 +50,44 @@
   },
   {
    "step": "light that lands on the relay",
-   "keeps": 0.75,
-   "MW_after": 2.733,
-   "MW_lost": 0.911
+   "keeps": 0.645,
+   "MW_after": 2.35,
+   "MW_lost": 1.294
   },
   {
    "step": "laser light to electricity on the relay",
-   "keeps": 0.5,
-   "MW_after": 1.367,
-   "MW_lost": 1.367
+   "keeps": 0.213,
+   "MW_after": 0.501,
+   "MW_lost": 1.85
   },
   {
    "step": "electricity to microwaves",
-   "keeps": 0.6,
-   "MW_after": 0.82,
-   "MW_lost": 0.547
+   "keeps": 0.63,
+   "MW_after": 0.315,
+   "MW_lost": 0.185
   },
   {
-   "step": "way down and edge of the field",
-   "keeps": 0.82,
-   "MW_after": 0.672,
-   "MW_lost": 0.148
+   "step": "way down through the air",
+   "keeps": 0.815,
+   "MW_after": 0.257,
+   "MW_lost": 0.058
+  },
+  {
+   "step": "part that falls on the half field",
+   "keeps": 0.735,
+   "MW_after": 0.189,
+   "MW_lost": 0.068
   },
   {
    "step": "ground field to grid",
-   "keeps": 0.74,
-   "MW_after": 0.498,
-   "MW_lost": 0.175
+   "keeps": 0.509,
+   "MW_after": 0.096,
+   "MW_lost": 0.093
   }
  ],
- "to_grid_MW": 0.498,
- "share_of_sunlight_pct": 0.87,
- "model_gives_MW": 0.4975,
+ "to_grid_MW": 0.096,
+ "share_of_sunlight_pct": 0.17,
+ "model_gives_MW": 0.0962,
  "frame_heat_MW": 0.643,
  "gain_pct_if_a_step_gets_one_tenth_better": {
   "the 19 lasers in the frame": 29.4,
@@ -89,7 +95,8 @@
   "light that lands on the relay": 10.0,
   "laser light to electricity on the relay": 10.0,
   "electricity to microwaves": 10.0,
-  "way down and edge of the field": 10.0,
+  "way down through the air": 10.0,
+  "part that falls on the half field": 10.0,
   "ground field to grid": 10.0,
   "film that really has cells": 0.0,
   "light to electricity in the film": 0.0,
@@ -111,82 +118,82 @@
   "0": {
    "film": 0.99,
    "ground": 1.0,
-   "MW": 0.498
+   "MW": 0.096
   },
   "1": {
    "film": 0.941,
    "ground": 1.0,
-   "MW": 0.498
+   "MW": 0.096
   },
   "2": {
    "film": 0.895,
    "ground": 1.0,
-   "MW": 0.498
+   "MW": 0.096
   },
   "3": {
    "film": 0.851,
    "ground": 1.0,
-   "MW": 0.498
+   "MW": 0.096
   },
   "4": {
    "film": 0.81,
    "ground": 0.953,
-   "MW": 0.474
+   "MW": 0.092
   },
   "5": {
    "film": 0.77,
    "ground": 0.906,
-   "MW": 0.451
+   "MW": 0.087
   },
   "6": {
    "film": 0.735,
    "ground": 0.865,
-   "MW": 0.43
+   "MW": 0.083
   },
   "7": {
    "film": 0.701,
    "ground": 0.825,
-   "MW": 0.411
+   "MW": 0.079
   },
   "8": {
    "film": 0.67,
    "ground": 0.788,
-   "MW": 0.392
+   "MW": 0.076
   },
   "9": {
    "film": 0.639,
    "ground": 0.752,
-   "MW": 0.374
+   "MW": 0.072
   },
   "10": {
    "film": 0.61,
    "ground": 0.718,
-   "MW": 0.357
+   "MW": 0.069
   },
   "11": {
    "film": 0.584,
    "ground": 0.687,
-   "MW": 0.342
+   "MW": 0.066
   },
   "12": {
    "film": 0.559,
    "ground": 0.657,
-   "MW": 0.327
+   "MW": 0.063
   },
   "13": {
    "film": 0.535,
    "ground": 0.629,
-   "MW": 0.313
+   "MW": 0.061
   },
   "14": {
    "film": 0.512,
    "ground": 0.602,
-   "MW": 0.3
+   "MW": 0.058
   },
   "15": {
    "film": 0.49,
    "ground": 0.576,
-   "MW": 0.287
+   "MW": 0.055
   }
  },
  "flat_until_year": 3.03,
