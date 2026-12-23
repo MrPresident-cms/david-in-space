@@ -166,8 +166,8 @@ const made = new Set(), needOf = sc => ['sun', ...(NEED[sc?.id] ?? [])], missing
 let working = true, stirred = -1e9, matched = false; const stir = () => { stirred = performance.now(); };
 for (const n of ['wheel', 'pointerdown', 'keydown', 'touchmove']) addEventListener(n, stir, { passive: true, capture: true }); document.addEventListener('scroll', stir, { passive: true, capture: true });
 // Between two pieces: the next one waits while somebody scrolls, turns the picture or watches a film, but not if the place on the screen needs it.
-async function piece(name) { if (MANUAL) return; count[name] = (count[name] ?? 0) + 1; if (name !== 'sun') LD?.at(name, Math.min(0.97, count[name] / PIECES[name])); await breathe(); const calm = () => loading || performance.now() - stirred > (level > 2 ? 2000 : 400) && !story && !tour?.on && !ptr.size && !flightBusy; while (!calm() && !(!flightAt && !story && missing(cur).includes(name))) await nap(120); }
-const compiled = o => MANUAL ? null : Promise.race([renderer.compileAsync(o, camera, scene), nap(15000)]).catch(console.warn);
+async function piece(name) { if (MANUAL) return; if (loading && made.has('earth') && !letting && performance.now() > 12000) { letting = true; enter(); }     /* a first visit takes longer: after 12 s the visitor comes in, and the rest is made while nobody scrolls */ count[name] = (count[name] ?? 0) + 1; if (name !== 'sun') LD?.at(name, Math.min(0.97, count[name] / PIECES[name])); await breathe(); const calm = () => loading || performance.now() - stirred > (level > 2 ? 2000 : 400) && !story && !tour?.on && !ptr.size && !flightBusy; while (!calm() && !(!flightAt && !story && missing(cur).includes(name))) await nap(120); }
+let letting = false; const compiled = o => MANUAL ? null : Promise.race([renderer.compileAsync(o, camera, scene), nap(15000)]).catch(console.warn);
 // Draws new things once, a few at a time, into a picture that nobody sees. So their textures and shapes are on the graphics card before they are needed.
 let dark = null; const eye = new THREE.PerspectiveCamera(60, 1, 0.05, 1e13); eye.layers.set(5);
 async function rehearse(name, root) {
