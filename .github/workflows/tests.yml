@@ -1,0 +1,32 @@
+name: Tests
+on:
+  push:
+    branches: [main]
+    paths: ['check.py', 'tests/**', 'solutions/**', 'code/**', 'site/data/why.json', 'requirements.txt', '.github/workflows/tests.yml']
+  pull_request:
+    paths: ['check.py', 'tests/**', 'code/**', 'requirements.txt', '.github/workflows/tests.yml']
+permissions:
+  contents: read
+jobs:
+  judge:
+    name: The robot judge still catches the cheats
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with: { persist-credentials: false }
+      - run: python3 tests/test_check.py
+  programs:
+    name: The quick programs run and give our numbers
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with: { persist-credentials: false }
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.13', cache: pip }
+      - uses: actions/setup-node@v4
+        with: { node-version: '22' }
+      - run: pip install -r requirements.txt
+      - run: python3 run_all.py
+        working-directory: code

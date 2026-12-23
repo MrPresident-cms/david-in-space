@@ -1,0 +1,77 @@
+{
+ "24 panels of 205 m, field 3.6 km wide": {
+  "share_caught_full": 0.804,
+  "loss_pct_mean": 7.73,
+  "loss_pct_range": [
+   4.22,
+   11.59
+  ],
+  "one_part_in_N_pct": 4.17,
+  "twice_that": 8.33,
+  "middle_of_field_loses_pct": 8.16,
+  "rule_1_minus_square": 8.16
+ },
+ "24 panels of 205 m, field 5.2 km wide": {
+  "share_caught_full": 0.851,
+  "loss_pct_mean": 7.23,
+  "loss_pct_range": [
+   4.43,
+   10.0
+  ],
+  "one_part_in_N_pct": 4.17,
+  "twice_that": 8.33,
+  "middle_of_field_loses_pct": 8.16,
+  "rule_1_minus_square": 8.16
+ },
+ "24 panels of 205 m, field 10.4 km wide": {
+  "share_caught_full": 0.923,
+  "loss_pct_mean": 5.55,
+  "loss_pct_range": [
+   4.48,
+   6.35
+  ],
+  "one_part_in_N_pct": 4.17,
+  "twice_that": 8.33,
+  "middle_of_field_loses_pct": 8.16,
+  "rule_1_minus_square": 8.16
+ },
+ "9 panels of 245 m, field 5.2 km wide": {
+  "share_caught_full": 0.814,
+  "loss_pct_mean": 18.07,
+  "loss_pct_range": [
+   12.62,
+   30.95
+  ],
+  "one_part_in_N_pct": 11.11,
+  "twice_that": 22.22,
+  "middle_of_field_loses_pct": 20.99,
+  "rule_1_minus_square": 20.99
+ },
+ "plate of 24, more dead (field 3.6 km)": {
+  "1": {
+   "loss_pct": 8.1,
+   "far_swarm_pct": 4.2,
+   "square_rule": 8.2
+  },
+  "2": {
+   "loss_pct": 16.2,
+   "far_swarm_pct": 8.3,
+   "square_rule": 16.0
+  },
+  "3": {
+   "loss_pct": 21.8,
+   "far_swarm_pct": 12.5,
+   "square_rule": 23.4
+  },
+  "6": {
+   "loss_pct": 43.0,
+   "far_swarm_pct": 25.0,
+   "square_rule": 43.8
+  },
+  "12": {
+   "loss_pct": 73.0,
+   "far_swarm_pct": 50.0,
+   "square_rule": 75.0
+  }
+ }
+}

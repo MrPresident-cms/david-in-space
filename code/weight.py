@@ -5,7 +5,7 @@ import sys,json,math,io,contextlib
 import numpy as np
 from scipy.linalg import eigh
 from scipy.optimize import brentq
-sys.path.insert(0,'.')
+sys.path.insert(0,'./old_245m')   # the collector of 245 m, for which this was made
 with contextlib.redirect_stdout(io.StringIO()):
     import mission_calc as mc, calc45 as c45, calc67 as c67
 C,M=mc.C,mc.C['mass']; g0=9.80665; pi=math.pi; rng=np.random.default_rng(7); O={}

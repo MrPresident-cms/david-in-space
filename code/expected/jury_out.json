@@ -1,0 +1,188 @@
+{
+ "F-01": [
+  10.7,
+  17.3
+ ],
+ "F-02": [
+  [
+   400,
+   10,
+   87.0,
+   0.077
+  ],
+  [
+   2000,
+   3,
+   48.1,
+   0.064
+  ],
+  [
+   5000,
+   1,
+   49.4,
+   0.088
+  ],
+  [
+   10000,
+   1,
+   22.8,
+   0.05
+  ],
+  [
+   300,
+   30,
+   41.5,
+   0.034
+  ]
+ ],
+ "F-03": {
+  "holes_year_one_face": 25.7,
+  "best510": 5.8,
+  "if_1_of_10_holes_kills": 12.5
+ },
+ "F-04": 0.169,
+ "F-05": [
+  1.45,
+  1.32,
+  1.15
+ ],
+ "F-06": [
+  32.6,
+  0.75
+ ],
+ "F-07": 0.226,
+ "F-08": 25.0,
+ "F-09": {
+  "work_way": [
+   21.14,
+   21.14
+  ],
+  "table": [
+   [
+    "LightSail size, 4 m boom",
+    4.0,
+    0.49,
+    0.12,
+    232597
+   ],
+   [
+    "NASA ACS3 size, 7 m boom",
+    7.0,
+    0.85,
+    0.21,
+    75950
+   ],
+   [
+    "Solar Cruiser size, 30 m boom",
+    30.0,
+    3.66,
+    0.9,
+    4135
+   ],
+   [
+    "49 m sheet",
+    34.6,
+    4.23,
+    1.04,
+    3100
+   ],
+   [
+    "205 m",
+    145.0,
+    17.68,
+    4.35,
+    177
+   ],
+   [
+    "245 m",
+    173.2,
+    21.14,
+    5.2,
+    124
+   ]
+  ],
+  "cross_m": 312
+ },
+ "F-10": {
+  "height_km_where_pull_beats_air": {
+   "10 m, middle of the push 0.1 m from the middle of the weight": [
+    408,
+    491,
+    577
+   ],
+   "10 m, middle of the push 0.5 m from the middle of the weight": [
+    487,
+    598,
+    715
+   ],
+   "10 m, middle of the push 1.0 m from the middle of the weight": [
+    527,
+    651,
+    781
+   ],
+   "49 m, middle of the push 0.1 m from the middle of the weight": [
+    274,
+    303,
+    340
+   ],
+   "49 m, middle of the push 0.5 m from the middle of the weight": [
+    334,
+    388,
+    446
+   ],
+   "49 m, middle of the push 1.0 m from the middle of the weight": [
+    364,
+    429,
+    496
+   ]
+  },
+  "sun_against_air_600": [
+   0.00037,
+   0.00035,
+   0.00034
+  ],
+  "years_10m_450kg_500km_tumbling_9pct_2pct": {
+   "750": [
+    1.28,
+    14.25,
+    64.11
+   ],
+   "1000": [
+    0.28,
+    3.09,
+    13.91
+   ],
+   "1250": [
+    0.11,
+    1.17,
+    5.27
+   ]
+  },
+  "flat_spin_mean_share": 0.5
+ },
+ "egg": {
+  "push in any direction": [
+   6297,
+   95
+  ],
+  "one way, lean up to 64 degrees": [
+   6764,
+   149
+  ],
+  "one way, no lean, cut 0.35": [
+   7844,
+   306
+  ]
+ },
+ "relay": [
+  134,
+  10.1,
+  243
+ ],
+ "L1": {
+  "1": 1.24,
+  "0": 0.73,
+  "-0.3": 0.48,
+  "-0.6": 0.0
+ }
+}

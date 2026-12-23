@@ -9,7 +9,7 @@
 When a flat sheet dies in a low orbit, how much of it meets the thin air? That decides how many years it stays up.
 
 ## Earlier work
-Two pulls fight. Air wants to turn the sheet flat to the wind. The pull of the Earth wants to lay it in the plane of its orbit, edge on, and then it would stay up many times longer. That both exist is known, and others proposed sails in the shape of a flat pyramid because of it. Lifetime sums often take the average of a tumbling sheet. We found no check of that average for large dead sheets.
+Two pulls fight. Air wants to turn the sheet flat to the wind. The pull of the Earth wants to lay it in the plane of its orbit, edge on, and then it would stay up many times longer. That both exist is known, and others proposed sails in the shape of a flat pyramid because of it. We saw only the titles of both sources below, so read them before you build on this part. Lifetime sums often take the average of a tumbling sheet. We found no check of that average for large dead sheets.
 
 ## Result
 First we feared the edge. Then we let 1,044 dead sheets turn in the computer, and only 20 settled mostly edge on. Sunlight is the reason: its push keeps disturbing the sheet. A 10 m sheet did it in 2 of 756 runs. A heavy 49 m sheet did it in 18 of 288, most of them when its weight was well centred and something slowed the tumble within 10 days. At 400 km, with the same slowing, most sheets turned flat to the wind and would fall about twice as fast. Without that slowing, or with 30 days, the average of a tumbling sheet was right within about 25% in 61 of 66 groups of runs.

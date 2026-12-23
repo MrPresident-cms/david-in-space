@@ -1,0 +1,2115 @@
+{
+ "self_tests": {
+  "rays_against_two_circles": "within 0.004",
+  "loop_by_random_places_over_formula": 1.02
+ },
+ "1_area": {
+  "chain": {
+   "our design": {
+    "mid": 0.1435,
+    "lo": 0.133,
+    "hi": 0.149,
+    "fn": "eff"
+   },
+   "good parts": {
+    "mid": 0.3917,
+    "lo": 0.329,
+    "hi": 0.439,
+    "fn": "eff"
+   }
+  },
+  "G_per_m2": {
+   "our design": {
+    "balance point 0.99 au": {
+     "mid": 0.1536,
+     "lo": 0.148,
+     "hi": 0.194,
+     "fn": "G_area"
+    },
+    "0.72 au": {
+     "mid": 0.2548,
+     "lo": 0.235,
+     "hi": 0.316,
+     "fn": "G_area"
+    },
+    "0.50 au": {
+     "mid": 0.4218,
+     "lo": 0.304,
+     "hi": 0.511,
+     "fn": "G_area"
+    },
+    "0.39 au": {
+     "mid": 0.4218,
+     "lo": 0.305,
+     "hi": 0.6,
+     "fn": "G_area"
+    },
+    "best distance": {
+     "mid": 0.4218,
+     "lo": 0.305,
+     "hi": 0.605,
+     "fn": "G_area"
+    }
+   },
+   "good parts": {
+    "balance point 0.99 au": {
+     "mid": 0.4192,
+     "lo": 0.375,
+     "hi": 0.547,
+     "fn": "G_area"
+    },
+    "0.72 au": {
+     "mid": 0.6955,
+     "lo": 0.599,
+     "hi": 0.889,
+     "fn": "G_area"
+    },
+    "0.50 au": {
+     "mid": 1.151,
+     "lo": 0.798,
+     "hi": 1.42,
+     "fn": "G_area"
+    },
+    "0.39 au": {
+     "mid": 1.151,
+     "lo": 0.803,
+     "hi": 1.65,
+     "fn": "G_area"
+    },
+    "best distance": {
+     "mid": 1.151,
+     "lo": 0.803,
+     "hi": 1.67,
+     "fn": "G_area"
+    }
+   }
+  },
+  "gain_K": {
+   "balance point 0.99 au": {
+    "mid": 1.017,
+    "lo": 1.01,
+    "hi": 1.02,
+    "fn": "gain"
+   },
+   "0.72 au": {
+    "mid": 1.687,
+    "lo": 1.53,
+    "hi": 1.73,
+    "fn": "gain"
+   },
+   "0.50 au": {
+    "mid": 2.792,
+    "lo": 1.89,
+    "hi": 2.98,
+    "fn": "gain"
+   },
+   "0.39 au": {
+    "mid": 2.792,
+    "lo": 1.89,
+    "hi": 3.55,
+    "fn": "gain"
+   }
+  },
+  "best_distance_au": {
+   "mid": 0.5057,
+   "lo": 0.403,
+   "hi": 0.614,
+   "fn": "light_used"
+  },
+  "threshold_balance_point": {
+   "near film uses 99% of the sunlight": {
+    "mid": 0.9738,
+    "fn": "eps_min"
+   },
+   "near film uses 95% of the sunlight": {
+    "mid": 0.9344,
+    "fn": "eps_min"
+   },
+   "near film uses 64% of the sunlight": {
+    "mid": 0.6295,
+    "fn": "eps_min"
+   }
+  },
+  "threshold_balance_point_range": {
+   "mid": 0.9344,
+   "lo": 0.732,
+   "hi": 0.938,
+   "fn": "eps_min"
+  },
+  "balance_point_every_input_at_its_best_end": {
+   "our design": {
+    "near film uses 95%": {
+     "mid": 0.1659,
+     "fn": "G_area"
+    },
+    "near film uses 64%": {
+     "mid": 0.2462,
+     "fn": "G_area"
+    }
+   },
+   "good parts": {
+    "near film uses 95%": {
+     "mid": 0.6103,
+     "fn": "G_area"
+    },
+    "near film uses 64%": {
+     "mid": 0.9059,
+     "fn": "G_area"
+    }
+   }
+  },
+  "threshold_best_distance": {
+   "370 K": {
+    "0.12%/K": 0.565,
+    "0.22%/K (space cell)": 0.597,
+    "0.30%/K": 0.625,
+    "0.45%/K (silicon type)": 0.686
+   },
+   "400 K": {
+    "0.12%/K": 0.43,
+    "0.22%/K (space cell)": 0.472,
+    "0.30%/K": 0.512,
+    "0.45%/K (silicon type)": 0.608
+   },
+   "450 K": {
+    "0.12%/K": 0.288,
+    "0.22%/K (space cell)": 0.34,
+    "0.30%/K": 0.398,
+    "0.45%/K (silicon type)": 0.577
+   },
+   "500 K": {
+    "0.12%/K": 0.203,
+    "0.22%/K (space cell)": 0.264,
+    "0.30%/K": 0.346,
+    "0.45%/K (silicon type)": 0.577
+   },
+   "550 K": {
+    "0.12%/K": 0.15,
+    "0.22%/K (space cell)": 0.22,
+    "0.30%/K": 0.341,
+    "0.45%/K (silicon type)": 0.577
+   }
+  },
+  "threshold_by_place_450K": {
+   "balance point 0.99 au": {
+    "0.12%/K": 0.933,
+    "0.22%/K (space cell)": 0.934,
+    "0.30%/K": 0.936,
+    "0.45%/K (silicon type)": 0.938
+   },
+   "0.72 au": {
+    "0.12%/K": 0.529,
+    "0.22%/K (space cell)": 0.563,
+    "0.30%/K": 0.594,
+    "0.45%/K (silicon type)": 0.663
+   },
+   "0.50 au": {
+    "0.12%/K": 0.288,
+    "0.22%/K (space cell)": 0.34,
+    "0.30%/K": 0.398,
+    "0.45%/K (silicon type)": 0.577
+   },
+   "0.39 au": {
+    "0.12%/K": 0.288,
+    "0.22%/K (space cell)": 0.34,
+    "0.30%/K": 0.398,
+    "0.45%/K (silicon type)": 0.577
+   }
+  },
+  "curve": {
+   "au": [
+    0.3,
+    0.31,
+    0.32,
+    0.33,
+    0.34,
+    0.35,
+    0.36,
+    0.37,
+    0.38,
+    0.39,
+    0.4,
+    0.41,
+    0.42,
+    0.43,
+    0.44,
+    0.45,
+    0.46,
+    0.47,
+    0.48,
+    0.49,
+    0.5,
+    0.51,
+    0.52,
+    0.53,
+    0.54,
+    0.55,
+    0.56,
+    0.57,
+    0.58,
+    0.59,
+    0.6,
+    0.61,
+    0.62,
+    0.63,
+    0.64,
+    0.65,
+    0.66,
+    0.67,
+    0.68,
+    0.69,
+    0.7,
+    0.71,
+    0.72,
+    0.73,
+    0.74,
+    0.75,
+    0.76,
+    0.77,
+    0.78,
+    0.79,
+    0.8,
+    0.81,
+    0.82,
+    0.83,
+    0.84,
+    0.85,
+    0.86,
+    0.87,
+    0.88,
+    0.89,
+    0.9,
+    0.91,
+    0.92,
+    0.93,
+    0.94,
+    0.95,
+    0.96,
+    0.97,
+    0.98,
+    0.99,
+    1.0
+   ],
+   "eps": [
+    0.14,
+    0.25,
+    0.39,
+    0.6
+   ],
+   "G": [
+    [
+     0.41148,
+     0.41148,
+     0.41148,
+     0.41148,
+     0.41148,
+     0.41148,
+     0.41148,
+     0.41148,
+     0.41148,
+     0.41148,
+     0.41148,
+     0.41148,
+     0.41148,
+     0.41148,
+     0.41148,
+     0.41148,
+     0.41148,
+     0.41148,
+     0.41148,
+     0.41148,
+     0.41148,
+     0.40692,
+     0.39661,
+     0.38664,
+     0.377,
+     0.36768,
+     0.35867,
+     0.34995,
+     0.34152,
+     0.33338,
+     0.3255,
+     0.31787,
+     0.3105,
+     0.30337,
+     0.29646,
+     0.28978,
+     0.28331,
+     0.27705,
+     0.27099,
+     0.26511,
+     0.25942,
+     0.2539,
+     0.24855,
+     0.24336,
+     0.23833,
+     0.23346,
+     0.22872,
+     0.22413,
+     0.21967,
+     0.21534,
+     0.21113,
+     0.20704,
+     0.20307,
+     0.19921,
+     0.19546,
+     0.19181,
+     0.18827,
+     0.18482,
+     0.18146,
+     0.17819,
+     0.17501,
+     0.17191,
+     0.16889,
+     0.16596,
+     0.16309,
+     0.1603,
+     0.15758,
+     0.15493,
+     0.15235,
+     0.14983,
+     0.14737
+    ],
+    [
+     0.73479,
+     0.73479,
+     0.73479,
+     0.73479,
+     0.73479,
+     0.73479,
+     0.73479,
+     0.73479,
+     0.73479,
+     0.73479,
+     0.73479,
+     0.73479,
+     0.73479,
+     0.73479,
+     0.73479,
+     0.73479,
+     0.73479,
+     0.73479,
+     0.73479,
+     0.73479,
+     0.73479,
+     0.72665,
+     0.70824,
+     0.69043,
+     0.67322,
+     0.65657,
+     0.64047,
+     0.62491,
+     0.60987,
+     0.59531,
+     0.58124,
+     0.56763,
+     0.55447,
+     0.54173,
+     0.5294,
+     0.51747,
+     0.50592,
+     0.49473,
+     0.4839,
+     0.47341,
+     0.46324,
+     0.45339,
+     0.44384,
+     0.43458,
+     0.4256,
+     0.41688,
+     0.40843,
+     0.40023,
+     0.39226,
+     0.38453,
+     0.37702,
+     0.36972,
+     0.36263,
+     0.35574,
+     0.34904,
+     0.34253,
+     0.33619,
+     0.33003,
+     0.32403,
+     0.3182,
+     0.31251,
+     0.30698,
+     0.3016,
+     0.29635,
+     0.29124,
+     0.28625,
+     0.2814,
+     0.27667,
+     0.27205,
+     0.26755,
+     0.26316
+    ],
+    [
+     1.1463,
+     1.1463,
+     1.1463,
+     1.1463,
+     1.1463,
+     1.1463,
+     1.1463,
+     1.1463,
+     1.1463,
+     1.1463,
+     1.1463,
+     1.1463,
+     1.1463,
+     1.1463,
+     1.1463,
+     1.1463,
+     1.1463,
+     1.1463,
+     1.1463,
+     1.1463,
+     1.1463,
+     1.1336,
+     1.1048,
+     1.0771,
+     1.0502,
+     1.0242,
+     0.99914,
+     0.97486,
+     0.95139,
+     0.92869,
+     0.90674,
+     0.88551,
+     0.86497,
+     0.84509,
+     0.82586,
+     0.80725,
+     0.78923,
+     0.77179,
+     0.75489,
+     0.73852,
+     0.72266,
+     0.70729,
+     0.69239,
+     0.67794,
+     0.66393,
+     0.65034,
+     0.63715,
+     0.62435,
+     0.61193,
+     0.59986,
+     0.58815,
+     0.57676,
+     0.5657,
+     0.55495,
+     0.5445,
+     0.53434,
+     0.52446,
+     0.51484,
+     0.50549,
+     0.49638,
+     0.48752,
+     0.47889,
+     0.47049,
+     0.4623,
+     0.45433,
+     0.44656,
+     0.43898,
+     0.4316,
+     0.4244,
+     0.41738,
+     0.41053
+    ],
+    [
+     1.7635,
+     1.7635,
+     1.7635,
+     1.7635,
+     1.7635,
+     1.7635,
+     1.7635,
+     1.7635,
+     1.7635,
+     1.7635,
+     1.7635,
+     1.7635,
+     1.7635,
+     1.7635,
+     1.7635,
+     1.7635,
+     1.7635,
+     1.7635,
+     1.7635,
+     1.7635,
+     1.7635,
+     1.744,
+     1.6998,
+     1.657,
+     1.6157,
+     1.5758,
+     1.5371,
+     1.4998,
+     1.4637,
+     1.4288,
+     1.395,
+     1.3623,
+     1.3307,
+     1.3001,
+     1.2706,
+     1.2419,
+     1.2142,
+     1.1874,
+     1.1614,
+     1.1362,
+     1.1118,
+     1.0881,
+     1.0652,
+     1.043,
+     1.0214,
+     1.0005,
+     0.98023,
+     0.96054,
+     0.94143,
+     0.92287,
+     0.90484,
+     0.88733,
+     0.87031,
+     0.85377,
+     0.8377,
+     0.82206,
+     0.80686,
+     0.79207,
+     0.77768,
+     0.76367,
+     0.75003,
+     0.73676,
+     0.72383,
+     0.71124,
+     0.69897,
+     0.68701,
+     0.67536,
+     0.664,
+     0.65292,
+     0.64212,
+     0.63158
+    ]
+   ]
+  }
+ },
+ "2_mass": {
+  "our design": {
+   "balance point 0.99 au": {
+    "mid": 0.11,
+    "lo": 0.0557,
+    "hi": 0.25,
+    "fn": "G_mass"
+   },
+   "0.72 au": {
+    "mid": 0.1042,
+    "lo": 0.049,
+    "hi": 0.248,
+    "fn": "G_mass"
+   },
+   "0.50 au": {
+    "mid": 0.08896,
+    "lo": 0.0384,
+    "hi": 0.222,
+    "fn": "G_mass"
+   },
+   "0.39 au": {
+    "mid": 0.07279,
+    "lo": 0.0304,
+    "hi": 0.189,
+    "fn": "G_mass"
+   }
+  },
+  "good parts": {
+   "balance point 0.99 au": {
+    "mid": 0.2359,
+    "lo": 0.115,
+    "hi": 0.481,
+    "fn": "G_mass"
+   },
+   "0.72 au": {
+    "mid": 0.223,
+    "lo": 0.103,
+    "hi": 0.472,
+    "fn": "G_mass"
+   },
+   "0.50 au": {
+    "mid": 0.194,
+    "lo": 0.0836,
+    "hi": 0.43,
+    "fn": "G_mass"
+   },
+   "0.39 au": {
+    "mid": 0.1637,
+    "lo": 0.0681,
+    "hi": 0.38,
+    "fn": "G_mass"
+   }
+  },
+  "balance_point_every_input_at_its_best_end": {
+   "near film uses 95%": {
+    "mid": 0.8315,
+    "fn": "G_mass"
+   },
+   "near film uses 64%": {
+    "mid": 1.234,
+    "fn": "G_mass"
+   }
+  },
+  "our own craft, 24 of them with their relay, against 24 near panels": {
+   "mid": 0.1318,
+   "lo": 0.121,
+   "hi": 0.307,
+   "fn": "r2_mass"
+  },
+  "relay_receiver_kg_per_kW_own_24": {
+   "mid": 7.689,
+   "fn": "r2_mass"
+  },
+  "kg_ranges": {
+   "film": {
+    "low": 0.1,
+    "middle": 0.22,
+    "high": 0.5,
+    "label": "guess",
+    "source": "film, booms and body, kg per m2. Caltech design value 0.16 for the tile with cells and microwaves, arXiv 2206.08373 (project file power.json)"
+   },
+   "laser": {
+    "low": 0.5,
+    "middle": 1.6,
+    "high": 5.0,
+    "label": "guess",
+    "source": "laser sender with its cooling, kg per kW of electricity put in. Our design book: (2.1 t tiles + 3.5 t cooling) / 8.07 MW = 0.69"
+   },
+   "receiver": {
+    "low": 0.3,
+    "middle": 1.5,
+    "high": 8.0,
+    "label": "guess",
+    "source": "light receiver on the relay with cooling, kg per kW of electricity made. Our own relay with 24 collectors: 7.7"
+   },
+   "microwave": {
+    "low": 0.3,
+    "middle": 1.2,
+    "high": 5.0,
+    "label": "guess",
+    "source": "microwave sender, kg per kW of electricity put in. The whole near station: 0.63 kg/kW for the Caltech design, 1.1 to 1.8 for 5,900 to 10,000 t and 2 GW on the ground (NASA OTPS 2024, project file)"
+   },
+   "exhaust": {
+    "low": 15.0,
+    "middle": 25.0,
+    "high": 40.0,
+    "label": "guess",
+    "source": "speed of the engine jet, km/s, for a slow spiral towards the Sun"
+   }
+  }
+ },
+ "3_number": {
+  "our design": {
+   "best": {
+    "1": {
+     "best_G": {
+      "mid": 0.01055,
+      "lo": 0.00558,
+      "hi": 0.0132,
+      "fn": "G_N"
+     },
+     "receiver_over_film": 4.91
+    },
+    "10": {
+     "best_G": {
+      "mid": 0.05501,
+      "lo": 0.0347,
+      "hi": 0.0671,
+      "fn": "G_N"
+     },
+     "receiver_over_film": 13.7
+    },
+    "24": {
+     "best_G": {
+      "mid": 0.08624,
+      "lo": 0.0601,
+      "hi": 0.104,
+      "fn": "G_N"
+     },
+     "receiver_over_film": 19.7
+    },
+    "100": {
+     "best_G": {
+      "mid": 0.1406,
+      "lo": 0.115,
+      "hi": 0.168,
+      "fn": "G_N"
+     },
+     "receiver_over_film": 32.4
+    },
+    "1000": {
+     "best_G": {
+      "mid": 0.1909,
+      "lo": 0.179,
+      "hi": 0.236,
+      "fn": "G_N"
+     },
+     "receiver_over_film": 58.6
+    },
+    "5000": {
+     "best_G": {
+      "mid": 0.201,
+      "lo": 0.193,
+      "hi": 0.254,
+      "fn": "G_N"
+     },
+     "receiver_over_film": 80.5
+    },
+    "10000": {
+     "best_G": {
+      "mid": 0.2027,
+      "lo": 0.195,
+      "hi": 0.257,
+      "fn": "G_N"
+     },
+     "receiver_over_film": 90.2
+    },
+    "100000": {
+     "best_G": {
+      "mid": 0.2045,
+      "lo": 0.197,
+      "hi": 0.26,
+      "fn": "G_N"
+     },
+     "receiver_over_film": 121.0
+    },
+    "1000000": {
+     "best_G": {
+      "mid": 0.2047,
+      "lo": 0.198,
+      "hi": 0.26,
+      "fn": "G_N"
+     },
+     "receiver_over_film": 152.0
+    }
+   },
+   "ceiling": {
+    "mid": 0.2048,
+    "lo": 0.198,
+    "hi": 0.26,
+    "fn": "G_N"
+   },
+   "curve": {
+    "N": [
+     1,
+     2,
+     3,
+     6,
+     10,
+     18,
+     24,
+     32,
+     56,
+     100,
+     178,
+     316,
+     562,
+     1000,
+     1778,
+     3162,
+     5000,
+     5623,
+     10000,
+     17783,
+     31623,
+     56234,
+     100000,
+     177828,
+     316228,
+     562341,
+     1000000
+    ],
+    "mid": [
+     0.0105,
+     0.0184,
+     0.0249,
+     0.0402,
+     0.055,
+     0.0753,
+     0.0862,
+     0.0975,
+     0.119,
+     0.141,
+     0.159,
+     0.173,
+     0.183,
+     0.191,
+     0.196,
+     0.199,
+     0.201,
+     0.201,
+     0.203,
+     0.203,
+     0.204,
+     0.204,
+     0.204,
+     0.205,
+     0.205,
+     0.205,
+     0.205
+    ],
+    "lo": [
+     0.00558,
+     0.0101,
+     0.0141,
+     0.0241,
+     0.0347,
+     0.0507,
+     0.0601,
+     0.0703,
+     0.0917,
+     0.115,
+     0.136,
+     0.155,
+     0.169,
+     0.179,
+     0.186,
+     0.19,
+     0.193,
+     0.193,
+     0.195,
+     0.196,
+     0.197,
+     0.197,
+     0.197,
+     0.197,
+     0.198,
+     0.198,
+     0.198
+    ],
+    "hi": [
+     0.0132,
+     0.0229,
+     0.031,
+     0.0495,
+     0.0671,
+     0.0912,
+     0.104,
+     0.118,
+     0.143,
+     0.168,
+     0.191,
+     0.21,
+     0.225,
+     0.236,
+     0.245,
+     0.25,
+     0.254,
+     0.254,
+     0.257,
+     0.258,
+     0.259,
+     0.26,
+     0.26,
+     0.26,
+     0.26,
+     0.26,
+     0.26
+    ]
+   }
+  },
+  "good parts": {
+   "best": {
+    "1": {
+     "best_G": {
+      "mid": 0.02273,
+      "lo": 0.0116,
+      "hi": 0.0288,
+      "fn": "G_N"
+     },
+     "receiver_over_film": 4.91
+    },
+    "10": {
+     "best_G": {
+      "mid": 0.1186,
+      "lo": 0.0722,
+      "hi": 0.145,
+      "fn": "G_N"
+     },
+     "receiver_over_film": 13.7
+    },
+    "24": {
+     "best_G": {
+      "mid": 0.1859,
+      "lo": 0.124,
+      "hi": 0.227,
+      "fn": "G_N"
+     },
+     "receiver_over_film": 19.7
+    },
+    "100": {
+     "best_G": {
+      "mid": 0.3029,
+      "lo": 0.235,
+      "hi": 0.372,
+      "fn": "G_N"
+     },
+     "receiver_over_film": 32.4
+    },
+    "1000": {
+     "best_G": {
+      "mid": 0.4114,
+      "lo": 0.36,
+      "hi": 0.525,
+      "fn": "G_N"
+     },
+     "receiver_over_film": 58.6
+    },
+    "5000": {
+     "best_G": {
+      "mid": 0.4332,
+      "lo": 0.386,
+      "hi": 0.561,
+      "fn": "G_N"
+     },
+     "receiver_over_film": 80.5
+    },
+    "10000": {
+     "best_G": {
+      "mid": 0.4368,
+      "lo": 0.39,
+      "hi": 0.568,
+      "fn": "G_N"
+     },
+     "receiver_over_film": 90.2
+    },
+    "100000": {
+     "best_G": {
+      "mid": 0.4407,
+      "lo": 0.396,
+      "hi": 0.575,
+      "fn": "G_N"
+     },
+     "receiver_over_film": 121.0
+    },
+    "1000000": {
+     "best_G": {
+      "mid": 0.4412,
+      "lo": 0.396,
+      "hi": 0.575,
+      "fn": "G_N"
+     },
+     "receiver_over_film": 152.0
+    }
+   },
+   "ceiling": {
+    "mid": 0.4413,
+    "lo": 0.396,
+    "hi": 0.575,
+    "fn": "G_N"
+   },
+   "curve": {
+    "N": [
+     1,
+     2,
+     3,
+     6,
+     10,
+     18,
+     24,
+     32,
+     56,
+     100,
+     178,
+     316,
+     562,
+     1000,
+     1778,
+     3162,
+     5000,
+     5623,
+     10000,
+     17783,
+     31623,
+     56234,
+     100000,
+     177828,
+     316228,
+     562341,
+     1000000
+    ],
+    "mid": [
+     0.0227,
+     0.0396,
+     0.0537,
+     0.0867,
+     0.119,
+     0.162,
+     0.186,
+     0.21,
+     0.257,
+     0.303,
+     0.342,
+     0.372,
+     0.395,
+     0.411,
+     0.422,
+     0.429,
+     0.433,
+     0.434,
+     0.437,
+     0.439,
+     0.44,
+     0.44,
+     0.441,
+     0.441,
+     0.441,
+     0.441,
+     0.441
+    ],
+    "lo": [
+     0.0116,
+     0.0211,
+     0.0294,
+     0.0502,
+     0.0722,
+     0.105,
+     0.124,
+     0.145,
+     0.189,
+     0.235,
+     0.277,
+     0.312,
+     0.34,
+     0.36,
+     0.373,
+     0.381,
+     0.386,
+     0.387,
+     0.39,
+     0.393,
+     0.394,
+     0.395,
+     0.396,
+     0.396,
+     0.396,
+     0.396,
+     0.396
+    ],
+    "hi": [
+     0.0288,
+     0.0498,
+     0.0672,
+     0.107,
+     0.145,
+     0.198,
+     0.227,
+     0.257,
+     0.315,
+     0.372,
+     0.422,
+     0.465,
+     0.499,
+     0.525,
+     0.543,
+     0.555,
+     0.561,
+     0.563,
+     0.568,
+     0.571,
+     0.573,
+     0.574,
+     0.575,
+     0.575,
+     0.575,
+     0.575,
+     0.575
+    ]
+   }
+  },
+  "our own relay size, 24 collectors": {
+   "mid": 0.08621,
+   "fn": "G_N"
+  },
+  "relay size over film size, our own": {
+   "mid": 18.75,
+   "fn": "r3_number"
+  }
+ },
+ "4_planet": {
+  "per_W_m2": {
+   "extra heat 0.00 W per W": {
+    "TW": 510.0,
+    "share_of_Sun": 1.33e-12,
+    "fn": "heat_cap_W"
+   },
+   "extra heat 0.15 W per W": {
+    "TW": 444.0,
+    "share_of_Sun": 1.16e-12,
+    "fn": "heat_cap_W"
+   },
+   "extra heat 0.25 W per W": {
+    "TW": 408.0,
+    "share_of_Sun": 1.07e-12,
+    "fn": "heat_cap_W"
+   },
+   "extra heat 0.65 W per W": {
+    "TW": 310.0,
+    "share_of_Sun": 8.09e-13,
+    "fn": "heat_cap_W"
+   }
+  },
+  "land": {
+   "6 W/m2": {
+    "TW_on_1pct_of_land": 8.94,
+    "km2_for_world_electricity": 603000.0,
+    "share_of_land_world": 0.00405,
+    "share_of_land_for_1_W_m2": 0.456,
+    "fn": "r4_planet"
+   },
+   "23 W/m2": {
+    "TW_on_1pct_of_land": 34.3,
+    "km2_for_world_electricity": 157000.0,
+    "share_of_land_world": 0.00106,
+    "share_of_land_for_1_W_m2": 0.119,
+    "fn": "r4_planet"
+   },
+   "70 W/m2": {
+    "TW_on_1pct_of_land": 104.0,
+    "km2_for_world_electricity": 51700.0,
+    "share_of_land_world": 0.000347,
+    "share_of_land_for_1_W_m2": 0.0391,
+    "fn": "r4_planet"
+   },
+   "230 W/m2": {
+    "TW_on_1pct_of_land": 343.0,
+    "km2_for_world_electricity": 15700.0,
+    "share_of_land_world": 0.000106,
+    "share_of_land_for_1_W_m2": 0.0119,
+    "fn": "r4_planet"
+   }
+  },
+  "TW_for_1_W_m2": {
+   "mid": 408.1,
+   "lo": 319.0,
+   "hi": 425.0,
+   "fn": "heat_cap_W"
+  },
+  "share_for_1_W_m2": {
+   "mid": 1.066e-12,
+   "lo": 8.33e-13,
+   "hi": 1.11e-12,
+   "fn": "heat_cap_W"
+  },
+  "hard_cap": {
+   "heat_TW": {
+    "mid": 121500.0,
+    "lo": 121000.0,
+    "hi": 124000.0,
+    "fn": "r4_planet"
+   },
+   "share_of_Sun": {
+    "mid": 3.174e-10,
+    "lo": 3.15e-10,
+    "hi": 3.23e-10,
+    "fn": "r4_planet"
+   },
+   "W_m2": 238.0
+  },
+  "sunlight_on_Earth_share": {
+   "mid": 4.534e-10,
+   "fn": "r4_planet"
+  },
+  "world_today": {
+   "TW": 3.62,
+   "share_of_Sun": 9.46e-15,
+   "W_m2_if_all_beamed": {
+    "our design": 0.0117,
+    "good parts": 0.00852
+   },
+   "times_below_1_W_m2": 113.0,
+   "fn": "r4_planet"
+  },
+  "our_field_W_m2_with_24": {
+   "mid": 1.169,
+   "fn": "r4_planet"
+  }
+ },
+ "5_shade": {
+  "spot_radius_km": {
+   "mid": 7046.0,
+   "fn": "spot"
+  },
+  "edge_angle_deg": {
+   "mid": 0.5074,
+   "lo": 0.493,
+   "hi": 0.51,
+   "fn": "edge"
+  },
+  "share_on_axis": {
+   "mid": 0.8175,
+   "lo": 0.751,
+   "hi": 0.868,
+   "fn": "share_axis"
+  },
+  "share_on_axis_dark_edge_0.6": {
+   "mid": 0.8698,
+   "fn": "share_axis"
+  },
+  "grid_W_per_m2": {
+   "our design": {
+    "mid": 11.84,
+    "lo": 11.0,
+    "hi": 12.3,
+    "fn": "r5_shade"
+   },
+   "good parts": {
+    "mid": 70.51,
+    "lo": 59.2,
+    "hi": 79.0,
+    "fn": "r5_shade"
+   }
+  },
+  "heat_W_per_m2": {
+   "our design": {
+    "mid": 19.51,
+    "lo": 17.8,
+    "hi": 20.7,
+    "fn": "r5_shade"
+   },
+   "good parts": {
+    "mid": 84.62,
+    "lo": 70.7,
+    "hi": 94.7,
+    "fn": "r5_shade"
+   }
+  },
+  "by_angle": {
+   "0": {
+    "share": 0.818,
+    "share_dark_edge": 0.87,
+    "kept_back_W_m2": 795.0,
+    "over_heat": {
+     "our design": 40.7,
+     "good parts": 9.39
+    },
+    "fn": "share_hits_earth, kept_back"
+   },
+   "0.1": {
+    "share": 0.675,
+    "share_dark_edge": 0.714,
+    "kept_back_W_m2": 656.0,
+    "over_heat": {
+     "our design": 33.6,
+     "good parts": 7.76
+    },
+    "fn": "share_hits_earth, kept_back"
+   },
+   "0.25": {
+    "share": 0.361,
+    "share_dark_edge": 0.366,
+    "kept_back_W_m2": 351.0,
+    "over_heat": {
+     "our design": 18.0,
+     "good parts": 4.14
+    },
+    "fn": "share_hits_earth, kept_back"
+   },
+   "0.4": {
+    "share": 0.102,
+    "share_dark_edge": 0.0892,
+    "kept_back_W_m2": 99.5,
+    "over_heat": {
+     "our design": 5.1,
+     "good parts": 1.18
+    },
+    "fn": "share_hits_earth, kept_back"
+   },
+   "0.5": {
+    "share": 0.00183,
+    "share_dark_edge": 0.00111,
+    "kept_back_W_m2": 1.78,
+    "over_heat": {
+     "our design": 0.0912,
+     "good parts": 0.021
+    },
+    "fn": "share_hits_earth, kept_back"
+   },
+   "1": {
+    "share": 0.0,
+    "share_dark_edge": 0.0,
+    "kept_back_W_m2": 0.0,
+    "over_heat": {
+     "our design": 0.0,
+     "good parts": 0.0
+    },
+    "fn": "share_hits_earth, kept_back"
+   },
+   "2": {
+    "share": 0.0,
+    "share_dark_edge": 0.0,
+    "kept_back_W_m2": 0.0,
+    "over_heat": {
+     "our design": 0.0,
+     "good parts": 0.0
+    },
+    "fn": "share_hits_earth, kept_back"
+   },
+   "5": {
+    "share": 0.0,
+    "share_dark_edge": 0.0,
+    "kept_back_W_m2": 0.0,
+    "over_heat": {
+     "our design": 0.0,
+     "good parts": 0.0
+    },
+    "fn": "share_hits_earth, kept_back"
+   },
+   "10": {
+    "share": 0.0,
+    "share_dark_edge": 0.0,
+    "kept_back_W_m2": 0.0,
+    "over_heat": {
+     "our design": 0.0,
+     "good parts": 0.0
+    },
+    "fn": "share_hits_earth, kept_back"
+   }
+  },
+  "angle_where_shade_equals_heat_deg": {
+   "our design": {
+    "mid": 0.471,
+    "fn": "share_two_circles"
+   },
+   "good parts": {
+    "mid": 0.411,
+    "fn": "share_two_circles"
+   }
+  },
+  "kept_back_axis_W_m2": {
+   "mid": 794.7,
+   "lo": 734.0,
+   "hi": 848.0,
+   "fn": "kept_back"
+  },
+  "kept_back_over_heat_axis": {
+   "our design": {
+    "mid": 40.73,
+    "lo": 37.2,
+    "hi": 45.6,
+    "fn": "r5_shade"
+   },
+   "good parts": {
+    "mid": 9.392,
+    "lo": 8.23,
+    "hi": 11.4,
+    "fn": "r5_shade"
+   }
+  },
+  "film_share_on_axis_that_cancels_heat": {
+   "our design": {
+    "mid": 0.02455,
+    "lo": 0.0219,
+    "hi": 0.0269,
+    "fn": "r5_shade"
+   },
+   "good parts": {
+    "mid": 0.1065,
+    "lo": 0.0878,
+    "hi": 0.122,
+    "fn": "r5_shade"
+   }
+  },
+  "own_loop": {
+   "angle_deg": 4.0,
+   "mean_share": {
+    "mid": 0.001386,
+    "lo": 0.00119,
+    "hi": 0.00164,
+    "fn": "loop_share"
+   },
+   "kept_back_W_m2": {
+    "mid": 1.347,
+    "lo": 1.16,
+    "hi": 1.6,
+    "fn": "loop_share"
+   },
+   "over_heat": {
+    "our design": {
+     "mid": 0.06906,
+     "lo": 0.0596,
+     "hi": 0.0841,
+     "fn": "loop_share"
+    },
+    "good parts": {
+     "mid": 0.01592,
+     "lo": 0.0134,
+     "hi": 0.0205,
+     "fn": "loop_share"
+    }
+   }
+  },
+  "round_loop_where_shade_equals_heat_km": {
+   "our design": {
+    "mid": 25120.0,
+    "fn": "loop_share"
+   },
+   "good parts": {
+    "mid": 12060.0,
+    "fn": "loop_share"
+   }
+  },
+  "meaning": {
+   "our design": {
+    "1 collectors of 205 m": {
+     "film_km2": 0.0419,
+     "collectors_205m": 1.0,
+     "grid_W": 496000.0,
+     "kept_back_W": 33300000.0,
+     "heat_W": 817000.0,
+     "all_on_the_line_W_m2": -6.53e-08,
+     "heat_W_m2": 1.6e-09,
+     "own_loop_W_m2": -1.11e-10,
+     "share_of_sunlight_blocked": 2.74e-10,
+     "fn": "r5_shade"
+    },
+    "24 collectors of 205 m": {
+     "film_km2": 1.01,
+     "collectors_205m": 24.0,
+     "grid_W": 11900000.0,
+     "kept_back_W": 799000000.0,
+     "heat_W": 19600000.0,
+     "all_on_the_line_W_m2": -1.57e-06,
+     "heat_W_m2": 3.84e-08,
+     "own_loop_W_m2": -2.66e-09,
+     "share_of_sunlight_blocked": 6.58e-09,
+     "fn": "r5_shade"
+    },
+    "5,000 collectors of 205 m": {
+     "film_km2": 209.0,
+     "collectors_205m": 5000.0,
+     "grid_W": 2480000000.0,
+     "kept_back_W": 166000000000.0,
+     "heat_W": 4090000000.0,
+     "all_on_the_line_W_m2": -0.000326,
+     "heat_W_m2": 8.01e-06,
+     "own_loop_W_m2": -5.53e-07,
+     "share_of_sunlight_blocked": 1.37e-06,
+     "fn": "r5_shade"
+    },
+    "today's world electricity": {
+     "film_km2": 306000.0,
+     "collectors_205m": 7300000.0,
+     "grid_W": 3620000000000.0,
+     "kept_back_W": 243000000000000.0,
+     "heat_W": 5970000000000.0,
+     "all_on_the_line_W_m2": -0.476,
+     "heat_W_m2": 0.0117,
+     "own_loop_W_m2": -0.000808,
+     "share_of_sunlight_blocked": 0.002,
+     "fn": "r5_shade"
+    },
+    "shade of 1 W/m2": {
+     "film_km2": 642000.0,
+     "collectors_205m": 15300000.0,
+     "grid_W": 7600000000000.0,
+     "kept_back_W": 510000000000000.0,
+     "heat_W": 12500000000000.0,
+     "all_on_the_line_W_m2": -1.0,
+     "heat_W_m2": 0.0246,
+     "own_loop_W_m2": -0.0017,
+     "share_of_sunlight_blocked": 0.0042,
+     "fn": "r5_shade"
+    }
+   },
+   "good parts": {
+    "1 collectors of 205 m": {
+     "film_km2": 0.0419,
+     "collectors_205m": 1.0,
+     "grid_W": 2950000.0,
+     "kept_back_W": 33300000.0,
+     "heat_W": 3540000.0,
+     "all_on_the_line_W_m2": -6.53e-08,
+     "heat_W_m2": 6.95e-09,
+     "own_loop_W_m2": -1.11e-10,
+     "share_of_sunlight_blocked": 2.74e-10,
+     "fn": "r5_shade"
+    },
+    "24 collectors of 205 m": {
+     "film_km2": 1.01,
+     "collectors_205m": 24.0,
+     "grid_W": 70900000.0,
+     "kept_back_W": 799000000.0,
+     "heat_W": 85100000.0,
+     "all_on_the_line_W_m2": -1.57e-06,
+     "heat_W_m2": 1.67e-07,
+     "own_loop_W_m2": -2.66e-09,
+     "share_of_sunlight_blocked": 6.58e-09,
+     "fn": "r5_shade"
+    },
+    "5,000 collectors of 205 m": {
+     "film_km2": 209.0,
+     "collectors_205m": 5000.0,
+     "grid_W": 14800000000.0,
+     "kept_back_W": 166000000000.0,
+     "heat_W": 17700000000.0,
+     "all_on_the_line_W_m2": -0.000326,
+     "heat_W_m2": 3.47e-05,
+     "own_loop_W_m2": -5.53e-07,
+     "share_of_sunlight_blocked": 1.37e-06,
+     "fn": "r5_shade"
+    },
+    "today's world electricity": {
+     "film_km2": 51300.0,
+     "collectors_205m": 1230000.0,
+     "grid_W": 3620000000000.0,
+     "kept_back_W": 40800000000000.0,
+     "heat_W": 4340000000000.0,
+     "all_on_the_line_W_m2": -0.08,
+     "heat_W_m2": 0.00852,
+     "own_loop_W_m2": -0.000136,
+     "share_of_sunlight_blocked": 0.000336,
+     "fn": "r5_shade"
+    },
+    "shade of 1 W/m2": {
+     "film_km2": 642000.0,
+     "collectors_205m": 15300000.0,
+     "grid_W": 45300000000000.0,
+     "kept_back_W": 510000000000000.0,
+     "heat_W": 54300000000000.0,
+     "all_on_the_line_W_m2": -1.0,
+     "heat_W_m2": 0.106,
+     "own_loop_W_m2": -0.0017,
+     "share_of_sunlight_blocked": 0.0042,
+     "fn": "r5_shade"
+    }
+   }
+  },
+  "shade_of_1_W_m2_collectors": {
+   "mid": 15330000.0,
+   "lo": 14400000.0,
+   "hi": 16600000.0,
+   "fn": "r5_shade"
+  },
+  "near_film": {
+   "36,000 km": {
+    "share_of_time_before_Earth": 0.00574,
+    "kept_back_W_m2": 5.47,
+    "own_infrared_to_Earth_W_m2": 5.44,
+    "fn": "r5_shade"
+   },
+   "1,000 km": {
+    "share_of_time_before_Earth": 0.249,
+    "kept_back_W_m2": 237.0,
+    "own_infrared_to_Earth_W_m2": 178.0,
+    "fn": "r5_shade"
+   },
+   "500 km": {
+    "share_of_time_before_Earth": 0.313,
+    "kept_back_W_m2": 298.0,
+    "own_infrared_to_Earth_W_m2": 205.0,
+    "fn": "r5_shade"
+   }
+  },
+  "far_film_own_infrared_W_m2": {
+   "mid": 0.008768,
+   "fn": "r5_shade"
+  },
+  "curve": {
+   "angle_deg": [
+    0.0,
+    0.02,
+    0.04,
+    0.06,
+    0.08,
+    0.1,
+    0.12,
+    0.14,
+    0.16,
+    0.18,
+    0.2,
+    0.22,
+    0.24,
+    0.26,
+    0.28,
+    0.3,
+    0.32,
+    0.34,
+    0.36,
+    0.38,
+    0.4,
+    0.42,
+    0.44,
+    0.46,
+    0.48,
+    0.5,
+    0.52,
+    0.54,
+    0.56,
+    0.58,
+    0.6,
+    0.62,
+    0.64,
+    0.66,
+    0.68,
+    0.7,
+    0.72,
+    0.74,
+    0.76,
+    0.78,
+    0.8,
+    0.82,
+    0.84,
+    0.86,
+    0.88,
+    0.9,
+    0.92,
+    0.94,
+    0.96,
+    0.98,
+    1.0
+   ],
+   "kept_back": [
+    795.0,
+    795.0,
+    776.0,
+    739.0,
+    698.0,
+    656.0,
+    614.0,
+    572.0,
+    531.0,
+    490.0,
+    449.0,
+    409.0,
+    370.0,
+    332.0,
+    294.0,
+    258.0,
+    224.0,
+    190.0,
+    158.0,
+    128.0,
+    99.5,
+    73.5,
+    50.0,
+    29.6,
+    13.1,
+    1.78,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "kept_back_dark_edge": [
+    845.0,
+    841.0,
+    818.0,
+    780.0,
+    738.0,
+    694.0,
+    649.0,
+    603.0,
+    557.0,
+    511.0,
+    466.0,
+    421.0,
+    377.0,
+    335.0,
+    293.0,
+    253.0,
+    216.0,
+    179.0,
+    146.0,
+    115.0,
+    86.7,
+    61.7,
+    40.1,
+    22.4,
+    9.15,
+    1.07,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  }
+ },
+ "6_far_wins": {
+  "our design": {
+   "closer_in_pays_inside_au": {
+    "mid": null,
+    "fn": "G_area",
+    "note": "nowhere: best G is 0.42"
+   },
+   "shaded_user_f_below": {
+    "mid": 0.1459,
+    "lo": 0.135,
+    "hi": 0.152,
+    "fn": "r6_far_wins"
+   },
+   "user_farther_out_beyond_au": {
+    "mid": 2.552,
+    "lo": 2.27,
+    "hi": 2.6,
+    "fn": "r6_far_wins"
+   }
+  },
+  "good parts": {
+   "closer_in_pays_inside_au": {
+    "mid": 0.5614,
+    "fn": "G_area"
+   },
+   "shaded_user_f_below": {
+    "mid": 0.3983,
+    "lo": 0.334,
+    "hi": 0.446,
+    "fn": "r6_far_wins"
+   },
+   "user_farther_out_beyond_au": {
+    "mid": 1.544,
+    "lo": 1.35,
+    "hi": 1.63,
+    "fn": "r6_far_wins"
+   }
+  },
+  "information": {
+   "balance point 0.99 au": {
+    "mid": 1.07,
+    "lo": 1.07,
+    "hi": 1.37,
+    "fn": "r6_far_wins"
+   },
+   "0.72 au": {
+    "mid": 1.775,
+    "lo": 1.69,
+    "hi": 2.22,
+    "fn": "r6_far_wins"
+   },
+   "0.50 au": {
+    "mid": 2.939,
+    "lo": 2.16,
+    "hi": 3.59,
+    "fn": "r6_far_wins"
+   },
+   "0.39 au": {
+    "mid": 2.939,
+    "lo": 2.17,
+    "hi": 4.23,
+    "fn": "r6_far_wins"
+   }
+  }
+ },
+ "7_tests": {
+  "1 link and G": 0.1536,
+  "2 threshold at 450 K": 0.3402,
+  "3 24 collectors, own relay": 0.08622,
+  "4 1 W/m2 in TW": 408.1,
+  "5 shade W per m2": 794.7,
+  "6 edge angle": 0.5074
+ },
+ "constants": {
+  "S0": {
+   "value": 1361.0,
+   "label": "measured",
+   "source": "sunlight at 1 au, W/m2, textbook value"
+  },
+  "AU": {
+   "value": 149597900000.0,
+   "label": "measured",
+   "source": "m, textbook value"
+  },
+  "RE": {
+   "value": 6371000.0,
+   "label": "measured",
+   "source": "radius of the Earth, m, textbook value"
+  },
+  "RSUN": {
+   "value": 695700000.0,
+   "label": "measured",
+   "source": "radius of the Sun, m, textbook value"
+  },
+  "LSUN": {
+   "value": 3.828e+26,
+   "label": "measured",
+   "source": "output of the Sun, W, textbook value"
+  },
+  "SB": {
+   "value": 5.670374e-08,
+   "label": "measured",
+   "source": "heat radiation constant, W/m2/K4"
+  },
+  "LAND": {
+   "value": 149000000000000.0,
+   "label": "measured",
+   "source": "land area of the Earth, m2, textbook value (memory)"
+  },
+  "D": {
+   "value": 1500000000.0,
+   "label": "measured",
+   "source": "distance Earth to balance point, m, rounded textbook value"
+  },
+  "XBAL": {
+   "value": 0.99,
+   "label": "calculated",
+   "source": "place of the balance point in au, 1 - D/AU, rounded"
+  },
+  "ALB": {
+   "value": 0.3,
+   "label": "measured",
+   "source": "share of sunlight the Earth throws back; CERES papers say about 0.29 (memory), Stephens et al. 2015, The albedo of Earth, found by title"
+  },
+  "WORLD": {
+   "value": 3620000000000.0,
+   "label": "calculated",
+   "source": "mean world electric power 2025, W: 31,750 TWh / 8,766 h, total worked out from shares in Ember Global Electricity Review 2026"
+  },
+  "P_OWN": {
+   "value": 251.8,
+   "label": "calculated",
+   "source": "DC electricity per m2 of film at the balance point, W: design book, 10.546 MW / 41,881 m2"
+  },
+  "A_OWN": {
+   "value": 41881.0,
+   "label": "calculated",
+   "source": "lit area of one 205 m collector, m2, design book"
+  },
+  "AR_OWN": {
+   "value": 785398.0,
+   "label": "calculated",
+   "source": "light receiver of the relay, 1 km wide disc, m2, design book"
+  },
+  "M_OWN": {
+   "value": 14960.0,
+   "label": "calculated",
+   "source": "start mass of one collector, kg, design book, 14.3 to 15.6 t"
+  },
+  "SR_OWN": {
+   "value": 0.32,
+   "label": "guess",
+   "source": "relay, kg per m2, 0.2 to 0.6, project file near_far.py"
+  },
+  "SN_OWN": {
+   "value": 0.53,
+   "label": "guess",
+   "source": "finished near panel with microwave sender, kg per m2, 0.35 to 1.5, project file near_far.py"
+  },
+  "T0": {
+   "value": 320.0,
+   "label": "calculated",
+   "source": "film temperature at 1 au, K: 70% of the light becomes heat, both sides radiate with 0.8. Design book: 324 K"
+  },
+  "GAM": {
+   "value": 0.0022,
+   "label": "measured",
+   "source": "cells lose this share per K, space cells (memory; data sheets ZTJ and XTJ Prime found by title). Silicon type 0.0045 (memory)"
+  },
+  "TLIM": {
+   "value": 450.0,
+   "label": "guess",
+   "source": "highest film temperature, K"
+  },
+  "F": {
+   "value": 0.95,
+   "label": "guess",
+   "source": "share of full sunlight a near film uses in a high orbit. 0.64 = flat panel that always faces the Earth, 0.99 = panel that turns"
+  },
+  "LOSS_OWN": {
+   "value": 0.6479895,
+   "label": "calculated",
+   "source": "extra heat near the ground per W delivered: 82% of the microwaves arrive in the field, 74% becomes grid power, design book"
+  },
+  "LOSS_GOOD": {
+   "value": 0.2,
+   "label": "guess",
+   "source": "the same for good parts, 0.14 to 0.25"
+  },
+  "DOWN_OWN": {
+   "value": 0.36408,
+   "label": "calculated",
+   "source": "electricity at the relay to grid, design book"
+  },
+  "DOWN_GOOD": {
+   "value": 0.6,
+   "label": "guess",
+   "source": "the same for good parts. The 1975 test by Brown and Dickinson reached about 54% from DC to DC (memory, report found by title)"
+  },
+  "GRID_OWN": {
+   "value": 495800.0,
+   "label": "calculated",
+   "source": "electricity to the grid from one collector, W, design book, 0.435 to 0.536 MW"
+  },
+  "FIELD_R": {
+   "value": 1800.0,
+   "label": "calculated",
+   "source": "radius of our ground field, m, project file near_far.py"
+  },
+  "LOOP_W": {
+   "value": 105000000.0,
+   "label": "calculated",
+   "source": "our loop round the balance point swings this far to each side, m, project file research/solve2/trip.json"
+  },
+  "LOOP_H": {
+   "value": 87000000.0,
+   "label": "guess",
+   "source": "and this far up and down if the loop is left open, 0.70 to 1.05"
+  },
+  "HEAT": {
+   "value": 0.7,
+   "label": "guess",
+   "source": "share of the sunlight on a film that leaves it as infrared, half to each side"
+  },
+  "P_GOOD": {
+   "value": 300.0,
+   "label": "guess",
+   "source": "DC electricity per m2 of film at the balance point with good cells, W"
+  }
+ },
+ "chains": {
+  "our design": {
+   "sender": 0.383,
+   "caught": 0.75,
+   "receiver": 0.5,
+   "down": 0.364,
+   "loss": 0.648,
+   "p": 252.0,
+   "label": "calculated",
+   "source": "design book chain; 0.90 for the wiring of a near panel is a guess"
+  },
+  "good parts": {
+   "sender": 0.598,
+   "caught": 0.95,
+   "receiver": 0.689,
+   "down": 0.6,
+   "loss": 0.2,
+   "p": 300.0,
+   "label": "guess",
+   "source": "laser 0.70: bars with 70% by title (SPIE 9733); receiver 0.689: Fraunhofer ISE record by title, a small laboratory cell; supply 0.95, optics 0.90, caught 0.95 are guesses"
+  }
+ },
+ "ranges": {
+  "our design": {
+   "chain": [
+    0.877,
+    1.0,
+    1.08
+   ],
+   "why": "design book: 0.435 / 0.496 / 0.536 MW on the ground"
+  },
+  "good parts": {
+   "sender": [
+    0.5,
+    0.5985,
+    0.72
+   ],
+   "caught": [
+    0.85,
+    0.95,
+    0.99
+   ],
+   "receiver": [
+    0.55,
+    0.689,
+    0.8
+   ],
+   "why": "low: laboratory records lose something at full size. High: some more progress"
+  },
+  "F": [
+   0.64,
+   0.95,
+   0.99
+  ],
+  "GAM": [
+   0.0012,
+   0.0022,
+   0.0045
+  ],
+  "TLIM": [
+   370.0,
+   450.0,
+   550.0
+  ],
+  "T0": [
+   308.0,
+   320.0,
+   330.0
+  ],
+  "W": [
+   0.5,
+   1.0,
+   3.0
+  ],
+  "LOSS any": [
+   0.15,
+   0.25,
+   0.65
+  ],
+  "LOSS our design": [
+   0.5,
+   0.648,
+   0.8
+  ],
+  "LOSS good parts": [
+   0.14,
+   0.2,
+   0.25
+  ],
+  "ALB": [
+   0.28,
+   0.3,
+   0.31
+  ],
+  "D": [
+   1450000000.0,
+   1500000000.0,
+   1650000000.0
+  ],
+  "LIMB": [
+   0.0,
+   0.65
+  ]
+ },
+ "about": {
+  "seed": 20261223,
+  "tries": 200000,
+  "seconds": 2.02,
+  "range": "10 to 90% of the tries, inside our own ranges, not chances in the world"
+ }
+}

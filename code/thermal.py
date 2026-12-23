@@ -24,15 +24,15 @@ tipQ=max(x[2] for x in hist if x[0]<70); tipM=max(x[2] for x in hist); fm120=min
 # 2. film: absorbs 85%, both faces radiate (sum of emissivities 1.70); power that leaves as light or goes to the engines is taken off
 def film(sun=G,out=0,ir=0,alb=0): return ((.85*(sun+alb)+.85*ir-out)/(1.70*sg))**.25
 ir2000=237*(6371/8371)**2
-CH=json.load(open('./design.json')); K=CH['chain']; A=CH['cells']; station=film(G*(1/.99)**2,K['gathered']*1e6/A); station=273.15+CH['hot']['film'][1]   # the value of the one model, 0.7 degrees below this sum
-if 1: pass; idle=film(G*(1/.99)**2,0)
+CH=json.load(open('./design.json')); K=CH['chain']; A=CH['cells']; station=273.15+CH['hot']['film'][1]   # the value of the one model. The sum film(G*(1/.99)**2,K['gathered']*1e6/A) gives 1.1 degrees more
+idle=film(G*(1/.99)**2,0)
 brake=film(G,.264e6/A); shadow=film(0,0,237*(6371/6571)**2*.5)   # while braking the engines take only 0.26 MW from the whole film
 # laser points on the film: heat of the small lasers, 1,600 or 400 graphite discs per m2 (10 g/m2 of graphite, about 5 um, 1500 W/mK) 
 heat=(K['used']-K['gathered'])*1e6/A
 def rise(n,kt=7.5e-3,r0=.5e-3): q=heat/n; return q/2/math.pi/kt*math.log(math.sqrt(1/n/math.pi)/r0)
 # 3. parts behind the film see its back on one side and space on the other
 behind=lambda F,Tf: (F*Tf**4)**.25
-boom=behind(.5,station); wingoff=behind(.25,station); cover=behind(.09,station)
+boom=behind(.5,station); cover=behind(.09,station)
 wing=273.15+CH['hot']['wing']; wingoff=273.15-30   # from the one model (sizemodel.js, heat): cold strip above the wings, 85% of the light. Idle: b=196 W/m2, about -31 C
 out=dict(tip_maxq=tipQ,tip_max=tipM,free_molecular_at_115km=fm120,film_station_lasers_on=J(station),film_station_idle=J(idle),film_braking=J(brake),film_in_shadow=J(shadow),heat_of_small_lasers_W_m2=heat,rise_400=rise(400),rise_1600=rise(1600),boom_behind_film=J(boom),wings_lasers_off=J(wingoff),wings_lasers_on=J(wing),cover=J(cover))
 r=lambda x:int(round(x))

@@ -47,7 +47,7 @@ assert abs(num*(1-x*x)-1)<1e-9 and abs(numk/ceiling(320,.0022)-1)<1e-6 and abs(a
 eta_t=.85*.90*.60*.91*.97*.85; cap=.75; eta_r=.50; base=.90                  # near panel also has power electronics
 eps=eta_t*cap*eta_r/base; L1=1.02; lit=41881.; Ar=math.pi*500**2; lands=2.7238e6
 g_flat,g_turn=L1*eps/.64,L1*eps/.99
-nf=json.load(open(os.path.join(HERE,'..','research/night/near_far.json')))['near / far for the same film']
+nf=json.load(open(os.path.join(HERE,'..','near_far.json')))['near / far for the same film']
 put('1_project',beam_efficiency_el_to_el=eps,G_home_panel_fixed_64pct=g_flat,G_home_panel_turning_99pct=g_turn,near_over_far=[1/g_flat,1/g_turn],earlier_file_near_far=nf,
     relay_area_over_film_area=Ar/lit,sunlight_over_beam_24=S0*Ar/(24*lands),N_beam_light_equals_sunlight=S0*Ar/lands,
     N_same_electricity_as_a_panel_of_relay_size=[Ar/lit/g_flat,Ar/lit/g_turn],N_half_of_ceiling=Ar/lit,G24_with_relay=g_turn*24/(24+Ar/lit),needed_x_at_no_heat_loss=[math.sqrt(eps/.64),math.sqrt(eps/.99)])

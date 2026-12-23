@@ -25,7 +25,7 @@ static void bod(double t,double*o){ /* t seconds after T0, cubic between hours *
   double w0=-u*(u-1)*(u-2)/6,w1=(u+1)*(u-1)*(u-2)/2,w2=-(u+1)*u*(u-2)/2,w3=(u+1)*u*(u-1)/6; for(int k=0;k<6;k++)o[k]=w0*p[k]+w1*q[k]+w2*r[k]+w3*s[k]; }
 void bodies(double t,double*o){bod(t,o);}
 /* switches */ static int MOON=1,SUNG=1,SHAD=1,J2ON=1; void sw(int m,int s,int sh,int j){MOON=m;SUNG=s;SHAD=sh;J2ON=j;}
-static double kap=1e-30,ABSO=.85,REFL=.15; /* share taken in, share thrown back; thrown back in all directions (diffuse) or like a mirror */ static double SPEC=0.;
+static double kap=1e-30,REFL=.15; /* share of the light thrown back, the rest is taken in; thrown back in all directions (diffuse) or like a mirror */ static double SPEC=0.;
 void optics(double refl,double spec){REFL=refl;SPEC=spec;}
 /* shadow: 1 = full sunlight, 0 = none. Earth cone with half shadow */
 static double lit(const double*r,const double*S){ if(!SHAD) return 1; double R=sqrt(S[0]*S[0]+S[1]*S[1]+S[2]*S[2]),x=(r[0]*S[0]+r[1]*S[1]+r[2]*S[2])/R; if(x>0) return 1; double rr=r[0]*r[0]+r[1]*r[1]+r[2]*r[2],h=sqrt(fmax(0,rr-x*x)); double u=RE-(-x)*(6.957e8-RE)/R,p=RE+(-x)*(6.957e8+RE)/R; if(h>=p) return 1; if(h<=u) return 0; if(u<0&&h<-u) return 1-(RE/(-x))*(RE/(-x))/((6.957e8/R)*(6.957e8/R)); return (h-u)/(p-u); }
@@ -62,7 +62,7 @@ long spiral(const double*x0,const double*q,double*out,long nmax,long every,doubl
     if((t-q[0])+dt>q[19]*D) dt=fmax(1e-3,q[19]*D-(t-q[0]));
     if(st){ double c=nold[0]*nn[0]+nold[1]*nn[1]+nold[2]*nn[2],w=acos(fmax(-1,fmin(1,c)))/(t-told); if(w>sum[4])sum[4]=w; double ac=fabs(w-rate)/(t-told); if(ac>sum[5])sum[5]=ac; rate=w; } memcpy(nold,nn,24); told=t;
     if(alt>2e6*.98&&alt<2e7){ sum[0]+=dt/D; pow_*=exp(log(1-q[10])*dt/D/32); } if(li<.5){ sum[1]+=dt/3600; if(sh0<0)sh0=t; } else { if(sh0>=0&&t-sh0>sum[8])sum[8]=t-sh0; sh0=-1; } sum[2]+=thr*dt/3600; 
-    /* RK4, direction and flow held for the step */ double F=thr*q[6],md=F/vs,Y[7],K[4][7]; double cc[4]={0,.5,.5,1};
+    /* RK4, direction and flow held for the step */ double F=thr*q[6],md=F/vs,K[4][7]; double cc[4]={0,.5,.5,1};
     for(int j=0;j<4;j++){ double y[7]; double z[7]={r[0],r[1],r[2],v[0],v[1],v[2],m}; for(int i=0;i<7;i++)y[i]=z[i]+(j?cc[j]*dt*K[j-1][i]:0); double B2[6],l2; grav(t+cc[j]*dt,y,q[9],y[6],nn,g,B2,&l2); for(int i=0;i<3;i++){K[j][i]=y[3+i];K[j][3+i]=g[i]+F/y[6]*u[i];} K[j][6]=-md; }
     memcpy(ro,r,24); for(int i=0;i<3;i++){ r[i]+=dt/6*(K[0][i]+2*K[1][i]+2*K[2][i]+K[3][i]); v[i]+=dt/6*(K[0][3+i]+2*K[1][3+i]+2*K[2][3+i]+K[3][3+i]); } sum[7]+=vs*log(m/(m-md*dt)); m-=md*dt; t+=dt; st++;
     { double c=(ro[0]*r[0]+ro[1]*r[1]+ro[2]*r[2])/nrm(ro)/nrm(r); ang+=acos(fmax(-1,fmin(1,c))); } sum[3]=ang/2/PI; }

@@ -1,0 +1,22 @@
+{
+  "name": "test",
+  "idea": "The film brakes as a sail",
+  "where_do_the_numbers_come_from": "invented for this test",
+  "film_width_m": 205,
+  "argon_kg": 0,
+  "package_width_m": 4.6,
+  "parts_kg": {
+    "film": 1510,
+    "booms": 840,
+    "body": 980,
+    "engines": 0,
+    "tanks": 0,
+    "laser_frame": 980,
+    "cooling": 3500,
+    "power": 2790,
+    "control": 240
+  },
+  "parts_that_do_two_jobs": {
+    "engines": "the film brakes as a sail"
+  }
+}

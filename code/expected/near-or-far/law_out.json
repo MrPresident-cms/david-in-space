@@ -1,0 +1,555 @@
+{
+ "0_tests": {
+  "mean_of_1_over_d2_numeric": 1.33,
+  "mean_formula_1_over_1_minus_x2": 1.33,
+  "best_K_numeric": 4.79,
+  "best_K_formula": 4.79,
+  "airy_share_in_first_dark_ring": 0.838,
+  "capture_small_limit_over_friis": 1.0,
+  "N_direct": 0.0806,
+  "N_closed": 0.0806
+ },
+ "1_project": {
+  "beam_efficiency_el_to_el": 0.143,
+  "G_home_panel_fixed_64pct": 0.229,
+  "G_home_panel_turning_99pct": 0.148,
+  "near_over_far": [
+   4.37,
+   6.76
+  ],
+  "earlier_file_near_far": [
+   4.04,
+   4.93,
+   6.13
+  ],
+  "relay_area_over_film_area": 18.8,
+  "sunlight_over_beam_24": 16.4,
+  "N_beam_light_equals_sunlight": 392.0,
+  "N_same_electricity_as_a_panel_of_relay_size": [
+   82.0,
+   127.0
+  ],
+  "N_half_of_ceiling": 18.8,
+  "G24_with_relay": 0.083,
+  "needed_x_at_no_heat_loss": [
+   0.474,
+   0.381
+  ]
+ },
+ "2_break_even_distance": {
+  "home_share_f": 0.95,
+  "table": {
+   "project 0.14": {
+    "space cell 0.22%/K, film up to 450 K": {
+     "best_G_at_any_distance": 0.422,
+     "break_even_x": null
+    },
+    "silicon type 0.45%/K, up to 450 K": {
+     "best_G_at_any_distance": 0.249,
+     "break_even_x": null
+    },
+    "no heat loss at all": {
+     "break_even_x": 0.389
+    }
+   },
+   "middle 0.20": {
+    "space cell 0.22%/K, film up to 450 K": {
+     "best_G_at_any_distance": 0.588,
+     "break_even_x": null
+    },
+    "silicon type 0.45%/K, up to 450 K": {
+     "best_G_at_any_distance": 0.347,
+     "break_even_x": null
+    },
+    "no heat loss at all": {
+     "break_even_x": 0.459
+    }
+   },
+   "good 0.35": {
+    "space cell 0.22%/K, film up to 450 K": {
+     "best_G_at_any_distance": 1.03,
+     "break_even_x": 0.516
+    },
+    "silicon type 0.45%/K, up to 450 K": {
+     "best_G_at_any_distance": 0.607,
+     "break_even_x": null
+    },
+    "no heat loss at all": {
+     "break_even_x": 0.607
+    }
+   },
+   "dream 0.50": {
+    "space cell 0.22%/K, film up to 450 K": {
+     "best_G_at_any_distance": 1.47,
+     "break_even_x": 0.665
+    },
+    "silicon type 0.45%/K, up to 450 K": {
+     "best_G_at_any_distance": 0.867,
+     "break_even_x": null
+    },
+    "no heat loss at all": {
+     "break_even_x": 0.725
+    }
+   },
+   "perfect beam 1.00": {
+    "space cell 0.22%/K, film up to 450 K": {
+     "best_G_at_any_distance": 2.94,
+     "break_even_x": 0.999
+    },
+    "silicon type 0.45%/K, up to 450 K": {
+     "best_G_at_any_distance": 1.73,
+     "break_even_x": 0.999
+    },
+    "no heat loss at all": {
+     "break_even_x": 1.03
+    }
+   }
+  }
+ },
+ "2_ceiling": {
+  "best_K_space_cell": 4.79,
+  "best_K_silicon_type": 1.65,
+  "at_T_K": [
+   620.0,
+   434.0
+  ],
+  "K_at_450K_space_cell": 2.79,
+  "x_where_flat_film_is_450K": 0.506,
+  "smallest_beam_efficiency_that_can_ever_pay": {
+   "space_cell_450K": 0.34,
+   "space_cell_no_material_limit": 0.198,
+   "silicon_type": 0.577
+  }
+ },
+ "2_width_product": {
+  "per_AU_at_1um_m2": 365000.0,
+  "L1_to_Earth_1p5Mkm_m2": 3660.0,
+  "x05_worst_1p5au_m2": 548000.0,
+  "sender_m_if_receiver_1km_worst": 548.0,
+  "microwave_5cm_half_au_equal_widths_km": 95.5
+ },
+ "2_receiver_limit": {
+  "T_K": 350,
+  "beam_W_m2": 2890.0,
+  "suns": 2.13,
+  "electricity_W_m2": 1450.0,
+  "solar_panel_W_m2": 233.0,
+  "gain_per_receiver_area": 6.22,
+  "collectors_to_fill_1km": 834.0,
+  "GW_electric_1km": 1.14,
+  "gain_if_receiver_69pct": 13.8
+ },
+ "3_planets": {
+  "earth": {
+   "S_W_m2": 1360.0,
+   "R_over_a_sq": 1.81e-09,
+   "share_0p1": 8.08e-14,
+   "share_1": 8.08e-13,
+   "TW_el_0p1": 30.9,
+   "TW_el_1": 309.0,
+   "hard_cap_share": 3.17e-10,
+   "hard_cap_TW": 121000.0,
+   "rms_free_width_product_1um_m2": 365000.0
+  },
+  "trappist_1e": {
+   "S_W_m2": 880.0,
+   "R_over_a_sq": 1.79e-06,
+   "share_0p1": 1.24e-10,
+   "share_1": 1.24e-09,
+   "TW_el_0p1": 26.2,
+   "TW_el_1": 262.0,
+   "hard_cap_share": 3.14e-07,
+   "hard_cap_TW": 66500.0,
+   "rms_free_width_product_1um_m2": 10700.0
+  },
+  "proxima_b_radius_guess": {
+   "S_W_m2": 897.0,
+   "R_over_a_sq": 8.83e-07,
+   "share_0p1": 5.96e-11,
+   "share_1": 5.96e-10,
+   "TW_el_0p1": 35.4,
+   "TW_el_1": 354.0,
+   "hard_cap_share": 1.54e-07,
+   "hard_cap_TW": 91700.0,
+   "rms_free_width_product_1um_m2": 17700.0
+  }
+ },
+ "3_any_star_same_sunlight": {
+  "note": "planet of Earth size with the sunlight of Earth, a = sqrt(L) au",
+  "table": {
+   "L=1": {
+    "a_au": 1.0,
+    "hard_cap": 3.17e-10,
+    "share_1W": 8.08e-13
+   },
+   "L=0.1": {
+    "a_au": 0.316,
+    "hard_cap": 3.17e-09,
+    "share_1W": 8.08e-12
+   },
+   "L=0.01": {
+    "a_au": 0.1,
+    "hard_cap": 3.17e-08,
+    "share_1W": 8.08e-11
+   },
+   "L=0.001": {
+    "a_au": 0.0316,
+    "hard_cap": 3.17e-07,
+    "share_1W": 8.08e-10
+   }
+  }
+ },
+ "3_earth": {
+  "heat_per_W_delivered_from_losses": 0.648,
+  "world_electricity_TW": 3.6,
+  "forcing_if_all_beamed_W_m2": 0.0116,
+  "collectors_for_0p1": 62300000.0,
+  "collectors_for_1": 623000000.0,
+  "warming_K_1W": 0.862,
+  "runaway_room_W_m2": [
+   42
+  ],
+  "share_at_runaway_room": 5.6e-11,
+  "field_albedo_heat_per_W": {
+   "at_6_W_m2": 1.05,
+   "at_70_W_m2": 0.09
+  },
+  "ground_solar_heat_per_W": {
+   "desert": 0.875,
+   "grass": 0.35,
+   "dark_roof": 0.0
+  }
+ },
+ "3_room": {
+  "film_area_m2": 3650000000000.0,
+  "ring_width_at_36000km_in_km": 13.8,
+  "share_of_disc_of_third_Hill_radius": 4.67e-06
+ },
+ "3_astronomers": {
+  "swarm_share_seen": 0.01,
+  "most_that_can_go_home": 1.59e-07,
+  "same_trappist_1e": 0.000157,
+  "first_customer_change_share": 8.08e-13
+ },
+ "4a_nearer_the_star": {
+  "formula": "K(x) eps M > f",
+  "x_at_eps_0p20": {
+   "space cell 0.22%/K, film up to 450 K": {
+    "best_G_at_any_distance": 0.588,
+    "break_even_x": null
+   },
+   "silicon type 0.45%/K, up to 450 K": {
+    "best_G_at_any_distance": 0.347,
+    "break_even_x": null
+   },
+   "no heat loss at all": {
+    "break_even_x": 0.459
+   }
+  },
+  "x_at_eps_0p35": {
+   "space cell 0.22%/K, film up to 450 K": {
+    "best_G_at_any_distance": 1.03,
+    "break_even_x": 0.516
+   },
+   "silicon type 0.45%/K, up to 450 K": {
+    "best_G_at_any_distance": 0.607,
+    "break_even_x": null
+   },
+   "no heat loss at all": {
+    "break_even_x": 0.607
+   }
+  }
+ },
+ "4b_night": {
+  "battery_kg_per_kW_354h": [
+   3540.0,
+   2360.0,
+   1420.0
+  ],
+  "beam_kg_per_kW": [
+   5.0,
+   10.0,
+   30.0
+  ],
+  "break_even_night_h": [
+   0.5,
+   1.5,
+   7.5
+  ],
+  "film_only_kg_per_kW": 6.12,
+  "shade_share_f_at_which_beam_wins": {
+   "eps_0p2": 0.2,
+   "eps_0p35": 0.35
+  }
+ },
+ "4c_deep_space": {
+  "u_break_even_AU": {
+   "0.14": 2.67,
+   "0.2": 2.24,
+   "0.35": 1.69,
+   "0.5": 1.41
+  },
+  "with_mass_s_0p6": {
+   "0.14": 3.38,
+   "0.2": 2.83,
+   "0.35": 2.14,
+   "0.5": 1.79
+  },
+  "width_product_needed_any_distance_m2": 426000.0,
+  "width_product_AU_worst": 3650000.0
+ },
+ "4d_information": {
+  "J_per_bit_1au": 9.23e-08,
+  "J_per_bit_L1": 9.28e-12,
+  "bits_per_J_for_10pct": [
+   1080000.0,
+   10800000000.0
+  ],
+  "Mbit_s_per_MW_at_10pct_1au": 1080000.0,
+  "G_information": {
+   "x_1": 1.05,
+   "x_0p72": 1.76,
+   "x_0p5": 2.94
+  },
+  "real_link_scaled_to_1au_J_per_bit": 3.49e-06,
+  "bits_per_J_for_10pct_1au_real_link": 28700.0
+ },
+ "4c_star_test": {
+  "rule": "N EIRP > L eta_c/eta_r, at any distance",
+  "one_of_our_beams_over_Sun": 1.33e-06,
+  "needed": 0.4
+ },
+ "4e_other_customers": {
+  "Earth": {
+   "sunlight": 1.0,
+   "best_K": 2.79,
+   "smallest_beam_efficiency": 0.34,
+   "with_1p6_times_mass": 0.544
+  },
+  "TRAPPIST-1 e": {
+   "sunlight": 0.647,
+   "best_K": 3.88,
+   "smallest_beam_efficiency": 0.245,
+   "with_1p6_times_mass": 0.392
+  },
+  "Mars": {
+   "sunlight": 0.431,
+   "best_K": 5.27,
+   "smallest_beam_efficiency": 0.18,
+   "with_1p6_times_mass": 0.288
+  },
+  "Jupiter distance": {
+   "sunlight": 0.037,
+   "best_K": 33.7,
+   "smallest_beam_efficiency": 0.0282,
+   "with_1p6_times_mass": 0.0451
+  }
+ },
+ "4f_mirrors": {
+  "picture_width_km_from_L1": 14100.0,
+  "picture_width_km_from_half_au": 1390000.0
+ },
+ "5_monte_carlo": {
+  "tries": 200000,
+  "beam_efficiency": [
+   0.0984,
+   0.145,
+   0.204
+  ],
+  "T0": [
+   313.0,
+   322.0,
+   331.0
+  ],
+  "x=0.99 (balance point)": {
+   "G_film": [
+    0.115,
+    0.172,
+    0.247
+   ],
+   "chance_film": 0.0,
+   "G_mass": [
+    0.0558,
+    0.0898,
+    0.141
+   ],
+   "chance_mass": 0.0,
+   "film_must_be_cheaper_there_by": [
+    7.06,
+    11.1,
+    17.8
+   ]
+  },
+  "x=0.72 (Venus)": {
+   "G_film": [
+    0.183,
+    0.274,
+    0.397
+   ],
+   "chance_film": 0.0,
+   "G_mass": [
+    0.0727,
+    0.118,
+    0.186
+   ],
+   "chance_mass": 0.0,
+   "film_must_be_cheaper_there_by": [
+    4.4,
+    6.92,
+    11.2
+   ]
+  },
+  "x=0.50": {
+   "G_film": [
+    0.252,
+    0.401,
+    0.615
+   ],
+   "chance_film": 0.00131,
+   "G_mass": [
+    0.0759,
+    0.131,
+    0.219
+   ],
+   "chance_mass": 0.0,
+   "film_must_be_cheaper_there_by": [
+    2.87,
+    4.73,
+    8.02
+   ]
+  },
+  "x=0.39 (Mercury)": {
+   "G_film": [
+    0.256,
+    0.422,
+    0.687
+   ],
+   "chance_film": 0.00974,
+   "G_mass": [
+    0.061,
+    0.11,
+    0.196
+   ],
+   "chance_mass": 0.0,
+   "film_must_be_cheaper_there_by": [
+    2.59,
+    4.49,
+    7.85
+   ]
+  },
+  "best distance": {
+   "G_film": [
+    0.256,
+    0.422,
+    0.691
+   ],
+   "chance_film": 0.0111,
+   "G_mass": [
+    0.0832,
+    0.14,
+    0.232
+   ],
+   "chance_mass": 0.0
+  },
+  "x where film is at its limit": [
+   0.408,
+   0.502,
+   0.626
+  ],
+  "against a home film with light mirrors, by mass": {
+   "G": [
+    0.126,
+    0.246,
+    0.492
+   ],
+   "chance": 0.00363
+  },
+  "every input at its best end": {
+   "G_film": 4.72,
+   "G_mass_no_transport": 3.94,
+   "at_balance_point": 0.603
+  },
+  "best distance, customer at TRAPPIST-1 e": {
+   "G_film": [
+    0.33,
+    0.558,
+    0.942
+   ],
+   "chance_film": 0.076,
+   "chance_mass_no_transport": 0.00258
+  },
+  "best distance, customer at Mars": {
+   "G_film": [
+    0.41,
+    0.724,
+    1.27
+   ],
+   "chance_film": 0.235,
+   "chance_mass_no_transport": 0.0203
+  },
+  "what matters most (rank correlation with G_film at best distance)": {
+   "sender": 0.542,
+   "capture": 0.332,
+   "receiver": 0.314,
+   "home_share": -0.233,
+   "cell_loss_per_K": -0.396,
+   "film_limit_K": 0.413,
+   "sun_heat": -0.0958,
+   "emit": 0.109
+  },
+  "break-even x, only in the tries that have one": {
+   "share": 0.0111,
+   "x": [
+    0.381,
+    0.436,
+    0.501
+   ]
+  },
+  "TW of electricity for 1 W/m2": [
+   296.0,
+   326.0,
+   360.0
+  ],
+  "share of the Sun for 1 W/m2": [
+   7.75e-13,
+   8.52e-13,
+   9.39e-13
+  ]
+ },
+ "6_referee1": {
+  "best_G_if_receiver_size_is_chosen_for_N": {
+   "1": 0.0102,
+   "24": 0.083,
+   "1000": 0.184,
+   "100000": 0.197
+  },
+  "ceiling_all_light_caught": 0.197,
+  "ground_W_per_m2_far_film": 11.8,
+  "heat_W_per_m2_far_film": 19.5,
+  "shade_W_per_m2_on_axis": 794.0,
+  "shade_over_heat": 40.7,
+  "TW_for_1W_by_extra_heat": {
+   "0": 510.0,
+   "0.15": 444.0,
+   "0.25": 408.0,
+   "0.65": 309.0
+  },
+  "share_for_1W_by_extra_heat": {
+   "0": 1.33e-12,
+   "0.15": 1.16e-12,
+   "0.25": 1.07e-12,
+   "0.65": 8.08e-13
+  },
+  "land_million_km2_for_309TW": {
+   "6": 51.5,
+   "30": 10.3,
+   "70": 4.41
+  },
+  "smallest_beam_by_film_limit_K": {
+   "400.0": 0.472,
+   "450.0": 0.34,
+   "500.0": 0.264,
+   "550.0": 0.22
+  }
+ }
+}

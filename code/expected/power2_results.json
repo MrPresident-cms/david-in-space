@@ -1,0 +1,1588 @@
+{
+ "light sent by one collector, MW": 6.9107998426425,
+ "perfect share on 1,026 m": 0.8956148806537825,
+ "all losses together (from the book, 78% lands)": 0.8709100494518518,
+ "  the same from its parts [5, 50, 95 of 100]": [
+  0.823,
+  0.879,
+  0.93
+ ],
+ "  share that lands if the correcting mirror fails (80 to 140 nm), %": [
+  43.9,
+  55.5,
+  66.9
+ ],
+ "plate with one job on each face: light it still catches, mean of the day, %": 63.661951986043576,
+ "  and hours a day with less than half": 8.016666666666666,
+ "plate with both jobs on both faces: mean / worst, %": [
+  90.03159590580762,
+  70.71067811865476
+ ],
+ "  with the narrower antenna counted, full field: mean / worst, %": [
+  89.75385903149412,
+  68.88451087108646
+ ],
+ "  with the narrower antenna counted, field of half the width: mean / worst, %": [
+  84.98613421542188,
+  56.58762711388331
+ ],
+ "  middle of the radio beam, mean of the day against the best hour, %": 81.83093811693794,
+ "distance relay to the field at 35 degrees north, km": 37120.15329976244,
+ "height of the relay over the horizon there, degrees": 49.34419769442373,
+ "sizes": {
+  "columns": [
+   "panels",
+   "width m",
+   "lands %",
+   "light on relay MW",
+   "electric MW",
+   "microwaves MW",
+   "grid MW full field",
+   "field width km",
+   "field land km2",
+   "grid MW half width field",
+   "land km2 half width",
+   "middle of beam W/m2",
+   "light W/m2 on relay",
+   "electric from sunlight on the same plate MW",
+   "grid from sunlight MW",
+   "middle of that beam W/m2"
+  ],
+  "rows": [
+   [
+    1,
+    245.0,
+    18.203017751891213,
+    30.19137893169322,
+    15.09568946584661,
+    9.057413679507965,
+    5.3320141225203646,
+    15662.69106132666,
+    323.36920982369367,
+    3.915843555948114,
+    80.84230245592342,
+    0.14768331474720148,
+    502.98007383079084,
+    15.52186475,
+    4.934290813141639,
+    0.13666738430673356
+   ],
+   [
+    4,
+    490.0,
+    52.26825452993585,
+    86.69170684336291,
+    43.345853421681454,
+    26.00751205300887,
+    15.31037738421981,
+    7831.34553066333,
+    80.84230245592342,
+    11.243976711523032,
+    20.210575613980854,
+    1.6962350287724948,
+    361.06500143008293,
+    62.087459,
+    19.737163252566557,
+    2.186678148907737
+   ],
+   [
+    9,
+    735.0,
+    72.89967463833315,
+    120.91081440462773,
+    60.455407202313864,
+    36.27324432138832,
+    21.353717279012585,
+    5220.89702044222,
+    35.929912202632636,
+    15.68221956678435,
+    8.982478050658159,
+    5.322995981870474,
+    223.81565903952563,
+    139.69678275,
+    44.408617318274764,
+    11.070058128845417
+   ],
+   [
+    16,
+    980.0,
+    77.84164817493885,
+    129.10753199001604,
+    64.55376599500802,
+    38.73225959700481,
+    22.801316410621716,
+    3915.672765331665,
+    20.210575613980854,
+    16.745339731295136,
+    5.0526439034952135,
+    10.104621362941684,
+    134.43099957311125,
+    248.349836,
+    78.94865301026623,
+    34.98685038252379
+   ],
+   [
+    17.5,
+    1026.0,
+    78.0,
+    129.37017305426758,
+    64.68508652713379,
+    38.81105191628027,
+    22.84770070684453,
+    3740.116286574105,
+    18.438946855126567,
+    16.779404466175368,
+    4.609736713781642,
+    11.098012110904335,
+    122.89647817017543,
+    272.21148684,
+    86.53410272410974,
+    42.0329613189792
+   ],
+   [
+    25,
+    1225.0,
+    78.30807554052082,
+    129.88114466953638,
+    64.94057233476819,
+    38.96434340086091,
+    22.93794195998452,
+    3132.538212265332,
+    12.934768392947747,
+    16.845677852079657,
+    3.233692098236937,
+    15.883075439643566,
+    86.55136671022832,
+    388.04661875,
+    123.35727032854098,
+    85.41711519170848
+   ]
+  ]
+ },
+ "one collector gives the 980 m relay, MW electric": 2.689740249792001,
+ "sunlight on the same relay gives, MW electric": 248.349836,
+ "collectors needed before laser light beats sunlight on that relay": 92.33227484297231,
+ "  sunlight / light of 24 collectors, electric": 3.8471781184571796,
+ "grid MW, all day mean with both jobs on both faces: 24 collectors / the relay alone in the Sun": [
+  20.015179325715152,
+  69.30176394499908
+ ],
+ "one panel, g/m2 with 20% reserve [5, 50, 95 of 100]": [
+  215.0,
+  269.0,
+  324.0
+ ],
+ "one panel, t dry with reserve": [
+  12.9,
+  16.2,
+  19.4
+ ],
+ "16 panels, t": [
+  206.0,
+  259.0,
+  311.0
+ ],
+ "for comparison NASA 2024 designs: kg for each kW at the grid": [
+  2.95,
+  5.0
+ ],
+ "2,000 km to 35,786 km, change of tilt 0 deg: m/s": 3822.944902447343,
+ "  argon, t": [
+  3.04,
+  3.81,
+  4.58
+ ],
+ "  at lift-off without stage, t": [
+  15.9,
+  20.0,
+  24.0
+ ],
+ "  fits the 19.4 t place of a collector, share of runs %": 43.153000000000006,
+ "  days with 44 engines": [
+  115.0,
+  144.0,
+  173.0
+ ],
+ "2,000 km to 35,786 km, change of tilt 28.5 deg: m/s": 5188.142558846061,
+ "room of the four film spools now, m3": 7.008076396068895,
+ "  layer that fits, mm": 0.11682658569471543,
+ "  with the room of laser frame and wings too, m3 (layer in mm)": [
+  28.092534821606193,
+  0.4683103809426408
+ ],
+ "push of sunlight, N": 5.125724914286543,
+ "  speed change a year if fully held, m/s": 625.783384900159,
+ "  argon a year for that, t": 6.514794816197757,
+ "  or let the orbit become a little oval that follows the Sun: ovalness": 0.048588940949031344,
+ "    then it swings east and west by, degrees": 5.567882494779754,
+ "    and up and down by, km": 2048.7041061749574,
+ "quarter turn in 1 h, twice a day: torque N m / push at the edge N": [
+  10030.302560047288,
+  10.235002612293151
+ ],
+ "   argon a year, t": 0.5485581083266233,
+ "quarter turn in 2 h, twice a day: torque N m / push at the edge N": [
+  2507.575640011822,
+  2.5587506530732878
+ ],
+ "relay heat, C: only laser light of 24, dark side": -105.03458972125617,
+ "  sunlight and laser light, all cells of the dark colour .85, making power": 63.206972557419704,
+ "  the same, solar cells work, 258 W/m2 out of which 60% leaves": 47.38218875786896,
+ "  nobody takes the power": 65.4337747398697,
+ "laser light is this share of the sunlight on the relay, %": 9.877369549824486,
+ "light off, ring over the equator: % of the year / days / longest gap minutes": [
+  2.530060882800609,
+  105,
+  80.775
+ ],
+ "light off, tilted 20 deg: % of the year / days / longest gap minutes": [
+  10.864155251141552,
+  365,
+  80.775
+ ],
+ "light off, tilted 20 deg, turned a quarter: % of the year / days / longest gap minutes": [
+  1.967275494672755,
+  82,
+  80.775
+ ],
+ "light off, tilted 60 deg: % of the year / days / longest gap minutes": [
+  1.669330289193303,
+  69,
+  80.775
+ ],
+ "ground battery for the longest gap at 21 MW, with 10% loss, MWh": 31.562083333333337,
+ "energy lost in a year, GWh": 4.679666390410959,
+ "24 collectors: energy sold in a year, GWh": 162.36166109365345,
+ "  worth at $104 for a MWh, million $ a year": 16.885612753739956,
+ "  field alone at $30 to 100 for a m2, million $": [
+  606.3172684194257,
+  2021.0575613980855
+ ],
+ "  field: years of all sales to pay the field alone": [
+  35.907329941884036,
+  119.6910998062801
+ ],
+ "  mean power for each m2 of land, W (solar farm there about 8 to 12 day and night)": 0.939936946822251,
+ "first small field, 300 x 300 m facing the beam, in the middle, MW to the grid": 0.6729677827719162,
+ "test panel 245 m on 1.5 million km link, one collector: light MW / W per m2 / electric kW": [
+  1.2579741221538843,
+  20.970779038022975,
+  628.9870610769422
+ ],
+ "24 collectors and 16 panels, light only: grid MW": [
+  15.7,
+  19.1,
+  22.8
+ ],
+ "   t dry": [
+  591.0,
+  670.0,
+  752.0
+ ],
+ "   W for each kg": [
+  103.0,
+  127.0,
+  154.0
+ ],
+ "   flights with two on each, MW a flight": [
+  20,
+  4.247990778551577
+ ],
+ "24 collectors and 9 panels, light only: grid MW": [
+  14.7,
+  17.9,
+  21.4
+ ],
+ "16 panels alone, sunlight, no collectors: grid MW": [
+  53.4,
+  65.8,
+  78.3
+ ],
+ "24 collectors and 16 panels, both kinds of light: grid MW": [
+  72.0,
+  85.0,
+  98.0
+ ],
+ "16 panels alone beat 24 collectors with 16 panels in W for each kg, share of runs %": 100.0,
+ "two plates and a turning joint (one looks at the Sun, one at the Earth), t for 980 m": [
+  220.0,
+  259.0,
+  297.0
+ ],
+ "   grid MW all day from 24 collectors": 22.231283500356174,
+ "   against 16 double panels: W for each kg of relay": [
+  85.97982387223776,
+  77.426784599576
+ ],
+ "one more collector adds at the grid MW / for each t dry kW": [
+  0.9500548504425715,
+  64.51695278489775
+ ],
+ "one more double panel in the Sun adds MW / for each t dry kW": [
+  4.442420765705069,
+  274.96119830214104
+ ],
+ "collectors before laser light beats sunlight on a relay of 490 m": 34.37696799977313,
+ "collectors before laser light beats sunlight on a relay of 735 m": 55.457781878469895,
+ "collectors before laser light beats sunlight on a relay of 980 m": 92.33227484297231,
+ "collectors before laser light beats sunlight on a relay of 1026 m": 100.99817492583144,
+ "film of the relay after 70 minutes in the shadow of the Earth, C": -189.03951357267746,
+ "four panels: first small field 300 x 300 m, sunlight, MW at 60% there": 0.1180806200410178,
+ "light spot from 60,000 km with a frame of 1 m, m": 127.68,
+ "light spot from 60,000 km with a frame of 2 m, m": 63.84,
+ "light spot from 60,000 km with a frame of 4 m, m": 31.92,
+ "light out for each m2 of our film, W": 115.13202570000001,
+ "10 kW film: light sent kW": [
+  24.5,
+  29.1,
+  35.1
+ ],
+ "10 kW film: sail width m": [
+  14.8,
+  16.3,
+  18.2
+ ],
+ "10 kW film: sender dry t": [
+  2.98,
+  3.43,
+  3.87
+ ],
+ "10 kW film: sender at 2,000 km t": [
+  3.97,
+  4.56,
+  5.15
+ ],
+ "10 kW film: receiver width m": [
+  38.9,
+  44.7,
+  50.4
+ ],
+ "10 kW film: receiver landed t": [
+  0.753,
+  1.81,
+  3.22
+ ],
+ "10 kW film: strongest light W/m2": [
+  96.0,
+  114.0,
+  138.0
+ ],
+ "10 kW film: mean light W/m2": [
+  7.86,
+  10.6,
+  14.6
+ ],
+ "10 kW bought: light sent kW": [
+  24.4,
+  29.1,
+  35.2
+ ],
+ "10 kW bought: sail width m": [
+  15.9,
+  17.7,
+  19.8
+ ],
+ "10 kW bought: sender dry t": [
+  3.32,
+  3.79,
+  4.25
+ ],
+ "10 kW bought: sender at 2,000 km t": [
+  4.42,
+  5.04,
+  5.66
+ ],
+ "10 kW bought: receiver width m": [
+  38.9,
+  44.7,
+  50.4
+ ],
+ "10 kW bought: receiver landed t": [
+  0.75,
+  1.81,
+  3.22
+ ],
+ "10 kW bought: strongest light W/m2": [
+  96.0,
+  114.0,
+  138.0
+ ],
+ "10 kW bought: mean light W/m2": [
+  7.86,
+  10.6,
+  14.6
+ ],
+ "10 kW: battery for the whole night 354 h, t": [
+  15.2,
+  18.7,
+  23.7
+ ],
+ "   gas fuel cells and tanks for 354 h, t": [
+  56.8,
+  81.3,
+  117.0
+ ],
+ "   battery for 100 h (a high place near the pole), t": [
+  42.9,
+  52.9,
+  66.9
+ ],
+ "   small reactor, t (assumed)": [
+  10.2,
+  12.5,
+  14.7
+ ],
+ "   receiver lighter than reactor / fuel cells / battery 100 h, share of runs %": [
+  100.0,
+  100.0,
+  100.0
+ ],
+ "   two senders, one receiver, development, billion $": [
+  1.29,
+  2.18,
+  4.19
+ ],
+ "   reactor with development, billion $": [
+  3.02,
+  6.55,
+  15.6
+ ],
+ "   beam cheaper than reactor, % of runs": 99.977,
+ "30 kW film: light sent kW": [
+  73.4,
+  87.4,
+  105.0
+ ],
+ "30 kW film: sail width m": [
+  25.6,
+  28.3,
+  31.5
+ ],
+ "30 kW film: sender dry t": [
+  3.17,
+  3.62,
+  4.07
+ ],
+ "30 kW film: sender at 2,000 km t": [
+  4.22,
+  4.82,
+  5.42
+ ],
+ "30 kW film: receiver width m": [
+  38.9,
+  44.7,
+  50.4
+ ],
+ "30 kW film: receiver landed t": [
+  0.858,
+  1.92,
+  3.34
+ ],
+ "30 kW film: strongest light W/m2": [
+  288.0,
+  343.0,
+  413.0
+ ],
+ "30 kW film: mean light W/m2": [
+  23.6,
+  31.8,
+  43.9
+ ],
+ "30 kW bought: light sent kW": [
+  73.4,
+  87.4,
+  105.0
+ ],
+ "30 kW bought: sail width m": [
+  27.6,
+  30.7,
+  34.3
+ ],
+ "30 kW bought: sender dry t": [
+  4.09,
+  4.68,
+  5.31
+ ],
+ "30 kW bought: sender at 2,000 km t": [
+  5.44,
+  6.23,
+  7.07
+ ],
+ "30 kW bought: receiver width m": [
+  38.9,
+  44.7,
+  50.4
+ ],
+ "30 kW bought: receiver landed t": [
+  0.858,
+  1.92,
+  3.33
+ ],
+ "30 kW bought: strongest light W/m2": [
+  288.0,
+  343.0,
+  414.0
+ ],
+ "30 kW bought: mean light W/m2": [
+  23.6,
+  31.8,
+  43.9
+ ],
+ "30 kW: battery for the whole night 354 h, t": [
+  45.6,
+  56.1,
+  71.1
+ ],
+ "100 kW film: light sent kW": [
+  245.0,
+  291.0,
+  351.0
+ ],
+ "100 kW film: sail width m": [
+  46.7,
+  51.7,
+  57.4
+ ],
+ "100 kW film: sender dry t": [
+  3.73,
+  4.22,
+  4.72
+ ],
+ "100 kW film: sender at 2,000 km t": [
+  4.96,
+  5.62,
+  6.29
+ ],
+ "100 kW film: receiver width m": [
+  39.0,
+  44.7,
+  50.4
+ ],
+ "100 kW film: receiver landed t": [
+  1.19,
+  2.31,
+  3.74
+ ],
+ "100 kW film: strongest light W/m2": [
+  960.0,
+  1140.0,
+  1380.0
+ ],
+ "100 kW film: mean light W/m2": [
+  78.6,
+  106.0,
+  146.0
+ ],
+ "100 kW bought: light sent kW": [
+  245.0,
+  291.0,
+  352.0
+ ],
+ "100 kW bought: sail width m": [
+  50.4,
+  56.1,
+  62.6
+ ],
+ "100 kW bought: sender dry t": [
+  6.4,
+  7.71,
+  9.28
+ ],
+ "100 kW bought: sender at 2,000 km t": [
+  8.51,
+  10.3,
+  12.3
+ ],
+ "100 kW bought: receiver width m": [
+  38.9,
+  44.7,
+  50.4
+ ],
+ "100 kW bought: receiver landed t": [
+  1.2,
+  2.31,
+  3.74
+ ],
+ "100 kW bought: strongest light W/m2": [
+  960.0,
+  1140.0,
+  1380.0
+ ],
+ "100 kW bought: mean light W/m2": [
+  78.6,
+  106.0,
+  146.0
+ ],
+ "100 kW: battery for the whole night 354 h, t": [
+  152.0,
+  187.0,
+  237.0
+ ],
+ "small sail of the book 49 m: light it could send, kW": 276.43199370570005,
+ "   power on the Moon from it, kW": [
+  72.8,
+  89.8,
+  110.0
+ ],
+ "light on 2 m2 of a small lander in the spot of the 30 kW light craft, W electric": [
+  5.68,
+  8.44,
+  12.5
+ ],
+ "NASA 2023 study: from 800 km, 3 kW laser, 1.6 m receiver, W on the lander": 640,
+ "craft between Earth and Moon seen from 0 deg latitude: degrees over the horizon": 90.0,
+ "craft between Earth and Moon seen from 30 deg latitude: degrees over the horizon": 59.14553706824182,
+ "craft between Earth and Moon seen from 60 deg latitude: degrees over the horizon": 28.53622066421309,
+ "craft between Earth and Moon seen from 75 deg latitude: degrees over the horizon": 13.378982524411864,
+ "craft between Earth and Moon seen from 90 deg latitude: degrees over the horizon": -1.6655462184605194,
+ "receiver for 100 kW under the 3 t of one Blue Moon Mark 1, share of runs %": 77.88199999999999,
+ "two senders for 100 kW from 2,000 km, t: our film / bought lasers": [
+  [
+   9.92,
+   11.2,
+   12.6
+  ],
+  [
+   17.0,
+   20.5,
+   24.7
+  ]
+ ],
+ "long loop over the south pole, one craft higher than 20 deg, % of time": 96.51701741491291,
+ "   gap each loop of 6.56 days, hours": 5.483607781961099,
+ "   battery for that gap at 100 kW, t": [
+  2.36,
+  2.9,
+  3.67
+ ],
+ "light that still lands, % of new: 1, 2, 3, 4, 6 edge units dead": [
+  95.04626877488593,
+  90.02784348503242,
+  84.78578262652027,
+  80.89650639628523,
+  71.4232001848627
+ ],
+ "   1, 2, 3 inner units dead": [
+  84.60014774370293,
+  70.4405315072606,
+  57.04549134565672
+ ],
+ "   centre dead / centre and 2 edge": [
+  76.4646921467754,
+  66.44483150320441
+ ],
+ "repairs": [
+  [
+   "Book rule: 46 visits",
+   0,
+   {
+    "visits": 45.603,
+    "lo": 36.0,
+    "hi": 56.0,
+    "light": 97.86751365839818,
+    "lightlo": 97.41981821526832,
+    "end": 100.0,
+    "used": [
+     72.7,
+     9.4,
+     14.3,
+     38.3
+    ]
+   },
+   {
+    "visits": 144.957,
+    "lo": 130.0,
+    "hi": 161.0,
+    "light": 95.43694187419385,
+    "lightlo": 95.0006977692362,
+    "end": 100.0,
+    "used": [
+     282.2,
+     36.3,
+     43.1,
+     128.2
+    ]
+   },
+   {
+    "visits": 60.169,
+    "lo": 11.950000000000003,
+    "hi": 150.04999999999995,
+    "light": 97.5699237463624,
+    "lightlo": 95.33935316634317,
+    "end": 100.0,
+    "used": [
+     104.3,
+     13.4,
+     18.4,
+     51.7
+    ]
+   },
+   {
+    "visits": 275.983,
+    "lo": 254.0,
+    "hi": 299.0,
+    "light": 91.66241404150621,
+    "lightlo": 91.11994501824083,
+    "end": 100.0,
+    "used": [
+     105.4,
+     13.0,
+     14.3,
+     436.5
+    ]
+   }
+  ],
+  [
+   "Only change the rule: go when less than 75% of the light lands",
+   0,
+   {
+    "visits": 10.346,
+    "lo": 6.0,
+    "hi": 15.0,
+    "light": 93.16432339822215,
+    "lightlo": 91.49181413067534,
+    "end": 100.0,
+    "used": [
+     31.2,
+     6.2,
+     6.3,
+     18.8
+    ]
+   },
+   {
+    "visits": 49.288,
+    "lo": 42.0,
+    "hi": 57.0,
+    "light": 89.9189704899842,
+    "lightlo": 88.77838296416338,
+    "end": 100.0,
+    "used": [
+     220.1,
+     32.0,
+     33.5,
+     105.3
+    ]
+   },
+   {
+    "visits": 16.566,
+    "lo": 1.0,
+    "hi": 50.0,
+    "light": 93.2538239067122,
+    "lightlo": 89.48157518743596,
+    "end": 100.0,
+    "used": [
+     64.8,
+     10.3,
+     10.9,
+     33.5
+    ]
+   },
+   {
+    "visits": 107.54,
+    "lo": 97.0,
+    "hi": 118.0,
+    "light": 86.39135075211696,
+    "lightlo": 85.53915643494774,
+    "end": 99.99583333333332,
+    "used": [
+     95.3,
+     12.2,
+     12.2,
+     384.1
+    ]
+   }
+  ],
+  [
+   "Only change the rule: go below 60%",
+   0,
+   {
+    "visits": 5.601,
+    "lo": 2.0,
+    "hi": 9.0,
+    "light": 91.38291605482789,
+    "lightlo": 88.98466905651922,
+    "end": 99.98333333333333,
+    "used": [
+     16.1,
+     5.1,
+     5.4,
+     9.3
+    ]
+   },
+   {
+    "visits": 33.749,
+    "lo": 28.0,
+    "hi": 40.0,
+    "light": 85.48347359002327,
+    "lightlo": 83.76143537994334,
+    "end": 99.875,
+    "used": [
+     185.0,
+     29.7,
+     31.2,
+     89.8
+    ]
+   },
+   {
+    "visits": 10.454,
+    "lo": 0.0,
+    "hi": 35.0,
+    "light": 91.13876433995745,
+    "lightlo": 84.91003183015454,
+    "end": 99.95833333333334,
+    "used": [
+     47.1,
+     9.3,
+     9.9,
+     23.9
+    ]
+   },
+   {
+    "visits": 67.948,
+    "lo": 60.0,
+    "hi": 76.0,
+    "light": 80.5319208942622,
+    "lightlo": 79.3908374064725,
+    "end": 99.77083333333333,
+    "used": [
+     87.8,
+     11.4,
+     11.6,
+     344.1
+    ]
+   }
+  ],
+  [
+   "Rule 60%, any pump can serve any wing",
+   25,
+   {
+    "visits": 5.465,
+    "lo": 2.0,
+    "hi": 9.0,
+    "light": 92.62697905311484,
+    "lightlo": 90.11631360391732,
+    "end": 99.97500000000001,
+    "used": [
+     15.0,
+     5.0,
+     5.4,
+     9.1
+    ]
+   },
+   {
+    "visits": 31.621,
+    "lo": 26.0,
+    "hi": 38.0,
+    "light": 87.08883966142434,
+    "lightlo": 85.2072866990696,
+    "end": 99.88749999999999,
+    "used": [
+     173.1,
+     29.4,
+     31.0,
+     87.0
+    ]
+   },
+   {
+    "visits": 9.664,
+    "lo": 0.0,
+    "hi": 32.0,
+    "light": 92.31304061740872,
+    "lightlo": 86.57484969215986,
+    "end": 99.96666666666667,
+    "used": [
+     43.1,
+     8.9,
+     9.6,
+     22.7
+    ]
+   },
+   {
+    "visits": 68.03,
+    "lo": 60.0,
+    "hi": 76.0,
+    "light": 80.58821669219408,
+    "lightlo": 79.4683508224543,
+    "end": 99.8,
+    "used": [
+     87.7,
+     11.5,
+     11.6,
+     344.3
+    ]
+   }
+  ],
+  [
+   "Rule 60%, 4 computers and 5 power boxes",
+   21,
+   {
+    "visits": 2.474,
+    "lo": 0.0,
+    "hi": 5.0,
+    "light": 91.08902240999176,
+    "lightlo": 88.68793917168284,
+    "end": 99.99166666666667,
+    "used": [
+     8.2,
+     2.6,
+     2.5,
+     6.5
+    ]
+   },
+   {
+    "visits": 25.951,
+    "lo": 21.0,
+    "hi": 31.0,
+    "light": 84.39849240035095,
+    "lightlo": 82.68387435365568,
+    "end": 99.94166666666666,
+    "used": [
+     171.7,
+     32.8,
+     32.4,
+     85.8
+    ]
+   },
+   {
+    "visits": 6.773,
+    "lo": 0.0,
+    "hi": 27.0,
+    "light": 90.71972384862069,
+    "lightlo": 83.8095725618549,
+    "end": 99.95416666666667,
+    "used": [
+     39.0,
+     8.1,
+     8.1,
+     21.1
+    ]
+   },
+   {
+    "visits": 66.969,
+    "lo": 60.0,
+    "hi": 74.0,
+    "light": 80.45655788002414,
+    "lightlo": 79.20316967756465,
+    "end": 99.8375,
+    "used": [
+     87.8,
+     14.8,
+     14.1,
+     343.3
+    ]
+   }
+  ],
+  [
+   "Rule 60%, both, and two units behind the centre lens",
+   66,
+   {
+    "visits": 1.586,
+    "lo": 0.0,
+    "hi": 4.0,
+    "light": 93.0244651316284,
+    "lightlo": 90.67641797711119,
+    "end": 100.0,
+    "used": [
+     5.1,
+     2.0,
+     2.1,
+     3.8
+    ]
+   },
+   {
+    "visits": 20.744,
+    "lo": 16.0,
+    "hi": 25.0,
+    "light": 86.31978896634452,
+    "lightlo": 84.28023935341878,
+    "end": 99.92916666666667,
+    "used": [
+     147.4,
+     30.3,
+     29.9,
+     77.5
+    ]
+   },
+   {
+    "visits": 4.931,
+    "lo": 0.0,
+    "hi": 21.049999999999955,
+    "light": 92.45276810079574,
+    "lightlo": 85.92665801170034,
+    "end": 99.99166666666667,
+    "used": [
+     29.8,
+     7.0,
+     7.1,
+     16.8
+    ]
+   },
+   {
+    "visits": 57.193,
+    "lo": 51.0,
+    "hi": 64.0,
+    "light": 80.49094747667965,
+    "lightlo": 79.20064431946702,
+    "end": 99.8625,
+    "used": [
+     84.6,
+     14.4,
+     13.7,
+     331.4
+    ]
+   }
+  ],
+  [
+   "The same, rule 70%",
+   66,
+   {
+    "visits": 3.032,
+    "lo": 1.0,
+    "hi": 6.0,
+    "light": 93.60614149614332,
+    "lightlo": 91.67089066988243,
+    "end": 100.0,
+    "used": [
+     9.4,
+     2.8,
+     2.7,
+     8.4
+    ]
+   },
+   {
+    "visits": 26.896,
+    "lo": 22.0,
+    "hi": 32.0,
+    "light": 89.05341935967165,
+    "lightlo": 87.56888236445344,
+    "end": 99.98333333333333,
+    "used": [
+     170.5,
+     33.3,
+     32.6,
+     89.3
+    ]
+   },
+   {
+    "visits": 7.153,
+    "lo": 0.0,
+    "hi": 27.0,
+    "light": 93.35468461246126,
+    "lightlo": 88.70481080269592,
+    "end": 99.99583333333332,
+    "used": [
+     38.0,
+     8.1,
+     7.9,
+     22.7
+    ]
+   },
+   {
+    "visits": 78.152,
+    "lo": 70.0,
+    "hi": 87.0,
+    "light": 84.54856162067354,
+    "lightlo": 83.60157940381279,
+    "end": 99.99166666666667,
+    "used": [
+     90.3,
+     15.3,
+     14.5,
+     360.9
+    ]
+   }
+  ],
+  [
+   "No visits at all, only 4 computers and 5 power boxes",
+   21,
+   {
+    "visits": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "light": 90.15397876837294,
+    "lightlo": 87.33482992100826,
+    "end": 98.05416666666666,
+    "used": [
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "visits": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "light": 69.71465977549576,
+    "lightlo": 65.66329092250923,
+    "end": 32.9875,
+    "used": [
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "visits": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "light": 87.30306752377311,
+    "lightlo": 69.24118392519684,
+    "end": 87.62083333333334,
+    "used": [
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "visits": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "light": 48.91857578880167,
+    "lightlo": 45.4451336541924,
+    "end": 1.075,
+    "used": [
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   }
+  ],
+  [
+   "No visits at all, book design",
+   0,
+   {
+    "visits": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "light": 89.00508465095557,
+    "lightlo": 85.6643078047745,
+    "end": 95.02083333333333,
+    "used": [
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "visits": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "light": 65.4388751296693,
+    "lightlo": 60.4729873658642,
+    "end": 23.2125,
+    "used": [
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "visits": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "light": 85.80864011033967,
+    "lightlo": 65.72533197360546,
+    "end": 82.975,
+    "used": [
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "visits": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "light": 48.502120957194506,
+    "lightlo": 45.01444901107283,
+    "end": 1.0208333333333333,
+    "used": [
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   }
+  ],
+  [
+   "No visits at all, all changes",
+   66,
+   {
+    "visits": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "light": 92.49302220685004,
+    "lightlo": 89.85160233531482,
+    "end": 99.17083333333333,
+    "used": [
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "visits": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "light": 75.29749438247595,
+    "lightlo": 71.27448919500192,
+    "end": 49.8,
+    "used": [
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "visits": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "light": 90.01865771342037,
+    "lightlo": 74.88665939770226,
+    "end": 91.58333333333334,
+    "used": [
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "visits": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "light": 52.87419568845008,
+    "lightlo": 49.526239843270794,
+    "end": 2.1125000000000003,
+    "used": [
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   }
+  ],
+  [
+   "Book design, crawler on a rail swaps boxes and pumps",
+   162,
+   {
+    "visits": 23.791,
+    "lo": 16.0,
+    "hi": 32.0,
+    "light": 98.03867733570436,
+    "lightlo": 97.55944020645315,
+    "end": 100.0,
+    "used": [
+     31.8,
+     3.9,
+     3.8,
+     35.7
+    ]
+   },
+   {
+    "visits": 77.906,
+    "lo": 65.0,
+    "hi": 91.0,
+    "light": 96.28109182154935,
+    "lightlo": 95.84221895352309,
+    "end": 100.0,
+    "used": [
+     126.0,
+     15.5,
+     15.2,
+     124.6
+    ]
+   },
+   {
+    "visits": 31.917,
+    "lo": 6.0,
+    "hi": 79.0,
+    "light": 97.8678557693446,
+    "lightlo": 96.22692906539066,
+    "end": 100.0,
+    "used": [
+     46.1,
+     5.6,
+     5.5,
+     49.2
+    ]
+   },
+   {
+    "visits": 262.363,
+    "lo": 241.0,
+    "hi": 286.0,
+    "light": 91.89311265603173,
+    "lightlo": 91.37015513396322,
+    "end": 100.0,
+    "used": [
+     98.9,
+     12.1,
+     12.2,
+     436.1
+    ]
+   }
+  ],
+  [
+   "Rule 60% and crawler on a rail",
+   162,
+   {
+    "visits": 1.324,
+    "lo": 0.0,
+    "hi": 3.0,
+    "light": 92.28427475622489,
+    "lightlo": 89.77263855365337,
+    "end": 99.9875,
+    "used": [
+     2.6,
+     0.3,
+     0.3,
+     4.9
+    ]
+   },
+   {
+    "visits": 13.889,
+    "lo": 9.0,
+    "hi": 19.0,
+    "light": 84.90951353248353,
+    "lightlo": 82.96925978803776,
+    "end": 99.87083333333334,
+    "used": [
+     31.6,
+     3.8,
+     3.9,
+     64.4
+    ]
+   },
+   {
+    "visits": 3.671,
+    "lo": 0.0,
+    "hi": 16.0,
+    "light": 91.62180166573289,
+    "lightlo": 84.51269957339677,
+    "end": 99.97500000000001,
+    "used": [
+     8.0,
+     1.0,
+     1.0,
+     16.2
+    ]
+   },
+   {
+    "visits": 66.68,
+    "lo": 59.0,
+    "hi": 75.0,
+    "light": 80.47153057004174,
+    "lightlo": 79.29499790091988,
+    "end": 99.75833333333334,
+    "used": [
+     73.7,
+     9.0,
+     9.0,
+     342.6
+    ]
+   }
+  ]
+ ],
+ "light lost by planning no visits, in whole collectors of 24": 1.2898779483715532,
+ "two robots, their extra argon and all spares, kg at lift-off class": 7918.0,
+ "   in collectors (19.4 t each)": 0.40772399588053554,
+ "   as share of the light of 24 collectors, %": 1.6988499828355648,
+ "light in one fibre end, kW for each cm2 (0.87 kW in 0.2 mm)": 2769.296009798979,
+ "   the same light made 3 mm wide at the joint, kW for each cm2 / times weaker": [
+  12.307982265773239,
+  225.0
+ ],
+ "   the same light made 10 mm wide at the joint, kW for each cm2 / times weaker": [
+  1.1077184039195915,
+  2500.0
+ ],
+ "   plate for centre: width if 1091 windows of 10 mm sit side by side, mm": 450.05089679365204,
+ "   plate for inner: width if 764 windows of 10 mm sit side by side, mm": 376.61354496316255,
+ "   plate for edge: width if 327 windows of 10 mm sit side by side, mm": 246.39003116004986,
+ "   dust grain of 0.05 mm covers this share of a 0.2 mm fibre end / of a 10 mm window, %": [
+  6.25,
+  0.0025
+ ],
+ "bridge 1.4 m, two tubes of 40 mm: kg / bends under a 0.5 N push mm / sways with 31 kg on it, Hz": [
+  0.8444601052849363,
+  0.08665102457225408,
+  2.171388011859753
+ ],
+ "bridge 3.0 m, two tubes of 40 mm: kg / bends under a 0.5 N push mm / sways with 31 kg on it, Hz": [
+  1.8095573684677206,
+  0.8526157665637248,
+  0.6922255215966777
+ ],
+ "rail as in the book, kg on board (rail 14, bridges 8, robot 15, parking 5)": 42,
+ "release ring as rail: only 4 bridges with hinges, parking, robot, kg": 38.0,
+ "1 table and laboratory: million $": [
+  2.17,
+  4.48,
+  9.22
+ ],
+ "   chance to get to this step, %": [
+  0.369,
+  0.89,
+  2.01
+ ],
+ "2 small sail in orbit: million $": [
+  43.3,
+  89.5,
+  185.0
+ ],
+ "3 light craft for the Moon, 49 m sail: million $": [
+  897.0,
+  1610.0,
+  3620.0
+ ],
+ "4 one relay panel near Earth: million $": [
+  255.0,
+  518.0,
+  1110.0
+ ],
+ "5 first full collector sends to it: million $": [
+  385.0,
+  718.0,
+  1410.0
+ ],
+ "6 sixteen panels as a power station in the Sun: million $": [
+  2760.0,
+  5050.0,
+  9920.0
+ ],
+ "7 23 more collectors: million $": [
+  3030.0,
+  6660.0,
+  14700.0
+ ],
+ "ladder": [
+  [
+   "1 table and laboratory",
+   [
+    2.17,
+    4.48,
+    9.22
+   ],
+   [
+    100.0,
+    100.0,
+    100.0
+   ]
+  ],
+  [
+   "2 small sail in orbit",
+   [
+    43.3,
+    89.5,
+    185.0
+   ],
+   [
+    42.0,
+    60.1,
+    78.0
+   ]
+  ],
+  [
+   "3 light craft for the Moon, 49 m sail",
+   [
+    897.0,
+    1610.0,
+    3620.0
+   ],
+   [
+    20.6,
+    32.2,
+    48.1
+   ]
+  ],
+  [
+   "4 one relay panel near Earth",
+   [
+    255.0,
+    518.0,
+    1110.0
+   ],
+   [
+    8.18,
+    14.2,
+    23.8
+   ]
+  ],
+  [
+   "5 first full collector sends to it",
+   [
+    385.0,
+    718.0,
+    1410.0
+   ],
+   [
+    4.18,
+    7.72,
+    13.7
+   ]
+  ],
+  [
+   "6 sixteen panels as a power station in the Sun",
+   [
+    2760.0,
+    5050.0,
+    9920.0
+   ],
+   [
+    1.23,
+    2.63,
+    5.3
+   ]
+  ],
+  [
+   "7 23 more collectors",
+   [
+    3030.0,
+    6660.0,
+    14700.0
+   ],
+   [
+    0.369,
+    0.89,
+    2.01
+   ]
+  ]
+ ],
+ "all seven without stopping, million $": [
+  8390.0,
+  15000.0,
+  28700.0
+ ],
+ "money expected to be spent with a stop after each step, million $": [
+  508.0,
+  978.0,
+  1910.0
+ ],
+ "   share of it": [
+  3.29,
+  6.44,
+  12.6
+ ],
+ "16 panels in the Sun: sales a year at $104, million $": 63.17992332515365,
+ "   ten years of sales against cost of the 16 panels, %": 11.351415314441029,
+ "Moon: the same sum for the reactor in F, $": [
+  384.0,
+  831.0,
+  1970.0
+ ],
+ "Moon: price for a kWh if 100 kW is sold for 10 years without interest, $": [
+  114.0,
+  204.0,
+  459.0
+ ]
+}

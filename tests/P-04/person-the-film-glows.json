@@ -1,0 +1,16 @@
+{
+  "name": "test",
+  "idea": "The large film itself loses the heat",
+  "where_do_the_numbers_come_from": "invented for this test",
+  "heat_W": 660000,
+  "emissivity": 0.88,
+  "share_of_view_blocked_by_film": 0.35,
+  "film_temperature_C": 51,
+  "plate_temperature_C": 120,
+  "glowing_surface_m2": 80000,
+  "surface_temperature_C": 53,
+  "total_kg": 1500,
+  "parts_that_do_two_jobs": {
+    "surface": "the large film itself"
+  }
+}

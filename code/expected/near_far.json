@@ -1,0 +1,47 @@
+{
+ "far: MW from 24": [
+  11.14,
+  11.87,
+  12.48
+ ],
+ "near: MW from 24": [
+  48.25,
+  58.33,
+  71.97
+ ],
+ "near / far for the same film": [
+  4.04,
+  4.93,
+  6.13
+ ],
+ "far: tonnes with relay": [
+  580.03,
+  654.3,
+  756.77
+ ],
+ "near: tonnes": [
+  497.09,
+  759.63,
+  1178.38
+ ],
+ "far: flights": [
+  39.64,
+  45.14,
+  52.78
+ ],
+ "near: flights": [
+  36.69,
+  56.19,
+  87.62
+ ],
+ "MW from solar panels on the same ground field": [
+  74.79,
+  91.64,
+  108.48
+ ],
+ "near / far for each tonne": [
+  2.63,
+  4.3,
+  7.04
+ ]
+}

@@ -1,0 +1,12 @@
+{
+  "name": "test",
+  "idea": "Brake harder, with twice our power",
+  "where_do_the_numbers_come_from": "invented for this test",
+  "dry_kg": 12500,
+  "argon_kg": 600,
+  "arrival_day": 33,
+  "days_of_push": 10,
+  "exhaust_speed_m_s": 21500,
+  "power_kW": 1400,
+  "engine_efficiency": 0.5
+}

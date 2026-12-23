@@ -1,0 +1,5 @@
+# For the programs in code/. The robot judge needs none of them.
+# Tested on 23 December 2026 with numpy 2.5.5, scipy 1.18.1 and matplotlib 3.11.2.
+numpy>=2.0
+scipy>=1.13
+matplotlib>=3.8

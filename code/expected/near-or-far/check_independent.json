@@ -1,0 +1,66 @@
+{
+ "rows": [
+  {
+   "name": "G per m2, our design, balance point",
+   "check": 0.1536,
+   "model": 0.1536,
+   "difference_percent": -0.02
+  },
+  {
+   "name": "smallest beam efficiency that can pay, 450 K film",
+   "check": 0.3403,
+   "model": 0.34,
+   "difference_percent": 0.07
+  },
+  {
+   "name": "best G per m2 with 24 collectors",
+   "check": 0.08624,
+   "model": 0.08624,
+   "difference_percent": 0.01
+  },
+  {
+   "name": "share of the Sun as electricity for 1 W/m2",
+   "check": 1.066e-12,
+   "model": 1.066e-12,
+   "difference_percent": 0.01
+  },
+  {
+   "name": "sunlight kept back, on the line, W per m2",
+   "check": 794.3,
+   "model": 794.7,
+   "difference_percent": -0.05
+  },
+  {
+   "name": "the same at 0.25 degrees",
+   "check": 350.2,
+   "model": 351.0,
+   "difference_percent": -0.22
+  },
+  {
+   "name": "kept back / heat, our design",
+   "check": 40.71,
+   "model": 40.73,
+   "difference_percent": -0.04
+  },
+  {
+   "name": "collectors on the line for 1 W/m2 of shade",
+   "check": 15330000.0,
+   "model": 15330000.0,
+   "difference_percent": 0.02
+  },
+  {
+   "name": "mean share of blocked light from the Earth, open loop",
+   "check": 0.001382,
+   "model": 0.001386,
+   "difference_percent": -0.27
+  },
+  {
+   "name": "G per kg, our own 24 with relay",
+   "check": 0.1318,
+   "model": 0.1318,
+   "difference_percent": 0.02
+  }
+ ],
+ "all_within_5_percent": true,
+ "angel_area_million_km2": 4.65
+}

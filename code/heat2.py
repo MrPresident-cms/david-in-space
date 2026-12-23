@@ -191,7 +191,7 @@ say('film above the wings with small lasers on it (4 degrees more), as drawn / w
 def heatglycol(): return 1-(.5*(1+math.erf((-30.6+34)/(6*math.sqrt(2)))))
 say('water and glycol stays liquid without heaters behind a mirror strip (6 degrees of spread), share %',(1-heatglycol())*100)
 try:
-    sys.path.insert(0,'.'); import mission_calc as mcz
+    sys.path.insert(0,'./old_245m'); import mission_calc as mcz
     f=C['wet']/C['dryM']
     for add in(0,.7,1.5,2.0,3.3): say(f'cooling {add} t heavier than its budget (plus 20% reserve): package for one and for two collectors, t',[round(float(mcz.stg((C['dryM']+add*1.2)*f*n+.4*n)),1) for n in(1,2)])
 except Exception as ex: print('mission_calc not used:',ex)

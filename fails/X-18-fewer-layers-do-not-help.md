@@ -2,7 +2,7 @@
 
 **What we tried.** A film rolled in fewer layers should stick less.
 
-**Why it failed.** Our own second team did the sum again: the pull is the stick times the length of the boom, for any number of layers.
+**Why it failed.** Our own second AI team did the sum again: the pull is the stick times the length of the boom, for any number of layers.
 
 **What you can skip.** Let somebody who did not have the idea check the idea.
 

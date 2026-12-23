@@ -1,6 +1,6 @@
 # F-02. An old formula for wells also works for heat in thin power films
 
-**Label:** New use of known science  
+**Label:** Known, new numbers  
 **State:** calculated, not tested, not reviewed  
 **You need:** a small lab  
 **Program:** [code/novelty_calc.py](../code/novelty_calc.py)
@@ -9,7 +9,7 @@
 How many small heat sources does a thin film in space need on each m², so that no point gets too hot?
 
 ## Earlier work
-How heat spreads from a small source is well known in electronics, and good formulas exist. Caltech solved one space tile by computer. The formula itself is not ours. Oil and water engineers use the same one for the flow to a well in the middle of a closed circle. We only show when it also holds for a bare film in vacuum that cools by its own glow.
+How heat spreads from a small source is well known in electronics, and good formulas exist. Caltech solved one space tile by computer. The formula itself is not ours. Oil and water engineers use the same one for the flow to a well in the middle of a closed circle. In the textbooks the same kind of sum is used for the heat of small chips. We only add how far it can be trusted for a bare film in vacuum that cools by its own glow. We saw only the title of the first source below, the page on wells.
 
 ## Result
 Rise of the hottest point above the average = q ÷ (2π · N · k · t) × [ln(R ÷ r) − ¼]. Here q is the heat on each m², N the number of heat sources on each m², k how well the metal carries heat, t its thickness, r the radius of a source, and R = 1 ÷ √(π · N) the radius of its share of the film. In 89 cases with rises of 3 to 60 K, it was between 2% too low and 18% too high against the full calculation. There is a simple check: when N · k · t is above 2 W/K for each m², the formula is right within about 7%.

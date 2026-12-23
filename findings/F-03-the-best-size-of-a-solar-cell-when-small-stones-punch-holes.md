@@ -9,7 +9,7 @@
 If a tiny stone kills one cell, how big should a cell be?
 
 ## Earlier work
-NASA calculated how much power a solar array loses to small stones. Toyota and others shot particles at new thin cells. The idea is not new: chip makers choose the size of a chip in the same way, from the saw cut and the number of faults. We found nobody who used it for solar cells and small stones.
+NASA calculated how much power a solar array loses to small stones. Toyota and others shot particles at new thin cells. The idea is not new: chip makers choose the size of a chip in the same way, from the saw cut and the number of faults. We found nobody who used it for solar cells and small stones. We saw only the title of the first source below, the tool for chips.
 
 ## Result
 If a hit cell is lost but bypassed, the best side of a cell is the cube root of (gap between cells ÷ holes on each m²). With gaps of 0.1 mm and the holes of ten years, 510 on each m², this gives 5.8 mm, and about 5% of the power is lost. Small cells waste area in gaps, large cells lose more with each hole. Also: with 134 cells in a chain, 99.9% of chains contain a hit cell after ten years. So a bypass is not a luxury.

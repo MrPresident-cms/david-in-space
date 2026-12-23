@@ -1,0 +1,118 @@
+{
+ "0.35 MW": {
+  "new_ones_needed_on_day_one": 1,
+  "must_still_work_at_the_end": 1,
+  "must_start": 3,
+  "times": 3.0,
+  "chance_flown": 0.9921,
+  "chance_with_one_less": 0.95855,
+  "chance_with_day_one_number": 0.787,
+  "times_against_exact_power": 4.25
+ },
+ "1 MW": {
+  "new_ones_needed_on_day_one": 3,
+  "must_still_work_at_the_end": 3,
+  "must_start": 7,
+  "times": 2.33,
+  "chance_flown": 0.9951,
+  "chance_with_one_less": 0.98135,
+  "chance_with_day_one_number": 0.50425,
+  "times_against_exact_power": 3.47
+ },
+ "5 MW": {
+  "new_ones_needed_on_day_one": 11,
+  "must_still_work_at_the_end": 15,
+  "must_start": 25,
+  "times": 2.27,
+  "chance_flown": 0.9927,
+  "chance_with_one_less": 0.98455,
+  "chance_with_day_one_number": 0.0,
+  "times_against_exact_power": 2.48
+ },
+ "12 MW": {
+  "new_ones_needed_on_day_one": 25,
+  "must_still_work_at_the_end": 34,
+  "must_start": 51,
+  "times": 2.04,
+  "chance_flown": 0.99015,
+  "chance_with_one_less": 0.9848,
+  "chance_with_day_one_number": 0.0,
+  "times_against_exact_power": 2.11
+ },
+ "50 MW": {
+  "new_ones_needed_on_day_one": 101,
+  "must_still_work_at_the_end": 141,
+  "must_start": 194,
+  "times": 1.92,
+  "chance_flown": 0.9926666666666667,
+  "chance_with_one_less": 0.986,
+  "chance_with_day_one_number": 0.0,
+  "times_against_exact_power": 1.92
+ },
+ "120 MW": {
+  "new_ones_needed_on_day_one": 243,
+  "must_still_work_at_the_end": 338,
+  "must_start": 450,
+  "times": 1.85,
+  "chance_flown": 0.988,
+  "chance_with_one_less": 0.992,
+  "chance_with_day_one_number": 0.0,
+  "times_against_exact_power": 1.86
+ },
+ "1000 MW": {
+  "new_ones_needed_on_day_one": 2017,
+  "must_still_work_at_the_end": 2811,
+  "must_start": 3603,
+  "times": 1.79,
+  "chance_flown": 0.9866666666666667,
+  "chance_with_one_less": 0.9873333333333333,
+  "chance_with_day_one_number": 0.0,
+  "times_against_exact_power": 1.79
+ },
+ "why 12 MW": {
+  "day_one": 24.203307785397335,
+  "for_age": 33.725920684570056,
+  "plus_lost_on_the_way": 38.32490986882961,
+  "plus_deaths": 42.37690123221041,
+  "plus_bad_luck": 51
+ },
+ "change": {
+  "5% die each year": 84,
+  "0% die": 45,
+  "24% lost on the way": 62,
+  "5% lost on the way": 46,
+  "999 in 1000 sure": 55,
+  "half sure": 42,
+  "five years": 39,
+  "one year": 34,
+  "three years": 35
+ },
+ "weaker ones: mean of those that arrive is .43 MW (missionlab.json .38 of all)": {
+  "p0": 0.432,
+  "need": 58
+ },
+ "24 started": {
+  "expected_day_one_MW": 10.5,
+  "expected_after_10": 6.8,
+  "sure99_after_10": 4.98
+ },
+ "at least one works after ten years": {
+  "1": 0.7959,
+  "2": 0.9583,
+  "3": 0.9915,
+  "4": 0.9983,
+  "5": 0.9996
+ },
+ "launch little by little, margin 1.05": {
+  "launched_in_all": 40.75125,
+  "chance_kept": 0.7825
+ },
+ "launch little by little, margin 1.1": {
+  "launched_in_all": 42.57625,
+  "chance_kept": 0.99625
+ },
+ "launch little by little, margin 1.15": {
+  "launched_in_all": 44.46375,
+  "chance_kept": 1.0
+ }
+}

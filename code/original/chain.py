@@ -1,7 +1,7 @@
 """From sunlight to the socket: every loss, and which one is worth fixing. Then the power over ten years. python3 chain.py"""
 import json, math, random
 SUN=1361*205**2/1e6                                                                        # MW of sunlight on 205 x 205 m
-C=json.load(open('../../sim_next/data/laserlink.json'))['chain']                           # shares of the project, middle values
+C=json.load(open('../../site/data/why.json'))['chain']                           # shares of the project, middle values
 N=[('active_area','film that really has cells'),('solar_cells','light to electricity in the film'),('light_used','light we dare to use (heat of the frame)'),('power_electronics','cables and power units'),('pump_diodes','small lasers on the film'),('gathering','gathering 9,540 glass threads'),('fibre','glass fibres'),('laser','the 19 lasers in the frame'),('lands_on_relay','light that lands on the relay'),('relay_cells','laser light to electricity on the relay'),('microwave_maker','electricity to microwaves'),('down_to_earth','way down and edge of the field'),('ground_station','ground field to grid')]
 O={}; p=SUN; rows=[]
 for k,nm in N: q=p*C[k]; rows.append(dict(step=nm,keeps=C[k],MW_after=round(q,3),MW_lost=round(p-q,3))); p=q

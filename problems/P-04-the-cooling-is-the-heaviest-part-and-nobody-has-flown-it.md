@@ -18,5 +18,6 @@ On the large film, 1 MW costs only 1.3 degrees and no weight. How do you get the
 - **You have an idea?** [Post it here](https://github.com/MrPresident-cms/david-in-space/issues/new?template=1-idea.yml&title=P-04%3A+). One sentence is enough. No code, no maths.
 - **You have numbers?** Copy [`solutions/P-04/example.json`](../solutions/P-04/example.json), give it your name, change the numbers and send it. GitHub checks it by itself and says “breaks physics”, “possible, but not there yet” or “reaches the goal”.
 - **Try it at home first:** `python3 check.py solutions/P-04/your-name.json`
+- **What the robot does not believe:** [the lowest numbers that it takes](ROBOT-JUDGE.md), and where each one comes from.
 
 Related finding: F-05

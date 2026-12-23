@@ -1,0 +1,1161 @@
+{
+ "geometry": [
+  {
+   "name": "as drawn: pairs 2.5 m apart",
+   "area": 840,
+   "wing": 116.25884651761271,
+   "idle": -0.7539778027611987,
+   "cells": 76.26152848186558,
+   "cells_idle": 66.40708815485834,
+   "light_lost": 0.0
+  },
+  {
+   "name": "longer wings, 73 panels each",
+   "area": 1460,
+   "wing": 78.49913598981527,
+   "idle": -0.7539778027611987,
+   "cells": 68.0516589121329,
+   "cells_idle": 66.40708815485834,
+   "light_lost": 0.0
+  },
+  {
+   "name": "pairs 10 m apart",
+   "area": 840,
+   "wing": 104.99768194314464,
+   "idle": -2.273118761434489,
+   "cells": 63.644086512148704,
+   "cells_idle": 63.46205022054784,
+   "light_lost": 0.0
+  },
+  {
+   "name": "two tiers: one wing under the other",
+   "area": 840,
+   "wing": 108.02010939073932,
+   "idle": -3.1124638274957306,
+   "cells": 66.99052360851726,
+   "cells_idle": 64.22356875513111,
+   "light_lost": 0.0
+  },
+  {
+   "name": "thin shield 10 m wide over the wings, cells above stay",
+   "area": 840,
+   "wing": 103.21831581607518,
+   "idle": -83.92905853663643,
+   "cells": 104.43536444500916,
+   "cells_idle": 115.6416310002499,
+   "light_lost": 0.0
+  },
+  {
+   "name": "mirror strip 5 m wide in the film, back radiates",
+   "area": 840,
+   "wing": 108.48895376194486,
+   "idle": -30.558537284498726,
+   "cells": 67.35903614038642,
+   "cells_idle": 62.660134450201895,
+   "light_lost": 1.7610062893081762
+  },
+  {
+   "name": "mirror strip 6 m wide in the film, back radiates",
+   "area": 840,
+   "wing": 107.74647345721877,
+   "idle": -35.637632990940176,
+   "cells": 63.944873657544974,
+   "cells_idle": 61.9079024874373,
+   "light_lost": 2.1132075471698113
+  },
+  {
+   "name": "mirror strip 8 m wide in the film, back radiates",
+   "area": 840,
+   "wing": 105.15758477935321,
+   "idle": -48.0478570541419,
+   "cells": 59.33988287054808,
+   "cells_idle": 60.89480571238124,
+   "light_lost": 2.8176100628930816
+  },
+  {
+   "name": "mirror strip 12 m wide in the film, back radiates",
+   "area": 840,
+   "wing": 103.02464553711854,
+   "idle": -59.61760210371867,
+   "cells": 54.13273710669574,
+   "cells_idle": 60.0680036093853,
+   "light_lost": 4.226415094339623
+  },
+  {
+   "name": "mirror strip 5 m wide in the film, back shiny",
+   "area": 840,
+   "wing": 107.69589508054946,
+   "idle": -35.34574205777682,
+   "cells": 66.74555900932211,
+   "cells_idle": 62.385711337436646,
+   "light_lost": 1.7610062893081762
+  },
+  {
+   "name": "mirror strip 6 m wide in the film, back shiny",
+   "area": 840,
+   "wing": 105.32694551279053,
+   "idle": -45.064622350776034,
+   "cells": 63.02276453372798,
+   "cells_idle": 61.498920964122874,
+   "light_lost": 2.1132075471698113
+  },
+  {
+   "name": "mirror strip 8 m wide in the film, back shiny",
+   "area": 840,
+   "wing": 102.4695947142751,
+   "idle": -56.585974336076305,
+   "cells": 57.72920953652181,
+   "cells_idle": 60.50474451865017,
+   "light_lost": 2.8176100628930816
+  },
+  {
+   "name": "mirror strip 12 m wide in the film, back shiny",
+   "area": 840,
+   "wing": 98.49979919121694,
+   "idle": -80.32996936694727,
+   "cells": 53.91286734662884,
+   "cells_idle": 59.86668706076421,
+   "light_lost": 4.226415094339623
+  },
+  {
+   "name": "63 panels each and mirror strip 5 m",
+   "area": 1260,
+   "wing": 77.82437175037319,
+   "idle": -30.558537284498726,
+   "cells": 62.560527626053386,
+   "cells_idle": 62.660134450201895,
+   "light_lost": 2.6415094339622645
+  },
+  {
+   "name": "63 panels each, no strip",
+   "area": 1260,
+   "wing": 87.65939604341918,
+   "idle": -0.7539778027611987,
+   "cells": 69.86742818163259,
+   "cells_idle": 66.40708815485834,
+   "light_lost": 0.0
+  }
+ ],
+ "flat_panel_facing_away_840m2": 139.47036015334425,
+ "flat_panel_area_for_79": 1583.3288688608147,
+ "hottest film above the wings as drawn, 3 more seeds": [
+  74.8,
+  75.6,
+  76.4
+ ],
+ "skin efficiency at 116 C, 0.25 mm aluminium, pipe every 100 mm": 0.8192308885761481,
+ "  with pipes every 70 mm": 0.9004635445575009,
+ "  with 0.4 mm skins": 0.8770710894645178,
+ "  0.3 mm of heat-carrying carbon skin, k 400": 0.9255993660036754,
+ "as drawn, with real skins: wing root, hottest liquid, cold plate": [
+  132,
+  154,
+  164
+ ],
+ "as drawn: parts missing in the 2.11 t (fluid, pipes, stone shield, pumps, their power), kg": {
+  "fluid": 674.0,
+  "pipe": 440.9,
+  "shield": 291.0,
+  "pumps": 80.0,
+  "power": 219.2,
+  "kW": 11.0,
+  "dp": 2.9
+ },
+ "  together kg": 1485.8434231025394,
+ "  panels at 2.5 / 3.0 / 3.5 kg per m2, kg": [
+  2100.0,
+  2520.0,
+  2940.0
+ ],
+ "panel from parts: skins, titanium water pipes, paint, hinges, kg per m2": 3.242346243538566,
+ "curve": {
+  "1.21 MW, book": {
+   "80": {
+    "kg": 13339.287858432814,
+    "panels": 122,
+    "area": 2440,
+    "dT": 25,
+    "d": 32.0,
+    "wing": 47.315065057803224,
+    "kW": 20.11360731227178,
+    "dp": 5.36633707970042,
+    "loop": 4799.287858432814
+   },
+   "90": {
+    "kg": 11398.741480992254,
+    "panels": 104,
+    "area": 2080,
+    "dT": 25,
+    "d": 32.0,
+    "wing": 57.33199446669346,
+    "kW": 17.41946699644254,
+    "dp": 4.647536873934779,
+    "loop": 4118.741480992254
+   },
+   "100": {
+    "kg": 9824.355699747623,
+    "panels": 94,
+    "area": 1880,
+    "dT": 30,
+    "d": 28.0,
+    "wing": 64.1801103794595,
+    "kW": 17.945044686066183,
+    "dp": 5.745314037445502,
+    "loop": 3244.3556997476226
+   },
+   "110": {
+    "kg": 8592.646612108665,
+    "panels": 82,
+    "area": 1640,
+    "dT": 30,
+    "d": 28.0,
+    "wing": 73.9728756350201,
+    "kW": 15.893682841782676,
+    "dp": 5.088546767927728,
+    "loop": 2852.646612108665
+   },
+   "120": {
+    "kg": 7566.222372409535,
+    "panels": 72,
+    "area": 1440,
+    "dT": 30,
+    "d": 28.0,
+    "wing": 83.93917482983278,
+    "kW": 14.184214638213088,
+    "dp": 4.5412407099962495,
+    "loop": 2526.2223724095347
+   },
+   "130": {
+    "kg": 6704.583047956307,
+    "panels": 62,
+    "area": 1240,
+    "dT": 25,
+    "d": 28.0,
+    "wing": 96.24420747776952,
+    "kW": 20.713992196938705,
+    "dp": 5.526520562387488,
+    "loop": 2364.5830479563074
+   },
+   "145": {
+    "kg": 5646.84596177926,
+    "panels": 56,
+    "area": 1120,
+    "dT": 40,
+    "d": 25.0,
+    "wing": 104.99533283383693,
+    "kW": 8.718454572935235,
+    "dp": 3.72175237000919,
+    "loop": 1726.8459617792596
+   },
+   "160": {
+    "kg": 4810.514158967295,
+    "panels": 48,
+    "area": 960,
+    "dT": 40,
+    "d": 22.0,
+    "wing": 119.39520662054588,
+    "kW": 13.880884601732042,
+    "dp": 5.925501444337692,
+    "loop": 1450.5141589672949
+   }
+  },
+  "1.11 MW, after a gathering loss of 8%": {
+   "80": {
+    "kg": 12184.401291447617,
+    "panels": 112,
+    "area": 2240,
+    "dT": 25,
+    "d": 32.0,
+    "wing": 47.436321979499155,
+    "kW": 14.776600383122389,
+    "dp": 4.285235391230191,
+    "loop": 4344.401291447617
+   },
+   "90": {
+    "kg": 10253.105616232362,
+    "panels": 92,
+    "area": 1840,
+    "dT": 20,
+    "d": 32.0,
+    "wing": 59.920380759659395,
+    "kW": 23.026459462580398,
+    "dp": 5.342165124069028,
+    "loop": 3813.105616232362
+   },
+   "100": {
+    "kg": 8934.775386228825,
+    "panels": 86,
+    "area": 1720,
+    "dT": 30,
+    "d": 28.0,
+    "wing": 64.53778862895871,
+    "kW": 13.15542403523579,
+    "dp": 4.578110298779332,
+    "loop": 2914.7753862288246
+   },
+   "110": {
+    "kg": 7655.938680886331,
+    "panels": 72,
+    "area": 1440,
+    "dT": 25,
+    "d": 28.0,
+    "wing": 77.39212483469595,
+    "kW": 18.670030062052927,
+    "dp": 5.414335605138369,
+    "loop": 2615.938680886331
+   },
+   "120": {
+    "kg": 6826.246521909507,
+    "panels": 64,
+    "area": 1280,
+    "dT": 25,
+    "d": 28.0,
+    "wing": 86.66334808113692,
+    "kW": 16.874817138321266,
+    "dp": 4.893721271928446,
+    "loop": 2346.2465219095066
+   },
+   "130": {
+    "kg": 5980.25880235733,
+    "panels": 58,
+    "area": 1160,
+    "dT": 30,
+    "d": 25.0,
+    "wing": 94.72425796069211,
+    "kW": 15.850343377148143,
+    "dp": 5.515946886983798,
+    "loop": 1920.2588023573298
+   },
+   "145": {
+    "kg": 5136.000373293815,
+    "panels": 52,
+    "area": 1040,
+    "dT": 40,
+    "d": 22.0,
+    "wing": 104.25251997890183,
+    "kW": 11.78360945032744,
+    "dp": 5.467621936710469,
+    "loop": 1496.0003732938148
+   },
+   "160": {
+    "kg": 4370.140705045109,
+    "panels": 44,
+    "area": 880,
+    "dT": 40,
+    "d": 22.0,
+    "wing": 119.70520806586364,
+    "kW": 10.233797773353402,
+    "dp": 4.748505747522969,
+    "loop": 1290.140705045109
+   }
+  },
+  "0.74 MW, frame loses 10% and not 15%": {
+   "80": {
+    "kg": 7507.589469780894,
+    "panels": 72,
+    "area": 1440,
+    "dT": 20,
+    "d": 28.0,
+    "wing": 49.66304878519253,
+    "kW": 11.252569506781102,
+    "dp": 3.915913634463208,
+    "loop": 2467.5894697808944
+   },
+   "90": {
+    "kg": 6380.436370227145,
+    "panels": 62,
+    "area": 1240,
+    "dT": 20,
+    "d": 25.0,
+    "wing": 59.24804474345285,
+    "kW": 16.78171532125767,
+    "dp": 5.840065933082303,
+    "loop": 2040.4363702271448
+   },
+   "100": {
+    "kg": 5580.081234487515,
+    "panels": 54,
+    "area": 1080,
+    "dT": 20,
+    "d": 25.0,
+    "wing": 68.80980238003889,
+    "kW": 14.918971433038616,
+    "dp": 5.191827840885294,
+    "loop": 1800.0812344875148
+   },
+   "110": {
+    "kg": 4796.343235726808,
+    "panels": 48,
+    "area": 960,
+    "dT": 25,
+    "d": 22.0,
+    "wing": 77.39212483469595,
+    "kW": 13.17233843970777,
+    "dp": 5.729995675957716,
+    "loop": 1436.3432357268084
+   },
+   "120": {
+    "kg": 4312.955904786715,
+    "panels": 44,
+    "area": 880,
+    "dT": 30,
+    "d": 22.0,
+    "wing": 84.2017522805125,
+    "kW": 7.374557760433683,
+    "dp": 3.8495382674351823,
+    "loop": 1232.955904786715
+   },
+   "130": {
+    "kg": 3831.4941098419663,
+    "panels": 38,
+    "area": 760,
+    "dT": 25,
+    "d": 22.0,
+    "wing": 96.29823498784123,
+    "kW": 10.85884681479217,
+    "dp": 4.723621821550064,
+    "loop": 1171.4941098419663
+   },
+   "145": {
+    "kg": 3252.5846343110607,
+    "panels": 32,
+    "area": 640,
+    "dT": 25,
+    "d": 22.0,
+    "wing": 111.55264534594352,
+    "kW": 9.47075183984281,
+    "dp": 4.119797508905474,
+    "loop": 1012.5846343110607
+   },
+   "160": {
+    "kg": 2789.6639658996833,
+    "panels": 28,
+    "area": 560,
+    "dT": 30,
+    "d": 20.0,
+    "wing": 124.30483517834705,
+    "kW": 7.9706135222452446,
+    "dp": 4.16068092020951,
+    "loop": 829.6639658996833
+   }
+  },
+  "0.61 MW, half light": {
+   "80": {
+    "kg": 6005.1389644422015,
+    "panels": 62,
+    "area": 1240,
+    "dT": 25,
+    "d": 22.0,
+    "wing": 46.397930815902555,
+    "kW": 9.31157433842021,
+    "dp": 4.9686807410388285,
+    "loop": 1665.1389644422015
+   },
+   "90": {
+    "kg": 5058.589646596545,
+    "panels": 50,
+    "area": 1000,
+    "dT": 20,
+    "d": 25.0,
+    "wing": 59.920380759659395,
+    "kW": 7.921898487871347,
+    "dp": 3.3817168198286858,
+    "loop": 1558.5896465965452
+   },
+   "100": {
+    "kg": 4423.590172281703,
+    "panels": 44,
+    "area": 880,
+    "dT": 20,
+    "d": 22.0,
+    "wing": 68.84248083963843,
+    "kW": 12.906271135183092,
+    "dp": 5.50945638169189,
+    "loop": 1343.5901722817034
+   },
+   "110": {
+    "kg": 3843.2041922533163,
+    "panels": 38,
+    "area": 760,
+    "dT": 20,
+    "d": 22.0,
+    "wing": 79.65303995899296,
+    "kW": 11.444350935359669,
+    "dp": 4.885388787723187,
+    "loop": 1183.2041922533163
+   },
+   "120": {
+    "kg": 3449.8403016894695,
+    "panels": 36,
+    "area": 720,
+    "dT": 30,
+    "d": 18.0,
+    "wing": 83.93917482983278,
+    "kW": 8.998168481656549,
+    "dp": 5.7617358544782595,
+    "loop": 929.8403016894695
+   },
+   "130": {
+    "kg": 3069.356218882134,
+    "panels": 30,
+    "area": 600,
+    "dT": 20,
+    "d": 22.0,
+    "wing": 99.03037549370708,
+    "kW": 9.495124002261774,
+    "dp": 4.053298662431583,
+    "loop": 969.3562188821338
+   },
+   "145": {
+    "kg": 2592.5263219292183,
+    "panels": 26,
+    "area": 520,
+    "dT": 25,
+    "d": 20.0,
+    "wing": 111.82857859699635,
+    "kW": 7.081236975237922,
+    "dp": 3.778566814037384,
+    "loop": 772.5263219292183
+   },
+   "160": {
+    "kg": 2276.665584212725,
+    "panels": 24,
+    "area": 480,
+    "dT": 40,
+    "d": 18.0,
+    "wing": 119.39520662054588,
+    "kW": 2.916436798182576,
+    "dp": 2.4899494456994624,
+    "loop": 596.6655842127252
+   }
+  }
+ },
+ "boiling loop, as drawn length: kg, pressure loss, speed": {
+  "kg": 669.2709252198958,
+  "dp_kPa": 29.177732440691965,
+  "v": 29.826778784270108
+ },
+ "mc": {
+  "A as drawn": {
+   "area": 840.0,
+   "wing": [
+    121.43407807178578,
+    137.40052035170896,
+    153.80657364186433
+   ],
+   "plate": [
+    157.93296506711815,
+    175.44444646326787,
+    193.12374418933626
+   ],
+   "pass120": 0.0,
+   "pass145": 0.005,
+   "light120": 43.09540190104846,
+   "light145": 61.030701499490114,
+   "light100": 30.790218659603347,
+   "kg25": 3718.112687646518,
+   "kg35": 4558.112687646519,
+   "lost": 0.0
+  },
+  "A + mirror strip": {
+   "area": 840.0,
+   "wing": [
+    111.62043723901067,
+    128.202190047134,
+    145.1175477473831
+   ],
+   "plate": [
+    148.15276958257732,
+    166.21249544273152,
+    184.42330890810788
+   ],
+   "pass120": 0.0,
+   "pass145": 2.105,
+   "light120": 51.037837221493106,
+   "light145": 69.09422691076207,
+   "light100": 38.57457070043171,
+   "kg25": 3705.8979460456576,
+   "kg35": 4545.897946045658,
+   "lost": 1.7610062893081762
+  },
+  "A + strip + boiling loop": {
+   "area": 840.0,
+   "wing": [
+    111.62043723901067,
+    128.202190047134,
+    145.1175477473831
+   ],
+   "plate": [
+    138.6765617872392,
+    156.72789898291842,
+    174.95528634684814
+   ],
+   "pass120": 0.0,
+   "pass145": 16.43,
+   "light120": 57.51819143552483,
+   "light145": 76.51550782491951,
+   "light100": 44.206259323297886,
+   "kg25": 2769.2709252198956,
+   "kg35": 3609.2709252198956,
+   "lost": 1.7610062893081762
+  },
+  "B 63 thinner panels": {
+   "area": 1260.0,
+   "wing": [
+    89.2186074337733,
+    102.08569862077638,
+    115.44088590148776
+   ],
+   "plate": [
+    125.39381904083864,
+    140.10553045853968,
+    154.9836231526795
+   ],
+   "pass120": 0.65,
+   "pass145": 68.55,
+   "light120": 64.70768797989422,
+   "light145": 91.64507154213037,
+   "light100": 46.057401975373764,
+   "kg25": 5481.306347591424,
+   "kg35": 6741.306347591424,
+   "lost": 0.0
+  },
+  "B + mirror strip": {
+   "area": 1260.0,
+   "wing": [
+    76.90429002540145,
+    90.49637126584747,
+    104.44102513149404
+   ],
+   "plate": [
+    113.17695689251066,
+    128.50465655099117,
+    143.97288546556675
+   ],
+   "pass120": 20.095,
+   "pass145": 96.31,
+   "light120": 77.287503302143,
+   "light145": 100.0,
+   "light100": 58.43847888270243,
+   "kg25": 5456.067832441452,
+   "kg35": 6716.067832441452,
+   "lost": 2.6415094339622645
+  },
+  "B + strip + boiling loop": {
+   "area": 1260.0,
+   "wing": [
+    76.90429002540145,
+    90.49637126584747,
+    104.44102513149404
+   ],
+   "plate": [
+    103.55780841988879,
+    119.04269907265899,
+    134.56874385090094
+   ],
+   "pass120": 53.685,
+   "pass145": 99.92999999999999,
+   "light120": 87.06082132456162,
+   "light145": 100.0,
+   "light100": 66.99967058379947,
+   "kg25": 4105.286594074846,
+   "kg35": 5365.286594074846,
+   "lost": 2.6415094339622645
+  },
+  "C 73 panels + strip": {
+   "area": 1460.0,
+   "wing": [
+    65.90359010407391,
+    78.49711461116735,
+    91.45606802657939
+   ],
+   "plate": [
+    102.05166423468485,
+    116.50108521023728,
+    131.0896983565199
+   ],
+   "pass120": 63.775000000000006,
+   "pass145": 99.995,
+   "light120": 90.07492552457077,
+   "light145": 100.0,
+   "light100": 68.0587817204095,
+   "kg25": 6287.9058670005425,
+   "kg35": 7747.9058670005425,
+   "lost": 3.060796645702306
+  },
+  "C + boiling loop": {
+   "area": 1460.0,
+   "wing": [
+    65.90359010407391,
+    78.49711461116735,
+    91.45606802657939
+   ],
+   "plate": [
+    92.43841845042395,
+    107.0459523901246,
+    121.70305195458916
+   ],
+   "pass120": 92.21000000000001,
+   "pass145": 100.0,
+   "light120": 100.0,
+   "light145": 100.0,
+   "light100": 78.00083002262768,
+   "kg25": 4741.484531624823,
+   "kg35": 6201.484531624823,
+   "lost": 3.060796645702306
+  },
+  "B + strip + boiling loop, frame loses 9 to 12%": {
+   "area": 1260.0,
+   "wing": [
+    51.305333011034556,
+    61.46444333828393,
+    72.04998563116644
+   ],
+   "plate": [
+    77.47520206519017,
+    89.97735188029789,
+    102.55741843118673
+   ],
+   "pass120": 100.0,
+   "pass145": 100.0,
+   "light120": 100.0,
+   "light145": 100.0,
+   "light100": 99.84999999999997,
+   "kg25": 4105.286594074846,
+   "kg35": 5365.286594074846,
+   "lost": 2.6415094339622645
+  },
+  "A + strip + boiling loop, frame loses 9 to 12%": {
+   "area": 840.0,
+   "wing": [
+    80.07069852646595,
+    92.59862754690357,
+    105.5756920126181
+   ],
+   "plate": [
+    106.63208910019137,
+    121.1240896585648,
+    135.79128522337032
+   ],
+   "pass120": 45.48,
+   "pass145": 99.885,
+   "light120": 85.7477370675976,
+   "light145": 100.0,
+   "light100": 66.01825206180835,
+   "kg25": 2769.2709252198956,
+   "kg35": 3609.2709252198956,
+   "lost": 1.7610062893081762
+  }
+ },
+ "film with lasers on, C": 49.191455096139805,
+ "each MW more heat left on the film warms it by, degrees": 1.2909056448385172,
+ "wings needed per MW at 79 C, m2 of the drawn kind": 1201.6460905349793,
+ "last step moved to the film (heat stays there), frame keeps 3% of the light as heat, MW": 0.24228,
+ "   cooling then for a plate of 100 C: t, m2": [
+  2.23,
+  480
+ ],
+ "   cooling then for a plate of 120 C: t, m2": [
+  2.22,
+  480
+ ],
+ "heat pump 35 C to wings at 120 C: power MW, wing m2, wing t at 3.5, machine t at 3 to 6 kg per kW": [
+  0.8347252961220186,
+  1573.4401883655057,
+  5.507040659279269,
+  3.307122,
+  6.614244
+ ],
+ "heat pump 35 C to wings at 140 C: power MW, wing m2, wing t at 3.5, machine t at 3 to 6 kg per kW": [
+  0.9937205906214506,
+  1398.058271574143,
+  4.8932039505095,
+  3.307122,
+  6.614244
+ ],
+ "sheet of oil drops at 95 C: area m2, oil in flight kg, flow kg/s, lost in ten years kg if 1 drop in a million misses": [
+  1238.380016107426,
+  157.64577605047535,
+  20.41433333333333,
+  6442.763599999998
+ ],
+ "belt: contact area m2 needed at 300 to 1000 W/m2K and 20 degrees": [
+  183.729,
+  55.1187
+ ],
+ "light cut: wing area m2 and t at plate 120 for 70% light": [
+  880,
+  4.437619818736021
+ ],
+ "heat that leaks from the hot zone into the calm zone, W: blanket, 57 feet": [
+  493.19884278238754,
+  71.82000000000001
+ ],
+ "  light soaked up by the lenses 0.1%: heat W, own radiator m2 at 40 C that looks only away from the film": [
+  7435.018842782387,
+  17.249155494219814
+ ],
+ "  light soaked up by the lenses 0.3%: heat W, own radiator m2 at 40 C that looks only away from the film": [
+  21175.01884278239,
+  49.125792460735845
+ ],
+ "  light soaked up by the lenses 0.5%: heat W, own radiator m2 at 40 C that looks only away from the film": [
+  34915.01884278239,
+  81.00242942725187
+ ],
+ "stones": {
+  "bare pipe, wall 1.5, wings as drawn": {
+   "holes": [
+    19.870956569945243,
+    56.242665270326086,
+    158.031437925115
+   ],
+   "none": 0.00015364059601015117,
+   "seven": 0.0020812372162436507
+  },
+  "bare pipe, wall 3": {
+   "holes": [
+    2.0715350003284048,
+    5.967114532756401,
+    17.204775358366422
+   ],
+   "none": 2.395869240065831,
+   "seven": 9.441814795500083
+  },
+  "bare pipe, wall 5": {
+   "holes": [
+    0.375848022625273,
+    1.093223227078204,
+    3.1944731461523506
+   ],
+   "none": 34.58257847611543,
+   "seven": 67.33087241741512
+  },
+  "wall 1.5 and thin sheet 0.3 at 20 mm": {
+   "holes": [
+    0.21572407785616252,
+    0.6414757604912829,
+    1.905951854767322
+   ],
+   "none": 51.12630070699959,
+   "seven": 82.61749233885814
+  },
+  "wall 1.5 and thin sheet 0.3 at 40 mm": {
+   "holes": [
+    0.0889380300671745,
+    0.26502910119177414,
+    0.7890713831495596
+   ],
+   "none": 73.92044585281862,
+   "seven": 95.29812437148848
+  },
+  "same, wings of 78.75 m, boiling loop (one gas pipe 43 and one small pipe)": {
+   "holes": [
+    0.11147879801808372,
+    0.3321990111356948,
+    0.9890564168954534
+   ],
+   "none": 68.90040604445706,
+   "seven": 93.24535314698385
+  }
+ },
+ "share of the small sealed pipes lost in ten years, wall and skin together like 1.2 mm of aluminium, % [5,50,95]": [
+  3.5,
+  9.5,
+  24.5
+ ],
+ "share of the small sealed pipes lost in ten years, wall and skin together like 1.6 mm of aluminium, % [5,50,95]": [
+  1.4,
+  3.9,
+  10.6
+ ],
+ "share of the small sealed pipes lost in ten years, wall and skin together like 2.2 mm of aluminium, % [5,50,95]": [
+  0.5,
+  1.4,
+  3.9
+ ],
+ "hoses at the hinges, wings as drawn: for 95% chance that at most one loop leaks, a hose may leak with a chance of 1 in": [
+  656,
+  1726.825856838838
+ ],
+ "same for 62 hinges": 2611.0414985347697,
+ "lasers off, film in the Sun, wings 52.5 m, strip half width 0: they settle at C; heat to hold them at -20 C, kW": [
+  -0.7539778027611987,
+  0
+ ],
+ "lasers off, film in the Sun, wings 78.75 m, strip half width 2.5: they settle at C; heat to hold them at -20 C, kW": [
+  -30.558537284498698,
+  64.72782916798415
+ ],
+ "hours from 110 C down to -20 C after the light stops: as drawn (never) ; 78.75 m wings with strip, 1.0 t of water and glycol": 0.8277777777777777,
+ "film gone dark (turned from the Sun): wings alone in the cold lose, kW at -20 C": 343.4675744312484,
+ "fold-out plate for each pod, two faces, book: 6% stays as heat, 60 C: m2 [5,50,95], kg for all four at 3 kg/m2 (95)": [
+  7.6,
+  9.3,
+  11.5,
+  138
+ ],
+ "fold-out plate for each pod, two faces, 80 C: m2 [5,50,95], kg for all four at 3 kg/m2 (95)": [
+  5.6,
+  6.6,
+  7.8,
+  94
+ ],
+ "fold-out plate for each pod, two faces, 95 C: m2 [5,50,95], kg for all four at 3 kg/m2 (95)": [
+  4.6,
+  5.3,
+  6.1,
+  74
+ ],
+ "fold-out plate for each pod, two faces, sold units 97%, 80 C: m2 [5,50,95], kg for all four at 3 kg/m2 (95)": [
+  3.2,
+  3.8,
+  4.5,
+  54
+ ],
+ "fold-out plate for each pod, two faces, direct drive 98 to 99.2%, 60 C: m2 [5,50,95], kg for all four at 3 kg/m2 (95)": [
+  2.0,
+  2.4,
+  3.0,
+  36
+ ],
+ "same heat of all pods spread over the small sail, degrees warmer": 0.8900542805925155,
+ "gather_loss": [
+  0.06339780970078804,
+  0.0873416625351015,
+  0.11071501339520515
+ ],
+ "   last of three steps, 3%: heat of one box W, plate m2 at 95 C on a stand (film behind it), g": [
+  26.181,
+  0.024646302982968497,
+  26.61800722160598
+ ],
+ "   last step, 4.5%: heat of one box W, plate m2 at 95 C on a stand (film behind it), g": [
+  39.2715,
+  0.03696945447445275,
+  39.92701083240897
+ ],
+ "   all in one box, 10%: heat of one box W, plate m2 at 95 C on a stand (film behind it), g": [
+  87.27000000000001,
+  0.08215434327656167,
+  88.7266907386866
+ ],
+ "   1.2 W glued on the film: degrees hotter on discs of 0.12 m x 25 um, 0.2 m x 100 um, 0.3 m x 200 um (radius)": [
+  9.0,
+  3.0,
+  2.0
+ ],
+ "   13 W glued on the film: degrees hotter on discs of 0.12 m x 25 um, 0.2 m x 100 um, 0.3 m x 200 um (radius)": [
+  85.0,
+  31.0,
+  18.0
+ ],
+ "   26 W glued on the film: degrees hotter on discs of 0.12 m x 25 um, 0.2 m x 100 um, 0.3 m x 200 um (radius)": [
+  156.0,
+  61.0,
+  36.0
+ ],
+ "   39 W glued on the film: degrees hotter on discs of 0.12 m x 25 um, 0.2 m x 100 um, 0.3 m x 200 um (radius)": [
+  217.0,
+  90.0,
+  54.0
+ ],
+ "   87 W glued on the film: degrees hotter on discs of 0.12 m x 25 um, 0.2 m x 100 um, 0.3 m x 200 um (radius)": [
+  392.0,
+  189.0,
+  116.0
+ ],
+ "separate beams that one 0.2 mm fibre can hold at the very most (one / both directions of swing)": [
+  5014.705944856105,
+  10029.41188971221
+ ],
+ "threads for each strip": 9984,
+ "glass weight if every strip needs 2 / 3 / 4 fibres, kg": [
+  360,
+  540,
+  720
+ ],
+ "gathering loss 5%: light sent MW, grid MW, heat in frame MW, film warmer by": [
+  6.52175,
+  0.836,
+  1.15083,
+  0.5392860519469309
+ ],
+ "gathering loss 8%: light sent MW, grid MW, heat in frame MW, film warmer by": [
+  6.3158,
+  0.8096,
+  1.114488,
+  0.8615650865667703
+ ],
+ "gathering loss 13%: light sent MW, grid MW, heat in frame MW, film warmer by": [
+  5.97255,
+  0.7656,
+  1.053918,
+  1.3965641056732352
+ ],
+ "centre": {
+  "all work": [
+   100.0,
+   73.4,
+   78.5,
+   83.1,
+   100
+  ],
+  "centre dead (check: book says 22%)": [
+   22.3,
+   63.5,
+   67.9,
+   72.0,
+   89
+  ],
+  "centre has two halves, one is dead": [
+   99.6,
+   72.1,
+   77.1,
+   81.6,
+   94
+  ],
+  "centre dead, inner ring up to 1.0, outer stays": [
+   24.3,
+   63.7,
+   68.1,
+   72.1,
+   109
+  ],
+  "centre dead, outer ring lowered to 0.1": [
+   6.1,
+   61.9,
+   66.2,
+   70.2,
+   61
+  ],
+  "centre dead, outer ring off": [
+   0.0,
+   43.2,
+   47.7,
+   52.0,
+   48
+  ],
+  "centre dead, inner 0.5, outer 0.35": [
+   7.5,
+   62.0,
+   66.4,
+   70.4,
+   82
+  ],
+  "centre dead, relay 1,150 m wide": [
+   33.2,
+   64.2,
+   68.7,
+   73.1,
+   89
+  ],
+  "centre dead, goal 60% and not 70%": [
+   100.0,
+   63.5,
+   67.9,
+   72.0,
+   89
+  ],
+  "robot moved an outer unit to the centre: one outer gap": [
+   99.7,
+   72.6,
+   77.6,
+   82.3,
+   97
+  ],
+  "two outer gaps, opposite": [
+   99.0,
+   71.7,
+   76.8,
+   81.5,
+   93
+  ],
+  "two outer gaps, side by side": [
+   98.3,
+   71.2,
+   76.2,
+   80.8,
+   93
+  ],
+  "one inner unit dead": [
+   76.6,
+   67.4,
+   72.1,
+   76.4,
+   92
+  ]
+ },
+ "unit lives ten years with chance 0.9: centre lives, one unit / two halves / one unit and a robot swap that works in 8 of 10 cases": [
+  0.9,
+  0.99,
+  0.98
+ ],
+ "unit lives ten years with chance 0.95: centre lives, one unit / two halves / one unit and a robot swap that works in 8 of 10 cases": [
+  0.95,
+  0.9974999999999999,
+  0.99
+ ],
+ "unit lives ten years with chance 0.99: centre lives, one unit / two halves / one unit and a robot swap that works in 8 of 10 cases": [
+  0.99,
+  0.9999,
+  0.998
+ ],
+ "63 panels in the old space of 850 mm: thickness of one, mm": 13.492063492063492,
+ "turning weight of the wings against the film: old, new": [
+  0.04098829263848396,
+  0.18325697625989168
+ ],
+ "small sail loses to the strip, m2 and kW of 543; side it then needs, m": [
+  350.0,
+  90.51,
+  52.44997616777342
+ ],
+ "the 2.11 t of the budget, honest weights and boiling loop: m2 of wing left, light it can cool at 120 C, %": [
+  493.41962925315823,
+  33.50626232277487
+ ],
+ "two flaps of 2 x 2 m on each pod are enough with the plate at 60 C, share %": 12.964999999999998,
+ "two flaps of 2 x 2 m on each pod are enough with the plate at 80 C, share %": 96.975,
+ "two flaps of 2 x 2 m on each pod are enough with the plate at 95 C, share %": 100.0,
+ "only the bare outside of the pod, one face of 4 m2, plate at 60 C, share %": 0.0,
+ "only the bare outside of the pod, one face of 4 m2, plate at 80 C, share %": 0.0,
+ "only the bare outside of the pod, one face of 4 m2, plate at 95 C, share %": 0.0,
+ "calm zone at 45 C: own panel of 0 m2 plus the front plate itself is enough, share %": 8.035,
+ "calm zone at 45 C: own panel of 20 m2 plus the front plate itself is enough, share %": 36.095,
+ "calm zone at 45 C: own panel of 40 m2 plus the front plate itself is enough, share %": 64.28,
+ "calm zone at 45 C: own panel of 70 m2 plus the front plate itself is enough, share %": 100.0,
+ "1 fibre(s) for a strip: share of the greatest possible filling, %": 99.55130122644331,
+ "2 fibre(s) for a strip: share of the greatest possible filling, %": 49.77565061322166,
+ "4 fibre(s) for a strip: share of the greatest possible filling, %": 24.88782530661083,
+ "   share of cases in which 1, 2, 4 fibres are enough if real gathering can use 15 to 60% of the limit": [
+  0.0,
+  22.75,
+  77.78
+ ],
+ "film above the wings with small lasers on it (4 degrees more), as drawn / with strip and 63 panels": [
+  80.26152848186558,
+  66.6
+ ],
+ "water and glycol stays liquid without heaters behind a mirror strip (6 degrees of spread), share %": 71.45296640985559,
+ "cooling 0 t heavier than its budget (plus 20% reserve): package for one and for two collectors, t": [
+  28.8,
+  53.5
+ ],
+ "cooling 0.7 t heavier than its budget (plus 20% reserve): package for one and for two collectors, t": [
+  30.2,
+  56.2
+ ],
+ "cooling 1.5 t heavier than its budget (plus 20% reserve): package for one and for two collectors, t": [
+  31.7,
+  59.4
+ ],
+ "cooling 2.0 t heavier than its budget (plus 20% reserve): package for one and for two collectors, t": [
+  32.7,
+  61.4
+ ],
+ "cooling 3.3 t heavier than its budget (plus 20% reserve): package for one and for two collectors, t": [
+  35.3,
+  66.5
+ ]
+}

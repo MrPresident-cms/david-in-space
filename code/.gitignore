@@ -1,0 +1,10 @@
+*_out.json
+!expected/**
+/heat2_out.json
+/power2_results.json
+/thermal.json
+/novelty_calc.json
+/near-or-far/check_independent.json
+/near-or-far/fig/
+trip_work/
+__pycache__/

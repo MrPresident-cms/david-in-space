@@ -1,0 +1,13 @@
+{
+  "name": "test",
+  "idea": "A warmer wing, a small step to the plate",
+  "where_do_the_numbers_come_from": "invented for this test",
+  "heat_W": 660000,
+  "emissivity": 0.88,
+  "share_of_view_blocked_by_film": 0.35,
+  "film_temperature_C": 51,
+  "plate_temperature_C": 120,
+  "glowing_surface_m2": 900,
+  "surface_temperature_C": 100,
+  "total_kg": 1900
+}

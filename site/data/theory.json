@@ -414,7 +414,7 @@
     "Launch heat: all methane combustion energy, 50 MJ/kg (recalled), is counted as heat released at Earth. This is an upper bound.",
     "One geometric layer at 1 au, 0.15 kg/m² dry."
    ],
-   "result": "The swarm stops growing at arrival rate times mean life, whatever the distribution of failures. At 35,200 collectors a year the ceiling is 352,000 for a 10-year life, delivering 1.43 TW. Longer building does not raise it. This needs about 40,000 large rockets a year, and the air cannot take that. With 4,000 flights a year the ceiling is about 35,000 collectors of 700 m for a 10-year life. With 235 flights it is about 2,000. For the new plan the same rule gives: 235 flights, one collector of 205 m in each, ten years of life, so about 2,350.",
+   "result": "The swarm stops growing at arrival rate times mean life, whatever the distribution of failures. At 35,200 collectors a year the ceiling is 352,000 for a 10-year life, delivering 1.43 TW. Longer building does not raise it. This needs about 40,000 large rockets a year, and the air cannot take that. With 4,000 flights a year the ceiling is about 35,000 collectors of 700 m for a 10-year life. With 235 flights it is about 2,000. For the new plan the same rule gives: 235 flights, one collector of 205 m in each, ten years of life, so about 2,350. With the 12 of 100 that are lost on the way it is about 2,100.",
    "formula": "N_max = R τ;  P = R p₀ ∫₀^∞ S(t)D(t) dt;  Φ_max = Ṁ τ/(4π r² σ) ≤ Q τ/(4π r² σ e)",
    "symbols": [
     {

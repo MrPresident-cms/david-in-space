@@ -1,0 +1,14 @@
+{
+  "name": "test",
+  "idea": "A very hot small wing and a heat pump that weighs nothing",
+  "where_do_the_numbers_come_from": "invented for this test",
+  "heat_W": 660000,
+  "emissivity": 0.88,
+  "share_of_view_blocked_by_film": 0.35,
+  "film_temperature_C": 51,
+  "plate_temperature_C": 120,
+  "glowing_surface_m2": 60,
+  "surface_temperature_C": 727,
+  "heat_pump_W": 1100000,
+  "total_kg": 100
+}

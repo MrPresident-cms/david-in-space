@@ -1,0 +1,12 @@
+{
+  "name": "test",
+  "idea": "More power than the film can make",
+  "where_do_the_numbers_come_from": "invented for this test",
+  "dry_kg": 14300,
+  "argon_kg": 600,
+  "arrival_day": 30,
+  "days_of_push": 0.1,
+  "exhaust_speed_m_s": 21500,
+  "power_kW": 1000000.0,
+  "engine_efficiency": 0.5
+}

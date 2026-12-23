@@ -1,0 +1,105 @@
+{
+ "balance_first_plan": {
+  "beam_push": 1.7931778093238964e-06,
+  "light_push": 1.4088535431624051e-06,
+  "angle_exact_deg": 12.51,
+  "angle_short_formula_deg": 12.41,
+  "angle_flown_deg": 12.49,
+  "swing_years": 23.9,
+  "needs_share_of_beam": 0.851,
+  "K": 0.013,
+  "sigma_c_g_m2": 0.766
+ },
+ "balance_mass_per_m2": {
+  "0.05": 7.1,
+  "0.1": 10.1,
+  "0.153": 12.5,
+  "0.2": 14.3,
+  "0.298": 17.5,
+  "0.4": 20.3
+ },
+ "today_on_the_arc": {
+  "lean 30 deg, 15% reflection": 17.995964661175396,
+  "lean 45 deg": null
+ },
+ "today_balance_point": {
+  "point_without_light_km": 1497621,
+  "with_light_km": 1539761,
+  "with_light_and_beam_km": 1537256,
+  "light_push_N": 0.209,
+  "beam_push_N": 0.0121,
+  "beam_share_of_light_pct": 5.8,
+  "beam_moves_it_km": 2505
+ },
+ "ceiling_check_235_a_year_10_years": {
+  "all live exactly this long": 2342,
+  "random deaths": 2345,
+  "many early, some very old": 2386
+ },
+ "ageing": {
+  "film_after_10": 0.61,
+  "ground_after_10": 0.718,
+  "flat_years": 3.03,
+  "mean_film_10y": 0.781,
+  "mean_ground_10y": 0.895
+ },
+ "ceiling_today": {
+  "launched_a_year": 235,
+  "number_if_none_is_lost": 2350,
+  "number_if_12_of_100_are_lost": 2068,
+  "GW_as_the_site_says_all_new": 1.17,
+  "GW_with_age": 1.04,
+  "GW_with_age_and_losses": 0.92,
+  "share_of_world_electricity_pct": 0.025
+ },
+ "ceiling_first_plan": {
+  "rate": 35200,
+  "number": 352000,
+  "TW": 1.437
+ },
+ "ceiling_share_of_sphere": {
+  "first_plan": 6.133071890116799e-13,
+  "today": 3.499646811227139e-16
+ },
+ "growth": {
+  "fast case": {
+   "formula": 1.06,
+   "simulated": 1.06,
+   "wear_share": 0.133
+  },
+  "slow case": {
+   "formula": 18.74,
+   "simulated": 18.74,
+   "wear_share": 0.73
+  },
+  "doublings from the old arc to one layer": 44.4,
+  "time to half, stepped / logistic law": [
+   4.563,
+   4.559
+  ]
+ },
+ "mercury": {
+  "sunlight_kept_W_m2": 2116,
+  "glow_600K_W_m2": 7349,
+  "coldest_that_can_work_K": 440,
+  "whole_no_sun": [
+   17186,
+   17186
+  ],
+  "whole_with_sun": [
+   24137,
+   24137
+  ],
+  "one_layer_kg": 1.91e+23,
+  "one_layer_no_sun": 9964,
+  "one_layer_with_sun": 13994,
+  "one_layer_1000K_with_sun": 1341,
+  "lift_off_MJ_kg": 9.03,
+  "speed_left_km_s": 14.4,
+  "trip_MJ_kg": 103.8,
+  "times_more_if_the_launcher_does_all": 12.5,
+  "one_layer_with_sun_shells": 13994,
+  "one_layer_with_sun_and_trip": 222826,
+  "whole_with_sun_and_trip": 856190
+ }
+}

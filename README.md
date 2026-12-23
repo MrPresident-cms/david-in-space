@@ -44,7 +44,7 @@ Small answers that can help others. “Maybe new” means that we searched for o
 | | Finding | Label | You need |
 |---|---|---|---|
 | F-01 | [A power antenna can cool itself above a certain radio frequency](findings/F-01-a-power-antenna-can-cool-itself-above-a-certain-radio-freque.md) | Maybe new | A small lab |
-| F-02 | [An old formula for wells also works for heat in thin power films](findings/F-02-an-old-formula-for-wells-also-works-for-heat-in-thin-power-f.md) | New use of known science | A small lab |
+| F-02 | [An old formula for wells also works for heat in thin power films](findings/F-02-an-old-formula-for-wells-also-works-for-heat-in-thin-power-f.md) | Known, new numbers | A small lab |
 | F-03 | [The best size of a solar cell when small stones punch holes](findings/F-03-the-best-size-of-a-solar-cell-when-small-stones-punch-holes.md) | New use of known science | A lab that makes solar cells |
 | F-04 | [A shiny film cannot hold its place with its own beam](findings/F-04-a-shiny-film-cannot-hold-its-place-with-its-own-beam.md) | Maybe new | A university optics lab |
 | F-05 | [Leave heat on the big film, not in the small frame](findings/F-05-leave-heat-on-the-big-film-not-in-the-small-frame.md) | Known, new numbers | Only a laptop |
@@ -55,6 +55,10 @@ Small answers that can help others. “Maybe new” means that we searched for o
 | F-10 | [A dead flat sheet seldom lies edge on to the wind](findings/F-10-a-dead-flat-sheet-seldom-lies-edge-on-to-the-wind.md) | New use of known science | Only a laptop |
 
 The same as a paper: [paper/arc-one-findings.pdf](paper/arc-one-findings.pdf)
+
+## Reviews from outside
+
+Every review gets an answer, point by point: [reviews](reviews/README.md). The first one came from another AI, Grok, on 23 December 2026: 6 of its 20 points were right, 12 partly right, 2 wrong.
 
 ## Fails
 What did not work, so that you can skip it.
@@ -85,7 +89,12 @@ What did not work, so that you can skip it.
 cd code
 node fly.mjs 1000            # 1,000 full missions, plan of today (205 m)
 node fly.mjs 1000 old        # the old plan as drawn (245 m)
+
+pip install -r ../requirements.txt
+python3 run_all.py           # our quick programs, and are the numbers the same as ours?
 ```
+What each program does and needs: [code/README.md](code/README.md).
+
 The website on your own computer: `cd site && python3 -m http.server`, then open http://localhost:8000.
 
 ## Who made this

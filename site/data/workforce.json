@@ -758,7 +758,7 @@
    "type": "Uncrewed servicing vehicles (Steward)",
    "count": 1210,
    "does": "Exchange modules, inspect and tow collectors, working in pairs.",
-   "basis": "Pairs covering 200 collectors, plus 10% spares (review board, assumption). With the newer rule, one robot for 50 collectors, it would be about 2,420."
+   "basis": "Pairs covering 200 collectors, plus 10% spares (AI review board, assumption). With the newer rule, one robot for 50 collectors, it would be about 2,420."
   },
   {
    "type": "Pad and tank inspection robots",
@@ -826,7 +826,7 @@
    "name": "Orbital power relay stations",
    "count": 1250,
    "unit": "units",
-   "basis": "One per rectenna; the review board asks for 40% more relay area"
+   "basis": "One per rectenna; the AI review board asks for 40% more relay area"
   },
   {
    "name": "Large thermal-vacuum chambers",

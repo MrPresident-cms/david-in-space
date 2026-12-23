@@ -1,5 +1,5 @@
 {
- "about": "The plan today, for the research file. Numbers of one collector come from the design book Rev F (book/, book/model.json) and js/sizemodel.js, ride 'direct', 205 m. Texts of the first plan (700 m) stay in the other data files.",
+ "about": "The plan today, for the research file. Numbers of one collector come from the design book Rev F (on GitHub: site/book and code/model.json) and js/sizemodel.js, with these inputs: its preset 'best', but width 205, ride 'direct' and body 'wide' (see book/model.mjs). With body 'narrow' the same width gives 14.3 t and 50 working engines: that is another craft. The model counts 61 engines, the drawing has 60. Texts of the first plan (700 m) stay in the other data files.",
  "dropped": "We dropped that plan, because the laser beam spreads too much over that distance, the film could not aim it, the air could not take so many launches, and it costs too much.",
  "band": "This page belongs to our first plan (700 m): 110,088 collectors in ten years, 21 to 26 million km away. We dropped that plan, because the laser beam spreads too much over that distance, the film could not aim it, the air could not take so many launches, and it costs too much. We keep the page because it shows what a very big swarm would need.",
  "lead": "Arc One is the name of the project. Leaf is one collector. The first group, 1.5 million km from Earth, is the cloud. The arc is a later step. First we drew 110,088 big collectors in ten years. We tested that plan with numbers and it failed. Then we drew one collector of 245 m. That did not fit together either. The plan of today is one collector of 205 m, and a ladder of small steps. After each step people can stop.",
@@ -13,7 +13,7 @@
    ],
    [
     "2. The first drawing of one collector: 245 m",
-    "This one had a full set of drawings and flew two at a time. Then our teams put all the sums next to each other, and eight things failed at once. The craft was 2.0 to 3.4 t heavier than its own reserve allowed. Two of them in one rocket were too heavy and swayed about 3 times a second, where 6 are needed. The plate under the lasers got 158 to 193 °C. The last argon boiled away before the craft could stop at its place. Each part looked fine alone. Together they did not work."
+    "This one had a full set of drawings and flew two at a time. Then our AI teams put all the sums next to each other, and eight things failed at once. The craft was 2.0 to 3.4 t heavier than its own reserve allowed. Two of them in one rocket were too heavy and swayed about 3 times a second, where 6 are needed. The plate under the lasers got 158 to 193 °C. The last argon boiled away before the craft could stop at its place. Each part looked fine alone. Together they did not work."
    ],
    [
     "3. The plan of today: 205 m",
@@ -121,7 +121,7 @@
      "A rocket and small engines can bring one collector to the balance point in about six weeks. The slow way, with small engines only, takes about eight months.",
      "70 to 81% of the light lands on a relay of 1 km. This is true only if a small mirror can correct the beam while it is hot.",
      "A bit less than 1% of the sunlight reaches the grid: 0.5 MW from one collector, about 12 MW from 24.",
-     "Weight, heat, folding, trip and rocket fit together on paper. In 10,000 test flights on the computer about 12 of 100 are still lost."
+     "Weight, heat, folding, trip and rocket fit together on paper. In 10,000 test flights on the computer about 12 of 100 are still lost. If our guessed bad luck is three times smaller or larger, it is 8 to 24, and 28 if the rocket flies for the first time."
     ]
    ],
    [
@@ -137,6 +137,7 @@
     [
      "Why we should send light to a relay that already stands in stronger sunlight. We have no good reason yet.",
      "The correcting mirror while it is hot.",
+     "How the light of 67 million small lasers becomes one clean beam. Glass threads can only carry it to the frame. There, 19 larger lasers must take in this light and send it out again as one. We count 15% loss for that step. The inside of these 19 is not designed, and joining the threads is not solved.",
      "A stiff rolled boom of 145 m. The longest ones tested so far are about 30 m long.",
      "A film that must open at the first try, far from the Earth, after months in its roll.",
      "Who pays."
@@ -186,7 +187,7 @@
    "The first 24",
    "24 collectors at the balance point, one relay station near Earth and one field on the ground.",
    "about 12 MW when new",
-   "24, one on each rocket, and about 5 for the relay. With the first steps 26",
+   "24, one on each rocket, and about 5 for the relay, so 29. With steps 2 and 3 it is 31",
    "After 2045",
    "In doubt. Panels near the Earth would give more power. The relay has a first concept, the field has none"
   ],
@@ -515,7 +516,7 @@
     [
      "21",
      "Normal work",
-     "The Sun never sets there. The collector pushes a little from time to time to stay in its place. The argon that is left should last 11 to 19 years. The film fades slowly. After ten years about 61% of the power is left, if the new solar cells age as slowly as we need.",
+     "The Sun never sets there. The collector pushes a little from time to time to stay in its place. The argon that is left should last 11 to 19 years. That is true only if the sunlight pushes almost through the middle of its weight. If it pushes 1 m beside it, the engines alone need about 104 kg a year to stop it from turning, and all the argon is gone in 2 to 4 years. The film fades slowly. After ten years about 61% of the power is left, if the new solar cells age as slowly as we need.",
      "Balance point",
      "Ten years planned"
     ],
@@ -590,7 +591,7 @@
    ],
    [
     "Heat",
-    "1,600 small lasers on each m² spread the heat. By our sum the film has about 51 °C and the small lasers about 56 °C. Our limit is 70 °C."
+    "1,600 small lasers on each m² spread the heat. By our sum the film has about 51 °C and the small lasers about 56 °C. Our limit is 70 °C. Flat small lasers of another kind have run at about 80 °C for a long time (Laser Focus World). But that ours turn 60% of the electricity into light while they are warm is our assumption. The same article names 48% for one of them. With 48% the power on the ground falls by 6% if we then use all of the light, and by 20% if we do not."
    ],
    [
     "A craft that is really there",
@@ -618,7 +619,7 @@
   "Parking spot": [
    [
     "Not the balance point",
-    "This test belongs to a later step, the arc along the path of the Earth. The first collectors do not use this spot. They go to the balance point, 1.5 million km from Earth, and need a little push from their engines all the time. We keep the page, because the result is useful for the arc."
+    "This test belongs to a later step, the arc along the path of the Earth. The first collectors do not use this spot. They go to the balance point, about 1.54 million km from Earth, because sunlight pushes the light film a little closer to the Sun. This push is steady, so it moves the place and does not have to be fought. They need a small push every one to three weeks. The NASA craft ACE and WIND use about 1 m/s a year at such a place. We plan 20 kg of argon a year, about 33 m/s. We keep the page, because the result is useful for the arc."
    ]
   ]
  },

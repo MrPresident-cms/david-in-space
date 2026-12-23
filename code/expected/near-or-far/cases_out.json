@@ -1,0 +1,49 @@
+{
+ "smith": {
+  "sunlight at Mars / at Earth": 0.4307259771340759,
+  "mean distance 1.5 au": {
+   "link kept": [
+    0.122,
+    0.235
+   ],
+   "G": [
+    0.052548569210357256,
+    0.10122060462650784
+   ],
+   "near gives more, times": [
+    9.879411446808511,
+    19.030013852459017
+   ],
+   "total sunlight to Earth, author": [
+    0.0074,
+    0.0277
+   ]
+  },
+  "closest approach 0.36 au": {
+   "link kept": [
+    0.416,
+    0.801
+   ],
+   "G": [
+    0.17918200648777557,
+    0.3450115076843948
+   ],
+   "near gives more, times": [
+    2.89845404494382,
+    5.580917524038462
+   ],
+   "total sunlight to Earth, author": [
+    0.0254,
+    0.0944
+   ]
+  },
+  "collector area, km2": 1731021.6000000003
+ },
+ "dots": {
+  "mean power, TW": 9.505703422053232,
+  "delivered per m2 of cells, W": 95.05703422053233,
+  "sunlight to ground": 0.06845363647284623,
+  "near / far, our design": 6.511560943878094,
+  "near / far, good parts": 2.3800534779584983
+ }
+}

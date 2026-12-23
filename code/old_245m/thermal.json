@@ -1,0 +1,297 @@
+{
+ "steps": [
+  "On the pad",
+  "Lift-off",
+  "Strongest air push",
+  "First stage falls away",
+  "Lid opens",
+  "Out of the rocket",
+  "Higher orbit",
+  "Engines out",
+  "Small sail",
+  "Let go",
+  "Slow climb",
+  "Whole film",
+  "Cooling wings",
+  "Laser cover"
+ ],
+ "parts": {
+  "cone": {
+   "name": "Nose cone, tip",
+   "T": [
+    20,
+    20,
+    20,
+    105,
+    105,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "kind": "C"
+  },
+  "film": {
+   "name": "Film",
+   "T": [
+    20,
+    20,
+    20,
+    20,
+    18,
+    10,
+    5,
+    0,
+    47,
+    47,
+    47,
+    59,
+    59,
+    51
+   ],
+   "kind": "C"
+  },
+  "spot": {
+   "name": "Small lasers on the film",
+   "T": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    57
+   ],
+   "kind": "C"
+  },
+  "boom": {
+   "name": "Booms",
+   "T": [
+    20,
+    20,
+    20,
+    20,
+    20,
+    15,
+    10,
+    5,
+    -4,
+    -4,
+    -4,
+    -1,
+    -1,
+    -1
+   ],
+   "kind": "C"
+  },
+  "core": {
+   "name": "Core with computers",
+   "T": [
+    20,
+    20,
+    20,
+    21,
+    21,
+    20,
+    20,
+    20,
+    20,
+    20,
+    22,
+    20,
+    20,
+    24
+   ],
+   "kind": "A"
+  },
+  "argon": {
+   "name": "Argon balls",
+   "T": [
+    -185,
+    -185,
+    -185,
+    -185,
+    -185,
+    -184,
+    -184,
+    -183,
+    -182,
+    -182,
+    -178,
+    -175,
+    -175,
+    -175
+   ],
+   "kind": "S"
+  },
+  "pod": {
+   "name": "Argon engines",
+   "T": [
+    20,
+    20,
+    20,
+    20,
+    18,
+    12,
+    8,
+    5,
+    10,
+    10,
+    420,
+    20,
+    20,
+    15
+   ],
+   "kind": "S"
+  },
+  "wing": {
+   "name": "Cooling wings",
+   "T": [
+    20,
+    20,
+    20,
+    20,
+    18,
+    10,
+    5,
+    0,
+    -5,
+    -5,
+    -10,
+    -4,
+    -4,
+    116
+   ],
+   "kind": "C"
+  },
+  "frame": {
+   "name": "Laser frame",
+   "T": [
+    20,
+    20,
+    20,
+    20,
+    19,
+    15,
+    12,
+    10,
+    5,
+    5,
+    5,
+    5,
+    5,
+    45
+   ],
+   "kind": "A"
+  },
+  "cover": {
+   "name": "Laser cover",
+   "T": [
+    20,
+    20,
+    20,
+    20,
+    17,
+    5,
+    -10,
+    -20,
+    -40,
+    -60,
+    -96,
+    -96,
+    -96,
+    -96
+   ],
+   "kind": "C"
+  },
+  "stage": {
+   "name": "Kick stage engine",
+   "T": [
+    20,
+    20,
+    20,
+    20,
+    20,
+    15,
+    1100,
+    300,
+    120,
+    60,
+    null,
+    null,
+    null,
+    null
+   ],
+   "kind": "U"
+  },
+  "first": {
+   "name": "First stage engines",
+   "T": [
+    20,
+    1000,
+    1000,
+    1000,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "kind": "U"
+  },
+  "second": {
+   "name": "Second stage engine",
+   "T": [
+    20,
+    20,
+    20,
+    1000,
+    1000,
+    200,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "kind": "U"
+  }
+ },
+ "results": {
+  "tip_maxq": 19.84990821801358,
+  "tip_max": 105.26055074222586,
+  "free_molecular_at_115km": 154.23989406515815,
+  "film_station_lasers_on": 50.90767682488428,
+  "film_station_idle": 59.49921962361611,
+  "film_small_sail": 47.11768359992999,
+  "film_in_shadow": -116.30008267678525,
+  "heat_of_small_lasers_W_m2": 146.1975877398023,
+  "rise_400": 31.278529892929424,
+  "rise_1600": 6.475616118572305,
+  "boom_behind_film": -0.6510612225080763,
+  "wings_lasers_off": -4,
+  "wings_lasers_on": 116,
+  "cover": -95.65630047029177
+ },
+ "note": "C calculated, S earlier study in this project, U usual value for such parts, A assumption. Steady values except the nose cone tip."
+}

@@ -1,0 +1,67 @@
+{
+ "share_on_the_field": [
+  0.82,
+  0.82
+ ],
+ "centre_W_m2_per_collector": 0.1853,
+ "centre_24": 4.45,
+ "mean_over_centre": 0.355,
+ "land_km2": 13.0,
+ "elevation_deg": 51.5,
+ "safe_beam": {
+  "best_possible_net_100pct_beam_from_above": 10.0,
+  "best_with_our_net_centre_of_the_beam": 7.4,
+  "the_same_on_land_at_51_deg": 5.79,
+  "whole_field": 2.06,
+  "solar_W_m2_land": [
+   5,
+   9,
+   13
+  ]
+ },
+ "beam_needed_to_equal_solar_centre_W_m2": {
+  "5": 8.6,
+  "9": 15.5,
+  "13": 22.4
+ },
+ "collectors_until_centre_reaches_10": 54.0,
+ "collectors_so_that_even_the_centre_beats_solar": {
+  "5": 47,
+  "9": 84,
+  "13": 122
+ },
+ "collectors_so_that_the_whole_field_beats_solar": {
+  "5": 132,
+  "9": 236,
+  "13": 341
+ },
+ "centre_at_that_number": {
+  "5": 24.3,
+  "9": 43.7,
+  "13": 63.2
+ },
+ "places": {
+  "village 1,000": {
+   "MW": 0.68,
+   "collectors_new": 2,
+   "field_km2": 13.0,
+   "panels_km2": 0.0756,
+   "field_over_panels": 172.1
+  },
+  "town 20,000": {
+   "MW": 13.6,
+   "collectors_new": 28,
+   "field_km2": 13.0,
+   "panels_km2": 1.5111,
+   "field_over_panels": 8.6
+  },
+  "city 172,000": {
+   "MW": 116.96,
+   "collectors_new": 236,
+   "field_km2": 13.0,
+   "panels_km2": 12.9956,
+   "field_over_panels": 1.0
+  }
+ },
+ "city_that_fits_break_even": 172059
+}

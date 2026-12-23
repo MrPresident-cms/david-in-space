@@ -19,12 +19,19 @@ def share(W,D=4.,R=RL,dead=()):
     dx=D/5*(4.6/(n_-1)); g=(np.arange(61)-30)/60*W; u=(np.arange(n_)-n_/2)*dx; A=np.exp(-2j*pi*np.outer(g,u)/(lam*R)); E=A@m@A.T
     return float((abs(E)**2).sum()*(W/60)**2*dx**4/(lam*R)**2/((m**2).sum()*dx**2))
 H('A. light from one collector'); Afilm=245.**2; sent=1361*Afilm*.95*.2*.9*.6*.97*.85/1e6; p('light sent by one collector, MW',sent); full=share(1026.); K=.78/full; p('perfect share on 1,026 m',full); p('all losses together (from the book, 78% lands)',K)
+# check of K: the 78% is the middle of 400,000 runs of the link team (research/solve/laserlink_calc.py), not a free choice. The parts: errors of the light wave 30 to 60 nm, shaking, optics
+rk=np.random.default_rng(5); kn,kj,ko=rk.uniform(30,60,N),rk.uniform(1,7,N)*4.848e-9,rk.uniform(.96,.99,N); Kp=lambda nm:np.exp(-(2*pi*nm*1e-9/lam)**2)*np.exp(-(kj/(lam/4*.45))**2)*ko
+p('  the same from its parts [5, 50, 95 of 100]',q(Kp(kn))); p('  share that lands if the correcting mirror fails (80 to 140 nm), %',q(100*full*Kp(rk.uniform(80,140,N))))
 rel=lambda W:K*share(W)
 # ------------------------------------------------------------------ day round of a relay: light comes from the Sun side, the ground is somewhere else each hour
 psi=np.linspace(0,2*pi,1441)[:-1]          # angle between the direction of the light source and the direction of the Earth, seen from the relay
-one=np.where(np.cos(psi)<0,abs(np.sin(psi/2)),0.); two=np.maximum(abs(np.sin(psi/2)),abs(np.cos(psi/2)))
+two=np.maximum(abs(np.sin(psi/2)),abs(np.cos(psi/2)))
 one=abs(np.sin(psi/2))                       # one face catches, the other sends; best turn is half way
 p('plate with one job on each face: light it still catches, mean of the day, %',float(one.mean()*100)); p('  and hours a day with less than half',float((one<.5).mean()*24)); p('plate with both jobs on both faces: mean / worst, %',[float(two.mean()*100),float(two.min()*100)])
+# a turned plate is also a narrower antenna in one direction, so its radio beam gets wider there. Seen for the plate with both jobs on both faces
+ga=lambda c:np.array([2*quad(lambda x:np.sinc(x)**2,0,v)[0] for v in np.atleast_1d(c)]); xs_=np.linspace(.6,1,81)
+for z_,nm_ in((1.,'full field'),(.5,'field of half the width')): cut_=two*np.interp(two,xs_,ga(xs_*z_))/ga(z_)[0]; p(f'  with the narrower antenna counted, {nm_}: mean / worst, %',[float(cut_.mean()*100),float(cut_.min()*100)])
+p('  middle of the radio beam, mean of the day against the best hour, %',float((two**2).mean()*100))
 # ground field
 f0=5.8e9; lr=c0/f0; lat=math.radians(35); Rs=math.sqrt(AG**2+RE**2-2*AG*RE*math.cos(lat)); el=math.degrees(math.asin((AG*math.cos(lat)-RE)/Rs)); p('distance relay to the field at 35 degrees north, km',Rs/1e3); p('height of the relay over the horizon there, degrees',el)
 def cap(w,D): return (2*quad(lambda x:np.sinc(x)**2,0,D*w/2/(lr*Rs),limit=300)[0])**2

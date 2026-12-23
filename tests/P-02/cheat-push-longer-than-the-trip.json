@@ -1,0 +1,12 @@
+{
+  "name": "test",
+  "idea": "5,000 days of push in a trip of 20 days",
+  "where_do_the_numbers_come_from": "found by an outside AI review (Grok), 23 December 2026",
+  "dry_kg": 14300,
+  "argon_kg": 600,
+  "arrival_day": 20,
+  "days_of_push": 5000,
+  "exhaust_speed_m_s": 21500,
+  "power_kW": 10,
+  "engine_efficiency": 0.5
+}

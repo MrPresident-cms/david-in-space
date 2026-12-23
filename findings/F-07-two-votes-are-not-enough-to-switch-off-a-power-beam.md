@@ -9,7 +9,7 @@
 How many countries should be needed to stop a power beam?
 
 ## Earlier work
-This is known. Factories that switch off by a vote of sensors have the same problem: wrong stops, and faults that hit several sensors at once. There are handbooks for it. We only put countries in the place of sensors.
+This is known. Factories that switch off by a vote of sensors have the same problem: wrong stops, and faults that hit several sensors at once. There are handbooks for it. We only put countries in the place of sensors. We saw only the titles of both sources below. What we say about such factories is general knowledge, not taken from them.
 
 ## Result
 If any two countries can stop it, friends act together and stop it far too often. Three votes, or the safety authority alone, give far fewer wrong stops. The automatic safety stop stays separate and never waits for a vote.

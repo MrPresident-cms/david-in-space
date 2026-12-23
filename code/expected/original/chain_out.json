@@ -1,0 +1,205 @@
+{
+ "chain": [
+  {
+   "step": "film that really has cells",
+   "keeps": 0.925,
+   "MW_after": 52.906,
+   "MW_lost": 4.29
+  },
+  {
+   "step": "light to electricity in the film",
+   "keeps": 0.2,
+   "MW_after": 10.581,
+   "MW_lost": 42.325
+  },
+  {
+   "step": "light we dare to use (heat of the frame)",
+   "keeps": 0.85,
+   "MW_after": 8.994,
+   "MW_lost": 1.587
+  },
+  {
+   "step": "cables and power units",
+   "keeps": 0.9,
+   "MW_after": 8.095,
+   "MW_lost": 0.899
+  },
+  {
+   "step": "small lasers on the film",
+   "keeps": 0.6,
+   "MW_after": 4.857,
+   "MW_lost": 3.238
+  },
+  {
+   "step": "gathering 9,540 glass threads",
+   "keeps": 0.91,
+   "MW_after": 4.42,
+   "MW_lost": 0.437
+  },
+  {
+   "step": "glass fibres",
+   "keeps": 0.97,
+   "MW_after": 4.287,
+   "MW_lost": 0.133
+  },
+  {
+   "step": "the 19 lasers in the frame",
+   "keeps": 0.85,
+   "MW_after": 3.644,
+   "MW_lost": 0.643
+  },
+  {
+   "step": "light that lands on the relay",
+   "keeps": 0.75,
+   "MW_after": 2.733,
+   "MW_lost": 0.911
+  },
+  {
+   "step": "laser light to electricity on the relay",
+   "keeps": 0.5,
+   "MW_after": 1.367,
+   "MW_lost": 1.367
+  },
+  {
+   "step": "electricity to microwaves",
+   "keeps": 0.6,
+   "MW_after": 0.82,
+   "MW_lost": 0.547
+  },
+  {
+   "step": "way down and edge of the field",
+   "keeps": 0.82,
+   "MW_after": 0.672,
+   "MW_lost": 0.148
+  },
+  {
+   "step": "ground field to grid",
+   "keeps": 0.74,
+   "MW_after": 0.498,
+   "MW_lost": 0.175
+  }
+ ],
+ "to_grid_MW": 0.498,
+ "share_of_sunlight_pct": 0.87,
+ "model_gives_MW": 0.4975,
+ "frame_heat_MW": 0.643,
+ "gain_pct_if_a_step_gets_one_tenth_better": {
+  "the 19 lasers in the frame": 29.4,
+  "cooling of the frame": 10.0,
+  "light that lands on the relay": 10.0,
+  "laser light to electricity on the relay": 10.0,
+  "electricity to microwaves": 10.0,
+  "way down and edge of the field": 10.0,
+  "ground field to grid": 10.0,
+  "film that really has cells": 0.0,
+  "light to electricity in the film": 0.0,
+  "cables and power units": 0.0,
+  "small lasers on the film": 0.0,
+  "gathering 9,540 glass threads": 0.0,
+  "glass fibres": 0.0
+ },
+ "solar_cells_20_to_30_pct": 0.0,
+ "solar_cells_perfect": 0.0,
+ "laser_85_to_87": 18.1,
+ "laser_85_to_8725": 20.8,
+ "laser_85_to_90": 24.6,
+ "laser_85_to_80": -29.4,
+ "both_cells_30_laser_90": 58.8,
+ "light_not_used_any_more_from_laser": 0.8725,
+ "random_chains_where_better_cells_helped_although_light_was_left": 0,
+ "years": {
+  "0": {
+   "film": 0.99,
+   "ground": 1.0,
+   "MW": 0.498
+  },
+  "1": {
+   "film": 0.941,
+   "ground": 1.0,
+   "MW": 0.498
+  },
+  "2": {
+   "film": 0.895,
+   "ground": 1.0,
+   "MW": 0.498
+  },
+  "3": {
+   "film": 0.851,
+   "ground": 1.0,
+   "MW": 0.498
+  },
+  "4": {
+   "film": 0.81,
+   "ground": 0.953,
+   "MW": 0.474
+  },
+  "5": {
+   "film": 0.77,
+   "ground": 0.906,
+   "MW": 0.451
+  },
+  "6": {
+   "film": 0.735,
+   "ground": 0.865,
+   "MW": 0.43
+  },
+  "7": {
+   "film": 0.701,
+   "ground": 0.825,
+   "MW": 0.411
+  },
+  "8": {
+   "film": 0.67,
+   "ground": 0.788,
+   "MW": 0.392
+  },
+  "9": {
+   "film": 0.639,
+   "ground": 0.752,
+   "MW": 0.374
+  },
+  "10": {
+   "film": 0.61,
+   "ground": 0.718,
+   "MW": 0.357
+  },
+  "11": {
+   "film": 0.584,
+   "ground": 0.687,
+   "MW": 0.342
+  },
+  "12": {
+   "film": 0.559,
+   "ground": 0.657,
+   "MW": 0.327
+  },
+  "13": {
+   "film": 0.535,
+   "ground": 0.629,
+   "MW": 0.313
+  },
+  "14": {
+   "film": 0.512,
+   "ground": 0.602,
+   "MW": 0.3
+  },
+  "15": {
+   "film": 0.49,
+   "ground": 0.576,
+   "MW": 0.287
+  }
+ },
+ "flat_until_year": 3.03,
+ "cells_of_today_flat_until": 1.14,
+ "cells_of_today_after_10": 0.306,
+ "energy_10y_against_no_ageing": 0.895,
+ "if_100pct_from_day_one_after_10": 0.61,
+ "january_july_sunlight_pct": [
+  3.4,
+  -3.3
+ ],
+ "rain_5_mm_h_loss_pct": 0.9,
+ "rain_25_mm_h_loss_pct": 11.3,
+ "rain_50_mm_h_loss_pct": 30.7,
+ "rain_100_mm_h_loss_pct": 67.4
+}

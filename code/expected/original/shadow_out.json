@@ -1,0 +1,160 @@
+{
+ "one point, relay over the equator": {
+  "note": "collectors all at the balance point",
+  "deepest_dip": 1.0,
+  "longest_total_dark_min": 74.0,
+  "total_dark_hours_year": 89.5,
+  "energy_lost_share": 0.0102,
+  "worst_day_missing_h": 1.23,
+  "days_with_loss": 94,
+  "days_total_dark": 94
+ },
+ "loop 100 thousand km to each side": {
+  "bunch_longest_dark_min": [
+   72.0,
+   74.0
+  ],
+  "bunch_dark_hours": [
+   80.3,
+   100.0
+  ],
+  "spread_deepest_dip": 1.0,
+  "spread_total_dark_min": 44.0,
+  "spread_energy_lost": 0.0102,
+  "spread_worst_day_missing_h": 1.21,
+  "spread_days": 112
+ },
+ "loop 200 thousand km to each side": {
+  "bunch_longest_dark_min": [
+   74.0,
+   74.0
+  ],
+  "bunch_dark_hours": [
+   72.9,
+   111.2
+  ],
+  "spread_deepest_dip": 1.0,
+  "spread_total_dark_min": 14.0,
+  "spread_energy_lost": 0.0102,
+  "spread_worst_day_missing_h": 1.18,
+  "spread_days": 129
+ },
+ "loop 300 thousand km to each side": {
+  "bunch_longest_dark_min": [
+   74.0,
+   74.0
+  ],
+  "bunch_dark_hours": [
+   66.3,
+   124.0
+  ],
+  "spread_deepest_dip": 0.708,
+  "spread_total_dark_min": 0.0,
+  "spread_energy_lost": 0.0102,
+  "spread_worst_day_missing_h": 1.12,
+  "spread_days": 146
+ },
+ "loop 400 thousand km to each side": {
+  "bunch_longest_dark_min": [
+   72.0,
+   74.0
+  ],
+  "bunch_dark_hours": [
+   60.6,
+   138.2
+  ],
+  "spread_deepest_dip": 0.583,
+  "spread_total_dark_min": 0.0,
+  "spread_energy_lost": 0.0103,
+  "spread_worst_day_missing_h": 1.04,
+  "spread_days": 162
+ },
+ "loop 500 thousand km to each side": {
+  "bunch_longest_dark_min": [
+   74.0,
+   74.0
+  ],
+  "bunch_dark_hours": [
+   55.8,
+   153.9
+  ],
+  "spread_deepest_dip": 0.5,
+  "spread_total_dark_min": 0.0,
+  "spread_energy_lost": 0.0103,
+  "spread_worst_day_missing_h": 0.93,
+  "spread_days": 178
+ },
+ "loop 667 thousand km to each side": {
+  "bunch_longest_dark_min": [
+   72.0,
+   74.0
+  ],
+  "bunch_dark_hours": [
+   49.8,
+   182.3
+  ],
+  "spread_deepest_dip": 0.417,
+  "spread_total_dark_min": 0.0,
+  "spread_energy_lost": 0.0103,
+  "spread_worst_day_missing_h": 0.68,
+  "spread_days": 204
+ },
+ "tilt 20 node 180": {
+  "point": {
+   "note": "",
+   "deepest_dip": 1.0,
+   "longest_total_dark_min": 72.0,
+   "total_dark_hours_year": 51.6,
+   "energy_lost_share": 0.0059,
+   "worst_day_missing_h": 1.23,
+   "days_with_loss": 52,
+   "days_total_dark": 52
+  },
+  "spread_666": {
+   "note": "",
+   "deepest_dip": 0.417,
+   "longest_total_dark_min": 0.0,
+   "total_dark_hours_year": 0.0,
+   "energy_lost_share": 0.0059,
+   "worst_day_missing_h": 0.5,
+   "days_with_loss": 152,
+   "days_total_dark": 0
+  }
+ },
+ "tilt 20 node 0": {
+  "point": {
+   "note": "",
+   "deepest_dip": 1.0,
+   "longest_total_dark_min": 74.0,
+   "total_dark_hours_year": 426.0,
+   "energy_lost_share": 0.0486,
+   "worst_day_missing_h": 1.23,
+   "days_with_loss": 365,
+   "days_total_dark": 365
+  },
+  "spread_666": {
+   "note": "",
+   "deepest_dip": 0.417,
+   "longest_total_dark_min": 0.0,
+   "total_dark_hours_year": 0.0,
+   "energy_lost_share": 0.0446,
+   "worst_day_missing_h": 1.13,
+   "days_with_loss": 365,
+   "days_total_dark": 0
+  }
+ },
+ "spread of 4, loop 666.7": 0.5,
+ "spread of 8, loop 666.7": 0.5,
+ "spread of 12, loop 666.7": 0.417,
+ "spread of 24, loop 666.7": 0.417,
+ "spread of 48, loop 666.7": 0.417,
+ "by hand": {
+  "earth_half_width_deg": 8.84,
+  "longest_min": 70.5,
+  "loop_half_width_deg": 24.0,
+  "wider_than_shadow_from_Ay_km": 233226,
+  "sun_fade_seconds": 128,
+  "one_collector_1km_relay_s": 0.33,
+  "air_layer_100km_s": 33
+ }
+}

@@ -18,3 +18,4 @@ The heaviest part is the cooling: 3.5 t. The next one is the small lasers and th
 - **You have an idea?** [Post it here](https://github.com/MrPresident-cms/david-in-space/issues/new?template=1-idea.yml&title=P-01%3A+). One sentence is enough. No code, no maths.
 - **You have numbers?** Copy [`solutions/P-01/example.json`](../solutions/P-01/example.json), give it your name, change the numbers and send it. GitHub checks it by itself and says “breaks physics”, “possible, but not there yet” or “reaches the goal”.
 - **Try it at home first:** `python3 check.py solutions/P-01/your-name.json`
+- **What the robot does not believe:** [the lowest numbers that it takes](ROBOT-JUDGE.md), and where each one comes from.

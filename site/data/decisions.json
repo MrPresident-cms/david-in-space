@@ -212,7 +212,7 @@
    "label": "Beam inhibit during Earth crossings",
    "from": null,
    "to": 0.975,
-   "why": "Transmission stops when Earth blocks or lies behind the relay. The logistics lead calculates 1.5 to 1.9%; 2.5% is the board's upper bound. With slewing, output becomes 496 GW. Recommended.",
+   "why": "Transmission stops when Earth blocks or lies behind the relay. The logistics lead calculates 1.5 to 1.9%; 2.5% is the upper bound of the AI review board. With slewing, output becomes 496 GW. Recommended.",
    "source": "board-systems.json",
    "status": "open"
   },

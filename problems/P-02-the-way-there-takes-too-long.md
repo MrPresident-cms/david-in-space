@@ -17,3 +17,4 @@ What if the Moon does the braking? What if sunlight on the film does it, without
 - **You have an idea?** [Post it here](https://github.com/MrPresident-cms/david-in-space/issues/new?template=1-idea.yml&title=P-02%3A+). One sentence is enough. No code, no maths.
 - **You have numbers?** Copy [`solutions/P-02/example.json`](../solutions/P-02/example.json), give it your name, change the numbers and send it. GitHub checks it by itself and says “breaks physics”, “possible, but not there yet” or “reaches the goal”.
 - **Try it at home first:** `python3 check.py solutions/P-02/your-name.json`
+- **What the robot does not believe:** [the lowest numbers that it takes](ROBOT-JUDGE.md), and where each one comes from.

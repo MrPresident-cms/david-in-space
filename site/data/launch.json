@@ -372,7 +372,7 @@
    "value": 38,
    "unit": "N m",
    "kind": "calculated",
-   "source": "Our review board for transport",
+   "source": "Our AI review board for transport",
    "url": null,
    "date": "2026-12-23",
    "note": "The board calculates 253 N m of available control torque and a passively stable attitude. Full deployment at 500 km would give 4,300 to 5,500 N m, beyond the control authority of the thrusters."
@@ -416,7 +416,7 @@
    "value": 350,
    "unit": "km",
    "kind": "calculated",
-   "source": "Our review board for transport",
+   "source": "Our AI review board for transport",
    "url": null,
    "date": "2026-12-23",
    "note": "Inclination 96.85 degrees; requires a coastal launch site with polar azimuths. The board calculates that a stowed collector that fails re-enters within about 0.6 to 4 years."
@@ -427,7 +427,7 @@
    "value": 18400,
    "unit": "m²",
    "kind": "calculated",
-   "source": "Our review board for transport",
+   "source": "Our AI review board for transport",
    "url": null,
    "date": "2026-12-23",
    "note": "3.8% of the membrane, in two opposed quadrants. It supplies the 3 MW of propulsion power. Full deployment takes place on station."
@@ -449,7 +449,7 @@
    "value": 61,
    "unit": "collisions/year",
    "kind": "calculated",
-   "source": "Our review board for transport; a second sum of ours gives 65",
+   "source": "Our AI review board for transport; a second sum of ours gives 65",
    "url": null,
    "date": "2026-12-23",
    "note": "For 18,400 m² of open membrane. Assumes 36,000 objects (cited from memory) distributed uniformly between 300 and 2,000 km; true density near 800 to 1,000 km is higher. Full deployment in low orbit would give about 1,600."
@@ -474,7 +474,7 @@
    "source": "Our own calculation",
    "url": null,
    "date": "2026-12-22",
-   "note": "Order-of-magnitude estimate: 2,000 t of propellant burned within the stratosphere per launch."
+   "note": "Order-of-magnitude estimate: 2,000 t of propellant burned within the stratosphere per launch, which makes 907 t of water. In our own launch simulation about 1,600 t burn between 15 and 70 km, which makes about 730 t, so this value is on the high side. Water from the engines above 70 km is not in it. The soot of 4.25 t a launch does not contradict this. The same fuel burns, but most soot burns up again in the hot exhaust lower down. Only 0.81 kg is left for each tonne of propellant (preprint, not peer reviewed). With the rule of that preprint our simulated flight gives 4.0 t."
   },
   {
    "id": "larson",
