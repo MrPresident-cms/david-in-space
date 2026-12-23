@@ -5,6 +5,7 @@ Here we keep every review from outside, with our answer to each point. Reviews b
 | Date | Who | Result |
 |---|---|---|
 | 23 December 2026 | [Grok, an AI made by xAI](2026-12-23-grok.md) | 6 right, 12 partly right, 2 wrong, of 20 |
+| 23 December 2026 | [Grok, second review](2026-12-23-grok-2.md), of our paper and of our answers | 6 right, 1 half right, of 7 |
 
 ## How to review us
 

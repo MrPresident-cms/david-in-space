@@ -39,6 +39,7 @@ export function design(input = {}) {
   const share = panel ? 1 : clamp(I.share, .02, 1);
   /* COOLING. Wings as long as full light needs, but not longer than the stack or the film allows */
   const most = max(1, min(c.n, floor((w / 2 - 2) / 1.25))), loss = L => c.strip ? 4 * 5 * L / max(lit, 1) : 0;
+  // The 9% (0.91) is lost where the threads are gathered, on the film, strip by strip (book/ch06.py). It heats the film and not the frame.
   const Qof = (L, sh) => el * .9 * .6 * .97 * .91 * .155 * (1 - loss(L)) * sh * 1e6;    // 9% lost while gathering the threads, 15.5% of the rest stays in the frame as heat (H)
   let n = 0, wing = 0, plate = null, hot = null, light120 = 1;
   if (laser) {
