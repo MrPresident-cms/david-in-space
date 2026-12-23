@@ -25,15 +25,16 @@ const THETA0 = 280.46062 * rad;
 export const earthAngle = t => THETA0 + OMEGA * t;
 
 export const NOISE = /* glsl */`
+uniform int ZERO;   // always 0. Windows does not know that, so it keeps the loops as loops. Written out in full they took it a minute on a first visit
 uvec3 pcg3(uvec3 v){ v=v*1664525u+1013904223u; v.x+=v.y*v.z; v.y+=v.z*v.x; v.z+=v.x*v.y; v^=v>>16u; v.x+=v.y*v.z; v.y+=v.z*v.x; v.z+=v.x*v.y; return v; }
 vec3 h33(ivec3 p){ return vec3(pcg3(uvec3(p)) >> 8u) * (1./16777215.); }
 float gnoise(vec3 x){ ivec3 i=ivec3(floor(x)); vec3 f=fract(x), u=f*f*f*(f*(f*6.-15.)+10.);
   #define G(a) dot(h33(i+ivec3 a)*2.-1., f-vec3 a)
   return 1.15*mix(mix(mix(G((0,0,0)),G((1,0,0)),u.x),mix(G((0,1,0)),G((1,1,0)),u.x),u.y),mix(mix(G((0,0,1)),G((1,0,1)),u.x),mix(G((0,1,1)),G((1,1,1)),u.x),u.y),u.z); }
-float fbm(vec3 p,int n){ float a=.5,s=0.; for(int i=0;i<n;i++){ s+=a*gnoise(p); p=p*2.03+vec3(17.3,9.1,4.7); a*=.5; } return s; }
+float fbm(vec3 p,int n){ float a=.5,s=0.; for(int i=0;i<n + ZERO;i++){ s+=a*gnoise(p); p=p*2.03+vec3(17.3,9.1,4.7); a*=.5; } return s; }
 // octaves fade out before they get smaller than a pixel. w = pixel size in noise units
-float fbmF(vec3 p,float w,int n){ float a=.5,s=0.; for(int i=0;i<n;i++){ float k=1.-smoothstep(.25,.6,w); if(k<=0.)break; s+=a*k*gnoise(p); p=p*2.03+vec3(17.3,9.1,4.7); w*=2.03; a*=.5; } return s; }
-float worley(vec3 x){ ivec3 i=ivec3(floor(x)); vec3 f=fract(x); float d=9.; for(int a=-1;a<=1;a++)for(int b=-1;b<=1;b++)for(int c=-1;c<=1;c++){ ivec3 g=ivec3(a,b,c); vec3 r=vec3(g)+h33(i+g)-f; d=min(d,dot(r,r)); } return sqrt(d); }
+float fbmF(vec3 p,float w,int n){ float a=.5,s=0.; for(int i=0;i<n + ZERO;i++){ float k=1.-smoothstep(.25,.6,w); if(k<=0.)break; s+=a*k*gnoise(p); p=p*2.03+vec3(17.3,9.1,4.7); w*=2.03; a*=.5; } return s; }
+float worley(vec3 x){ ivec3 i=ivec3(floor(x)); vec3 f=fract(x); float d=9.; for(int a=-1;a<=1 + ZERO;a++)for(int b=-1;b<=1 + ZERO;b++)for(int c=-1;c<=1 + ZERO;c++){ ivec3 g=ivec3(a,b,c); vec3 r=vec3(g)+h33(i+g)-f; d=min(d,dot(r,r)); } return sqrt(d); }
 `;
 
 export const ATMO = /* glsl */`
@@ -54,7 +55,7 @@ void scatter(vec3 o,vec3 d,float cc,float b,float s0,float s1,vec3 sun,out vec3 
   float mu=dot(d,sun), pR=.0596831*(1.+mu*mu), g=.80, pM=.1193662*(1.-g*g)/(2.+g*g)*(1.+mu*mu)/pow(1.+g*g-2.*g*mu,1.5);
   float sc=clamp(-b,s0,s1), A=sqrt(max(0.,sc-s0)), B=sqrt(max(0.,s1-sc)), n=float(STEPS); vec3 od=vec3(0.); S=vec3(0.);
   // samples bunch up where the ray is lowest
-  for(int i=0;i<STEPS;i++){ float u=(float(i)+.5)/n*(A+B)-A, ds=2.*abs(u)*(A+B)/n, s=sc+sign(u)*u*u, h=max(0.,hAt(cc,b,s));
+  for(int i=0;i<STEPS + ZERO;i++){ float u=(float(i)+.5)/n*(A+B)-A, ds=2.*abs(u)*(A+B)/n, s=sc+sign(u)*u*u, h=max(0.,hAt(cc,b,s));
     vec3 p=o+d*s; float c=dot(p,sun)/(RE+h), eR=exp(-h/HR), eM=exp(-h/HM), oz=max(0.,1.-abs(h-HO)/15000.);
     vec3 dod=(bR*eR+bMx*eM+bO/15000.*oz)*ds; vec3 Tv=exp(-(od+dod*.5)); od+=dod;
     vec3 Ts=sunT(h,c), ms=skyLight(c)*1.8;
@@ -112,7 +113,7 @@ float cloudMap(vec3 n,vec2 dx,vec2 dy,float px){ float c=cos(uCloudRot),s=sin(uC
 vec3 cloudLight(vec3 n,float k,float kSun,vec3 V){ float c=dot(n,uSun); vec3 E=sunT(HC,c); float rel=clamp(.45+3.4*(k-kSun)+.35*(k-.5),0.,1.);
   float lam=smoothstep(-.03,.10,c)*(.18+.82*pow(max(c,0.),.75)); float fw=pow(max(0.,dot(-V,uSun)),6.);   // thin edges glow toward the Sun
   return .92*E*lam*(.50+.62*rel)*(1.+.8*fw*(1.-k)) + .85*skyLight(c); }
-float occlude(vec3 g){ float sh=1.; for(int i=0;i<4;i++){ if(uOccB[i].w<=0.) continue; vec3 a=uOccA[i].xyz,ax=uOccB[i].xyz; float Ls=uOccA[i].w,r=uOccB[i].w; vec3 w=g-a;
+float occlude(vec3 g){ float sh=1.; for(int i=0;i<4 + ZERO;i++){ if(uOccB[i].w<=0.) continue; vec3 a=uOccA[i].xyz,ax=uOccB[i].xyz; float Ls=uOccA[i].w,r=uOccB[i].w; vec3 w=g-a;
     float bb=dot(uSunSite,ax),d1=dot(uSunSite,w),e=dot(ax,w),D=1.-bb*bb; float ta=clamp(D>1e-4?(e-bb*d1)/D:e,0.,Ls), ts=max(0.,bb*ta-d1);
     float dist=length(w+uSunSite*ts-ax*ta), pen=ts*.00465+.05; sh*=mix(1.,smoothstep(r-pen,r+pen,dist),step(1e-3,ts)); } return sh; }
 `;
@@ -150,7 +151,7 @@ vec3 siteGround(vec3 g,float px,out float sea,out float rough,out float e){
   float keep=1.-max(con,gravel); sea*=keep;
   return max(col,0.); }
 vec3 waves(vec2 p,float w){ // ripples from three noise bands, in metres
-  vec2 g=vec2(0.); float a=1.,l=38.; vec2 dir=vec2(1.,.45); for(int i=0;i<6;i++){ float k=1.-smoothstep(.2,.6,w/l); if(k<=0.)break; vec3 q=vec3((p-dir*uTime*sqrt(1.56*l)*.5)/l*vec2(1.,.55),uTime*.22+float(i)*7.); float e=.12;
+  vec2 g=vec2(0.); float a=1.,l=38.; vec2 dir=vec2(1.,.45); for(int i=0;i<6 + ZERO;i++){ float k=1.-smoothstep(.2,.6,w/l); if(k<=0.)break; vec3 q=vec3((p-dir*uTime*sqrt(1.56*l)*.5)/l*vec2(1.,.55),uTime*.22+float(i)*7.); float e=.12;
     float c=gnoise(q); g+=a*k*vec2(gnoise(q+vec3(e,0,0))-c,gnoise(q+vec3(0,e,0))-c)/e; l*=.46; a*=.92; dir=vec2(dir.x*.8-dir.y*.6,dir.x*.6+dir.y*.8); } return vec3(-g*.085,1.); }
 
 void main(){
@@ -220,9 +221,9 @@ vec3 at(float la,float lo){ la*=.01745329; lo*=.01745329; return vec3(cos(la)*co
 void main(){ float lo=(vUv.x-.5)*6.2831853, la=(vUv.y-.5)*3.14159265; vec3 p=vec3(cos(la)*cos(lo),cos(la)*sin(lo),sin(la)); float L=la*57.29578;
   // winding of the mid-latitude storms: turn the sample point about each storm centre, more the closer it is
   vec3 q=p; float eye=0., arm=0.;
-  for(int i=0;i<22;i++){ vec3 h=h33(ivec3(i,7,3)), h2=h33(ivec3(i,2,9)); float s=i<11?1.:-1., lat=s*(38.+24.*h.x); vec3 k=at(lat,h.y*360.); float d=acos(clamp(dot(p,k),-1.,1.)), R=.09+.13*h.z; float w=exp(-d*d/(R*R));
+  for(int i=0;i<22 + ZERO;i++){ vec3 h=h33(ivec3(i,7,3)), h2=h33(ivec3(i,2,9)); float s=i<11?1.:-1., lat=s*(38.+24.*h.x); vec3 k=at(lat,h.y*360.); float d=acos(clamp(dot(p,k),-1.,1.)), R=.09+.13*h.z; float w=exp(-d*d/(R*R));
     q=rot(q,k,-s*w*(2.6+2.2*h2.x)*(1.-.55*smoothstep(0.,R*.4,d))); arm+=w; }
-  for(int i=0;i<4;i++){ vec3 h=h33(ivec3(i,17,5)); float s=i<2?1.:-1.; vec3 k=at(s*(13.+8.*h.x),40.+h.y*280.); float d=acos(clamp(dot(p,k),-1.,1.)), R=.05+.03*h.z, w=exp(-d*d/(R*R)); q=rot(q,k,-s*w*5.); eye+=w*.55*smoothstep(.0,.006,d); }
+  for(int i=0;i<4 + ZERO;i++){ vec3 h=h33(ivec3(i,17,5)); float s=i<2?1.:-1.; vec3 k=at(s*(13.+8.*h.x),40.+h.y*280.); float d=acos(clamp(dot(p,k),-1.,1.)), R=.05+.03*h.z, w=exp(-d*d/(R*R)); q=rot(q,k,-s*w*5.); eye+=w*.55*smoothstep(.0,.006,d); }
   vec3 st=vec3(1.,1.,1.55); // bands run east-west
   vec3 w1=vec3(fbm(q*2.1*st+3.1,4),fbm(q*2.1*st+11.7,4),fbm(q*2.1*st+23.5,4)); vec3 u=q+w1*.34;
   vec3 w2=vec3(fbm(u*6.*st+5.,4),fbm(u*6.*st+15.,4),fbm(u*6.*st+27.,4)); vec3 v=u+w2*.05;
@@ -258,11 +259,12 @@ export function createEarth(THREE, { base = './img/', steps = 16, cloudSize = 40
   const ground = mk(GROUND); ground.name = 'earth-ground';
   const sky = mk(SKY, { transparent: true, depthWrite: false, blending: THREE.CustomBlending, blendSrc: THREE.OneFactor, blendDst: THREE.OneMinusSrcAlphaFactor }); sky.renderOrder = 50; sky.name = 'earth-sky';
 
-  let baked = false;
-  function prepare(renderer) {                 // draws the cloud map; runs by itself on the first frame if not called
-    if (baked) return; baked = true;
-    const sc = new THREE.Scene(), cam = new THREE.OrthographicCamera(-1, 1, 1, -1, 0, 1), q = new THREE.Mesh(new THREE.PlaneGeometry(2, 2), new THREE.ShaderMaterial({ vertexShader: 'varying vec2 vUv; void main(){ vUv=uv; gl_Position=vec4(position.xy,0.,1.); }', fragmentShader: CLOUD_BAKE, depthTest: false, depthWrite: false, toneMapped: false }));
-    q.frustumCulled = false; sc.add(q); const old = renderer.getRenderTarget(), ac = renderer.autoClear; renderer.autoClear = true; renderer.setRenderTarget(cloudRT); renderer.render(sc, cam); renderer.setRenderTarget(old); renderer.autoClear = ac; q.geometry.dispose(); q.material.dispose();
+  // The cloud map was painted once with the code above (CLOUD_BAKE) and is kept as a picture. Painting it on every visitor's computer took 13 seconds. If the picture is missing, it is painted after all.
+  let baked = false, map = null, there = null; waits.push(new Promise(ok => { map = loader.load(base + (cloudSize > 2048 ? 'clouds.webp' : 'clouds-small.webp'), () => { there = true; ok(true); }, undefined, () => { there = false; ok(true); }); map.colorSpace = THREE.NoColorSpace; map.generateMipmaps = false; map.minFilter = THREE.LinearFilter; }));
+  function prepare(renderer) {                 // runs by itself on the first frame if not called
+    if (baked || there === null) return; baked = true;
+    const sc = new THREE.Scene(), cam = new THREE.OrthographicCamera(-1, 1, 1, -1, 0, 1), q = new THREE.Mesh(new THREE.PlaneGeometry(2, 2), new THREE.ShaderMaterial({ vertexShader: 'varying vec2 vUv; void main(){ vUv=uv; gl_Position=vec4(position.xy,0.,1.); }', fragmentShader: there ? 'varying vec2 vUv; uniform sampler2D t; void main(){ gl_FragColor=vec4(texture2D(t,vUv).r,0.,0.,1.); }' : CLOUD_BAKE, uniforms: { t: { value: map } }, depthTest: false, depthWrite: false, toneMapped: false }));
+    q.frustumCulled = false; sc.add(q); const old = renderer.getRenderTarget(), ac = renderer.autoClear; renderer.autoClear = true; renderer.setRenderTarget(cloudRT); renderer.render(sc, cam); renderer.setRenderTarget(old); renderer.autoClear = ac; q.geometry.dispose(); q.material.dispose(); map.dispose();
   }
   ground.onBeforeRender = renderer => prepare(renderer);
 
@@ -312,7 +314,7 @@ uniform mat3 uToFixed; uniform vec3 uO,uSun,uEarth; uniform float uCC,uFar,uPix,
 ${NOISE}
 vec3 at(float la,float lo){ la*=.01745329; lo*=.01745329; return vec3(cos(la)*cos(lo),cos(la)*sin(lo),sin(la)); }
 // height in km and brightness change from one size class of craters
-vec2 craters(vec3 p,float f,float dens,float fresh){ vec3 x=p*f; ivec3 i=ivec3(floor(x)); vec3 fr=fract(x); vec2 o=vec2(0.); for(int a=-1;a<=1;a++)for(int b=-1;b<=1;b++)for(int c=-1;c<=1;c++){ ivec3 g=ivec3(a,b,c); vec3 h=h33(i+g), h2=h33(i+g+91); if(h2.x>dens) continue; vec3 r=vec3(g)+.2+.6*h-fr; float R=.14+.34*h2.y*h2.y, d=length(r)/R; if(d>2.6) continue;
+vec2 craters(vec3 p,float f,float dens,float fresh){ vec3 x=p*f; ivec3 i=ivec3(floor(x)); vec3 fr=fract(x); vec2 o=vec2(0.); for(int a=-1;a<=1 + ZERO;a++)for(int b=-1;b<=1 + ZERO;b++)for(int c=-1;c<=1 + ZERO;c++){ ivec3 g=ivec3(a,b,c); vec3 h=h33(i+g), h2=h33(i+g+91); if(h2.x>dens) continue; vec3 r=vec3(g)+.2+.6*h-fr; float R=.14+.34*h2.y*h2.y, d=length(r)/R; if(d>2.6) continue;
     float bowl=d<1.? mix(-.55,-1.,smoothstep(.8,.35,d))+1.35*smoothstep(.55,1.,d) : .8*exp(-(d-1.)*3.2); o.x+=bowl*R/f*(d<2.6?1.-smoothstep(2.,2.6,d):0.); float fr2=step(1.-fresh,h2.z); o.y+=fr2*exp(-d*1.1)*(.7+.9*gnoise(normalize(r+1e-4)*7.))*(1.-smoothstep(1.8,2.6,d)); } return o; }
 float maria(vec3 p){ vec3 q=p+.10*vec3(fbm(p*3.+1.,4),fbm(p*3.+9.,4),fbm(p*3.+17.,4))*2.; float m=-1.; // rough positions of the real seas, longitude 0 faces Earth
   #define S(la,lo,r) m=max(m,1.-length(q-at(la,lo))/(r));
@@ -323,7 +325,7 @@ void main(){ float fwd; vec3 dW=rayWorld(fwd), d=normalize(uToFixed*dW), o=uO; f
   float q=b*b-cc; if(q<0.) discard; q=sqrt(q); float s=uFar>.5?-q:cc/(-b+q); if(s<-off||(uFar<.5&&b>0.)) discard; float t=s+off; gl_FragDepth=0.; writeDepth(t,fwd);
   vec3 n=normalize(o+d*s); float nv=max(.03,-dot(n,d)), px=t*uPix/sqrt(nv)/RM; float mr=maria(n);
   vec2 k=vec2(0.); vec3 e1=normalize(cross(n,vec3(.31,.2,.93))), e2=cross(n,e1); float f=3.1; vec2 sl=vec2(0.); float dens=.30; float ry=0.;
-  for(int i=0;i<7;i++){ if(px*f>.35) break; float w=(1.-smoothstep(.12,.35,px*f))*(i<2?.55:.85), ep=max(.015/f,px*.7), dn=min(.8,dens*pow(1.32,float(i)))*(i<4?mix(1.,.12,mr):.7); vec2 h0=craters(n,f,dn,i<2?.10:.16); sl+=w*vec2(craters(n+e1*ep,f,dn,0.).x-h0.x,craters(n+e2*ep,f,dn,0.).x-h0.x)/ep; ry+=w*h0.y*(i<3?1.:.4); f*=2.35; }
+  for(int i=0;i<7 + ZERO;i++){ if(px*f>.35) break; float w=(1.-smoothstep(.12,.35,px*f))*(i<2?.55:.85), ep=max(.015/f,px*.7), dn=min(.8,dens*pow(1.32,float(i)))*(i<4?mix(1.,.12,mr):.7); vec2 h0=craters(n,f,dn,i<2?.10:.16); sl+=w*vec2(craters(n+e1*ep,f,dn,0.).x-h0.x,craters(n+e2*ep,f,dn,0.).x-h0.x)/ep; ry+=w*h0.y*(i<3?1.:.4); f*=2.35; }
   { float w=px*9.; vec3 q=n*9.; float r0=fbmF(q,w,7), ep=max(.004,px); sl+=.055*(1.-.8*mr)*vec2(fbmF(q+e1*ep*9.,w,7)-r0,fbmF(q+e2*ep*9.,w,7)-r0)/ep; }
   vec3 N=normalize(n-(e1*sl.x+e2*sl.y)*.55);
   float alb=mix(.150,.072,mr)*(1.+.35*fbmF(n*12.,px*12.,6))+.05*min(ry,1.2)+.075*rays(n,at(-43.3,-11.2),.75)+.05*rays(n,at(9.6,-20.1),.32)+.045*rays(n,at(8.1,-38.),.22);

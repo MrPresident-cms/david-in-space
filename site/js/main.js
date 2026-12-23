@@ -180,14 +180,16 @@ async function rehearse(name, root) {
     try { renderer.setRenderTarget(dark); renderer.clear(); renderer.render(scene, eye); } catch (e) { console.warn(name, e); }
     renderer.setRenderTarget(old); if (!at) root.removeFromParent(); for (const [p, v] of up) p.visible = v; some.forEach((o, k) => { o.layers.disable(5); o.frustumCulled = cull[k]; }); }
 }
+// The Earth and the Moon have the longest programs. They go to the graphics driver while the Sun is still being painted.
+let early = null; const ahead = () => early ??= import('./earth.js').then(m => { const e = m.createEarth(THREE, { base: './img/', cloudSize: quality ? 4096 : 2048 }), moon = m.createMoon?.(THREE), done = MANUAL ? null : Promise.all([compiled(e.object3D), moon && compiled(moon.object3D)]); return { e, moon, done }; });
 const MAKE = {
   async sun() {
-    if (MANUAL) return; while (!W.sun.paint(quality)) { LD?.at('sun', 0.9 * (W.sun.state.progress || 0)); await piece('sun'); } await compiled(W.sun.object3D);
+    if (MANUAL) return; const first = compiled(W.sun.ahead(quality, [['euv304', false], ['white', false], ['euv304', true]])); ahead(); while (!W.sun.paint(quality)) { LD?.at('sun', 0.9 * (W.sun.state.progress || 0)); await piece('sun'); } await first; await compiled(W.sun.object3D);
     const o = { sunGain: 1, coronaGain: 1, wind: 1, loops: 1, photons: 0 }; ctx.exposure = 1; for (const [mode, cutaway] of [['euv304', 0], ['white', 0], ['euv304', 1]]) { await piece('sun'); W.sun.update(ctx, { ...o, mode, cutaway }); await compiled(W.sun.object3D); if (mode === 'euv304' && !cutaway) made.add('sun'); }
   },
   async basic() { for (const o of [W.gravity, W.template, W.beams, W.balance, W.swarm]) await rehearse('basic', o.object3D); for (const o of [W.template.orbit, W.swarm.stream]) await rehearse('basic', o); },
-  async earth() { const m = await import('./earth.js'); await piece('earth'); const e = m.createEarth(THREE, { base: './img/', cloudSize: quality ? 4096 : 2048 }); const moon = m.createMoon?.(THREE); while (nearHold.children.length) e.object3D.add(nearHold.children[0]);
-    if (!MANUAL) { await Promise.race([e.ready, nap(20000)]); await piece('earth'); e.prepare(renderer); await rehearse('earth', e.object3D); if (moon) await rehearse('earth', moon.object3D); } W.earth = e; scene.add(e.object3D); if (moon) { W.moon = moon; scene.add(moon.object3D); } },
+  async earth() { const { e, moon, done } = await ahead(); await piece('earth'); while (nearHold.children.length) e.object3D.add(nearHold.children[0]);
+    if (!MANUAL) { await Promise.race([e.ready, nap(20000)]); await done; await piece('earth'); e.prepare(renderer); await rehearse('earth', e.object3D); if (moon) await rehearse('earth', moon.object3D); } W.earth = e; scene.add(e.object3D); if (moon) { W.moon = moon; scene.add(moon.object3D); } },
   async craft() {
     const m = await import('./craft.js'), near = await import('./craft-near.js'), q = { quality }, rest = () => piece('craft'); await rest();
     const craft = new THREE.Group(), leaf = near.createNearLeaf(); craft.add(leaf.object3D); await rest(); let steward, figure, rig;

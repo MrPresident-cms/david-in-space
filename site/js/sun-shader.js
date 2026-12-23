@@ -26,6 +26,7 @@ export const FRAG = `precision highp float; precision highp int; precision highp
 #define PHI 1.61803398875
 #define MM (1.0/695.7)
 varying vec2 vNdc;
+uniform int ZERO;            // always 0, see earth.js: keeps the loops short to translate
 uniform vec4 uProj;          // x scale, y scale, x offset, y offset from the projection matrix
 uniform vec3 uC;             // camera seen from the Sun's centre, in camera axes (right, up, forward)
 uniform mat3 uM;             // camera axes to solar axes
@@ -57,7 +58,7 @@ Near nearest(vec3 p, float n, float soft){
   mat2 B = mat2(TAU*madfrac(F0 + 1.0, PHI - 1.0) - TAU*(PHI - 1.0), -2.0*F0/n, TAU*madfrac(F1 + 1.0, PHI - 1.0) - TAU*(PHI - 1.0), -2.0*F1/n);
   vec2 c = floor(inverse(B)*vec2(phi, z - (1.0 - 1.0/n)));
   vec3 d = vec3(9.0); float d4 = 9.0; Near r; r.id = vec3(-1.0); r.a = r.b = r.c = p;
-  for (int s = 0; s < 16; s++){ vec2 uv = vec2(float(s & 3) - 1.0, float(s >> 2) - 1.0);
+  for (int s = 0; s < 16 + ZERO; s++){ vec2 uv = vec2(float(s & 3) - 1.0, float(s >> 2) - 1.0);
     float zz = dot(vec2(B[0].y, B[1].y), uv + c) + (1.0 - 1.0/n); zz = clamp(zz, -1.0, 1.0)*2.0 - zz;
     float i = clamp(floor(n*0.5 - zz*n*0.5), 0.0, n - 1.0); if (i == r.id.x || i == r.id.y || i == r.id.z) continue;
     vec3 q = fib(i, n); float l = length(q - p);
@@ -122,7 +123,7 @@ vec3 corFrame(vec3 d){ return rotZ(d, uCorRot); }
 float holeMask(vec3 d){  // 1 inside a coronal hole
   vec3 q = corFrame(d); float lo = textureLod(tCube, q, 1.0).r; float pole = smoothstep(0.80, 0.93, abs(q.z) + 0.22*(lo - 0.5));
   float ext = smoothstep(0.66, 0.80, lo)*smoothstep(0.30, 0.75, abs(q.z + 0.25)); return clamp(pole + ext, 0.0, 1.0); }
-float activity(vec3 d){ float s = 0.0; for (int i = 0; i < NREG; i++){ float a = 1.0 - dot(d, uRegC[i].xyz); s += uRegC[i].w*uRegX[i].w*exp(-a*95.0/(0.6 + uRegX[i].w*0.6)); } return s; }
+float activity(vec3 d){ float s = 0.0; for (int i = 0; i < NREG + ZERO; i++){ float a = 1.0 - dot(d, uRegC[i].xyz); s += uRegC[i].w*uRegX[i].w*exp(-a*95.0/(0.6 + uRegX[i].w*0.6)); } return s; }
 
 // streamer belt, polar plumes: electron density relative to its average
 float streamers(vec3 d, float r){
@@ -141,7 +142,7 @@ float streamers(vec3 d, float r){
 vec3 whiteCorona(vec3 pc, float h, float tca, vec3 dir){
   float K = 1.425*pow(h, -7.0) + 2.565*pow(h, -17.0) + 0.2*pow(h, -3.0), Fc = 0.0532*pow(h, -2.5);
   float a0 = atan(-tca, h), num = 0.0, den = 0.0; const float A = 1.15; vec3 u = pc/h;
-  for (int i = 0; i < CSTEPS; i++){ float a = (float(i) + 0.5)/float(CSTEPS)*2.0*A - A, ca = cos(a), sa = sin(a), r = h/ca;
+  for (int i = 0; i < CSTEPS + ZERO; i++){ float a = (float(i) + 0.5)/float(CSTEPS)*2.0*A - A, ca = cos(a), sa = sin(a), r = h/ca;
     float n = 2.99*pow(r, -16.0) + 1.55*pow(r, -6.0) + 0.036*pow(r, -2.0), W = 0.5*(1.0 - sqrt(max(0.0, 1.0 - 1.0/(r*r))));
     float w = n*W*(1.0 + sa*sa)*h/(ca*ca); den += w; float vis = smoothstep(a0 - 0.06, a0 + 0.06, a);
     if (vis > 1e-3) num += vis*w*streamers(uM*(u*ca + dir*sa), r); }
@@ -152,7 +153,7 @@ vec3 whiteCorona(vec3 pc, float h, float tca, vec3 dir){
 // light from the 1 to 2 million K corona along the ray, for the EUV pictures. t0..t1 measured from the closest point
 float euvCorona(vec3 pc, float h2, vec3 dir, float t0, float t1){
   float s = 0.0, dt = (t1 - t0)/float(ESTEPS); if (dt <= 0.0) return 0.0;
-  for (int i = 0; i < ESTEPS; i++){ float t = t0 + (float(i) + 0.5)*dt, r = sqrt(h2 + t*t), z = max(r - 1.0, 0.0); if (z > 0.75) continue;
+  for (int i = 0; i < ESTEPS + ZERO; i++){ float t = t0 + (float(i) + 0.5)*dt, r = sqrt(h2 + t*t), z = max(r - 1.0, 0.0); if (z > 0.75) continue;
     vec3 d = uM*((pc + dir*t)/r), q = corFrame(d); float act = activity(d);
     vec4 c = textureLod(tCube, q, 0.0); float F = pow(r, -0.8); vec3 f = normalize(vec3(q.xy*F, q.z)); vec4 cf = textureLod(tCube, f, 0.0);
     #if MODE == 2
@@ -169,7 +170,7 @@ float euvCorona(vec3 pc, float h2, vec3 dir, float t0, float t1){
 // the pixel; it depends only on the position angle, so a jet stays one jet along its whole height.
 float spicules(vec3 foot, float z, float px, vec3 along, vec3 axis, float tall){
   float s = 0.0, lod = log2(max(1.0, px*2.899*2.0*1024.0));
-  for (int k = 0; k < SPIC; k++){ float fk = float(k), H = tall*(0.55 + 0.30*fk);
+  for (int k = 0; k < SPIC + ZERO; k++){ float fk = float(k), H = tall*(0.55 + 0.30*fk);
     vec3 f0 = normalize(foot + (fk - 0.5*float(SPIC - 1))*0.021*axis); float lean = 0.9*(hashf(fk + 2.0) - 0.5) + 1.3*(textureLod(tCube, rotZ(f0, uGenA.x + fk), 0.0).g - 0.5);
     vec3 q = rotZ(normalize(f0 + along*lean*(z + 25.0*z*z)), uGenA.x), T, B; Near p = nearest(q, 190.0, 0.03); frame(p.a, p.id.x + fk*31.0, T, B);
     vec2 uv = vec2(dot(q, T), dot(q, B))*2.899*(1.35 + 0.35*fk); float a = textureLod(tChromo, uv + 0.13*fk, lod).a, b = textureLod(tChromo, uv*0.27 + 0.5, lod).a, c = textureLod(tChromo, uv*0.5, lod + 1.0).g;
@@ -191,7 +192,7 @@ vec3 inside(float r, float ang0){
   float g = 1.0;
   if (r > 0.700){ // convection: large slow cells deep down, small ones near the top, size follows depth
     float dep = max(1.0 - r, 0.0012), lv = -log2(dep/0.30)*0.9, l0 = floor(lv), f = smoothstep(0.0, 1.0, lv - l0), hot = 0.0, sink = 0.0;
-    for (int k = 0; k < 2; k++){ float L = l0 + float(k), s = exp2(L/0.9), w = k == 0 ? 1.0 - f : f; vec2 p = vec2(ang0*s*4.2 + L*37.0, dep*s*5.5 + L*11.0);
+    for (int k = 0; k < 2 + ZERO; k++){ float L = l0 + float(k), s = exp2(L/0.9), w = k == 0 ? 1.0 - f : f; vec2 p = vec2(ang0*s*4.2 + L*37.0, dep*s*5.5 + L*11.0);
       vec2 wr = vec2(vf(p*0.9 + vec2(0.0, t*0.03)), vf(p*0.9 + vec2(9.2, -t*0.035))) - 0.5, wr2 = vec2(vf(p*1.7 + wr*3.0 + 3.7), vf(p*1.7 + wr*3.0 + vec2(8.1, t*0.05))) - 0.5;
       float up = vf(p*vec2(1.0, 0.55) + wr*2.6 + wr2*1.1 + vec2(0.0, t*0.05)); hot += w*up;
       float ln = 1.0 - abs(2.0*vf(p*vec2(1.3, 0.34) + wr*1.5 + vec2(40.0, -t*0.06)) - 1.0)*3.4; sink += w*clamp(ln, 0.0, 1.0)*smoothstep(0.0, 0.25, dep*s); }
@@ -218,7 +219,7 @@ vec3 surface(vec3 nc, vec3 n, vec3 dx, vec3 dy, vec3 dir, float mu, float px){
   float shear = (14.713 - 2.396*sl*sl - 1.787*sl*sl*sl*sl - uRefRate)*PI/180.0;
   // active regions
   float cover = 0.0, spotT = 0.0, plage = 0.0, fade = 0.0, fib = 0.5, moss = 0.0;
-  for (int i = 0; i < NREG; i++){ vec4 rc = uRegC[i]; if (rc.w <= 0.0 || dot(n, rc.xyz) < 0.955) continue; float sz = uRegX[i].w, v = uRegY[i].w, k7 = 695.7/sz;
+  for (int i = 0; i < NREG + ZERO; i++){ vec4 rc = uRegC[i]; if (rc.w <= 0.0 || dot(n, rc.xyz) < 0.955) continue; float sz = uRegX[i].w, v = uRegY[i].w, k7 = 695.7/sz;
     vec2 L = vec2(dot(n, uRegX[i].xyz), dot(n, uRegY[i].xyz))*k7, gx = vec2(dot(dx, uRegX[i].xyz), dot(dx, uRegY[i].xyz))*k7, gy = vec2(dot(dy, uRegX[i].xyz), dot(dy, uRegY[i].xyz))*k7;
     if (max(abs(L.x), abs(L.y)) < 150.0){ vec4 f = textureGrad(tField, vec3(L/300.0 + 0.5, v), gx/300.0, gy/300.0); float e = f.b*rc.w; plage += f.g*e; moss += f.a*e; fib = mix(fib, f.r, e); fade = max(fade, e); }
     if (abs(L.x) < 60.0 && abs(L.y) < 30.0){ vec2 g0 = vec2(1.0/120.0, 1.0/60.0), uv = L*g0 + 0.5, s;

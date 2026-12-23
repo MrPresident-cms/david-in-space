@@ -149,6 +149,8 @@ export function createSun(THREE, renderer) {
 
   const state = { progress: 0, slowed: false, regions, modeLabel: MODE_LABEL.white, clocks: S };
   return { object3D, update, layers, uniforms, state, axes: AX, targets: () => tex?.targets ?? [], paint, draw,
+    /** The pictures of the Sun that are needed first, as things to translate ahead of time. */
+    ahead: (q, list) => { const g = new THREE.Group(); for (const [mode, cut] of list) { const m = new THREE.Mesh(tri, material(MODES.indexOf(mode), q, cut)); m.frustumCulled = false; g.add(m); } return g; },
     /** Compile a mode ahead of time to avoid a pause when switching. */
     prewarm(mode, quality = 1, camera) { const keep = pass.material; pass.material = material(MODES.indexOf(mode), quality, false); const s = new THREE.Scene(); s.add(new THREE.Mesh(tri, pass.material)); renderer.compile(s, camera || new THREE.PerspectiveCamera()); pass.material = keep; },
     /** Repaint the textures, for use after a lost WebGL context. */
