@@ -446,7 +446,7 @@
    "item": "All documents describe one programme",
    "recommendation": "Accept",
    "status": "adopted",
-   "note": "programme.json is generated from model.js."
+   "note": "One model now feeds all pages of the first plan."
   },
   {
    "board": "systems",

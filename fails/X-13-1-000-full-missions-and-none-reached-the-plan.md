@@ -6,4 +6,4 @@
 
 **What you can skip.** Test the whole chain, not only the parts. Every part passed alone.
 
-**Now.** With the fixes about one in three comes close to the plan.
+**Now.** With the fixes about one in three comes close to the plan, if the collector has the weight we planned. As drawn it is heavier.

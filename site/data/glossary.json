@@ -631,7 +631,7 @@
    "discipline": "Spacecraft systems",
    "definition": "Steady temperature at which radiated power, exported power and absorbed power balance.",
    "usedFor": "Two-sided flat-plate estimate for the collector film.",
-   "source": "Project calculation, sim/js/model.js",
+   "source": "Our own calculation",
    "url": null,
    "sourceRead": false
   },
@@ -642,7 +642,7 @@
    "discipline": "Spacecraft systems",
    "definition": "Compressive stress in a thin, static, self-supporting spherical shell under the Sun's gravity: density times gravitational parameter over twice the radius.",
    "usedFor": "Demonstrates that a rigid Dyson sphere is not feasible.",
-   "source": "Project calculation, sim/js/model.js",
+   "source": "Our own calculation",
    "url": null,
    "sourceRead": false
   },
@@ -887,7 +887,7 @@
    "discipline": "Spacecraft systems",
    "definition": "Robotic spacecraft that inspects, repairs and replaces units on collectors. It carries manipulators, tools and spare units, and has no crew accommodation.",
    "usedFor": "Repairs at the balance point, watched from control rooms on Earth.",
-   "source": "Project definition, HARDWARE.md",
+   "source": "Our own words",
    "url": null,
    "sourceRead": true
   },
@@ -896,7 +896,7 @@
    "discipline": "Programme and safety",
    "definition": "Human figure 1.75 m tall, shown beside hardware to convey size. The same figure represents a control-room operator on Earth, never a crew member.",
    "usedFor": "Size comparison beside spacecraft, and operator in the Earth control room view.",
-   "source": "Project definition, HARDWARE.md",
+   "source": "Our own words",
    "url": null,
    "sourceRead": true
   },
@@ -913,7 +913,7 @@
    "term": "Leaf",
    "discipline": "Words on this site",
    "definition": "Our name for one collector: a film of 245 by 245 m with a hub in the middle.",
-   "usedFor": "As big as eight football pitches, 12.3 t without argon.",
+   "usedFor": "As big as eight football pitches, 12.3 t without argon as drawn. Our newest sum says that it must be smaller or lighter.",
    "source": "Our own words",
    "url": null,
    "sourceRead": false
@@ -949,7 +949,7 @@
    "term": "Balance point (L1)",
    "discipline": "Words on this site",
    "definition": "A place 1.5 million km from Earth towards the Sun. A spacecraft there goes round the Sun together with the Earth. It is like the top of a hill: without small pushes a craft slowly rolls away.",
-   "usedFor": "The working place of our first collectors. With the push of sunlight on the film it moves to about 1.59 million km.",
+   "usedFor": "The working place of our first collectors. With the push of sunlight on the film it moves to about 1.56 million km.",
    "source": "Calculated, design book page 12.6",
    "url": null,
    "sourceRead": false
@@ -1084,7 +1084,7 @@
    "term": "Relay",
    "discipline": "Words on this site",
    "definition": "A station near Earth that catches the laser light and sends the power down as microwaves.",
-   "usedFor": "The first 24 collectors need one. It is not designed yet.",
+   "usedFor": "The first 24 collectors need one. It has a first concept: nine panels, 735 m wide in all.",
    "source": "Our own words",
    "url": null,
    "sourceRead": false
@@ -1111,7 +1111,7 @@
    "term": "Steward",
    "discipline": "Words on this site",
    "definition": "Our repair robot.",
-   "usedFor": "Two for the first 24 collectors.",
+   "usedFor": "The first 24 collectors should do without it. Later groups may need it.",
    "source": "Our own words",
    "url": null,
    "sourceRead": false
@@ -1120,7 +1120,7 @@
    "term": "Watt, kW, MW, GW",
    "discipline": "Words on this site",
    "definition": "A watt measures power, how fast energy flows. 1 kW is 1,000 watts, about half a kettle. 1 MW is 1,000 kW. 1 GW is 1,000 MW, like a large power plant.",
-   "usedFor": "One collector gives about 0.9 MW to the grid when new.",
+   "usedFor": "One collector gives about 0.8 to 0.9 MW to the grid when new.",
    "source": "Our own words",
    "url": null,
    "sourceRead": false

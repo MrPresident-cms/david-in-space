@@ -171,7 +171,7 @@
    "value": 45.7,
    "unit": "million tonnes (Mt) a year",
    "kind": "calculated",
-   "source": "Calculation, test/launch/checks.py",
+   "source": "Our own calculation",
    "url": null,
    "date": "2026-12-22",
    "note": "About 67 billion m³ of gas, or roughly 1.6% of world natural gas production of about 4,100 billion m³ (cited from memory, unverified)."
@@ -182,7 +182,7 @@
    "value": 164,
    "unit": "million tonnes (Mt) a year",
    "kind": "calculated",
-   "source": "Calculation, test/launch/checks.py",
+   "source": "Our own calculation",
    "url": null,
    "date": "2026-12-22",
    "note": "Oxidiser-to-fuel mass ratio 3.6. Cryogenic air separation and liquefaction require about 82 TWh a year at an assumed 500 kWh/t."
@@ -193,7 +193,7 @@
    "value": 1.11,
    "unit": "million tonnes (Mt) a year",
    "kind": "calculated",
-   "source": "Calculation, test/launch/checks_v3.py",
+   "source": "Our own calculation",
    "url": null,
    "date": "2026-12-23",
    "note": "At 31.4 t for each collector. The air processed for this oxygen contains about 9 Mt of argon, so recovery of about 12% meets the demand."
@@ -204,7 +204,7 @@
    "value": 85.6,
    "unit": "million tonnes (Mt) a year",
    "kind": "calculated",
-   "source": "Calculation, test/launch/checks.py",
+   "source": "Our own calculation",
    "url": null,
    "date": "2026-12-22",
    "note": "About 126 billion m³ of gas, or roughly 3% of world natural gas production of about 4,100 billion m³ (cited from memory, unverified)."
@@ -215,7 +215,7 @@
    "value": 308,
    "unit": "million tonnes (Mt) a year",
    "kind": "calculated",
-   "source": "Calculation, test/launch/checks.py",
+   "source": "Our own calculation",
    "url": null,
    "date": "2026-12-22",
    "note": "Oxidiser-to-fuel mass ratio 3.6. Cryogenic air separation and liquefaction require about 154 TWh a year at an assumed 500 kWh/t."
@@ -226,7 +226,7 @@
    "value": 2.07,
    "unit": "million tonnes (Mt) a year",
    "kind": "calculated",
-   "source": "Calculation, test/launch/checks_v3.py",
+   "source": "Our own calculation",
    "url": null,
    "date": "2026-12-23",
    "note": "At 31.4 t for each collector. The air processed for this oxygen contains about 17 Mt of argon, so recovery of about 12% meets the demand."
@@ -273,7 +273,7 @@
    "source": "NASA",
    "url": null,
    "date": null,
-   "note": "Unverified: cited from memory, source not accessed in this study. Verify before publication. Derived from the HERMeS development thruster. Xenon propellant; flight units ordered in single figures."
+   "note": "Unverified: cited from memory, source not accessed in this study. Derived from the HERMeS development thruster. Xenon propellant; flight units ordered in single figures."
   },
   {
    "id": "starlinkThruster",
@@ -292,7 +292,7 @@
    "value": 1.06,
    "unit": "million/year",
    "kind": "calculated",
-   "source": "Calculation, test/launch/checks_v3.py",
+   "source": "Our own calculation",
    "url": null,
    "date": "2026-12-23",
    "note": "30 thrusters per collector, equivalent to 106 GW of installed thruster input power a year. The deferred option of 150 units of 20 kW would require 5.28 million a year."
@@ -303,7 +303,7 @@
    "value": 6984,
    "unit": "m/s",
    "kind": "calculated",
-   "source": "Calculation, test/launch/checks_v3.py",
+   "source": "Our own calculation",
    "url": null,
    "date": "2026-12-23",
    "note": "About 60 days of continuous tangential thrust at 122 N, consuming 26 t of argon at a specific impulse of 2,500 s. Eclipse seasons add time."
@@ -317,7 +317,7 @@
    ],
    "unit": "m/s",
    "kind": "calculated",
-   "source": "Calculation, test/launch/checks_v3.py",
+   "source": "Our own calculation",
    "url": null,
    "date": "2026-12-23",
    "note": "910 to 1,140 m/s for a 180-day transfer."
@@ -328,7 +328,7 @@
    "value": 8534,
    "unit": "m/s",
    "kind": "calculated",
-   "source": "Calculation, test/launch/checks_v3.py; station-keeping from research/science.json",
+   "source": "Our own calculation",
    "url": null,
    "date": "2026-12-23",
    "note": "Spiral 6,984 m/s, phasing 444 m/s and station-keeping 1,106 m/s. The allocation is 8,720 m/s, which leaves a margin of about 190 m/s, or 2%. The 10-degree station requires 8,487 m/s."
@@ -339,7 +339,7 @@
    "value": 461,
    "unit": "m/s per year",
    "kind": "calculated",
-   "source": "Calculation, test/launch/checks.py",
+   "source": "Our own calculation",
    "url": null,
    "date": "2026-12-22",
    "note": "Uncontrolled, the separation grows from 2 to 9 degrees in one year. This position is outside the selected arc."
@@ -350,7 +350,7 @@
    "value": 74,
    "unit": "m/s per year",
    "kind": "calculated",
-   "source": "Calculation, test/launch/checks.py",
+   "source": "Our own calculation",
    "url": null,
    "date": "2026-12-22",
    "note": "29 m/s a year at 8 degrees and 18 m/s a year at 10 degrees. Solar radiation pressure adds to these values."
@@ -361,7 +361,7 @@
    "value": 74,
    "unit": "m/s per year",
    "kind": "calculated",
-   "source": "15-year integration, research/science.json",
+   "source": "Our own calculation over 15 years",
    "url": null,
    "date": "2026-12-23",
    "note": "Includes Earth’s gravitational perturbation and solar radiation pressure at a tilt of 45 degrees, with the optical power link off. With the link on, the requirement is 11 m/s a year."
@@ -372,7 +372,7 @@
    "value": 38,
    "unit": "N m",
    "kind": "calculated",
-   "source": "Transport board, research/board-transport.json",
+   "source": "Our review board for transport",
    "url": null,
    "date": "2026-12-23",
    "note": "The board calculates 253 N m of available control torque and a passively stable attitude. Full deployment at 500 km would give 4,300 to 5,500 N m, beyond the control authority of the thrusters."
@@ -383,7 +383,7 @@
    "value": 11,
    "unit": "N",
    "kind": "calculated",
-   "source": "Calculation, test/launch/checks_v3.py",
+   "source": "Our own calculation",
    "url": null,
    "date": "2026-12-23",
    "note": "For 18,400 m². Range 4 to 30 N, for assumed atmospheric densities. Without thrust, the orbit would decay by 50 km in roughly 1 to 10 days, so thrust must begin within one day of release."
@@ -394,7 +394,7 @@
    "value": 0.8,
    "unit": "N",
    "kind": "calculated",
-   "source": "Calculation, test/launch/checks_v3.py",
+   "source": "Our own calculation",
    "url": null,
    "date": "2026-12-23",
    "note": "Range 0.2 to 2 N, against 122 N of thrust. This is the attitude used during the spiral."
@@ -405,7 +405,7 @@
    "value": 34,
    "unit": "t",
    "kind": "calculated",
-   "source": "Calculation, test/launch/checks_v3.py",
+   "source": "Our own calculation",
    "url": null,
    "date": "2026-12-23",
    "note": "Relative to a 275 km orbit at minimum launch inclination. Assumes 250 t injected mass and a specific impulse of 370 s."
@@ -416,7 +416,7 @@
    "value": 350,
    "unit": "km",
    "kind": "calculated",
-   "source": "Transport board, research/board-transport.json",
+   "source": "Our review board for transport",
    "url": null,
    "date": "2026-12-23",
    "note": "Inclination 96.85 degrees; requires a coastal launch site with polar azimuths. The board calculates that a stowed collector that fails re-enters within about 0.6 to 4 years."
@@ -427,7 +427,7 @@
    "value": 18400,
    "unit": "m²",
    "kind": "calculated",
-   "source": "Transport board, research/board-transport.json",
+   "source": "Our review board for transport",
    "url": null,
    "date": "2026-12-23",
    "note": "3.8% of the membrane, in two opposed quadrants. It supplies the 3 MW of propulsion power. Full deployment takes place on station."
@@ -438,7 +438,7 @@
    "value": 32,
    "unit": "days",
    "kind": "calculated",
-   "source": "Calculation, test/launch/checks_v3.py",
+   "source": "Our own calculation",
    "url": null,
    "date": "2026-12-23",
    "note": "Displacement damage degrades photovoltaics during this transit. Only the open 3.8% of the membrane is directly exposed; its area includes an assumed 25% allowance for power loss."
@@ -449,7 +449,7 @@
    "value": 61,
    "unit": "collisions/year",
    "kind": "calculated",
-   "source": "Transport board, research/board-transport.json; recalculated at 65 in test/launch/checks_v3.py",
+   "source": "Our review board for transport; a second sum of ours gives 65",
    "url": null,
    "date": "2026-12-23",
    "note": "For 18,400 m² of open membrane. Assumes 36,000 objects (cited from memory) distributed uniformly between 300 and 2,000 km; true density near 800 to 1,000 km is higher. Full deployment in low orbit would give about 1,600."
@@ -460,7 +460,7 @@
    "value": 1.0,
    "unit": "Mt/year",
    "kind": "calculated",
-   "source": "Calculation, test/launch/checks.py",
+   "source": "Our own calculation",
    "url": null,
    "date": "2026-12-22",
    "note": "Assumes a re-entry mass of 150 t and a nitric oxide yield of 17.5% of that mass, a Space Shuttle rule of thumb cited from memory. 2.0 Mt at 75,000 launches."
@@ -471,7 +471,7 @@
    "value": 68,
    "unit": "Mt/year",
    "kind": "calculated",
-   "source": "Calculation, test/launch/checks.py",
+   "source": "Our own calculation",
    "url": null,
    "date": "2026-12-22",
    "note": "Order-of-magnitude estimate: 2,000 t of propellant burned within the stratosphere per launch."
@@ -485,7 +485,7 @@
    "source": "Larson and others, Earth’s Future, 2017",
    "url": "https://doi.org/10.1002/2016EF000399",
    "date": "2017",
-   "note": "Unverified: cited from memory. We tried to open the source on 23 December 2026 and could not. Verify before publication. Hydrogen-fuelled vehicles deploying space-based solar power. Recalled results: more than 2% loss at polar latitudes and about 10% more stratospheric water vapour."
+   "note": "Unverified: cited from memory. We tried to open the source on 23 December 2026 and could not. Hydrogen-fuelled vehicles deploying space-based solar power. Recalled results: more than 2% loss at polar latitudes and about 10% more stratospheric water vapour."
   },
   {
    "id": "revell",
@@ -504,7 +504,7 @@
    "value": 0.07,
    "unit": "g/kg",
    "kind": "calculated",
-   "source": "Calculation, test/launch/checks.py",
+   "source": "Our own calculation",
    "url": null,
    "date": "2026-12-22",
    "note": "At 40,000 launches a year; 0.04 g/kg at 75,000. The 10,000 t threshold is a modelled climate case cited from memory. High-altitude black carbon emission from methane–oxygen engines is poorly characterised."
@@ -515,7 +515,7 @@
    "value": 37,
    "unit": "kt/year",
    "kind": "calculated",
-   "source": "Calculation, test/launch/checks_v3.py",
+   "source": "Our own calculation",
    "url": null,
    "date": "2026-12-23",
    "note": "At 40,000 launches a year. The membrane and booms contain little aluminium, but photovoltaic metals would also be deposited in the upper atmosphere."

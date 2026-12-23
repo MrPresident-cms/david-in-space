@@ -1,6 +1,10 @@
 {
  "items": [
   {
+   "title": "The sunlight near the Earth beats our beam",
+   "text": "The relay near the Earth stands in sunlight that is 6 to 10 times stronger than the laser light of the first 24 collectors. So the same film near the Earth would give more power. This is the biggest doubt about the plan. We have not decided yet what to do."
+  },
+  {
    "title": "No rocket is ready today",
    "text": "Two collectors together need a rocket that lifts 45 to 70 t. The first flight carries only one. We found no rocket for it that is ready today. New Glenn exploded in May 2026 and badly damaged its only launch pad. The larger rocket is not built. Starship has no wide door, as far as we found."
   },
@@ -18,15 +22,15 @@
   },
   {
    "title": "It is not the cheapest power for Earth",
-   "text": "The first 24 collectors give about 21 MW and need a field of 13 km² on the ground. Solar panels on the same field would give more and cost much less. We do it to learn how to build large things in space. In our first plan the same solar film in a desert would even have given about 3.8 times more electricity."
+   "text": "The first 24 collectors give about 19 to 21 MW and need a field of 13 km² on the ground. Solar panels on the same field would give more and cost much less. We do it to learn how to build large things in space. In our first plan the same solar film in a desert would even have given about 3.8 times more electricity."
   },
   {
    "title": "The trip is only a first sum",
-   "text": "In our sum the collector needs about four months to its place. The sum leaves out the pull of the Sun and the Moon and the shadow of the Earth. The argon to stay there for ten years and to leave at the end is not in the weight table yet."
+   "text": "In our sum the collector needs about four months to its place. If the whole craft must turn to point its engines, it takes one and a half to two and a half months longer. The sum leaves out the pull of the Sun and the Moon and the shadow of the Earth. The argon to stay there for ten years and to leave at the end is not in the weight table yet."
   },
   {
-   "title": "The weight may grow",
-   "text": "The new collector weighs 205 g for each m², without argon. NASA’s 2024 design is about 2.6 times heavier for each m². The structure is already about 1.0 t over its budget. Our reserve of 20% must pay for that."
+   "title": "It is too heavy",
+   "text": "The new collector weighs 205 g for each m², without argon. NASA’s 2024 design is about 2.6 times heavier for each m². Our newest sums for cooling, glass and pipes are 2.0 to 3.4 t more than our reserve of 20% can hold. So the film must shrink from 245 m to about 203 m, or the cooling must get much lighter."
   },
   {
    "title": "Hardware wears out",

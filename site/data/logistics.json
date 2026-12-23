@@ -16,7 +16,7 @@
   },
   {
    "q": "Where should all this energy be stored?",
-   "a": "Mostly nowhere: Arc One is in continuous sunlight, so power is used as it arrives. A small reserve belongs on the ground beside each receiving site. About 70 minutes of storage, 0.65 TWh in total, covers the periods when Earth blocks the beam."
+   "a": "Mostly nowhere: The arc is in continuous sunlight, so power is used as it arrives. A small reserve belongs on the ground beside each receiving site. About 70 minutes of storage, 0.65 TWh in total, covers the periods when Earth blocks the beam."
   },
   {
    "q": "Should the energy be parked on the Moon?",
@@ -93,7 +93,7 @@
    "distanceKm": 378022,
    "apertureKm": 10.84,
    "rectennaKm": 38.09,
-   "pros": "Dynamically favourable, uncrowded and rarely shadowed. Earth and Arc One stay in view.",
+   "pros": "Dynamically favourable, uncrowded and rarely shadowed. Earth and the arc stay in view.",
    "cons": "At lunar distance the aperture must be 10.8 km for the same receiving site. A site at 35 degrees latitude sees the relay above 10 degrees for about 10.6 hours a day.",
    "verdict": "Rejected for relays; keep for storage of materials",
    "note": "The points follow and lead the Moon by 60 degrees. A large construction yard could use them in a later phase. Station-keeping was not calculated here.",
@@ -122,7 +122,7 @@
    "kind": "calculated"
   },
   {
-   "name": "Direct from Arc One to the ground",
+   "name": "Direct from the arc to the ground",
    "distanceKm": 20870840,
    "apertureKm": 598.3,
    "rectennaKm": 2103,
@@ -136,7 +136,7 @@
  "siteChoice": {
   "now": "Inclined geosynchronous corridor: 1,250 relays in two rings of 625, inclined 20 degrees, eccentricity 0.01, nodes on opposite sides. The first few relays may test in coordinated geostationary positions.",
   "later": "Near-side lunar power bases on the eastern and western limbs, built mainly from lunar material and transmitting microwaves directly. The corridor relays remain for continuous supply, with replacements made from lunar material.",
-  "why": "Geostationary orbit has physical space, but not enough control positions for 1,250 relays. The corridor keeps the short link and avoids that conflict. Later, lunar generation removes the laser stage: about 27 W per square metre of panel reaches the grid, against 10.5 W from Arc One."
+  "why": "Geostationary orbit has physical space, but not enough control positions for 1,250 relays. The corridor keeps the short link and avoids that conflict. Later, lunar generation removes the laser stage: about 27 W per square metre of panel reaches the grid, against 10.5 W from the arc."
  },
  "storage": [
   {
@@ -215,7 +215,7 @@
  "storagePlan": [
   {
    "title": "No storage for night or season",
-   "text": "Arc One is lit continuously, so its supply has no night. This is its main technical advantage over ground solar, which needs about 17 GWh of batteries per gigawatt of near-constant supply in Muscat (Ember).",
+   "text": "The arc is lit continuously, so its supply has no night. This is its main technical advantage over ground solar, which needs about 17 GWh of batteries per gigawatt of near-constant supply in Muscat (Ember).",
    "kind": "sourced + calculated"
   },
   {
@@ -288,7 +288,7 @@
   {
    "name": "Cable or space elevator",
    "verdict": "Not feasible with present materials",
-   "why": "Arc One moves relative to a rotating Earth, so no cable can join them. A cable from geostationary orbit needs 48 MJ/kg of specific strength. Good carbon fibre offers about 3.5 (recalled), which implies a taper ratio near one million.",
+   "why": "The arc moves relative to a rotating Earth, so no cable can join them. A cable from geostationary orbit needs 48 MJ/kg of specific strength. Good carbon fibre offers about 3.5 (recalled), which implies a taper ratio near one million.",
    "kind": "calculated + unverified"
   }
  ],
@@ -377,7 +377,7 @@
    "value": 264900,
    "unit": "km",
    "kind": "calculated",
-   "source": "test/logistics/logistics.mjs",
+   "source": "Our own calculation",
    "url": null
   },
   {
@@ -385,7 +385,7 @@
    "value": 212,
    "unit": "km (0.29 degrees)",
    "kind": "calculated",
-   "source": "test/logistics/logistics.mjs",
+   "source": "Our own calculation",
    "url": null
   },
   {
@@ -457,7 +457,7 @@
    "value": "158 / 186",
    "unit": "°C",
    "kind": "calculated",
-   "source": "test/logistics/logistics.mjs",
+   "source": "Our own calculation",
    "url": null
   },
   {
@@ -465,7 +465,7 @@
    "value": "510 to 680",
    "unit": "m/s a year",
    "kind": "calculated",
-   "source": "test/logistics/orbits.py",
+   "source": "Our own calculation",
    "url": null
   },
   {
@@ -473,7 +473,7 @@
    "value": "eccentricity 0.06; about 7 degrees in longitude",
    "unit": "",
    "kind": "calculated",
-   "source": "test/logistics/orbits.py",
+   "source": "Our own calculation",
    "url": null
   },
   {
@@ -481,7 +481,7 @@
    "value": "91 / 70",
    "unit": "days a year",
    "kind": "calculated",
-   "source": "test/logistics/orbits.py",
+   "source": "Our own calculation",
    "url": null
   },
   {
@@ -489,7 +489,7 @@
    "value": "1.9 / 1.5",
    "unit": "%",
    "kind": "calculated",
-   "source": "test/logistics/orbits.py",
+   "source": "Our own calculation",
    "url": null
   },
   {
@@ -537,7 +537,7 @@
    "value": "6 GW + 17 GWh",
    "unit": "",
    "kind": "sourced",
-   "source": "Ember, 2025, as recorded in research/power.json",
+   "source": "Ember, 2025",
    "url": "https://ember-energy.org/latest-insights/solar-electricity-every-hour-of-every-day-is-here-and-it-changes-everything/"
   },
   {
@@ -545,7 +545,7 @@
    "value": 15850,
    "unit": "MWh",
    "kind": "calculated",
-   "source": "1,141 t at 50 MJ/kg (test/logistics/logistics.mjs)",
+   "source": "1,141 t at 50 MJ/kg",
    "url": null
   },
   {
@@ -569,7 +569,7 @@
    "value": 10,
    "unit": "W/m², whole body",
    "kind": "sourced",
-   "source": "ICNIRP 2020, as recorded in research/power.json",
+   "source": "ICNIRP 2020",
    "url": "https://www.icnirp.org/cms/upload/publications/ICNIRPrfgdl2020.pdf"
   },
   {
@@ -577,7 +577,7 @@
    "value": "4,100 to 5,400",
    "unit": "t a year",
    "kind": "calculated",
-   "source": "test/logistics/logistics.mjs",
+   "source": "Our own calculation",
    "url": null
   }
  ],
@@ -587,7 +587,7 @@
   "Ground land area: increase by about 11% at 35 degrees latitude and 19% at 45 degrees for the inclined corridor, or select sites closer to the equator.",
   "Ground storage: add 654 GWh (523 MWh per site), about US$58 billion for racks at 2026 prices, to cost and materials. materials.json excludes storage.",
   "Output: apply a beam-blocking loss of about 1.5% (corridor) or 1.9% (geostationary); neither is in the efficiency chain. The review board’s 2.5% remains a safe upper bound.",
-  "Laser pressure on a relay is four times sunlight pressure. It cancels only if the leading and trailing arcs deliver equal power, so Arc One must be filled evenly on both sides.",
+  "Laser pressure on a relay is four times sunlight pressure. It cancels only if the leading and trailing arcs deliver equal power, so the arc must be filled evenly on both sides.",
   "policy.json quotes about 1,600 relays at 166 km spacing. The current figure is 1,250; spacing is 424 km within each of two rings.",
   "Beam scheduling: inhibit a relay beam whenever a satellite, including those in the geostationary ring, would pass through it. Beam intensity at the relay is about 710 W/m².",
   "Orbit control is estimated from one-year open-loop integration. A closed-loop, multi-year study with real relay attitude is required before the corridor is baselined."

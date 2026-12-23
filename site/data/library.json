@@ -350,7 +350,7 @@
   },
   {
    "title": "Where this design departs from it",
-   "text": "It launches every collector from Earth, whereas large-scale studies rely on off-Earth material. It adds an laser link over 1.5 million km that no work in this library has demonstrated; at its assumed efficiencies the link passes one fifth of the power. Its collector weighs about 0.20 kg for each m2, dry. That is about 2.6 times lighter than NASA's flat reference design."
+   "text": "It launches every collector from Earth, whereas large-scale studies rely on off-Earth material. It adds a laser link over 1.5 million km that no work in this library has demonstrated; at its assumed efficiencies the link passes one fifth of the power. Its collector weighs about 0.20 kg for each m2, dry. That is about 2.6 times lighter than NASA's flat reference design."
   },
   {
    "title": "What nobody has solved",
@@ -486,9 +486,9 @@
   ]
  },
  "notes": [
-  "Corrections were checked against model.js as modified 2026-12-23 00:00 UTC.",
-  "access values beyond 'full text' and 'abstract': 'record only' (Glaser 1968) and 'contents page' (Freitas and Merkle 2004).",
-  "NASA OTPS mass: the text extraction also returned 1,000 t for the planar design; 10,000 t (executive summary) was used because it is the value consistent with the reported 3,960 launches.",
-  "'Full text' means the open paper was consulted through an extraction tool, in part for the longest documents, not read line by line."
+  "Some works were read in full, others only as a summary. Each row says which.",
+  "For two works we saw even less: only the library record of Glaser (1968), and the list of contents of Freitas and Merkle (2004).",
+  "NASA’s study gives 10,000 t for its flat design. We use this number because it fits the 3,960 launches in the same study.",
+  "“Full text” means that an AI read the open paper, the longest ones only in part, and not line by line."
  ]
 }

@@ -180,7 +180,7 @@
   },
   {
    "id": "X-02",
-   "title": "Two collectors of 700 m",
+   "title": "A collector of 700 m",
    "tried": "One film of 700 m on one rocket.",
    "why": "It is too heavy, its booms do not fit, and it is slow to turn.",
    "skip": "A smaller craft that fits in one launch beats a large one that must be joined in space.",
@@ -206,7 +206,7 @@
    "id": "X-05",
    "title": "Still too heavy",
    "tried": "A collector of 245 m with 14.7 t.",
-   "why": "Honest weights for cooling, glass and pipes add 3.9 to 4.9 t. It is 2.0 to 3.4 t too heavy.",
+   "why": "Honest weights for cooling, glass and pipes add 4.5 to 5.9 t. The reserve holds 2.45 t. So it is 2.0 to 3.4 t too heavy.",
    "skip": "Weigh the pipes and the cooling first. They grow the most.",
    "now": "Open. The film must shrink to about 203 m, or the cooling must get lighter."
   },
@@ -278,7 +278,7 @@
    "id": "X-15",
    "title": "Light from far away for the grid",
    "tried": "24 collectors at 1.5 million km that send light to a relay near the Earth.",
-   "why": "The relay already stands in sunlight that is about 9 times stronger than all their beams. Panels near the Earth give more power for the same film.",
+   "why": "The relay already stands in sunlight that is 6 to 10 times stronger than all their beams. Panels near the Earth give more power for the same film.",
    "skip": "Before you plan a long road for power, look at what the end of the road already has.",
    "now": "Open. See “Are we on the right road?”."
   },
@@ -288,7 +288,7 @@
    "tried": "The collector as drawn, with random bad luck.",
    "why": "About three of four flights are lost, most of them because the argon boils away before the last stop.",
    "skip": "Test the whole chain, not only the parts. Every part passed alone.",
-   "now": "With the fixes about one in three comes close to the plan."
+   "now": "With the fixes about one in three comes close to the plan, if the collector has the weight we planned. As drawn it is heavier."
   }
  ],
  "tasks": [
@@ -322,7 +322,7 @@
    "items": [
     [
      "The roll that rolls down a board",
-     "Five rescue blankets, card tubes, a small scale and a board, about €40. It shows how much a rolled film sticks, see F-09 and problem P-05. Nothing hot, no chemicals."
+     "Five rescue blankets, card tubes, a small scale and a board, about €40. It shows how much a rolled film sticks, see F-09. Nothing hot, no chemicals."
     ]
    ]
   },
@@ -335,7 +335,7 @@
     ],
     [
      "A film in a roll",
-     "Leave coated film in a tight roll for four months and measure how much it sticks. Nobody could tell us this number, and it ends about 8 of 100 flights."
+     "Leave coated film in a tight roll for four months and measure how much it sticks. Nobody could tell us this number, and as drawn it ends about 5 of 100 flights."
     ],
     [
      "A rolled boom",

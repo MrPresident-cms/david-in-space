@@ -1,4 +1,4 @@
-# X-02. Two collectors of 700 m
+# X-02. A collector of 700 m
 
 **What we tried.** One film of 700 m on one rocket.
 

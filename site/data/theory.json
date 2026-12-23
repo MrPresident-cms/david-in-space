@@ -98,7 +98,7 @@
    "check": "Closed form 12.41°, exact root 12.51°, full planar solution 12.49°. A 15-year integration with Earth's eccentric orbit, Venus and Jupiter gives 12.54° to 12.57°. Ten parameter sets agree with the exact root within 0.08° (0.8%). Period: 24.02 years from eigenvalues, 24.01 from integration, 23.6 from the closed form. Station-keeping agrees with the earlier integrations within 0.3 m/s a year from 4 to 10 degrees.",
    "numbers": [
     {
-     "label": "Balance angle, new collector",
+     "label": "Balance angle, collector of 700 m without ageing",
      "value": 12.5,
      "unit": "degrees"
     },
@@ -123,7 +123,7 @@
      "unit": "MW (84% of 40.3 MW)"
     },
     {
-     "label": "Age at which this occurs, median decay",
+     "label": "Age at which this occurs. A later sum with another ageing curve gave 3.7 years",
      "value": 3.3,
      "unit": "years"
     },
@@ -200,13 +200,13 @@
      "authors": "Project science section",
      "year": 2026,
      "url": null,
-     "relation": "research/science.json already reported 12.5 degrees numerically. The closed form, stability and disappearance with ageing are added here."
+     "relation": "An earlier sum of ours already gave 12.5 degrees. The closed form, stability and disappearance with ageing are added here."
     }
    ],
    "novelty": "The ingredients are standard. In 4 searches, no earlier statement was found of a balance set by power-beam recoil, of its independence from distance, or of its disappearance with ageing. Specialist databases were not searched, so priority is not claimed.",
    "limits": [
     "The net force is a small difference between two larger ones. A 1 percentage point error in reflectivity shifts the angle by 1.3 to 2 degrees.",
-    "A mirror-like reflection share of 15% removes the balance entirely.",
+    "If too much of the reflected light is mirror-like, there is no balance. Here we first wrote 15%. A later and finer sum gives 17%.",
     "Pointing at a tilt of 45 degrees requires steering 51 degrees off the rear normal. Smaller tilts move the balance inwards but need steering beyond 56 degrees at 10 degrees.",
     "Membrane wrinkling, attitude error and link outages are excluded. With the link off no balance exists near Earth.",
     "The ageing curve rests on an assumed perovskite requirement, not on flight data."
@@ -399,7 +399,7 @@
     "marker": [
      40.3,
      12.5,
-     "New collector: 40.3 MW, 12.5 degrees"
+     "700 m collector when new: 12.5 degrees"
     ]
    }
   },

@@ -115,7 +115,7 @@ function go(i, instant) {
   cutting++; for (const k in glide) { S[k] = glide[k].b; delete glide[k]; }
   const A = cam.look.slice(), Bf = world[sc.focus], d0 = V.len(V.sub(cam.pos, cam.look)), dir0 = V.norm(V.sub(cam.pos, cam.look));
   const anchor = from ? world[from.focus]() : A, rel = V.sub(A, anchor);
-  from?.leave?.(world); cur = sc; drag.az = drag.el = 0; Object.assign(S, { wind: 0, loops: 0, photons: 0, cutaway: 0 }); sc.enter?.(world); if (world.scrolling) S.launchPlay = S.deployPlay = false;
+  from?.leave?.(world); if (from?.flight !== sc.flight) flightWas = null; cur = sc; drag.az = drag.el = 0; Object.assign(S, { wind: 0, loops: 0, photons: 0, cutaway: 0 }); sc.enter?.(world); if (world.scrolling) S.launchPlay = S.deployPlay = false;
   const narrow = innerWidth < 760 ? 1.6 : innerWidth < 1100 ? 1.35 : 1;
   const w1 = sc.dist * (sc.fixed ? 1 : sc.wide && innerWidth < innerHeight * 0.8 ? sc.wide : narrow); cam.min = sc.min; cam.max = sc.max;
   const U = V.len(V.sub(Bf(), A)), path = zoomPath(U, d0, w1);
@@ -188,7 +188,7 @@ async function load() {
   await step('launch', async () => { const m = await import('./launch.js'); W.launch = m.createLaunchAsync ? await m.createLaunchAsync(THREE, { earth: W.earth }) : m.createLaunch(THREE, { earth: W.earth }); scene.add(W.launch.object3D); });
   tour = await initShowcase(world, { go: goId, scenes: () => scenes, openPlan, closeIntro, openIntro, openSimple: w => openSimple(w).catch(console.error) }).catch(e => { console.error(e); return null; });
   scenes.forEach(s => s.ready?.(world)); if (!window.__manual) await warmUp().catch(e => { console.error(e); resize(); if (!cur) go(0, true); }); if (cur) ui.show(cur, scenes.indexOf(cur));
-  stage(1, 'Ready'); booting = false; step0 = { ...nowAt(), n: 0 }; write('replaceState', step0); { const see = new MutationObserver(keep); for (const id of ['intro', 'plan', 'story']) see.observe($(id), { attributes: true, attributeFilter: ['hidden'] }); } last = performance.now(); document.body.classList.remove('booting'); window.__boot?.({ done: true }); setTimeout(() => boot.classList.add('gone'), reduced ? 0 : 420); setTimeout(() => { window.__boot?.({ stop: true }); window.__bootEnd?.(); boot.remove(); }, 2600);
+  stage(1, 'Ready'); booting = false; step0 = { ...nowAt(), n: 0 }; write('replaceState', step0); { const see = new MutationObserver(keep); addEventListener('arc-view', keep); for (const id of ['intro', 'plan', 'story']) see.observe($(id), { attributes: true, attributeFilter: ['hidden'] }); } last = performance.now(); document.body.classList.remove('booting'); window.__boot?.({ done: true }); setTimeout(() => boot.classList.add('gone'), reduced ? 0 : 420); setTimeout(() => { window.__boot?.({ stop: true }); window.__bootEnd?.(); boot.remove(); }, 2600);
 }
 
 const ctx = { cam: cam.pos, camera, t: 0, dt: 0, now: 0, rdt: 0, width: 1, height: 1, quality, reduced };
@@ -308,30 +308,30 @@ canvas.addEventListener('keydown', e => { const k = e.key; if (k === 'ArrowLeft'
 $('fold').onclick = () => { const f = $('card').classList.toggle('folded'); $('fold').textContent = f ? 'Show panel' : 'Hide panel'; $('fold').setAttribute('aria-expanded', !f); }; $('title').onclick = () => { if (innerWidth <= 760) $('fold').click(); };
 addEventListener('resize', () => scenes.length && resize());
 // ---------- the Back button of the browser: start page, places, research file and films each have their own step ----------
-// A step is { n, place, plan, story }. place is null on the start page and 'tour' in the presentation. If a frame blocks the history, everything else still works.
+// A step is { n, place, plan, story, view }. place is null on the start page and 'tour' in the presentation. If a frame blocks the history, everything else still works.
 let step0 = null, popping = false, coming = 0;
-const nowAt = () => ({ place: !intro.hidden ? null : tour?.on ? 'tour' : wanted, plan: !$('plan').hidden, story: !$('story').hidden }), same = (a, b) => !!a && !!b && a.place === b.place && !a.plan === !b.plan && !a.story === !b.story;
+const nowAt = () => ({ place: !intro.hidden ? null : tour?.on ? 'tour' : wanted, plan: !$('plan').hidden, story: !$('story').hidden, view: views().some(v => v.isOpen) }), views = () => [...globalThis.__arcViews ?? []], same = (a, b) => !!a && !!b && a.place === b.place && !a.plan === !b.plan && !a.story === !b.story && !a.view === !b.view;
 const hashOf = a => '#' + (a.place === null ? 'introduction' : a.place === 'tour' ? 'introduction' : a.place), write = (how, a) => { try { history[how](a, '', hashOf(a)); } catch {} };
 function keep() { if (booting || !step0 || popping || coming) return; coming = 1; queueMicrotask(() => { coming = 0; const a = nowAt(), b = step0; if (popping || same(a, b)) return;
-  const shut = a.place === b.place && (a.plan < b.plan || a.story < b.story) && !(a.plan > b.plan || a.story > b.story) || b.place === 'tour' && a.place === null;
+  const shut = a.place === b.place && (a.plan < b.plan || a.story < b.story || !a.view && b.view) && !(a.plan > b.plan || a.story > b.story || a.view && !b.view) || b.place === 'tour' && a.place === null;
   if (shut && b.n > 0) { step0 = { ...a, n: b.n - 1 }; popping = true; setTimeout(settle, 700); try { history.back(); } catch { settle(); } return; }     // closed with its own button: go back one step, so that no empty steps stay behind
   if (shut) { step0 = { ...a, n: b.n }; write('replaceState', step0); return; }
   if (!same(history.state, b)) write('replaceState', b); step0 = { ...a, n: b.n + 1 }; write('pushState', step0); }); }
 function settle() { if (!popping) return; popping = false; const a = nowAt(); step0 = { ...a, n: history.state?.n ?? step0.n }; if (!same(history.state, a)) write('replaceState', step0); }
 addEventListener('popstate', e => { if (booting || !step0) return; if (popping) return settle(); let t = e.state; if (!t || !('place' in t)) { const h = location.hash.slice(1); t = h === 'introduction' || !h ? { place: null } : scenes.some(s => s.id === h) ? { place: h } : h === 'simple' ? { ...nowAt(), story: true } : null; if (!t) return; }
-  popping = true; if (!t.story && story) $('story').querySelector('[data-a=close]')?.click(); if (!t.plan && !$('plan').hidden) $('closePlan').click();
+  popping = true; if (!t.view) views().forEach(v => v.isOpen && v.close()); if (!t.story) asked = 0; if (!t.story && story) $('story').querySelector('[data-a=close]')?.click(); if (!t.plan && !$('plan').hidden) $('closePlan').click();
   if (t.place === null || t.place === 'tour') { if (tour?.on) tour.stop(); else if (intro.hidden) openIntro(); } else { if (tour?.on) tour.stop(); if (!intro.hidden) closeIntro(); if (wanted !== t.place) goId(t.place); }
-  if (t.plan && $('plan').hidden) openPlan(); if (t.story && !story) openSimple().catch(console.error); step0 = { ...nowAt(), plan: !!t.plan, story: !!t.story, n: t.n ?? step0.n + 1 }; setTimeout(settle, 60); });
+  if (t.plan && $('plan').hidden) openPlan(); if (t.story && !story) openSimple().catch(console.error); step0 = { ...nowAt(), plan: !!t.plan, story: !!t.story, view: !!t.view, n: t.n ?? step0.n + 1 }; setTimeout(settle, 60); });
 canvas.addEventListener('webglcontextlost', e => { e.preventDefault(); fail('The graphics context was lost. Reload the page to continue.'); });
 
 // The simple version is an animated picture book that covers the scene; the 3D view rests meanwhile.
 let story = null;
 const intro = $('intro'); let tour = null;
 /* Launch, Deployment and First steps are one flight with its own picture. It lies over the 3D view, below the bar. */
-let flight = null, flightAt = null, flightBusy = false;
-function syncFlight() { const f = !booting && intro.hidden && !tour?.on && !story ? cur?.flight : null; if (f === flightAt || flightBusy) return; const host = $('flight'); flightAt = f ?? null; host.hidden = !f; document.body.classList.toggle('flying', !!f); if (!f) { flight?.hide(); return; }
-  host.style.bottom = Math.round(innerHeight - $('rail').getBoundingClientRect().top) + 'px'; if (flight) { flight.open(f); return; } flightBusy = true; const say = host.appendChild(Object.assign(document.createElement('p'), { textContent: 'Rolling the rocket to the pad' }));
-  setTimeout(() => import('../flight/launch.js').then(m => { say.remove(); const box = host.appendChild(document.createElement('div')); box.style.cssText = 'position:absolute;inset:0'; flight = m.mountFlight(box, { site: true, base: './', onStep: k => { if (cur?.flight && !cur.flight.mode) [...$('rail').children].forEach((b, j) => b.setAttribute('aria-current', scenes[j].id === (k < 1 ? 'launch' : 'deployment'))); } }); world.flight = flight; flightBusy = false; if (flightAt) flight.open(flightAt); else flight.hide(); }).catch(e => { console.error(e); flightBusy = false; say.textContent = 'The flight could not be loaded. Reload the page to try again.'; }), 30); }
+let flight = null, flightAt = null, flightWas = null, flightBusy = false;
+function syncFlight() { const f = !booting && intro.hidden && !tour?.on && !story ? cur?.flight : null; if (flight && f && f === flightAt) { if (!$('plan').hidden && innerWidth < 1100) flight.hide(); else flight.resume(); } /* under the research file on a small screen the flight waits */ if (f === flightAt || flightBusy) return; const host = $('flight'); flightAt = f ?? null; host.hidden = !f; document.body.classList.toggle('flying', !!f); if (!f) { flight?.hide(); return; }
+  host.style.bottom = Math.round(innerHeight - $('rail').getBoundingClientRect().top) + 'px'; if (flight) { if (f === flightWas) flight.resume(); else flight.open(f); flightWas = f; return; } flightBusy = true; const say = host.appendChild(Object.assign(document.createElement('p'), { textContent: 'Rolling the rocket to the pad' }));
+  setTimeout(() => import('../flight/launch.js').then(m => { say.remove(); const box = host.appendChild(document.createElement('div')); box.style.cssText = 'position:absolute;inset:0'; flight = m.mountFlight(box, { site: true, base: './', onStep: k => { if (cur?.flight && !cur.flight.mode) [...$('rail').children].forEach((b, j) => b.setAttribute('aria-current', scenes[j].id === (k < 1 ? 'launch' : 'deployment'))); } }); world.flight = flight; flightBusy = false; if (flightAt) { flight.open(flightAt); flightWas = flightAt; } else flight.hide(); }).catch(e => { console.error(e); flightBusy = false; say.textContent = 'The flight could not be loaded. Reload the page to try again.'; }), 30); }
 new ResizeObserver(() => { const h = innerHeight - $('rail').getBoundingClientRect().top; if (h > 0 && h < 200) document.documentElement.style.setProperty('--bar', h + 'px'); }).observe($('rail'));
 for (const n of ['gesturestart', 'gesturechange']) canvas.addEventListener(n, e => e.preventDefault());
 addEventListener('resize', () => { if (flightAt) $('flight').style.bottom = Math.round(innerHeight - $('rail').getBoundingClientRect().top) + 'px'; });
@@ -342,11 +342,11 @@ const openIntro = () => { intro.hidden = false; document.body.classList.add('int
   const sec = [...intro.querySelectorAll('.live')].find(x => { const r = x.getBoundingClientRect(); return r.top <= innerHeight * 0.45 && r.bottom > innerHeight * 0.45; }); goId(sec?.dataset.live ?? 'sun'); keep(); };
 const goId = id => { const i = scenes.findIndex(s => s.id === id); if (i >= 0) go(i); else console.warn('No place called', id); }; world.goId = goId;
 $('home').onclick = openIntro;
+let asked = 0;                                                            // a second press while the film still loads must not open two films; Back while it loads cancels it
 async function openSimple(which) {
-  if (story) return; const json = n => fetch(new URL(`../data/${n}.json`, import.meta.url)).then(r => r.ok ? r.json() : {}).catch(() => ({})); const [m, ask, data, voice] = await Promise.all([import('./story.js'), import('./story-ask.js'), json('questions'), json('voice')]); $('story').hidden = false; document.body.classList.add('reading');
-  const id = /^(money|all|\d+)$/.test(which) ? which : 'story', film = id === 'money' ? { ...(await import('./story-money.js')).default } : id === 'story' ? undefined : ask.askFilm(data, id), list = data.groups.flatMap(g => g.items), next = ask.NEXT[id].map(n => ({ id: String(n), title: n === 'story' ? 'The simple story: what is Arc One?' : n === 'money' ? 'Who pays for it?' : list[n].q }));
-  story = m.openStory($('story'), { film, next, thumb: ask.thumb, voice, onPick: n => openSimple(n).catch(console.error), reduced, onClose: () => { story = null; $('story').hidden = true; $('story').replaceChildren(); document.body.classList.remove('reading'); keep(); $('openStory').focus(); } }); keep();
-}
+  if (story || asked) return; const me = asked = ++openSimple.n; try { const json = n => fetch(new URL(`../data/${n}.json`, import.meta.url)).then(r => r.ok ? r.json() : {}).catch(() => ({})); const [m, ask, data, voice] = await Promise.all([import('./story.js'), import('./story-ask.js'), json('questions'), json('voice')]); if (asked !== me) return; const id = /^(money|all|\d+)$/.test(which) ? which : 'story', film = id === 'money' ? { ...(await import('./story-money.js')).default } : id === 'story' ? undefined : ask.askFilm(data, id), list = data.groups.flatMap(g => g.items), next = ask.NEXT[id].map(n => ({ id: String(n), title: n === 'story' ? 'The simple story: what is Arc One?' : n === 'money' ? 'Who pays for it?' : list[n].q }));
+  if (asked !== me) return; $('story').hidden = false; document.body.classList.add('reading'); story = m.openStory($('story'), { film, next, thumb: ask.thumb, voice, onPick: n => openSimple(n).catch(console.error), reduced, onClose: () => { story = null; $('story').hidden = true; $('story').replaceChildren(); document.body.classList.remove('reading'); keep(); $('openStory').focus(); } }); keep(); } finally { if (asked === me) asked = 0; }
+} openSimple.n = 0;
 world.openSimple = w => openSimple(w).catch(console.error);
 $('openStory').onclick = () => openSimple().catch(e => { console.error(e); fail('The simple story could not be loaded.'); });
 if (location.hash === '#simple') openSimple().catch(console.error);
@@ -359,7 +359,7 @@ function frame(ms) {
   syncFlight(); if (!intro.hidden) tour?.scroll(rdt); else tour?.tick(rdt); if (!covered()) { frameSubject(rdt); update(ms / 1000, rdt); render(ms); } requestAnimationFrame(frame);
 }
 function start() {
-  $('rail').replaceChildren(...bar().map((s, i) => { const b = Object.assign(document.createElement('button'), { type: 'button', textContent: s.short }); b.onclick = () => { if (s === cur && s.flight) flightAt = undefined; go(i); }; return b; })); dragbar($('rail'), { cls: 'dbrail' });
+  $('rail').replaceChildren(...bar().map((s, i) => { const b = Object.assign(document.createElement('button'), { type: 'button', textContent: s.short }); b.onclick = () => { if (s === cur && s.flight) flightAt = flightWas = undefined; go(i); }; return b; })); dragbar($('rail'), { cls: 'dbrail' });
   const i = Math.max(0, scenes.findIndex(s => '#' + s.id === location.hash)); go(i, true); stepCamera(0.016);
   const named = i > 0 || location.hash === '#sun'; if (named) closeIntro(); else world.scrolling = true;
   if (!window.__manual) requestAnimationFrame(frame);

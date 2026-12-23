@@ -23,6 +23,7 @@ export const INPUT = [
   ['Cooling', 'The liquid freezes on the way: 10 in 100 as drawn, 1 in 100 if the pipes fly empty', 'A'],
   ['Laser cover', 'It stays shut: 3 in 1,000', 'A'],
   ['Beam', 'The correcting mirror works while it is hot: we give it 50 in 100, because nobody has shown it. If it fails, the light wave is wrong by 80 to 140 nm in place of 30 to 60', 'A'],
+  ['Beam', 'Gathering the light in thin glass threads loses 6 to 13%', 'C'],
   ['First year', 'Small stones make 2 to 16 holes a year in the bare pipes as drawn. With a thin sheet in front of the pipes: 0 to 0.3', 'C'],
   ['First year', 'The centre laser dies: 3 in 100. The computers stop for good: 1 in 100', 'A']];
 /** One mission. o = { proven, fixed, luck }. luck multiplies every guessed failure rate. */
@@ -55,7 +56,7 @@ export function fly(seed, o = {}) {
   // 11 beam
   let land; { const works = r() < .5, nm = works ? U(30, 60) : U(80, 140), jit = LU(.005, .06); land = .86 * exp(-((2 * PI * nm / 1064) ** 2)) * (1 - jit); say(11, `${works ? 'The correcting mirror works.' : 'The correcting mirror does not work when it is hot.'} The light wave is wrong by ${nm.toFixed(0)} nm. ${(land * 100).toFixed(0)}% of the light lands on the relay, 70 are needed.`, land < .7 ? 'hurt' : 'ok'); }
   // 12 first year
-  { let k = 1; const T = []; const holes = o.fixed ? LU(.02, .3) : LU(2, 16); let loops = 8; for (let i = 0; i < 8; i++) if (r() < 1 - exp(-holes / 8)) loops--; if (loops < 8) { k *= min(1, loops / 8 * 1.0); T.push(`Small stones empty ${8 - loops} of 8 cooling loops`); } if (bad(.03)) { land *= .9; T.push('The centre laser dies'); } if (bad(.01)) return say(12, 'All computers stop for good.', 'lost'), out; if (loops < 2) return say(12, `${T.join('. ')}. The lasers overheat and switch off.`, 'lost'), out; lt *= k; out.power = .9 * film * lt * land / .75; say(12, `${T.length ? T.join('. ') + '. ' : 'A quiet year. '}After one year about ${out.power.toFixed(2)} MW reaches the grid, 0.9 were planned.`, T.length ? 'hurt' : 'ok'); }
+  { let k = 1; const T = []; const holes = o.fixed ? LU(.02, .3) : LU(2, 16); let loops = 8; for (let i = 0; i < 8; i++) if (r() < 1 - exp(-holes / 8)) loops--; if (loops < 8) { k *= min(1, loops / 8 * 1.0); T.push(`Small stones empty ${8 - loops} of 8 cooling loops`); } if (bad(.03)) { land *= .9; T.push('The centre laser dies'); } if (bad(.01)) return say(12, 'All computers stop for good.', 'lost'), out; if (loops < 2) return say(12, `${T.join('. ')}. The lasers overheat and switch off.`, 'lost'), out; lt *= k; out.power = .9 * U(.87, .94) * film * lt * land / .75; say(12, `${T.length ? T.join('. ') + '. ' : 'A quiet year. '}After one year about ${out.power.toFixed(2)} MW reaches the grid, 0.9 were planned.`, T.length ? 'hurt' : 'ok'); }
   return out;
 }
 export const grade = m => m.lost != null ? 'lost' : m.power >= .72 ? 'good' : 'weak';

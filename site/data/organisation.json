@@ -457,7 +457,7 @@
   {
    "callSign": "FDO",
    "position": "Flight dynamics officer",
-   "watches": "Orbits, transfers from low Earth orbit and station acquisition in Arc One.",
+   "watches": "Orbits, transfers from low Earth orbit and arrival in the arc.",
    "decides": "Manoeuvre size, time and direction.",
    "modelledOn": "FDO, Flight Dynamics Officer"
   },
@@ -1223,7 +1223,7 @@
    "label": "Servicing vehicles at the end of year 10",
    "value": 1210,
    "unit": "vehicles",
-   "source": "One per 100 collectors plus 10% spares, first plan; 110,088 collectors in model.js",
+   "source": "One per 100 collectors plus 10% spares, first plan; 110,088 collectors",
    "url": null,
    "date": "2026-12",
    "kind": "assumption"
@@ -1250,16 +1250,16 @@
    "label": "Peak launch rate, year 10",
    "value": 110,
    "unit": "flights a day",
-   "source": "40,000 flights a year in model.js divided by 365",
+   "source": "40,000 flights a year divided by 365",
    "url": null,
    "date": "2026-12",
    "kind": "calculated"
   },
   {
-   "label": "Round-trip signal delay to Arc One",
+   "label": "Round-trip signal delay to the arc",
    "value": "2.3 to 2.9",
    "unit": "minutes",
-   "source": "Straight-line distance at 8 to 10 degrees from Earth, model.js",
+   "source": "Straight-line distance at 8 to 10 degrees from Earth",
    "url": null,
    "date": "2026-12",
    "kind": "calculated"

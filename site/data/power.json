@@ -6,7 +6,7 @@
    "value": 31750,
    "unit": "TWh",
    "kind": "calculated",
-   "source": "Section calculation from sim/js/model.js",
+   "source": "Our own calculation",
    "url": null,
    "date": "2026-12-22",
    "note": "Derived: the source page states coal and renewable generation with their percentage shares, not the total. Ember Global Electricity Review 2026 (https://ember-energy.org/latest-insights/global-electricity-review-2026/)."
@@ -17,7 +17,7 @@
    "value": 3.62,
    "unit": "TW",
    "kind": "calculated",
-   "source": "Section calculation from sim/js/model.js",
+   "source": "Our own calculation",
    "url": null,
    "date": "2026-12-22",
    "note": "31,750 TWh divided by 8,766 h."
@@ -50,7 +50,7 @@
    "value": 0.57,
    "unit": "TW",
    "kind": "calculated",
-   "source": "Section calculation from sim/js/model.js",
+   "source": "Our own calculation",
    "url": null,
    "date": "2026-12-23",
    "note": "110,088 collectors at 5.14 MW each, reached during year 11. Excludes cell degradation, eclipse, outage and the relay attitude factor."
@@ -61,7 +61,7 @@
    "value": 16,
    "unit": "%",
    "kind": "calculated",
-   "source": "Section calculation from sim/js/model.js",
+   "source": "Our own calculation",
    "url": null,
    "date": "2026-12-23",
    "note": "At the end of year 10 the share is 10.6%."
@@ -141,7 +141,7 @@
    "source": null,
    "url": null,
    "date": "2026-12-22",
-   "note": "Recalled value; no source was consulted. Verify before publication. Cell area is of order 1 cm²; AM0 performance differs."
+   "note": "Recalled value; no source was consulted. Cell area is of order 1 cm²; AM0 performance differs."
   },
   {
    "id": "laser_diode",
@@ -152,7 +152,7 @@
    "source": null,
    "url": null,
    "date": "2026-12-22",
-   "note": "Recalled value; no source was consulted. Verify before publication. Near-diffraction-limited output is harder to achieve than raw diode emission."
+   "note": "Recalled value; no source was consulted. Near-diffraction-limited output is harder to achieve than raw diode emission."
   },
   {
    "id": "tile_kg_per_kw",
@@ -160,7 +160,7 @@
    "value": 0.61,
    "unit": "kg/kW",
    "kind": "calculated",
-   "source": "Section calculation from sim/js/model.js",
+   "source": "Our own calculation",
    "url": null,
    "date": "2026-12-23",
    "note": "24.5 t for 40.3 MW of optical output. Existing high-power laser systems are at least ten times heavier per kilowatt (recalled, not sourced)."
@@ -171,7 +171,7 @@
    "value": 40.3,
    "unit": "MW",
    "kind": "calculated",
-   "source": "Section calculation from sim/js/model.js",
+   "source": "Our own calculation",
    "url": null,
    "date": "2026-12-23",
    "note": "89.6 MW of photovoltaic output at 45° tilt, 80.6 MW after DC-to-DC conversion, then 50% laser wall-plug efficiency."
@@ -182,7 +182,7 @@
    "value": "85 to 86",
    "unit": "degrees",
    "kind": "calculated",
-   "source": "Section calculation from sim/js/model.js",
+   "source": "Our own calculation",
    "url": null,
    "date": "2026-12-23",
    "note": "Equal to 90° minus half the heliocentric separation. At 45° tilt the optical beam leaves the rear face 49° to 50° off its normal."
@@ -193,7 +193,7 @@
    "value": 71,
    "unit": "%",
    "kind": "calculated",
-   "source": "Section calculation from sim/js/model.js",
+   "source": "Our own calculation",
    "url": null,
    "date": "2026-12-22",
    "note": "Tilt gives the rear face a line of sight to the relay. The alternative is a gimballed beam director, which is absent from the mass budget."
@@ -204,7 +204,7 @@
    "value": "22 / 30",
    "unit": "°C",
    "kind": "calculated",
-   "source": "Section calculation from sim/js/model.js",
+   "source": "Our own calculation",
    "url": null,
    "date": "2026-12-23",
    "note": "Two-sided radiation; absorptivity and emissivity 0.85."
@@ -215,7 +215,7 @@
    "value": "70 to 87",
    "unit": "s",
    "kind": "calculated",
-   "source": "Section calculation from sim/js/model.js",
+   "source": "Our own calculation",
    "url": null,
    "date": "2026-12-23",
    "note": "At heliocentric separations of 8° and 10°, ranges of 20.9 and 26.1 million km. Round-trip light time is 139 to 174 s."
@@ -226,7 +226,7 @@
    "value": "1,084 to 1,354",
    "unit": "m",
    "kind": "calculated",
-   "source": "Section calculation from sim/js/model.js",
+   "source": "Our own calculation",
    "url": null,
    "date": "2026-12-23",
    "note": "Diffraction limit at 1,064 nm, aperture normal to the beam."
@@ -237,7 +237,7 @@
    "value": "80 / 77 / 73",
    "unit": "% at 8 / 9 / 10°",
    "kind": "calculated",
-   "source": "Section calculation from sim/js/model.js",
+   "source": "Our own calculation",
    "url": null,
    "date": "2026-12-23",
    "note": "1,026 m square receiver, ideal optics, zero pointing error. Foreshortening reduces the projected aperture to about 32 m in one axis."
@@ -248,7 +248,7 @@
    "value": "4.8 to 3.8",
    "unit": "nanoradians",
    "kind": "calculated",
-   "source": "Section calculation from sim/js/model.js",
+   "source": "Our own calculation",
    "url": null,
    "date": "2026-12-23",
    "note": "At separations of 8° and 10°. An error of 1 microradian displaces the beam by 21 to 26 km."
@@ -262,7 +262,7 @@
    "source": null,
    "url": null,
    "date": "2026-12-22",
-   "note": "Recalled value; no source was consulted. Verify before publication. LISA uses 30 cm telescopes on drag-free spacecraft, not a flexible 700 m membrane."
+   "note": "Recalled value; no source was consulted. LISA uses 30 cm telescopes on drag-free spacecraft, not a flexible 700 m membrane."
   },
   {
    "id": "dsoc_beam",
@@ -270,7 +270,7 @@
    "value": 8.6,
    "unit": "microradians",
    "kind": "calculated",
-   "source": "Section calculation from sim/js/model.js",
+   "source": "Our own calculation",
    "url": null,
    "date": "2026-12-22",
    "note": "For a 22 cm aperture at 1,550 nm; both inputs are recalled. Wider than the beam from a 50 m aperture by a factor of about 330."
@@ -281,7 +281,7 @@
    "value": 2.18,
    "unit": "TW",
    "kind": "calculated",
-   "source": "Section calculation from sim/js/model.js",
+   "source": "Our own calculation",
    "url": null,
    "date": "2026-12-23",
    "note": "3.11 TW of optical power received, 0.93 TW of microwave power transmitted."
@@ -292,7 +292,7 @@
    "value": 2370,
    "unit": "W/m²",
    "kind": "calculated",
-   "source": "Section calculation from sim/js/model.js",
+   "source": "Our own calculation",
    "url": null,
    "date": "2026-12-23",
    "note": "1,310 km² of total receiver area, beam normal to the receiver. Waste heat is 1,660 W/m²."
@@ -303,7 +303,7 @@
    "value": 42,
    "unit": "MW",
    "kind": "calculated",
-   "source": "Section calculation from sim/js/model.js",
+   "source": "Our own calculation",
    "url": null,
    "date": "2026-12-23",
    "note": "Sun-pointing collector, no optical power link; end-to-end efficiency 6.2%, including on-orbit DC-to-DC conversion."
@@ -314,7 +314,7 @@
    "value": 9.8,
    "unit": "W/m²",
    "kind": "calculated",
-   "source": "Section calculation from sim/js/model.js",
+   "source": "Our own calculation",
    "url": null,
    "date": "2026-12-23",
    "note": "700 m square aperture at 35,786 km altitude. About 23 collectors per rectenna are needed to reach 230 W/m²."
@@ -325,7 +325,7 @@
    "value": 33,
    "unit": "%",
    "kind": "calculated",
-   "source": "Section calculation from sim/js/model.js",
+   "source": "Our own calculation",
    "url": null,
    "date": "2026-12-22",
    "note": "Assumes electronic beam steering limited to 60° off boresight. Access is centred on local noon, coinciding with peak terrestrial solar output."
@@ -336,7 +336,7 @@
    "value": 0.24,
    "unit": "s",
    "kind": "calculated",
-   "source": "Section calculation from sim/js/model.js",
+   "source": "Our own calculation",
    "url": null,
    "date": "2026-12-22",
    "note": "Round-trip signal time at 35,786 km; electronics latency is additional."
@@ -383,7 +383,7 @@
    "source": null,
    "url": null,
    "date": "2026-12-22",
-   "note": "Recalled value; no source was consulted. Verify before publication."
+   "note": "Recalled value; no source was consulted."
   },
   {
    "id": "earth_heat",
@@ -391,7 +391,7 @@
    "value": 0.002,
    "unit": "W/m²",
    "kind": "calculated",
-   "source": "Section calculation from sim/js/model.js",
+   "source": "Our own calculation",
    "url": null,
    "date": "2026-12-23",
    "note": "About 0.9 TW over Earth's surface. The load is additional, because the collected sunlight would not otherwise have reached Earth."
@@ -449,7 +449,7 @@
    "source": null,
    "url": null,
    "date": "2026-12-22",
-   "note": "Recalled value; no source was consulted. Verify before publication."
+   "note": "Recalled value; no source was consulted."
   },
   {
    "id": "ground_cost",
@@ -479,7 +479,7 @@
    "value": 0.52,
    "unit": "trillion US$",
    "kind": "calculated",
-   "source": "Section calculation from sim/js/model.js",
+   "source": "Our own calculation",
    "url": null,
    "date": "2026-12-23",
    "note": "4,960 TWh at 104 US$/MWh. Excludes intercontinental transmission."
@@ -490,7 +490,7 @@
    "value": "3.4 TW + 9.6 TWh",
    "unit": "",
    "kind": "calculated",
-   "source": "Section calculation from sim/js/model.js",
+   "source": "Our own calculation",
    "url": null,
    "date": "2026-12-23",
    "note": "Muscat sizing scaled to the output with all collectors on station."
@@ -501,7 +501,7 @@
    "value": 3.9,
    "unit": "years",
    "kind": "calculated",
-   "source": "Section calculation from sim/js/model.js",
+   "source": "Our own calculation",
    "url": null,
    "date": "2026-12-23",
    "note": "At a sustained growth rate of 30% a year from 2025. At the constant 2025 annual addition, 7.8 years."
@@ -512,7 +512,7 @@
    "value": "10 / 40",
    "unit": "W/m²",
    "kind": "calculated",
-   "source": "Section calculation from sim/js/model.js",
+   "source": "Our own calculation",
    "url": null,
    "date": "2026-12-23",
    "note": "Las Vegas: 5 kW of capacity per 1 kW of constant supply (Ember), at an assumed module rating of 200 W/m²."
@@ -545,7 +545,7 @@
    "value": 0.385,
    "unit": "TW",
    "kind": "calculated",
-   "source": "Section calculation from sim/js/model.js",
+   "source": "Our own calculation",
    "url": null,
    "date": "2026-12-23",
    "note": "Counts the 74,888 collectors launched by the end of year 9. Phasing to the arc takes up to one year."
@@ -556,7 +556,7 @@
    "value": "86 / 84 / 82",
    "unit": "% at 8 / 9 / 10°",
    "kind": "calculated",
-   "source": "Section calculation from sim/js/model.js",
+   "source": "Our own calculation",
    "url": null,
    "date": "2026-12-23",
    "note": "Same conditions. About 100 phase-locked subapertures per collector."
@@ -567,7 +567,7 @@
    "value": "134 / 125",
    "unit": "°C",
    "kind": "calculated",
-   "source": "Section calculation from sim/js/model.js",
+   "source": "Our own calculation",
    "url": null,
    "date": "2026-12-23",
    "note": "Peak values over the slewing range. Applies for example after loss of a rectenna pilot beam."
@@ -578,7 +578,7 @@
    "value": 0.9,
    "unit": "",
    "kind": "calculated",
-   "source": "Section calculation from sim/js/model.js",
+   "source": "Our own calculation",
    "url": null,
    "date": "2026-12-23",
    "note": "The receiving and transmitting faces are opposed, and the direction to Earth turns through 360° a day. The relay serves the leading and trailing arcs alternately and points halfway between beam and Earth. The minimum factor is 0.71. Not included in the efficiency chain."
@@ -589,7 +589,7 @@
    "value": "89 to 108 / up to 93",
    "unit": "°C",
    "kind": "calculated",
-   "source": "Section calculation from sim/js/model.js",
+   "source": "Our own calculation",
    "url": null,
    "date": "2026-12-23",
    "note": "Two-sided radiation, emissivity 0.85. Solar absorptivity 0.85 uncoated and 0.35 coated (assumption). Covers the full slewing range of 0° to 45°."
@@ -600,7 +600,7 @@
    "value": 140,
    "unit": "°C",
    "kind": "calculated",
-   "source": "Section calculation from sim/js/model.js",
+   "source": "Our own calculation",
    "url": null,
    "date": "2026-12-23",
    "note": "Uncoated, in operation. The slewing attitude keeps each face at least 45° from normal solar incidence, so this is an attitude fault case."
@@ -611,7 +611,7 @@
    "value": 69,
    "unit": "minutes",
    "kind": "calculated",
-   "source": "Section calculation from sim/js/model.js",
+   "source": "Our own calculation",
    "url": null,
    "date": "2026-12-23",
    "note": "Equatorial relay orbit, around 90 days a year (review board calculation; the duration was recomputed here). Uncollected light, about 1 GW per relay, would travel towards Earth."
@@ -647,7 +647,7 @@
    "recommendedEff": 0.9,
    "demonstrated": null,
    "demoText": "The value is the factor used in the NASA efficiency chain, as reported in the project literature review. It covers array regulation and conversion to the laser supply voltage. The original NASA table was not checked by this section.",
-   "source": "NASA efficiency chain, cited in research/library.json",
+   "source": "NASA efficiency chain",
    "url": null,
    "readiness": 5
   },

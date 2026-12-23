@@ -3,6 +3,96 @@
  "dropped": "We dropped that plan, because the laser beam spreads too much over that distance, the film could not aim it, the air could not take so many launches, and it costs too much.",
  "band": "This page belongs to our first plan (700 m): 110,088 collectors in ten years, 21 to 26 million km away. We dropped that plan, because the laser beam spreads too much over that distance, the film could not aim it, the air could not take so many launches, and it costs too much. We keep the page because it shows what a very big swarm would need.",
  "lead": "Arc One is the name of the project. Leaf is one collector. The first group, 1.5 million km from Earth, is the cloud. The arc is a later step. First we drew 110,088 big collectors in ten years. We tested that plan with numbers and it failed. So now we start small and go up a ladder. After each step people can stop.",
+ "newer": {
+  "title": "What the newest sums say",
+  "lead": "In December 2026 we calculated the weakest points again. The drawings, the 3D pictures and most pages still show the older numbers. Where the two differ, trust this table.",
+  "rows": [
+   [
+    "Weight of one collector",
+    "12.3 t, or 14.7 t with the reserve",
+    "2.0 to 3.4 t more than the reserve can hold",
+    "The film must shrink from 245 m to about 203 m to keep a reserve of 10%, or the cooling must get much lighter. A film of 203 m catches only 69% of the light"
+   ],
+   [
+    "Cooling of the laser frame",
+    "840 m² of wings, 2.1 t, planned for 79 °C",
+    "The plate under the lasers reaches 158 to 193 °C. We allow 120 to 145 °C",
+    "Larger and thinner wings weigh 4.1 to 5.4 t. With them about 87% of the light can be used in 9 of 10 sums"
+   ],
+   [
+    "Power to the grid",
+    "0.9 MW from one collector, 21 MW from 24",
+    "About 0.8 MW from one, 19 MW from 24",
+    "About 9% of the light is lost when thin glass threads bring it together. The drawings count no loss there"
+   ],
+   [
+    "Trip",
+    "80 days of push, arrival on about day 119",
+    "126 to 156 days of push, and 5.1 to 5.7 t of argon in place of 4.7 t",
+    "The engines can push only one way without hitting the film, so the whole craft must turn. A better sum, with the pull of the Sun and the Moon, is not finished"
+   ],
+   [
+    "Relay near the Earth",
+    "One plate, 1 km wide, no design",
+    "A first concept: nine panels of 245 m, together 735 m wide, about 146 t, five flights",
+    "A smaller relay sends a wider beam. The field on the ground must then be about 5.2 km wide, not 3.6 km"
+   ],
+   [
+    "Repairs of the first 24",
+    "46 robot visits in ten years",
+    "No visit",
+    "Each collector carries 66 kg of spare parts inside. What still breaks stays broken. That costs as much light as 1.3 collectors"
+   ],
+   [
+    "Is the relay the right idea?",
+    "It catches the laser light of 24 collectors",
+    "It stands in sunlight that is 6 to 10 times stronger than that laser light",
+    "The same film near the Earth would give more power. See the page “Are we on the right road?”"
+   ]
+  ],
+  "note": "All of this is calculated, and nothing is tested. The changes add up: a film of 203 m, with the loss in the glass threads, gives only about 0.55 MW from one collector."
+ },
+ "sure": {
+  "title": "In 60 seconds",
+  "groups": [
+   [
+    "Known. Others have measured it or flown it",
+    [
+     "Sunlight brings 1,361 W to each m² near the Earth.",
+     "Craft can work near the balance point, 1.5 million km away. The SOHO observatory has done it since the 1990s.",
+     "Small argon engines fly on thousands of satellites. Solar wings that roll out have flown too.",
+     "A laser has sent 800 W over 8.6 km on the ground, for 30 seconds. Nobody has sent much power over a long way in space.",
+     "Solar panels on the ground make cheaper power today."
+    ]
+   ],
+   [
+    "Calculated by us. Nobody has tested it",
+    [
+     "Small engines can bring one collector to the balance point in four months or more.",
+     "73 to 83% of the light lands on a relay of 1 km. This is true only if a small mirror can correct the beam while it is hot.",
+     "About 1% of the sunlight reaches the grid: 0.8 MW from one collector, 19 MW from 24.",
+     "The collector as drawn is too heavy and too hot. In 10,000 test flights on the computer 77 of 100 were lost. With our fixes it is about 12 of 100, but this counts the planned weight."
+    ]
+   ],
+   [
+    "Guessed",
+    [
+     "How fast the new solar cells get old. No film like this has worked in space for years.",
+     "Most of the chances that a part fails.",
+     "All prices and all years. No maker and no country has been asked."
+    ]
+   ],
+   [
+    "Not solved",
+    [
+     "A good reason to send light to a relay that already stands in stronger sunlight.",
+     "The correcting mirror while it is hot.",
+     "A stiff rolled boom of 173 m. The longest ones tested so far are about 30 m long.",
+     "Who pays."
+    ]
+   ]
+  ]
+ },
  "ladder": [
   [
    "0",
@@ -25,7 +115,7 @@
   [
    "2",
    "One collector",
-   "245 by 245 m. It flies to the balance point, 1.5 million km from Earth, and opens there.",
+   "245 by 245 m as drawn, about 203 m by our newest weight sum. It flies to the balance point, 1.5 million km from Earth, and opens there.",
    "none for the grid, it is a test",
    "1",
    "Around 2040",
@@ -34,7 +124,7 @@
   [
    "3",
    "Light for the Moon",
-   "A small craft with the same laser frame, about 60,000 km from the Moon. It gives a machine there light in the long night.",
+   "A small craft with the same laser frame, about 60,000 km from the Moon. It gives a machine there light in the long night. Newest idea: two craft on one rocket, with 100 kW from the start.",
    "10 kW, then 100 kW",
    "1",
    "Early 2040s, only with a signed customer",
@@ -44,16 +134,16 @@
    "4",
    "The first 24",
    "24 collectors at the balance point, one relay station near Earth and one field on the ground.",
-   "about 21 MW when new",
-   "14 so far, and about 5 for the relay (old estimate)",
+   "about 19 MW when new, 21 MW as drawn",
+   "14 so far, and about 5 for the relay",
    "After 2045",
-   "Works on paper. Relay and field are not designed for this plan yet"
+   "In doubt. Panels near the Earth would give more power. The relay has a first concept, the field has none"
   ],
   [
    "5",
    "A cloud of about 5,000",
    "300 km² of film. Old collectors are replaced all the time.",
-   "about 4.4 GW when new, 0.1% of world electricity",
+   "about 4 GW when new (4.4 as drawn), 0.1% of world electricity",
    "about 235 a year",
    "After 2065, if the air allows it",
    "Held back by clean air"
@@ -100,7 +190,7 @@
   ],
   [
    "Weight",
-   "12.3 t without argon, 14.7 t with reserve, 19.4 t at launch with 4.7 t of argon",
+   "As drawn 12.3 t without argon, 14.7 t with reserve, 19.4 t at launch with 4.7 t of argon. By our newest sum the real one would be 2.0 to 3.4 t heavier than the 14.7 t",
    "Calculated"
   ],
   [
@@ -115,7 +205,7 @@
   ],
   [
    "Trip",
-   "About four months. The engines push for about 80 days, then the Earth slows the collector down. It arrives on about day 119. The pull of the Sun and the Moon and the shadow of the Earth are left out",
+   "About four months. As drawn, the engines push for about 80 days, then the Earth slows the collector down, and it arrives on about day 119. If the craft must turn, the push takes 126 to 156 days. The pull of the Sun and the Moon and the shadow of the Earth are left out",
    "Calculated, first sum"
   ],
   [
@@ -125,7 +215,7 @@
   ],
   [
    "Power",
-   "81.7 MW of sunlight in, 15.5 MW of electricity, 6.9 MW of laser light, 0.9 MW to the grid",
+   "81.7 MW of sunlight in, 15.5 MW of electricity, 6.9 MW of laser light, 0.9 MW to the grid. With the loss in the glass threads it is about 0.8 MW",
    "Calculated from assumed steps"
   ],
   [
@@ -153,13 +243,13 @@
   ],
   [
    "Back of the film",
-   "96 million small lasers, glass threads, power units, graphite discs",
+   "95 million small lasers, glass threads, power units, graphite discs",
    "3.00",
    "Must be invented: lasers and power units this light"
   ],
   [
    "Main cables and glass fibres",
-   "Four bundles of aluminium foil, 9,568 glass fibres",
+   "Four bundles of aluminium foil, 9,540 glass fibres",
    "0.61",
    "Made to order"
   ],
@@ -206,7 +296,7 @@
    "Can be bought"
   ]
  ],
- "partsNote": "Together 12.3 t. We add 20% as a reserve, that makes 14.7 t. With 4.7 t of argon it is 19.4 t at launch. The structure is already about 1.0 t too heavy, and that uses 42% of the reserve. The rocket and the kick stage are bought ready.",
+ "partsNote": "Together 12.3 t. We add 20% as a reserve, that makes 14.7 t. With 4.7 t of argon it is 19.4 t at launch. These are the weights as drawn. Our newest sums for cooling, glass and pipes add 4.5 to 5.9 t, and the reserve holds only 2.45 t. So the collector is 2.0 to 3.4 t too heavy. The rocket and the kick stage are bought ready.",
  "build": [
   [
    "Make and test it: about 72 weeks for the first one, our guess",
@@ -221,7 +311,7 @@
     [
      2,
      "Add the small lasers",
-     "96 million small lasers and their glass fibres go on the back. No factory makes a film like this today.",
+     "95 million small lasers and their glass fibres go on the back. No factory makes a film like this today.",
      "Factory",
      "14 weeks"
     ],
@@ -235,7 +325,7 @@
     [
      4,
      "Join, fold and roll",
-     "Each quarter of the film is folded like a paper fan, 98 layers thick. Then it is rolled on a spool.",
+     "Each quarter of the film is folded like a paper fan, 78 layers thick. Then it is rolled on a spool.",
      "Folding table, 250 m long",
      "16 weeks"
     ],
@@ -315,7 +405,7 @@
     [
      14,
      "The slow climb",
-     "The small argon engines push very gently for about 80 days. The collector circles the Earth about 276 times, wider and wider, and passes the Moon.",
+     "The small argon engines push very gently for about 80 days. The collector circles the Earth about 276 times, wider and wider, and passes the Moon. If the whole craft must turn to point its engines, this takes 126 to 156 days.",
      "2,000 to about 430,000 km",
      "About 80 days"
     ],
@@ -374,9 +464,9 @@
     [
      21,
      "Repair",
-     "A robot, the Steward, changes worn parts in the middle, such as an engine. Holes in the film stay.",
+     "A robot, the Steward, could change worn parts in the middle. For the first 24 we now plan no visit: spare parts are built in, and what breaks stays broken. Holes in the film stay.",
      "Balance point",
-     "About 21 days for one visit"
+     "A visit would take about 21 days"
     ],
     [
      22,
@@ -420,15 +510,15 @@
   "Transmission and storage": [
    [
     "The way of the power",
-    "A collector at the balance point turns sunlight into laser light. After 5 seconds the light lands on a relay station near the Earth, about 1 km wide. The relay makes microwaves from it. A field of antennas on the ground, 3.6 by 3.6 km, makes electricity again. About 0.9 MW from one collector reaches the grid. The first 24 give about 21 MW when new."
+    "A collector at the balance point turns sunlight into laser light. After 5 seconds the light lands on a relay station near the Earth, about 1 km wide. The relay makes microwaves from it. A field of antennas on the ground makes electricity again. As drawn, 0.9 MW from one collector reaches the grid, and 21 MW from 24. Our newest sum counts a loss that we had forgotten, and gives about 0.8 and 19 MW."
    ],
    [
     "The first relay",
-    "One relay must be ready before the 24 collectors can send power to the ground. Robots would put it together in space. Nobody has built one this big. We have not designed it for the new plan yet. Our old estimate is about five rocket flights. Its price is not worked out yet."
+    "One relay must be ready before the 24 collectors can send power to the ground. Robots would put it together in space. Nobody has built one this big. We have a first concept: nine panels of 245 m, side by side, 735 m wide in all. It weighs about 146 t and needs five flights. About 73% of the light lands on it. The smaller relay needs a larger field on the ground, about 5.2 km wide and not 3.6 km. Nothing of this is tested."
    ],
    [
     "A fair comparison",
-    "21 MW from a field of 13 km² is only 1.6 W for each m² of land. Solar panels on the same field would give more and cost much less. We do it to learn how to build large things in space."
+    "The sunlight on the relay is 6 to 10 times stronger than the laser light of 24 collectors. So solar cells on the relay itself would give more power than all 24. On the ground, 21 MW from a field of 13 km² is only 1.6 W for each m² of land. Solar panels on the same field would give more and cost much less. We do it to learn how to build large things in space."
    ],
    [
     "Storage",

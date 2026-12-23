@@ -7,7 +7,7 @@
 **[See it in 3D](https://davidinspace.com)** · **[Pick a problem](#pick-a-problem)** · **[Findings](#findings)** · **[Fails](#fails)** · **[Scoreboard](SCOREBOARD.md)**
 
 ## Where we are
-It does not work yet. We flew the full mission 10,000 times on the computer, with random bad luck. As drawn, 76.9% of the flights were lost and none reached the plan. With our fixes, 37.2% came close. Nothing was tested in a lab, and no expert has reviewed it.
+It does not work yet. We flew the full mission 10,000 times on the computer, with random bad luck. As drawn, 76.9% of the flights were lost and none reached the plan. With our fixes, 25.7% came close. Nothing was tested in a lab, and no expert has reviewed it.
 
 ## How it works
 1. **Pick a problem.** Each page says what is broken, what we tried, and the number you must reach.
@@ -20,8 +20,8 @@ It does not work yet. We flew the full mission 10,000 times on the computer, wit
 | | Problem | The goal | Judge |
 |---|---|---|---|
 | P-01 | [The collector is too heavy](problems/P-01-the-collector-is-too-heavy.md) | All parts together, plus 20% reserve, stay at 14.7 t or less, and the film stays 245 m wide. | robot |
-| P-02 | [The engines can only push one way](problems/P-02-the-engines-can-only-push-one-way.md) | From 2,000 km high to the balance point with at most 4.7 t of argon and at most 100 days of push. | robot |
-| P-03 | [The argon boils away](problems/P-03-the-argon-boils-away.md) | At least 100 kg of argon left on day 119, with at most 60 kg of extra parts. | robot |
+| P-02 | [The engines can only push one way](problems/P-02-the-engines-can-only-push-one-way.md) | From 2,000 km high to the balance point with at most 4.7 t of argon and at most 150 days of push. | robot |
+| P-03 | [The argon boils away](problems/P-03-the-argon-boils-away.md) | At least 100 kg of argon left on day 226, with at most 40 kg of extra parts. | robot |
 | P-04 | [The cooling is too heavy and too hot](problems/P-04-the-cooling-is-too-heavy-and-too-hot.md) | Lose 1.1 MW with a plate of 120 °C or less and with at most 3 t for everything: wings, pipes, liquid and pumps. | robot |
 | P-05 | [The film may stick after four months in its roll](problems/P-05-the-film-may-stick-after-four-months-in-its-roll.md) | A measured number for the stick after a long, warm, tight time in the roll. At or below 0.03 J for each m² is good. Above 0.12 is bad. | people |
 | P-06 | [9,540 light threads must become one](problems/P-06-9-540-light-threads-must-become-one.md) | A way to bring the power from the film to the frame that loses less than 5% and stays below 1 g for each kW and metre. | people |
@@ -53,7 +53,7 @@ What did not work, so that you can skip it.
 | | What failed | What you can skip |
 |---|---|---|
 | X-01 | [The place that was too far](fails/X-01-the-place-that-was-too-far.md) | Before you plan a power beam, calculate the spot first. Distance decides everything. |
-| X-02 | [Two collectors of 700 m](fails/X-02-two-collectors-of-700-m.md) | A smaller craft that fits in one launch beats a large one that must be joined in space. |
+| X-02 | [A collector of 700 m](fails/X-02-a-collector-of-700-m.md) | A smaller craft that fits in one launch beats a large one that must be joined in space. |
 | X-03 | [The trip that never braked](fails/X-03-the-trip-that-never-braked.md) | Check the speed on arrival, not only the travel time. |
 | X-04 | [The engines can push only one way](fails/X-04-the-engines-can-push-only-one-way.md) | Draw how far each arm can turn before you calculate the trip. |
 | X-05 | [Still too heavy](fails/X-05-still-too-heavy.md) | Weigh the pipes and the cooling first. They grow the most. |

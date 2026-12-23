@@ -35,13 +35,13 @@
  ],
  "trades": [
   {
-   "topic": "Crewed or uncrewed servicing at the co-orbital arc (Arc One)",
+   "topic": "Crewed or uncrewed servicing at the arc of our first plan",
    "forCrew": [
     "Hubble is the strongest precedent. Shuttle crews serviced it five times between 1993 and 2009, on 23 spacewalks. They added corrective optics, replaced gyroscopes and solar arrays, and restored two failed instruments to operation.",
     "Hubble crews also handled unplanned faults, including a damaged solar array that could not be stowed and was released. Improvisation on hardware in an unknown state remains the clearest human advantage.",
     "Robots have a weak record on unprepared hardware. NASA discontinued its refuelling demonstrator OSAM-1 in March 2024 after technical, cost and schedule problems, and noted that the field had moved away from unprepared spacecraft.",
     "Deployable structures jam. The 1.8 m Caltech structure needed recovery from a snagged wire and a mechanical jam. Each collector (Leaf) carries four 495 m booms, so jams should be expected.",
-    "A crew on site has no signal delay. An operator on Earth waits 2.3 to 2.9 minutes for each response from Arc One, which rules out direct manual control of contact tasks."
+    "A crew on site has no signal delay. An operator on Earth waits 2.3 to 2.9 minutes for each response from the arc, which rules out direct manual control of contact tasks."
    ],
    "againstCrew": [
     "Hubble was a single, irreplaceable observatory built for servicing by astronauts in low Earth orbit. One collector is one of about 110,000 identical units. Losing it removes 0.0009% of output, so rescue has little value.",
@@ -97,19 +97,19 @@
     {
      "claim": "DOLCE deployment recovered from a snagged wire and a jam",
      "kind": "sourced",
-     "source": "Caltech news, as recorded in research/power.json",
+     "source": "Caltech news",
      "url": "https://www.caltech.edu/about/news/space-solar-power-project-ends-first-in-space-mission-with-successes-and-lessons"
     },
     {
      "claim": "1.8 mSv a day in interplanetary cruise",
      "kind": "sourced",
-     "source": "Southwest Research Institute, as recorded in research/science.json",
+     "source": "Southwest Research Institute",
      "url": "https://www.swri.org/newsroom/press-releases/swri-led-team-calculates-the-radiation-exposure-associated-trip-mars"
     },
     {
      "claim": "600 mSv career limit",
      "kind": "sourced",
-     "source": "NASA radiation technical brief, as recorded in research/programme.json",
+     "source": "NASA radiation technical brief",
      "url": "https://www.nasa.gov/wp-content/uploads/2023/03/radiation-protection-technical-brief-ochmo.pdf"
     },
     {
@@ -133,7 +133,7 @@
     {
      "claim": "Tour, transfer and consumable totals",
      "kind": "calculated",
-     "source": "test/board/board_checks.mjs",
+     "source": "Our own calculation",
      "url": null
     }
    ]
@@ -162,7 +162,7 @@
     {
      "claim": "Drift through one spacing in about three days",
      "kind": "calculated",
-     "source": "research/science.json",
+     "source": "Our own calculation",
      "url": null
     },
     {
@@ -174,7 +174,7 @@
     {
      "claim": "153 kg of argon for disposal",
      "kind": "calculated",
-     "source": "test/board/board_checks.mjs",
+     "source": "Our own calculation",
      "url": null
     }
    ]
@@ -208,13 +208,13 @@
     {
      "claim": "Break-even, spares and replacement cost",
      "kind": "calculated",
-     "source": "test/board/board_checks.mjs",
+     "source": "Our own calculation",
      "url": null
     },
     {
      "claim": "Perforation count and area loss",
      "kind": "calculated",
-     "source": "research/science.json",
+     "source": "Our own calculation",
      "url": null
     }
    ]
@@ -241,13 +241,13 @@
     {
      "claim": "Steward thrust, transfer times, tow duration and occupancy",
      "kind": "calculated",
-     "source": "test/board/board_checks.mjs (30 m² wings, 28% cells, specific impulse 1,500 s, 50% efficiency assumed)",
+     "source": "Our own calculation (30 m² wings, 28% cells, specific impulse 1,500 s, 50% efficiency assumed)",
      "url": null
     },
     {
      "claim": "Fault rates of 5, 10 and 20 calls per 100 collectors a year give 25%, 49% and 98% occupancy",
      "kind": "calculated",
-     "source": "test/board/board_checks.mjs",
+     "source": "Our own calculation",
      "url": null
     },
     {
@@ -278,7 +278,7 @@
     {
      "claim": "Beam geometry, power density and outage energy",
      "kind": "calculated",
-     "source": "test/board/board_checks.mjs",
+     "source": "Our own calculation",
      "url": null
     },
     {
@@ -351,16 +351,16 @@
    "seat": "systems",
    "answer": "No. The programme file still schedules 75,000 flights a year, relays at 2 to 12 degrees and crew departures. The model uses 40,000 flights, 8 to 10 degrees and no crew. Readers who compare pages find contradictions.",
    "verdict": "Change required",
-   "action": "Regenerate programme.json timeline, hazards and assembly steps from model.js. Block release until all files agree.",
+   "action": "Make the timeline, the hazards and the building steps again from one model. Publish nothing until all pages agree.",
    "basis": "calculated from project files",
    "sources": []
   },
   {
    "q": "Why not build solar farms on the ground instead?",
    "seat": "economist",
-   "answer": "For electricity alone, ground solar is the better choice. Installed near Las Vegas, the same cell area delivers about 40 W/m² to the grid with storage, against 10.5 W/m² through Arc One: 3.8 times more, without a single launch.",
+   "answer": "For electricity alone, ground solar is the better choice. Installed near Las Vegas, the same cell area delivers about 40 W/m² to the grid with storage, against 10.5 W/m² through the arc: 3.8 times more, without a single launch.",
    "verdict": "Upheld",
-   "action": "State the factor of 3.8 on the main page. Present Arc One as a construction precursor, not as the cheapest supply.",
+   "action": "State the factor of 3.8 on the main page. Present the arc as a construction precursor, not as the cheapest supply.",
    "basis": "calculated; ground module rating assumed",
    "sources": [
     "https://ember-energy.org/latest-insights/solar-electricity-every-hour-of-every-day-is-here-and-it-changes-everything/"
@@ -401,9 +401,9 @@
   {
    "q": "Why not keep the collectors in Earth orbit?",
    "seat": "economist",
-   "answer": "Earth orbit is better for early supply. A collector there, transmitting microwaves directly, delivers about 8 times more while transmitting and about 2.7 times more on average at a one-third duty cycle. Arc One becomes useful only when Earth orbit is full or a larger swarm is intended.",
+   "answer": "Earth orbit is better for early supply. A collector there, transmitting microwaves directly, delivers about 8 times more while transmitting and about 2.7 times more on average at a one-third duty cycle. The arc becomes useful only when Earth orbit is full or a larger swarm is intended.",
    "verdict": "Change required",
-   "action": "Correct limits.json, which states ten times. Add an Earth-orbit-only programme as a formal alternative.",
+   "action": "Correct the page with the limits, which says ten times. Add an Earth-orbit-only programme as a formal alternative.",
    "basis": "calculated",
    "sources": []
   },
@@ -512,7 +512,7 @@
   {
    "q": "Does this change the night sky?",
    "seat": "public",
-   "answer": "During departure, yes. A fully open collector at 2,000 km could outshine Venus. At the peak rate about 4,600 collectors are spiralling outwards at any time. In Arc One, Earth faces the unlit rear side at over 20 million km, so visibility is much lower.",
+   "answer": "During departure, yes. A fully open collector at 2,000 km could outshine Venus. At the peak rate about 4,600 collectors are spiralling outwards at any time. In the arc, Earth faces the unlit rear side at over 20 million km, so visibility is much lower.",
    "verdict": "Change required",
    "action": "Deploy fully only at much higher altitude than 2,000 km, fly edge-on near Earth, and set a brightness limit with observatories.",
    "basis": "calculated; reflectance of 5 to 15% assumed",
@@ -561,7 +561,7 @@
   {
    "q": "What if the laser link never works?",
    "seat": "systems",
-   "answer": "Arc One then has no purpose, because no other way of returning the power has been identified. The collectors can still operate in Earth orbit with a different, microwave transmitter. This is a redesign of the rear face, not a software change.",
+   "answer": "The arc then has no purpose, because no other way of returning the power has been identified. The collectors can still operate in Earth orbit with a different, microwave transmitter. This is a redesign of the rear face, not a software change.",
    "verdict": "Change required",
    "action": "Develop the microwave rear face in parallel, and commit no volume production before the year 3 link decision.",
    "basis": "assumption",

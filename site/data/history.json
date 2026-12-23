@@ -150,7 +150,7 @@
    "who": "Stuart Armstrong and Anders Sandberg",
    "text": "The study models collectors that power the mining of Mercury, which supplies more collectors. Disassembly takes about 31 years under full automation. Later studies examine manufacture on Mars (Smith, 2021) and photovoltaic spheres (Peters, 2025).",
    "verified": true,
-   "source": "Armstrong and Sandberg (2013), via library.json",
+   "source": "Armstrong and Sandberg (2013)",
    "url": "https://www.fhi.ox.ac.uk/wp-content/uploads/intergalactic-spreading.pdf",
    "note": "Read by the literature lead, not reopened here."
   },
@@ -160,7 +160,7 @@
    "who": "Jason Wright, Roger Griffith and the G-HAT team",
    "text": "The team uses the WISE infrared survey to look for galaxies with extensive energy use. None of about 100,000 shows more than 85% of its starlight converted to mid-infrared heat.",
    "verified": true,
-   "source": "Griffith and others (2015), via library.json",
+   "source": "Griffith and others (2015)",
    "url": "https://arxiv.org/abs/1504.03418"
   },
   {

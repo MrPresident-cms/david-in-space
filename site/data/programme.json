@@ -698,7 +698,7 @@
    "year": 4,
    "quarter": 1,
    "date": "Q1 2030",
-   "title": "First departures to Arc One",
+   "title": "First departures to the arc",
    "text": "Collectors climb for about 60 days, then drift along Earth's orbit for 10 to 12 months.",
    "section": "leaf",
    "critical": true,
@@ -1004,7 +1004,7 @@
    "n": 12,
    "title": "Stop at its place",
    "text": "The engines stop the drift. The collector then tilts 45 degrees off the Sun line to face the relays.",
-   "where": "Arc One",
+   "where": "The arc",
    "who": "robots",
    "days": 3,
    "basis": "assumption"
@@ -1013,7 +1013,7 @@
    "n": 13,
    "title": "Full deployment",
    "text": "The booms go out to their full length and pull the whole film flat. Each step can be stopped. The film can go back a little until the last pull. After that it stays open for good.",
-   "where": "Arc One",
+   "where": "The arc",
    "who": "robots",
    "days": 3,
    "basis": "assumption"
@@ -1022,7 +1022,7 @@
    "n": 14,
    "title": "Inspection",
    "text": "Boom cameras and passing neighbours image both faces. Minor perforations are tolerated and electrical faults are isolated by command.",
-   "where": "Arc One",
+   "where": "The arc",
    "who": "robots",
    "days": 2,
    "basis": "assumption"
@@ -1040,7 +1040,7 @@
    "n": 16,
    "title": "Find the relay",
    "text": "The transmitter follows the guide signal of the relay at low power. Full power needs a clear yes.",
-   "where": "Arc One to geosynchronous orbit",
+   "where": "From the arc to the relay orbit",
    "who": "robots",
    "days": 3,
    "basis": "assumption"
@@ -1418,7 +1418,7 @@
   {
    "name": "Liberty ships",
    "figure": "244 days for the first ship, a median of 39 by 1943",
-   "text": "Eighteen US yards completed 2,710 ships, reaching three a day in 1943. Twelve wartime ships broke in two through brittle fracture.",
+   "text": "Eighteen US yards completed 2,710 ships, reaching three a day in 1943. Some welded ships of that time broke in two, because the steel was brittle in the cold.",
    "source": "Wikipedia, Liberty ship",
    "url": "https://en.wikipedia.org/wiki/Liberty_ship",
    "kind": "sourced"

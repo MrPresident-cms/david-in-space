@@ -147,7 +147,7 @@
     {
      "q": "How does the energy get to Earth?",
      "short": "As invisible light, then microwaves, then electricity.",
-     "adult": "Collectors turn sunlight into laser light. Relay stations in orbit catch it and send microwaves to fields of antennas, which feed the grid. About 1.1% of the sunlight arrives as electricity.",
+     "adult": "Collectors turn sunlight into laser light. Relay stations in orbit catch it and send microwaves to fields of antennas, which feed the grid. About 1% of the sunlight arrives as electricity.",
      "kids": "Sunshine in, invisible beam out. A station near Earth catches it and throws it down to a field. The field turns it into electricity, and your lamp goes on. A lot gets lost on the way, so we need many collectors.",
      "see": "Transmission and storage",
      "status": "Never done at this scale",
@@ -238,7 +238,7 @@
     {
      "q": "How do we repair it?",
      "short": "A robot swaps the parts in the middle. Nobody mends the film.",
-     "adult": "Only plug-in units in the middle are exchanged: engines, power boxes and computers. One visit is planned at 21 days, because every step waits for checks and approval from Earth. The film is left to fade, and a square that fails is switched off. No robot has yet done this work so far from Earth.",
+     "adult": "The first 24 collectors get no visit in our newest plan: spare parts are built in. For later ones, only plug-in units in the middle would be exchanged, such as laser units, power boxes and computers. One visit is planned at 21 days, because every step waits for checks and approval from Earth. The film is left to fade, and a square that fails is switched off. No robot has yet done this work so far from Earth.",
      "kids": "A robot plugs in new parts, like changing the batteries in a toy. It does not mend the little holes in the big sheet, because there is so much sheet left.",
      "see": "Maintenance",
      "status": "Calculated, not tested",

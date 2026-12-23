@@ -272,7 +272,7 @@
     "median": 0.038,
     "p90": null,
     "kind": "calculated",
-    "source": "research/board-transport.json"
+    "source": "Our own calculation"
    },
    {
     "symbol": "b",
@@ -280,7 +280,7 @@
     "median": 0.25,
     "p90": 0.52,
     "kind": "calculated",
-    "source": "test/radiation/radiation.py"
+    "source": "Our own calculation"
    },
    {
     "symbol": "r",
@@ -297,7 +297,7 @@
     "median": 0.005,
     "p90": 0.015,
     "kind": "assumption: 30% of hits above 5 µm disable a segment",
-    "source": "test/radiation/radiation.py"
+    "source": "Our own calculation"
    },
    {
     "symbol": "c",
@@ -502,7 +502,7 @@
    "value": "0.39 × 10¹⁰",
    "unit": "MeV/g",
    "kind": "calculated",
-   "source": "test/radiation/radiation.py",
+   "source": "Our own calculation",
    "url": null
   },
   {
@@ -510,7 +510,7 @@
    "value": 32,
    "unit": "days",
    "kind": "calculated",
-   "source": "test/radiation/radiation.py",
+   "source": "Our own calculation",
    "url": null
   },
   {
@@ -518,7 +518,7 @@
    "value": "5 × 10¹³",
    "unit": "protons/cm²",
    "kind": "calculated from unverified AP-8-like fluxes",
-   "source": "test/radiation/radiation.py",
+   "source": "Our own calculation",
    "url": null
   },
   {
@@ -526,7 +526,7 @@
    "value": "69 / 75 / 91 / 94 / 96",
    "unit": "%",
    "kind": "calculated",
-   "source": "test/radiation/radiation.py",
+   "source": "Our own calculation",
    "url": null
   },
   {
@@ -534,7 +534,7 @@
    "value": "40 to 87",
    "unit": "%",
    "kind": "calculated",
-   "source": "test/radiation/radiation.py",
+   "source": "Our own calculation",
    "url": null
   },
   {
@@ -598,7 +598,7 @@
    "value": 1.8,
    "unit": "mSv/day",
    "kind": "sourced",
-   "source": "Southwest Research Institute (from research/science.json)",
+   "source": "Southwest Research Institute",
    "url": "https://www.swri.org/newsroom/press-releases/swri-led-team-calculates-the-radiation-exposure-associated-trip-mars"
   },
   {
@@ -614,7 +614,7 @@
    "value": 28,
    "unit": "%",
    "kind": "calculated",
-   "source": "test/radiation/radiation.py",
+   "source": "Our own calculation",
    "url": null
   },
   {
@@ -622,7 +622,7 @@
    "value": 7.5,
    "unit": "°C per second",
    "kind": "calculated",
-   "source": "test/radiation/radiation.py",
+   "source": "Our own calculation",
    "url": null
   },
   {
@@ -630,7 +630,7 @@
    "value": 46,
    "unit": "minutes",
    "kind": "calculated",
-   "source": "test/radiation/radiation.py",
+   "source": "Our own calculation",
    "url": null
   },
   {
@@ -638,7 +638,7 @@
    "value": "30 / 66",
    "unit": "minutes",
    "kind": "calculated",
-   "source": "test/radiation/radiation.py",
+   "source": "Our own calculation",
    "url": null
   },
   {
@@ -654,7 +654,7 @@
    "value": "Flown 5 kW-class units exceed the required hours; no 100 kW argon unit is qualified",
    "unit": "",
    "kind": "unverified",
-   "source": "test/radiation/radiation.py",
+   "source": "Our own calculation",
    "url": null
   },
   {
@@ -670,7 +670,7 @@
    "value": "Carbon fibre is insensitive to this dose; the polymer matrix needs an ultraviolet and atomic oxygen coating",
    "unit": "",
    "kind": "unverified",
-   "source": "test/radiation/radiation.py",
+   "source": "Our own calculation",
    "url": null
   },
   {
@@ -678,7 +678,7 @@
    "value": "79 / 72",
    "unit": "% of initial",
    "kind": "calculated",
-   "source": "test/radiation/radiation.py",
+   "source": "Our own calculation",
    "url": null
   },
   {
@@ -686,7 +686,7 @@
    "value": 1.08,
    "unit": "t",
    "kind": "calculated",
-   "source": "test/radiation/radiation.py",
+   "source": "Our own calculation",
    "url": null
   }
  ],

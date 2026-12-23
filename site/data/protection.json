@@ -626,7 +626,7 @@
    "value": "about 4",
    "unit": "%, upper bound",
    "kind": "calculated",
-   "source": "127,000 of 3.5 million; test/protection/protection.py",
+   "source": "127,000 of 3.5 million",
    "url": null
   },
   {
@@ -698,7 +698,7 @@
    "value": "1 : 6,900",
    "unit": "both faces, with Earth’s gravitational focusing",
    "kind": "calculated",
-   "source": "test/protection/protection.py",
+   "source": "Our own calculation",
    "url": null
   },
   {
@@ -706,7 +706,7 @@
    "value": "7,570",
    "unit": "m/s",
    "kind": "calculated",
-   "source": "test/protection/protection.py",
+   "source": "Our own calculation",
    "url": null
   },
   {
@@ -714,7 +714,7 @@
    "value": "26.6",
    "unit": "t",
    "kind": "calculated",
-   "source": "test/protection/protection.py",
+   "source": "Our own calculation",
    "url": null
   },
   {
@@ -722,7 +722,7 @@
    "value": "2.3",
    "unit": "years, without factory time",
    "kind": "calculated",
-   "source": "test/protection/protection.py",
+   "source": "Our own calculation",
    "url": null
   },
   {
@@ -730,7 +730,7 @@
    "value": "146",
    "unit": "t, against 107.8 t",
    "kind": "calculated",
-   "source": "test/protection/protection.py",
+   "source": "Our own calculation",
    "url": null
   },
   {
@@ -738,7 +738,7 @@
    "value": "12,500",
    "unit": "flights per year",
    "kind": "calculated",
-   "source": "test/protection/protection.py",
+   "source": "Our own calculation",
    "url": null
   }
  ],

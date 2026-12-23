@@ -16,7 +16,7 @@
    "value": 4460,
    "unit": "TWh",
    "kind": "calculated",
-   "source": "Calculation, test/policy/economics.mjs",
+   "source": "Our own calculation",
    "url": null,
    "note": "About 14% of 2025 world generation. Assumes 90% availability."
   },
@@ -25,7 +25,7 @@
    "value": 3090,
    "unit": "TWh",
    "kind": "calculated",
-   "source": "Calculation, test/policy/economics.mjs",
+   "source": "Our own calculation",
    "url": null,
    "note": "After ageing (79%), relay losses (90%) and beam stops (97.5%). This is the amount that is sold."
   },
@@ -34,7 +34,7 @@
    "value": "148 to 295",
    "unit": "billion US$",
    "kind": "calculated",
-   "source": "Calculation, test/policy/economics.mjs",
+   "source": "Our own calculation",
    "url": null,
    "note": "3,090 TWh at US$48 to 95 for each MWh. So much new supply would lower prices, which is not counted."
   },
@@ -43,7 +43,7 @@
    "value": "8.56 to 41.2",
    "unit": "trillion US$",
    "kind": "assumption",
-   "source": "research/materials.json",
+   "source": "Our own calculation",
    "url": null,
    "note": "Range of assumed unit costs, not a quotation. Excludes spares, launch losses, storage, land and interest."
   },
@@ -52,7 +52,7 @@
    "value": 6200,
    "unit": "TWh",
    "kind": "calculated",
-   "source": "Calculation, test/policy/economics.mjs",
+   "source": "Our own calculation",
    "url": null,
    "note": "Collectors count one year after launch. Most spending precedes most output."
   },
@@ -61,7 +61,7 @@
    "value": "190–920",
    "unit": "US$/MWh",
    "kind": "calculated",
-   "source": "Calculation, test/policy/economics.mjs",
+   "source": "Our own calculation",
    "url": null,
    "note": "All collectors new, ten-year hardware life. Operating cost is excluded."
   },
@@ -70,7 +70,7 @@
    "value": "205 to 1,070",
    "unit": "US$/MWh",
    "kind": "calculated",
-   "source": "Calculation, test/policy/economics.mjs",
+   "source": "Our own calculation",
    "url": null,
    "note": "After ageing and losses. Space hardware is still replaced every ten years. Sales would then cover at most 46% of annual cost."
   },
@@ -79,7 +79,7 @@
    "value": "290–1,400",
    "unit": "US$/MWh",
    "kind": "calculated",
-   "source": "Calculation, test/policy/economics.mjs",
+   "source": "Our own calculation",
    "url": null,
    "note": "All collectors new. Illustrative rate. Interest accrued during construction is excluded, so the true figure would be higher."
   },
@@ -88,7 +88,7 @@
    "value": "0.45–2.6",
    "unit": "trillion US$ a year",
    "kind": "calculated",
-   "source": "Calculation, test/policy/economics.mjs",
+   "source": "Our own calculation",
    "url": null,
    "note": "A continuing cost outside the ten-year total: about 11,000 collectors and 12,500 launches a year. Includes assurance and contingency; US$0.35–1.7 trillion before contingency and assurance."
   },
@@ -97,7 +97,7 @@
    "value": "145 to 830",
    "unit": "US$/MWh",
    "kind": "calculated",
-   "source": "Calculation, test/policy/economics.mjs",
+   "source": "Our own calculation",
    "url": null,
    "note": "After ageing and losses. Even if the first investment is forgotten, sales cover at most 66% of the renewal."
   },
@@ -106,7 +106,7 @@
    "value": "280–1,300",
    "unit": "US$/MWh",
    "kind": "calculated",
-   "source": "Calculation, test/policy/economics.mjs",
+   "source": "Our own calculation",
    "url": null,
    "note": "Applies a ten-year mean output of 79%, relay slewing (90%) and beam stops (97.5%). Sales would then cover at most 34% of annual cost."
   },
@@ -115,7 +115,7 @@
    "value": "4 to 34",
    "unit": "%",
    "kind": "calculated",
-   "source": "Calculation, test/policy/economics.mjs",
+   "source": "Our own calculation",
    "url": null,
    "note": "Sales after ageing and losses. The best case pairs the lowest cost with the highest price. No interest."
   },
@@ -124,7 +124,7 @@
    "value": "0.56 to 4.0",
    "unit": "trillion US$ a year",
    "kind": "calculated",
-   "source": "Calculation, test/policy/economics.mjs",
+   "source": "Our own calculation",
    "url": null,
    "note": "After electricity sales, no interest. About US$69 to 485 a year for each of 8.2 billion people (population assumed)."
   },
@@ -133,7 +133,7 @@
    "value": "0.54 to 3.8",
    "unit": "trillion US$ a year",
    "kind": "calculated",
-   "source": "Calculation, test/policy/economics.mjs",
+   "source": "Our own calculation",
    "url": null,
    "note": "The stricter test: climate and energy-security benefits count only where the ground alternative cannot supply them."
   },
@@ -142,7 +142,7 @@
    "value": 320,
    "unit": "billion US$ a year",
    "kind": "calculated",
-   "source": "Calculation, test/policy/economics.mjs",
+   "source": "Our own calculation",
    "url": null,
    "note": "3,090 TWh at US$104 for each MWh. Lines between continents are not counted."
   },
@@ -151,7 +151,7 @@
    "value": "76–360",
    "unit": "US$/MWh",
    "kind": "calculated",
-   "source": "Calculation, test/policy/economics.mjs",
+   "source": "Our own calculation",
    "url": null,
    "note": "Microwave collectors in Earth orbit, no relays, transmitting one third of the time. No interest. Orbital capacity is limited and output coincides with midday ground solar."
   },
@@ -160,7 +160,7 @@
    "value": "9.5–39",
    "unit": "US$/MWh",
    "kind": "calculated",
-   "source": "Calculation, test/policy/economics.mjs",
+   "source": "Our own calculation",
    "url": null,
    "note": "Before laser conversion. Includes contingency and new plants; excludes payload, cooling, data links and interest."
   },
@@ -169,7 +169,7 @@
    "value": 8.9,
    "unit": "TW",
    "kind": "calculated",
-   "source": "Calculation, test/policy/economics.mjs",
+   "source": "Our own calculation",
    "url": null,
    "note": "About 2.5 times mean world electric power and 16 times the power delivered to the grid."
   },
@@ -259,7 +259,7 @@
    "value": "1.5–3",
    "unit": "trillion US$ a year",
    "kind": "calculated",
-   "source": "Calculation, test/policy/economics.mjs",
+   "source": "Our own calculation",
    "url": null,
    "note": "31,750 TWh at US$48–95/MWh. A scale indicator, not a measured market."
   },
@@ -396,7 +396,7 @@
   },
   {
    "title": "Recommended structure",
-   "text": "Public grants for the tests, the small pair and the first collector, with fixed ceilings and published results. Private money enters only where a customer has signed. No commitment to later steps before the laser link has worked in orbit."
+   "text": "One shared fund of all countries pays for the tests, the small pair and the first collector, with fixed ceilings and published results. Private money enters only where a customer has signed. No commitment to later steps before the laser link has worked in orbit."
   },
   {
    "title": "Disposal and liability fund",

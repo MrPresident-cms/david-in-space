@@ -1283,7 +1283,7 @@
    {
     "name": "Industrial robots in factories",
     "count": 1330000,
-    "basis": "One per two factory workers, with 2.65 million factory workers in the peak year (workforce.json). Reference: more than 600,000 industrial robots were installed worldwide in 2025 (International Federation of Robotics).",
+    "basis": "One per two factory workers, with 2.65 million factory workers in the peak year. Reference: more than 600,000 industrial robots were installed worldwide in 2025 (International Federation of Robotics).",
     "kind": "assumption"
    },
    {

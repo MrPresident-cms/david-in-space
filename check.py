@@ -24,14 +24,14 @@ def p02(a):
     if jet > kw * n: bad.append(f'the exhaust carries {jet:.0f} kW, and the engines have only {kw*n:.0f} kW')
     out = {'change of speed': f'{dv:.0f} m/s', 'power in the exhaust': f'{jet:.0f} kW'}
     if not bad and dv < .85 * v0: out['doubt'] = f'a slow spiral usually needs about {.9*v0:.0f} m/s, so explain how you save'
-    return bad, out, ar <= 4700 and days <= 100 and dry >= 14700 and 'doubt' not in out, ar
+    return bad, out, ar <= 4700 and days <= 150 and dry >= 14700 and 'doubt' not in out, ar
 def p03(a):
     m, heat, days, use, extra, area = num(a, 'argon_at_start_kg', 1), num(a, 'heat_leak_W', 0), num(a, 'days', 1), num(a, 'argon_used_for_push_kg', 0), num(a, 'extra_parts_kg', 0), num(a, 'tank_surface_m2', .1)
     boil = heat * days * 86400 / 161000; left = m - use - boil * num(a, 'share_of_boiled_gas_lost', 0, 1); bad = []
     if area < 4.836 * (m / 1395) ** (2 / 3): bad.append('no tank with so little surface can hold this much argon')
     out = {'boiled': f'{boil:.0f} kg', 'left on the last day': f'{left:.0f} kg', 'heat leak': f'{heat/area:.2f} W for each m²'}
     if heat / area < .3 and not a.get('cooling_machine_W'): out['doubt'] = 'less than 0.3 W for each m² is better than most real blankets around small tanks, so show where the number comes from'
-    return bad, out, left >= 100 and days >= 119 and extra <= 60 and 'doubt' not in out, -left
+    return bad, out, left >= 100 and days >= 226 and extra <= 40 and 'doubt' not in out, -left
 def p04(a):
     Q, A, T, e, v, Tf, kg, Tp = num(a, 'heat_W', 1), num(a, 'glowing_surface_m2', .1), num(a, 'surface_temperature_C', -200, 3000) + 273.15, num(a, 'emissivity', .01, 1), num(a, 'share_of_view_blocked_by_film', 0, 1), num(a, 'film_temperature_C', -200, 200) + 273.15, num(a, 'total_kg', .1), num(a, 'plate_temperature_C', -200, 3000) + 273.15
     out = e * SB * A * (T**4 - v * Tf**4); pump = num(a, 'heat_pump_W', 0) if 'heat_pump_W' in a else 0; bad = []

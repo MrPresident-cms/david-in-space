@@ -381,7 +381,7 @@
    "value": 12.5,
    "unit": "degrees",
    "kind": "calculated",
-   "source": "Numerical integration, test/science/tilt.c",
+   "source": "Our own calculation",
    "url": "https://ssd.jpl.nasa.gov/planets/approx_pos.html",
    "date": "2026",
    "note": "Forces along the orbit cancel here with the link on. The angle is sensitive to surface reflection; mirror-like reflection removes the equilibrium."
@@ -392,7 +392,7 @@
    "value": 74,
    "unit": "m/s per year",
    "kind": "calculated",
-   "source": "Numerical integration, 15 years, test/science/tilt.c",
+   "source": "Our own calculation over 15 years",
    "url": "https://ssd.jpl.nasa.gov/planets/approx_pos.html",
    "date": "2026",
    "note": "Tilt retained. With the link on, 17 m/s per year. Initial planetary states follow JPL approximate elements; planetary masses are from memory."

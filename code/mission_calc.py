@@ -91,17 +91,18 @@ def hook(n,ax,lat,nh=24):   # pull on the worst of nh hooks spread evenly on 4 4
     Mb,Nn,_=ring(n,ax,lat); return 2*Mb/(nh*2.2)-Nn/nh
 def wall(n,ax,lat):   # N/mm, foot of the lowest core (z=0.5)
     W=n*(Wc+.4)*1e3; zz=zc-.5+4.9*(n-1)/2; return W*g0*ax/(pi*3)/1e3,4*W*g0*lat*zz/(pi*9)/1e3
-R['argon_boil']=(2*pi*(1.545)**2*.025*205/.025, 2*pi*(1.545)**2*.025*205/.025/161e3*86400)
+R['argon_boil']=(2*pi*(C['ball_m']+.005)**2*.025*205/.025, 2*pi*(C['ball_m']+.005)**2*.025*205/.025/161e3*86400)
 # the trip after release, same sum as launchsim/trip.js: push along the path until the free flight just reaches 1.5 million km, then drift. Earth's pull only
 def trip():
-    MU=398600.4418; r=6371.+2000; th=vr=0.; vt=math.sqrt(MU/r); m=19420.; t=0.; F=15.09; md=F/(2500*g0); on=True; o=[(0.,2000.,0.)]; inf={}
+    MU=398600.4418; r=6371.+2000; th=vr=0.; vt=math.sqrt(MU/r); m0=m=round(C['wet']*1e3); t=0.; F=round(C['T'],2);   # rounded on purpose: the day of arrival jumps by days for a few hundred grams
+    md=F/(2500*g0); on=True; o=[(0.,2000.,0.)]; inf={}
     def f(r,vr,vt,a): v=math.hypot(vr,vt); return (vr,vt/r,vt*vt/r-MU/r/r+a*vr/v,-vr*vt/r+a*vt/v)
     while r<1.5e6+6371*0 and t<200*86400 and (on or vr>0):
         if on:
             e=(vr*vr+vt*vt)/2-MU/r
             if e>=0: hit=True
             else: A=-MU/2/e; ec=math.sqrt(max(0,1+2*e*(r*vt)**2/MU/MU)); hit=A*(1+ec)>=1.506e6
-            if hit: on=False; inf=dict(off=t/86400,offh=r-6371,argon=(19420-m)/1e3)
+            if hit: on=False; inf=dict(off=t/86400,offh=r-6371,argon=(m0-m)/1e3)
         dt=min(7200,2*pi*math.sqrt(r**3/MU)/48); a=F/m/1e3 if on else 0
         k1=f(r,vr,vt,a); k2=f(r+k1[0]*dt/2,vr+k1[2]*dt/2,vt+k1[3]*dt/2,a); k3=f(r+k2[0]*dt/2,vr+k2[2]*dt/2,vt+k2[3]*dt/2,a); k4=f(r+k3[0]*dt,vr+k3[2]*dt,vt+k3[3]*dt,a)
         d=[(k1[q]+2*k2[q]+2*k3[q]+k4[q])*dt/6 for q in range(4)]; r+=d[0]; th+=d[1]; vr+=d[2]; vt+=d[3]; t+=dt
@@ -109,7 +110,7 @@ def trip():
         o.append((t/86400,r-6371,th))
     inf.update(days=t/86400,turns=th/2/pi,vend=math.hypot(vr,vt)); return o,inf
 SP,R['trip']=trip(); R['belt']=next(x[0] for x in SP if x[1]>20000); R['geo']=next(x[0] for x in SP if x[1]>35786)
-CH_=[('Sunlight on the film',1.,'C'),('Part of the film with cells',.95*59625/60025,'A'),('Solar cells',.20,'A'),('Power electronics',.90,'A'),('Small lasers',.60,'A'),('Glass fibres',.97,'A'),('19 lasers in the frame',.85,'A'),('Lands on the relay',.78,'C'),('Laser light to electricity',.50,'A'),('Electricity to microwaves',.60,'A'),('Way down to the ground',.82,'A'),('Ground station to grid',.74,'A')]
+CH_=[('Sunlight on the film',1.,'C'),('Part of the film with cells',.95*C['cells']/C['film_m']**2,'A'),('Solar cells',.20,'A'),('Power electronics',.90,'A'),('Small lasers',.60,'A'),('Glass fibres',.97,'A'),('19 lasers in the frame',.85,'A'),('Lands on the relay',.78,'C'),('Laser light to electricity',.50,'A'),('Electricity to microwaves',.60,'A'),('Way down to the ground',.82,'A'),('Ground station to grid',.74,'A')]
 if __name__=='__main__':
     for k,v in R.items(): print(k,v)
     for n in(1,2):

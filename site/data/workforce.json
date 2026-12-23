@@ -14,7 +14,7 @@
   5400000
  ],
  "peakText": "About 5.4 million people in year 10, all on Earth. No one works in space.",
- "method": "Bottom-up: yearly quantities from materials.json and suppliers.json multiplied by labour rates, then distributed over trades. Only the IEA photovoltaic rate is sourced; the remaining rates are assumptions.",
+ "method": "Bottom-up: yearly amounts from the shopping list and the supply chain, multiplied by labour rates, then distributed over trades. Only the IEA photovoltaic rate is sourced; the remaining rates are assumptions.",
  "methodYears": "Production staffing follows flights to the power 0.6, reflecting lower early productivity. Hiring precedes output by half a year. Plant construction adds up to 1.1 million people in years 5 and 6.",
  "shiftBasis": "1,700 productive hours per person a year, or 5.2 people per continuous post (assumption, as in organisation.json).",
  "segments": [
@@ -740,7 +740,7 @@
    "type": "Industrial robots in factories",
    "count": 1330000,
    "does": "Handle, coat, weld and assemble in production plants.",
-   "basis": "One per two factory workers, with 2.65 million factory workers in the peak year (workforce.json). Reference: more than 600,000 industrial robots were installed worldwide in 2025 (International Federation of Robotics)."
+   "basis": "One per two factory workers, with 2.65 million factory workers in the peak year. Reference: more than 600,000 industrial robots were installed worldwide in 2025 (International Federation of Robotics)."
   },
   {
    "type": "Rectenna installation machines",
@@ -778,19 +778,19 @@
    "name": "Second stages (ships)",
    "count": 1800,
    "unit": "units, total",
-   "basis": "suppliers.json"
+   "basis": "From the page Supply chain"
   },
   {
    "name": "First stages (boosters)",
    "count": 600,
    "unit": "units, total",
-   "basis": "suppliers.json"
+   "basis": "From the page Supply chain"
   },
   {
    "name": "Methane engines",
    "count": 30600,
    "unit": "units, total",
-   "basis": "suppliers.json"
+   "basis": "From the page Supply chain"
   },
   {
    "name": "Collector integration plants",
