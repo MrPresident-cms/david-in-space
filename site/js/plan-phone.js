@@ -14,8 +14,15 @@ export function phoneBar(sheet) {
   let last = 0, up = false; sheet.addEventListener('scroll', () => { const y = sheet.scrollTop, d = y - last; if (Math.abs(d) > 6) { up = d < 0; last = y; } b.hidden = y < sheet.clientHeight * 1.5 || !(up || y > sheet.scrollHeight - sheet.clientHeight - 80); }, { passive: true });
 }
 
+/** A slider inside a label that also shows its value gets no name from the browser: the label then belongs to the value. So the words of the label are given to the slider itself, also for the simulators that arrive later. */
+export function nameInputs(root) {
+  const run = () => root.querySelectorAll('label input:not([aria-label])').forEach(i => { if (i.labels?.length) return; const t = i.closest('label').cloneNode(true); t.querySelectorAll('output,input').forEach(x => x.remove()); i.setAttribute('aria-label', t.textContent.trim()); });
+  let due = 0; new MutationObserver(() => { due ||= setTimeout(() => { due = 0; run(); }, 60); }).observe(root, { childList: true, subtree: true }); run();
+}
+
 /** After each page is written into the sheet. */
 export function phonePage(sheet) {
+  sheet.querySelectorAll('figure>[data-book]:not([aria-label])').forEach(b => b.setAttribute('aria-label', 'Open drawing ' + (b.parentNode.querySelector('figcaption')?.textContent.trim() ?? b.dataset.book)));
   // one box around the content of each cell, so that a card has two columns: the name of the column and the content
   sheet.querySelectorAll('.stack tr:not(.grp) td').forEach(td => { const s = make('span', { className: 'cell' }); s.append(...td.childNodes); td.append(s); });
   sheet.querySelectorAll('.risk .x').forEach(x => { const m = /^(Likelihood) (\d)$/.exec(x.textContent); if (m) x.innerHTML = `<span class="lk">${m[1]} </span>${m[2]}`; });

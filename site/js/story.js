@@ -656,6 +656,7 @@ const CSS = `
 .sv-next h2{margin:0;color:#fff6df;font:600 26px/1.2 "Saira Semi Condensed","Arial Narrow",sans-serif}
 .sv-cards{display:grid;grid-template-columns:repeat(3,minmax(0,290px));gap:18px;justify-content:center;width:100%}.sv .sv-cards button{display:flex;flex-direction:column;align-items:stretch;justify-content:flex-start;border-radius:10px;overflow:hidden;background:${PAPER};text-align:left;transition:transform .2s}.sv .sv-cards button:hover{transform:translateY(-4px)}.sv .sv-cards button:focus-visible{outline-color:#fff}
 .sv .sv-cards canvas{position:static;inset:auto;width:100%;height:auto;aspect-ratio:8/5;cursor:pointer}.sv-cards span{padding:10px 14px 13px;font:600 18px/1.25 "Saira Semi Condensed","Arial Narrow",sans-serif}
+.sv-src{margin:0;max-width:62ch;text-align:center;color:#fff6df;font:500 15px/1.5 "Saira Semi Condensed","Arial Narrow",sans-serif}.sv-src a{color:#fff6df}
 .sv .sv-again{height:44px;padding:0 18px;color:#fff6df;box-shadow:inset 0 0 0 1.5px #fff6df}
 .sv.tall .sv-next{align-content:start}.sv.tall .sv-cards{grid-template-columns:1fr;gap:10px}.sv.tall .sv-cards button{flex-direction:row;align-items:center}.sv.tall .sv-cards canvas{width:38%;flex:none}.sv.tall .sv-cards span{font-size:17px}.sv.low .sv-again,.sv.low .sv-say span{display:none}.sv.low .sv-top .sv-say{width:44px;padding:0}.sv.low .sv-next{gap:8px;padding:58px max(14px,env(safe-area-inset-right)) 10px max(14px,env(safe-area-inset-left))}.sv.low .sv-cards{grid-template-columns:repeat(3,minmax(0,200px))}.sv.low .sv-cards span{font-size:15px;line-height:1.15;padding:5px 10px 7px}.sv.low .sv-cards canvas{aspect-ratio:2/1;object-fit:cover}.sv.low .sv-next h2{font-size:20px}
 @media (prefers-reduced-motion:reduce){.sv *{transition:none!important}}`;
@@ -705,7 +706,8 @@ export function openStory(container, { onClose, onPick, voice = {}, reduced = ma
   let stops = [], sheet = null;
   function more(on) {
     if (on === !!sheet) return; if (!on) { stops.forEach(f => f()); stops = []; sheet.remove(); sheet = null; return; } if (!next.length || !onPick) return;
-    sheet = Object.assign(document.createElement('div'), { className: 'sv-next', innerHTML: `<h2>Watch next</h2><div class="sv-cards">${next.map(n => `<button type="button" data-next="${n.id}"><canvas aria-hidden="true"></canvas><span></span></button>`).join('')}</div><button type="button" class="sv-again" data-a="play">Watch this one again</button>` });
+    sheet = Object.assign(document.createElement('div'), { className: 'sv-next', innerHTML: `<h2>Watch next</h2><div class="sv-cards">${next.map(n => `<button type="button" data-next="${n.id}"><canvas aria-hidden="true"></canvas><span></span></button>`).join('')}</div><button type="button" class="sv-again" data-a="play">Watch this one again</button>${film?.sources?.length ? `<p class="sv-src">Where the facts come from: ${film.sources.map(([, u]) => `<a href="${u}" target="_blank" rel="noopener"></a>`).join(' · ')}</p>` : ''}` });
+    sheet.querySelectorAll('.sv-src a').forEach((a, k) => { a.textContent = film.sources[k][0]; });
     sheet.querySelectorAll('.sv-cards span').forEach((x, k) => { x.textContent = next[k].title; }); $('.sv-art').append(sheet); if (thumb) sheet.querySelectorAll('canvas').forEach((c, k) => stops.push(thumb(c, next[k].id, still))); sheet.querySelector('button').focus({ preventScroll: true, focusVisible: !touch });
   }
 
@@ -732,7 +734,7 @@ export function openStory(container, { onClose, onPick, voice = {}, reduced = ma
 
   function key(e) {
     if (e.ctrlKey || e.metaKey || e.altKey) return; const k = e.key, onBtn = e.target.closest?.('button');
-    if (k === 'Tab') { const f = [...el.querySelectorAll('button')].filter(b => !b.disabled && b.offsetParent !== null), n = f.indexOf(document.activeElement); if (e.shiftKey ? n <= 0 : n === f.length - 1) { e.preventDefault(); f[e.shiftKey ? f.length - 1 : 0].focus(); } e.stopPropagation(); return; }
+    if (k === 'Tab') { const f = [...el.querySelectorAll('button,.sv-src a')].filter(b => !b.disabled && b.offsetParent !== null), n = f.indexOf(document.activeElement); if (e.shiftKey ? n <= 0 : n === f.length - 1) { e.preventDefault(); f[e.shiftKey ? f.length - 1 : 0].focus(); } e.stopPropagation(); return; }
     const m = { ArrowRight: 'next', ArrowLeft: 'back', PageDown: 'next', PageUp: 'back', Escape: 'close', Home: 'replay', k: 'play', r: 'say' }[k] || (k === ' ' && !onBtn ? 'play' : null);
     e.stopPropagation(); if (!m) return; e.preventDefault(); if (m === 'next' && i === last || m === 'back' && i === 0 || m === 'say' && btn('say').hidden) return; act[m]();
   }

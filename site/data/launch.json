@@ -69,13 +69,13 @@
   {
    "id": "starshipOrbital",
    "label": "Orbital flights of the current Starship version (V3)",
-   "value": 2,
+   "value": 3,
    "unit": "flights",
    "kind": "sourced",
-   "source": "TechSpot on Flight 14; New Space Economy on Flight 15",
-   "url": "https://newspaceeconomy.ca/2026/11/14/starship-flight-15-historic-spacecraft-catch-successful-satellite-deployment-and-a-lost-booster/?amp=1",
-   "date": "2026-11-14",
-   "note": "28 September and 13 November 2026, planned for an altitude of about 275 km."
+   "source": "TechSpot on Flight 14; New Space Economy on Flight 15; Scientific American on Flight 16",
+   "url": "https://www.scientificamerican.com/article/spacex-catches-the-entire-starship-on-flight-16-sparking-a-new-era-for-spaceflight/",
+   "date": "2026-12-22",
+   "note": "28 September, 13 November and 21 December 2026. Flights 14 and 15 were planned for an altitude of about 275 km. For Flight 16 we saw only headlines."
   },
   {
    "id": "starshipFlown",
@@ -113,13 +113,13 @@
   {
    "id": "shipCatch",
    "label": "Second stages (ships) recovered by tower catch after orbital flight",
-   "value": 1,
+   "value": 2,
    "unit": "stages",
    "kind": "sourced",
-   "source": "New Space Economy on Flight 15",
-   "url": "https://newspaceeconomy.ca/2026/11/14/starship-flight-15-historic-spacecraft-catch-successful-satellite-deployment-and-a-lost-booster/?amp=1",
-   "date": "2026-11-14",
-   "note": "The first stage (booster) on that flight was lost. No reflight of a V3 stage was found in the accessed sources."
+   "source": "New Space Economy on Flight 15; Scientific American on Flight 16",
+   "url": "https://www.scientificamerican.com/article/spacex-catches-the-entire-starship-on-flight-16-sparking-a-new-era-for-spaceflight/",
+   "date": "2026-12-22",
+   "note": "On Flight 15 the first stage (booster) was lost. On Flight 16 both stages were caught, for the first time. For Flight 16 we saw only headlines. No reflight of a V3 stage was found in the accessed sources."
   },
   {
    "id": "raptor3",
@@ -537,7 +537,7 @@
     75000,
     75000
    ],
-   "text": "280,200 launches. The profile requires tenfold growth in year 4 and fourfold growth in year 5, from a launch vehicle with two orbital flights by December 2026. It violates no physical constraint, but no industrial precedent was found. It is retained for comparison only."
+   "text": "280,200 launches. The profile requires tenfold growth in year 4 and fourfold growth in year 5, from a launch vehicle with three orbital flights by December 2026. It violates no physical constraint, but no industrial precedent was found. It is retained for comparison only."
   },
   {
    "id": "crash",
@@ -735,7 +735,7 @@
  "limits": [
   {
    "title": "Launch vehicle maturity",
-   "text": "The current Starship version reached orbit twice in 2026. Both flights carried 26 satellites, about 52 t at 2 t each. One second stage has been recovered by tower catch. The programme requires 107.8 t delivered to a polar orbit and about 110 launches a day in year 10, with both stages reused."
+   "text": "The current Starship version reached orbit three times in 2026. Flights 14 and 15 carried 26 satellites each, about 52 t at 2 t each. On Flight 16, in December, the tower caught both stages for the first time. The programme requires 107.8 t delivered to a polar orbit and about 110 launches a day in year 10, with both stages reused."
   },
   {
    "title": "Launch into one orbital plane",

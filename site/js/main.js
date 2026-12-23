@@ -13,6 +13,7 @@ import { initPlan, isTeam } from './plan.js';
 import { initShowcase } from './showcase.js';
 import { num, metres, watts, seconds } from './format.js';
 import { dragbar } from './dragbar.js';
+import { nameInputs } from './plan-phone.js';
 export { num, metres, watts, seconds, sup } from './format.js';
 
 const { C, LEAF, NEAR } = M, $ = id => document.getElementById(id), clamp = (x, a, b) => Math.min(b, Math.max(a, x));
@@ -329,7 +330,7 @@ let story = null;
 const intro = $('intro'); let tour = null;
 /* Launch, Deployment and First steps are one flight with its own picture. It lies over the 3D view, below the bar. */
 let flight = null, flightAt = null, flightWas = null, flightBusy = false;
-function syncFlight() { const f = !booting && intro.hidden && !tour?.on && !story ? cur?.flight : null; if (flight && f && f === flightAt) { if (!$('plan').hidden && innerWidth < 1100) flight.hide(); else flight.resume(); } /* under the research file on a small screen the flight waits */ if (f === flightAt || flightBusy) return; const host = $('flight'); flightAt = f ?? null; host.hidden = !f; document.body.classList.toggle('flying', !!f); if (!f) { flight?.hide(); return; }
+function syncFlight() { const f = !booting && intro.hidden && !tour?.on && !story ? cur?.flight : null; if (flight && f && f === flightAt) { if (!$('plan').hidden && innerWidth < 1100) flight.hide(); else flight.resume(); } /* under the research file on a small screen the flight waits */ if (f === flightAt || flightBusy) return; const host = $('flight'); flightAt = f ?? null; host.hidden = !f; canvas.tabIndex = f ? -1 : 0; document.body.classList.toggle('flying', !!f); if (!f) { flight?.hide(); return; }
   host.style.bottom = Math.round(innerHeight - $('rail').getBoundingClientRect().top) + 'px'; if (flight) { if (f === flightWas) flight.resume(); else flight.open(f); flightWas = f; return; } flightBusy = true; const say = host.appendChild(Object.assign(document.createElement('p'), { textContent: 'Rolling the rocket to the pad' }));
   setTimeout(() => import('../flight/launch.js').then(m => { say.remove(); const box = host.appendChild(document.createElement('div')); box.style.cssText = 'position:absolute;inset:0'; flight = m.mountFlight(box, { site: true, base: './', onStep: k => { if (cur?.flight && !cur.flight.mode) [...$('rail').children].forEach((b, j) => b.setAttribute('aria-current', scenes[j].id === (k < 1 ? 'launch' : 'deployment'))); } }); world.flight = flight; flightBusy = false; if (flightAt) { flight.open(flightAt); flightWas = flightAt; } else flight.hide(); }).catch(e => { console.error(e); flightBusy = false; say.textContent = 'The flight could not be loaded. Reload the page to try again.'; }), 30); }
 new ResizeObserver(() => { const h = innerHeight - $('rail').getBoundingClientRect().top; if (h > 0 && h < 200) document.documentElement.style.setProperty('--bar', h + 'px'); }).observe($('rail'));
@@ -341,7 +342,7 @@ const closeIntro = () => { world.scrolling = false; if (!intro.hidden) introY = 
 const openIntro = () => { intro.hidden = false; document.body.classList.add('intro'); world.scrolling = true; intro.scrollTop = introY;      // back to the line where the reader was
   const sec = [...intro.querySelectorAll('.live')].find(x => { const r = x.getBoundingClientRect(); return r.top <= innerHeight * 0.45 && r.bottom > innerHeight * 0.45; }); goId(sec?.dataset.live ?? 'sun'); keep(); };
 const goId = id => { const i = scenes.findIndex(s => s.id === id); if (i >= 0) go(i); else console.warn('No place called', id); }; world.goId = goId;
-$('home').onclick = openIntro;
+$('home').onclick = openIntro; nameInputs($('sheet')); nameInputs(intro);
 let asked = 0;                                                            // a second press while the film still loads must not open two films; Back while it loads cancels it
 async function openSimple(which) {
   if (story || asked) return; const me = asked = ++openSimple.n; try { const json = n => fetch(new URL(`../data/${n}.json`, import.meta.url)).then(r => r.ok ? r.json() : {}).catch(() => ({})); const [m, ask, data, voice] = await Promise.all([import('./story.js'), import('./story-ask.js'), json('questions'), json('voice')]); if (asked !== me) return; const id = /^(money|all|\d+)$/.test(which) ? which : 'story', film = id === 'money' ? { ...(await import('./story-money.js')).default } : id === 'story' ? undefined : ask.askFilm(data, id), list = data.groups.flatMap(g => g.items), next = ask.NEXT[id].map(n => ({ id: String(n), title: n === 'story' ? 'The simple story: what is Arc One?' : n === 'money' ? 'Who pays for it?' : list[n].q }));
