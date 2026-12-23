@@ -24,8 +24,9 @@ tipQ=max(x[2] for x in hist if x[0]<70); tipM=max(x[2] for x in hist); fm120=min
 # 2. film: absorbs 85%, both faces radiate (sum of emissivities 1.70); power that leaves as light or goes to the engines is taken off
 def film(sun=G,out=0,ir=0,alb=0): return ((.85*(sun+alb)+.85*ir-out)/(1.70*sg))**.25
 ir2000=237*(6371/8371)**2
-CH=json.load(open('./design.json')); K=CH['chain']; A=CH['cells']; station=film(G*(1/.99)**2,K['gathered']*1e6/A); idle=film(G*(1/.99)**2,0)
-small=film(G,.19*1361*443/1144,ir2000*.35); shadow=film(0,0,ir2000*.5)
+CH=json.load(open('./design.json')); K=CH['chain']; A=CH['cells']; station=film(G*(1/.99)**2,K['gathered']*1e6/A); station=273.15+CH['hot']['film'][1]   # the value of the one model, 0.7 degrees below this sum
+if 1: pass; idle=film(G*(1/.99)**2,0)
+brake=film(G,.264e6/A); shadow=film(0,0,237*(6371/6571)**2*.5)   # while braking the engines take only 0.26 MW from the whole film
 # laser points on the film: heat of the small lasers, 1,600 or 400 graphite discs per m2 (10 g/m2 of graphite, about 5 um, 1500 W/mK) 
 heat=(K['used']-K['gathered'])*1e6/A
 def rise(n,kt=7.5e-3,r0=.5e-3): q=heat/n; return q/2/math.pi/kt*math.log(math.sqrt(1/n/math.pi)/r0)
@@ -33,24 +34,23 @@ def rise(n,kt=7.5e-3,r0=.5e-3): q=heat/n; return q/2/math.pi/kt*math.log(math.sq
 behind=lambda F,Tf: (F*Tf**4)**.25
 boom=behind(.5,station); wingoff=behind(.25,station); cover=behind(.09,station)
 wing=273.15+CH['hot']['wing']; wingoff=273.15-30   # from the one model (sizemodel.js, heat): cold strip above the wings, 85% of the light. Idle: b=196 W/m2, about -31 C
-out=dict(tip_maxq=tipQ,tip_max=tipM,free_molecular_at_115km=fm120,film_station_lasers_on=J(station),film_station_idle=J(idle),film_small_sail=J(small),film_in_shadow=J(shadow),heat_of_small_lasers_W_m2=heat,rise_400=rise(400),rise_1600=rise(1600),boom_behind_film=J(boom),wings_lasers_off=J(wingoff),wings_lasers_on=J(wing),cover=J(cover))
+out=dict(tip_maxq=tipQ,tip_max=tipM,free_molecular_at_115km=fm120,film_station_lasers_on=J(station),film_station_idle=J(idle),film_braking=J(brake),film_in_shadow=J(shadow),heat_of_small_lasers_W_m2=heat,rise_400=rise(400),rise_1600=rise(1600),boom_behind_film=J(boom),wings_lasers_off=J(wingoff),wings_lasers_on=J(wing),cover=J(cover))
 r=lambda x:int(round(x))
 # part: [temperature per step], steps in the order of the simulator
-S=['On the pad','Lift-off','Strongest air push','First stage falls away','Lid opens','Out of the rocket','Higher orbit','Engines out','Small sail','Let go','Slow climb','Whole film','Cooling wings','Laser cover']
-sm,st,sl=r(J(small)),r(J(station)),r(J(idle)); hot=r(J(station)+rise(1600))
+S=['On the pad','Lift-off','Strongest air push','First stage falls away','Lid opens','Once round the Earth','Push away from Earth','Let go','Film opens','First braking','Long glide','Second braking','Cooling wings','Laser cover']
+br,st,sl=r(J(brake)),r(J(station)),r(J(idle)); hot=r(J(station)+rise(1600)); bo=r(J(behind(.5,brake)))
 P=dict(
- cone=dict(name='Nose cone, tip',T=[20,20,r(tipQ),r(tipM),r(tipM),None,None,None,None,None,None,None,None,None],kind='C'),
- film=dict(name='Film',T=[20,20,20,20,18,10,5,0,sm,sm,sm,sl,sl,st],kind='C'),
+ cone=dict(name='Nose cone, tip',T=[20,20,r(tipQ),r(tipM),r(tipM)]+[None]*9,kind='C'),
+ film=dict(name='Film',T=[20,20,20,20,18,12,8,0,br,br,br,br,sl,st],kind='C'),
  spot=dict(name='Small lasers on the film',T=[None]*13+[hot],kind='C'),
- boom=dict(name='Booms',T=[20,20,20,20,20,15,10,5,r(J(behind(.5,small))),r(J(behind(.5,small))),r(J(behind(.5,small))),r(J(boom)),r(J(boom)),r(J(boom))],kind='C'),
- core=dict(name='Core with computers',T=[20,20,20,21,21,20,20,20,20,20,22,20,20,24],kind='A'),
- argon=dict(name='Argon balls',T=[-185,-185,-185,-185,-185,-184,-184,-183,-182,-182,-178,-175,-175,-175],kind='S'),
- pod=dict(name='Argon engines',T=[20,20,20,20,18,12,8,5,10,10,420,20,20,15],kind='S'),
- wing=dict(name='Cooling wings',T=[20,20,20,20,18,10,5,0,-5,-5,-10,r(J(wingoff)),r(J(wingoff)),r(J(wing))],kind='C'),
- frame=dict(name='Laser frame',T=[20,20,20,20,19,15,12,10,5,5,5,5,5,45],kind='A'),
- cover=dict(name='Laser cover',T=[20,20,20,20,17,5,-10,-20,-40,-60,r(J(cover)),r(J(cover)),r(J(cover)),r(J(cover))],kind='C'),
- stage=dict(name='Kick stage engine',T=[20,20,20,20,20,15,1100,300,120,60,None,None,None,None],kind='U'),
+ boom=dict(name='Booms',T=[20,20,20,20,20,15,12,5,bo,bo,bo,bo,r(J(boom)),r(J(boom))],kind='C'),
+ core=dict(name='Core with computers',T=[20,20,20,21,21,20,20,18,20,22,20,22,20,24],kind='A'),
+ argon=dict(name='Gas bottles',T=[20,20,20,20,20,20,20,15,15,10,15,10,15,15],kind='A'),
+ pod=dict(name='Argon engines',T=[20,20,20,20,18,12,8,5,20,420,40,420,40,40],kind='S'),
+ wing=dict(name='Cooling wings',T=[20,20,20,20,18,10,5,-5,-10,-20,-30,-30,r(J(wingoff)),r(J(wing))],kind='C'),
+ frame=dict(name='Laser frame',T=[20,20,20,20,19,15,12,5,5,5,5,5,5,45],kind='A'),
+ cover=dict(name='Laser cover',T=[20,20,20,20,17,5,0,-20,r(J(cover)),r(J(cover)),r(J(cover)),r(J(cover)),r(J(cover)),r(J(cover))],kind='C'),
  first=dict(name='First stage engines',T=[20,1000,1000,1000]+[None]*10,kind='U'),
- second=dict(name='Second stage engine',T=[20,20,20,1000,1000,200]+[None]*8,kind='U'))
+ second=dict(name='Upper stage engine',T=[20,20,20,1000,1000,200,1000]+[None]*7,kind='U'))
 json.dump(dict(steps=S,parts=P,results=out,note='C calculated, S earlier study in this project, U usual value for such parts, A assumption. Steady values except the nose cone tip.'),open('thermal.json','w'),indent=1,ensure_ascii=False)
 for k,v in out.items(): print(k,round(v,2))

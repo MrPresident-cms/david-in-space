@@ -26,7 +26,7 @@ let renderer;
 try {
   renderer = new THREE.WebGLRenderer({ canvas, antialias: false, logarithmicDepthBuffer: true, powerPreference: 'high-performance', preserveDrawingBuffer: false });
 } catch (e) { fail('This simulator requires WebGL 2, which this browser does not provide.'); throw e; }
-renderer.autoClear = false; renderer.info.autoReset = false; renderer.outputColorSpace = THREE.LinearSRGBColorSpace; renderer.toneMapping = THREE.NoToneMapping;
+renderer.debug.checkShaderErrors = !!window.__manual;      /* asking for errors makes the page wait for the graphics card; the render tests still ask */ renderer.autoClear = false; renderer.info.autoReset = false; renderer.outputColorSpace = THREE.LinearSRGBColorSpace; renderer.toneMapping = THREE.NoToneMapping;
 
 const scene = new THREE.Scene(), camera = new THREE.PerspectiveCamera(40, 1, 0.05, 1e13);
 const sunLight = new THREE.DirectionalLight(0xffffff, Math.PI), fill = new THREE.HemisphereLight(0x8fb3ff, 0x223044, 0.02);
@@ -150,46 +150,80 @@ const phone = Math.min(innerWidth, innerHeight) < 600 || innerWidth < 760;      
 let quality = phone ? 0 : 1, px = 1, focal = 1000, frameMs = 16;
 const boot = $('boot'), stage = (k, text) => { window.__boot?.({ k: clamp(k, 0.02, 1) }); const n = $('bootNum'), t = $('bootText'); if (n) n.textContent = Math.round(clamp(k, 0, 1) * 100) + '%'; if (text && t) t.textContent = text; };
 const breathe = () => new Promise(r => document.hidden ? setTimeout(r, 4) : requestAnimationFrame(() => r()));
-// Everything heavy happens behind the loading screen: textures painted, shaders compiled, every scene drawn once. Then nothing stutters later.
-async function warmUp() {
-  const kept = { ...S }, w0 = cur; resize();
-  stage(0.80, 'Preparing the scenes'); try { await Promise.race([renderer.compileAsync(scene, camera), new Promise(r => setTimeout(r, 15000))]); } catch (e) { console.warn(e); }
-  const real = [innerWidth, innerHeight]; post.size(96, 64, 0); ctx.width = 96; ctx.height = 64;
-  for (let i = 0; i < scenes.length; i++) { if (scenes[i].lazy) continue; stage(0.84 + 0.13 * i / scenes.length, 'Rehearsing: ' + scenes[i].short.toLowerCase()); go(i, true); if (scenes[i].id === 'deployment') S.deploy = 0.6; if (scenes[i].id === 'launch') S.launchT = 20; stepCamera(0.016); camera.clearViewOffset(); update(1, 0.016); render(1); await breathe(); }
-  resize(); cur = null; for (const k in glide) delete glide[k]; Object.assign(S, kept); cam.ex = 1;
-  // measure this device once, so that the first seconds are already smooth
-  go(scenes.indexOf(w0), true); stepCamera(0.016); frameSubject(0); const gl = renderer.getContext(), dot = new Uint8Array(4), ms = []; stage(0.98, 'Matching your screen');
+// The visitor may start as soon as the page itself is there (window.__open). The 3D parts are made afterwards, one small piece at a time, the ones that are needed first come first.
+// A place whose parts are missing says so, and only that place. When all parts are there, window.__ready is true.
+const MANUAL = !!window.__manual, nap = ms => new Promise(r => setTimeout(r, ms)), NEED = { launch: ['launch', 'earth'], deployment: ['craft'], power: ['earth', 'craft'], control: ['craft'], steward: ['craft', 'earth'], flight: ['craft'], first: ['earth'], arc: ['earth'], sphere: ['earth'], balance: ['earth'], field: ['earth', 'craft', 'field'] };
+const made = new Set(), needOf = sc => ['sun', ...(NEED[sc?.id] ?? [])], missing = sc => needOf(sc).filter(n => !made.has(n));
+let working = true, stirred = -1e9, matched = false; const stir = () => { stirred = performance.now(); };
+for (const n of ['wheel', 'pointerdown', 'keydown', 'touchmove']) addEventListener(n, stir, { passive: true, capture: true }); document.addEventListener('scroll', stir, { passive: true, capture: true });
+// Between two pieces: the next one waits while somebody scrolls, turns the picture or watches a film, but not if the place on the screen needs it.
+async function piece(name) { if (MANUAL) return; await breathe(); const calm = () => performance.now() - stirred > 400 && !story && !tour?.on && !ptr.size && !flightBusy; while (!calm() && !(!flightAt && !story && missing(cur).includes(name))) await nap(120); }
+const compiled = o => MANUAL ? null : Promise.race([renderer.compileAsync(o, camera, scene), nap(15000)]).catch(console.warn);
+// Draws new things once, a few at a time, into a picture that nobody sees. So their textures and shapes are on the graphics card before they are needed.
+let dark = null; const eye = new THREE.PerspectiveCamera(60, 1, 0.05, 1e13); eye.layers.set(5);
+async function rehearse(name, root) {
+  if (MANUAL) return; await compiled(root); const tex = new Set(), list = [];
+  root.traverse(o => { if (o.isMesh || o.isPoints || o.isLine || o.isSprite) list.push(o); for (const m of [o.material].flat()) if (m) { for (const v of Object.values(m)) if (v?.isTexture && !v.isRenderTargetTexture) tex.add(v); for (const u of Object.values(m.uniforms ?? {})) if (u.value?.isTexture && !u.value.isRenderTargetTexture) tex.add(u.value); } });
+  for (const t of tex) if (t.isDataTexture || t.image?.width) { await piece(name); renderer.initTexture(t); }
+  dark ??= new THREE.WebGLRenderTarget(32, 32, { type: THREE.HalfFloatType, samples: quality ? 4 : 0 }); [sunLight, fill, lamp].forEach(l => l.layers.enable(5));
+  for (let i = 0; i < list.length; i += 24) { await piece(name); const some = list.slice(i, i + 24), up = new Map(), cull = some.map(o => o.frustumCulled), at = root.parent, old = renderer.getRenderTarget();
+    some.forEach(o => { o.layers.enable(5); o.frustumCulled = false; for (let p = o; p; p = p.parent) if (!up.has(p)) { up.set(p, p.visible); p.visible = true; } }); if (!at) scene.add(root);
+    try { renderer.setRenderTarget(dark); renderer.clear(); renderer.render(scene, eye); } catch (e) { console.warn(name, e); }
+    renderer.setRenderTarget(old); if (!at) root.removeFromParent(); for (const [p, v] of up) p.visible = v; some.forEach((o, k) => { o.layers.disable(5); o.frustumCulled = cull[k]; }); }
+}
+const MAKE = {
+  async sun() {
+    if (MANUAL) return; while (!W.sun.paint(quality)) { stage(0.30 + 0.65 * (W.sun.state.progress || 0)); await piece('sun'); } await compiled(W.sun.object3D);
+    const o = { sunGain: 1, coronaGain: 1, wind: 1, loops: 1, photons: 0 }; ctx.exposure = 1; for (const [mode, cutaway] of [['euv304', 0], ['white', 0], ['euv304', 1]]) { await piece('sun'); W.sun.update(ctx, { ...o, mode, cutaway }); await compiled(W.sun.object3D); if (mode === 'euv304' && !cutaway) made.add('sun'); }
+  },
+  async basic() { for (const o of [W.gravity, W.template, W.beams, W.balance, W.swarm]) await rehearse('basic', o.object3D); for (const o of [W.template.orbit, W.swarm.stream]) await rehearse('basic', o); },
+  async earth() { const m = await import('./earth.js'); await piece('earth'); const e = m.createEarth(THREE, { base: './img/', cloudSize: phone ? 2048 : 4096 }); const moon = m.createMoon?.(THREE); while (nearHold.children.length) e.object3D.add(nearHold.children[0]);
+    if (!MANUAL) { await Promise.race([e.ready, nap(20000)]); await piece('earth'); e.prepare(renderer); await rehearse('earth', e.object3D); if (moon) await rehearse('earth', moon.object3D); } W.earth = e; scene.add(e.object3D); if (moon) { W.moon = moon; scene.add(moon.object3D); } },
+  async craft() {
+    const m = await import('./craft.js'), near = await import('./craft-near.js'), q = { quality }, rest = () => piece('craft'); await rest();
+    const craft = new THREE.Group(), leaf = near.createNearLeaf(); craft.add(leaf.object3D); await rest(); let steward, figure, rig;
+    if (m.createSteward) { steward = m.createSteward(THREE, q); await rest(); figure = await m.createAdamAsync(THREE, { pose: 'stand' }, rest); // 1.6 x 1.6 x 2.8 m: the older model of 3.2 x 3.2 x 6 m, made smaller. It stands beside the laser frame on the shaded side, where its arm reaches one engine arm. David keeps his 1.75 m.
+      const k = [0.5, 0.5, 2.8 / 6], sp = arr(steward.scaleSpot.pos); rig = new THREE.Group(); rig.position.set(-4.585, -3.4, -3.61); steward.object3D.scale.set(...k); steward.lighting.uFilmHalf.value = 245; figure.object3D.position.set(...sp.map((x, i) => x * k[i])); if (steward.scaleSpot.quat) figure.object3D.quaternion.copy(steward.scaleSpot.quat); rig.add(steward.object3D, figure.object3D); craft.add(rig);
+      const a = new THREE.Vector3(2.95, 1.95, -0.85), b = new THREE.Vector3(0.3, 0.25, -2.35), rod = new THREE.MeshStandardMaterial({ color: 0xc2c8d4, roughness: 0.5, metalness: 0.05 }); for (const s of [-1, 1]) { const o = new THREE.Vector3(-0.28 * s, 0.32 * s, 0), p = a.clone().add(o), z = b.clone().add(o), hold = new THREE.Mesh(new THREE.CylinderGeometry(0.06, 0.06, p.distanceTo(z), 14), rod); hold.position.copy(p).add(z).multiplyScalar(0.5); hold.quaternion.setFromUnitVectors(new THREE.Vector3(0, 1, 0), z.clone().sub(p).normalize()); rig.add(hold); } }
+    await rest(); await rehearse('craft', craft); Object.assign(W, { leaf, steward, figure, rig, craft }); craft.visible = false; scene.add(craft); await rest();
+    if (m.createControlRoom) { const room = m.createControlRoom(THREE); await rest(); const adam = await m.createAdamAsync(THREE, { pose: 'console' }, rest); adam.object3D.position.set(...arr(room.adamPos)); if (room.adamQuat) adam.object3D.quaternion.copy(room.adamQuat);
+      room.object3D.add(adam.object3D); room.setDelay?.(world.delay()); await rest(); await rehearse('craft', room.object3D); Object.assign(W, { room, adam }); room.object3D.visible = false; scene.add(room.object3D); await rest(); }
+    const relay = m.createRelay?.(THREE); if (relay) { relay.object3D.scale.setScalar(1 / 3); await rehearse('craft', relay.object3D); relay.object3D.visible = false; W.relay = relay; scene.add(relay.object3D); }      // the model of the relay is 3 km wide, the relay of today 1 km
+  },
+  async launch() { const m = await import('./launch.js'); await piece('launch'); const l = m.createLaunchAsync ? await m.createLaunchAsync(THREE, { earth: W.earth }) : m.createLaunch(THREE, { earth: W.earth }); await rehearse('launch', l.object3D); l.object3D.visible = false; W.launch = l; scene.add(l.object3D); scenes.forEach(s => s.ready?.(world)); },
+  async field() { const m = await import('./craft.js'); await piece('field'); const f = m.createRectenna(THREE, { quality }); f.object3D.scale.setScalar(3.6 / 6.4); await rehearse('field', f.object3D); f.object3D.visible = false; W.field = f; scene.add(f.object3D); },
+};
+let nearPics = null; const nearHold = new THREE.Group(), LAST = ['basic', 'earth', 'craft', 'launch'];            // things that belong beside the Earth wait here until the Earth is made
+async function make(name) { if (made.has(name)) return; if (name === 'launch') await make('earth'); try { await MAKE[name](); } catch (e) { console.error(name, e); } made.add(name); }
+const nextPart = () => (flightAt ? null : missing(cur).find(n => n !== 'sun')) ?? LAST.find(n => !made.has(n));
+async function makeAll() { await make('sun'); for (let n; (n = nextPart());) await make(n); working = false; window.__ready = true; wantField(); }
+async function wantField() { while (!made.has('field')) { const n = missing(cur)[0]; if (n) { working = true; await make(n); working = false; } await nap(200); } }      // the ground station is large and few people go there: it is made on request
+// Measure this device once, on the first real picture, so that the first seconds are already smooth.
+async function match() {
+  matched = true; const gl = renderer.getContext(), dot = new Uint8Array(4), ms = []; stepCamera(0.016); frameSubject(0);
   for (let i = 0; i < 4; i++) { const t = performance.now(); update(2 + i * 0.016, 0.016); render(i); gl.readPixels(0, 0, 1, 1, gl.RGBA, gl.UNSIGNED_BYTE, dot); ms.push(performance.now() - t); await breathe(); }
   const t = Math.min(...ms.slice(1)); if (t > 11) resize(clamp(Math.sqrt(11 / t), 0.5, 1));
 }
+// Shows the picture when the place has its parts, and one line of text when it has not.
+const hold = Object.assign(document.createElement('p'), { id: 'hold', hidden: true, textContent: 'Getting this place ready' }); hold.setAttribute('role', 'status'); document.body.append(hold); let held = !MANUAL, heldAt = 0, matching = false; if (held) canvas.style.visibility = 'hidden';
+function holding() {
+  if (MANUAL) return false; const h = missing(cur).length > 0; if (!h && !matched && !covered()) { if (!matching) { matching = true; match().finally(() => { matching = false; }); } return true; } if (matching) return true;
+  if (h !== held) { held = h; heldAt = performance.now(); canvas.style.visibility = $('labels').style.visibility = h ? 'hidden' : ''; if (!h) { cur.enter?.(world); ui.show(cur, scenes.indexOf(cur));      /* the place starts now, with all its parts */ canvas.animate?.([{ opacity: 0 }, { opacity: 1 }], { duration: reduced ? 1 : bootGone ? 700 : 1500, easing: 'ease-out' }); endBoot(); } }
+  const say = h && !flightAt && !story && !tour?.covered && performance.now() - heldAt > 350 && !(!intro.hidden && cur.id === 'sun'); if (hold.hidden === say) hold.hidden = !say; return h;
+}
+let bootGone = false; function endBoot() { if (bootGone) return; bootGone = true; window.__boot?.({ done: true }); boot.classList.add('gone'); setTimeout(() => { window.__boot?.({ stop: true }); window.__bootEnd?.(); boot.remove(); }, 2600); }
 async function load() {
   stage(0.06, 'Placing the collectors');
   W.swarm = createSwarm(M.peakLeaves ? M.peakLeaves() : M.programme().at(-1).leaves, ...M.PLAN.arc); scene.add(W.swarm.object3D, W.swarm.stream);
   W.template = createTemplate(); scene.add(W.template.object3D, W.template.orbit);
   W.gravity = createGravity(quality ? 1500 : 700); scene.add(W.gravity.object3D);
   W.beams = createBeams(); scene.add(W.beams.object3D); W.balance = createBalance(); W.balance.object3D.visible = false; scene.add(W.balance.object3D);
-  scenes = createScenes(world, ui);
-  const sun = await import('./sun.js'); W.sun = sun.createSun(THREE, renderer, { quality }); W.sun.layers ??= sun.layers; scene.add(W.sun.object3D);
-  if (!window.__manual) for (let r = 0; !(r = W.sun.paint(quality));) { stage(0.10 + 0.42 * (W.sun.state.progress || 0), 'Painting convection on the Sun'); await breathe(); }
-  resize(); start();
-  const step = async (name, fn) => { try { await fn(); } catch (e) { console.error(name, e); } await new Promise(r => setTimeout(r, 30)); };
-  stage(0.54, 'Turning the Earth');
-  await step('earth', async () => { const m = await import('./earth.js'); W.earth = m.createEarth(THREE, { base: './img/', cloudSize: phone ? 2048 : 4096 }); scene.add(W.earth.object3D); if (m.createMoon) { W.moon = m.createMoon(THREE); scene.add(W.moon.object3D); } });
-  stage(0.62, 'Unfolding the collector');
-  await step('craft', async () => { const m = await import('./craft.js'); const q = { quality };
-    W.craft = new THREE.Group(); W.leaf = (await import('./craft-near.js')).createNearLeaf(); W.craft.add(W.leaf.object3D); scene.add(W.craft);
-    if (m.createSteward) { W.steward = m.createSteward(THREE, q); W.figure = m.createAdam(THREE, { pose: 'stand' }); // 1.6 x 1.6 x 2.8 m: the older model of 3.2 x 3.2 x 6 m, made smaller. It stands beside the laser frame on the shaded side, where its arm reaches one engine arm. David keeps his 1.75 m.
-      const k = [0.5, 0.5, 2.8 / 6], sp = arr(W.steward.scaleSpot.pos); W.rig = new THREE.Group(); W.rig.position.set(-4.585, -3.4, -3.61); W.steward.object3D.scale.set(...k); W.steward.lighting.uFilmHalf.value = 245; W.figure.object3D.position.set(...sp.map((x, i) => x * k[i])); if (W.steward.scaleSpot.quat) W.figure.object3D.quaternion.copy(W.steward.scaleSpot.quat); W.rig.add(W.steward.object3D, W.figure.object3D); W.craft.add(W.rig);
-      const a = new THREE.Vector3(2.95, 1.95, -0.85), b = new THREE.Vector3(0.3, 0.25, -2.35), rod = new THREE.MeshStandardMaterial({ color: 0xc2c8d4, roughness: 0.5, metalness: 0.05 }); for (const s of [-1, 1]) { const o = new THREE.Vector3(-0.28 * s, 0.32 * s, 0), p = a.clone().add(o), z = b.clone().add(o), hold = new THREE.Mesh(new THREE.CylinderGeometry(0.06, 0.06, p.distanceTo(z), 14), rod); hold.position.copy(p).add(z).multiplyScalar(0.5); hold.quaternion.setFromUnitVectors(new THREE.Vector3(0, 1, 0), z.clone().sub(p).normalize()); W.rig.add(hold); } }
-    if (m.createControlRoom) { W.room = m.createControlRoom(THREE); W.adam = m.createAdam(THREE, { pose: 'console' }); W.adam.object3D.position.set(...arr(W.room.adamPos)); if (W.room.adamQuat) W.adam.object3D.quaternion.copy(W.room.adamQuat);
-      W.room.object3D.add(W.adam.object3D); W.room.setDelay?.(world.delay()); W.room.object3D.visible = false; scene.add(W.room.object3D); }
-    W.relay = m.createRelay?.(THREE); if (W.relay) { W.relay.object3D.scale.setScalar(1 / 3); scene.add(W.relay.object3D); }      // the model of the relay is 3 km wide, the relay of today 1 km
-    W.makeField = () => { W.field = m.createRectenna(THREE, q); W.field.object3D.scale.setScalar(3.6 / 6.4); scene.add(W.field.object3D); }; });
-  stage(0.72, 'Fuelling the rocket');
-  await step('launch', async () => { const m = await import('./launch.js'); W.launch = m.createLaunchAsync ? await m.createLaunchAsync(THREE, { earth: W.earth }) : m.createLaunch(THREE, { earth: W.earth }); scene.add(W.launch.object3D); });
-  tour = await initShowcase(world, { go: goId, scenes: () => scenes, openPlan, closeIntro, openIntro, openSimple: w => openSimple(w).catch(console.error) }).catch(e => { console.error(e); return null; });
-  scenes.forEach(s => s.ready?.(world)); if (!window.__manual) await warmUp().catch(e => { console.error(e); resize(); if (!cur) go(0, true); }); if (cur) ui.show(cur, scenes.indexOf(cur));
-  stage(1, 'Ready'); booting = false; step0 = { ...nowAt(), n: 0 }; write('replaceState', step0); { const see = new MutationObserver(keep); addEventListener('arc-view', keep); for (const id of ['intro', 'plan', 'story']) see.observe($(id), { attributes: true, attributeFilter: ['hidden'] }); } last = performance.now(); document.body.classList.remove('booting'); window.__boot?.({ done: true }); setTimeout(() => boot.classList.add('gone'), reduced ? 0 : 420); setTimeout(() => { window.__boot?.({ stop: true }); window.__bootEnd?.(); boot.remove(); }, 2600);
+  scenes = createScenes(world, ui); stage(0.12, 'Building the page');
+  const sun = await import('./sun.js'); W.sun = sun.createSun(THREE, renderer, { quality }); W.sun.layers ??= sun.layers; scene.add(W.sun.object3D); resize();
+  W.earth = { object3D: nearHold };                                        // the start page puts its small pictures beside the Earth
+  tour = await initShowcase(world, { go: goId, scenes: () => scenes, openPlan, closeIntro, openIntro, openSimple: w => openSimple(w).catch(console.error) }).catch(e => { console.error(e); return null; }); nearPics = nearHold.children[0]; W.earth = null;
+  start(); stage(0.25, 'Ready'); booting = false; step0 = { ...nowAt(), n: 0 }; write('replaceState', step0); { const see = new MutationObserver(keep); addEventListener('arc-view', keep); for (const id of ['intro', 'plan', 'story']) see.observe($(id), { attributes: true, attributeFilter: ['hidden'] }); } last = performance.now(); document.body.classList.remove('booting'); window.__open = true;
+  if (MANUAL) { for (const n of LAST) await make(n); await make('sun'); working = false; ui.show(cur, scenes.indexOf(cur)); boot.remove(); }
 }
 
 const ctx = { cam: cam.pos, camera, t: 0, dt: 0, now: 0, rdt: 0, width: 1, height: 1, quality, reduced };
@@ -221,7 +255,6 @@ function update(now, rdt) {
   W.beams.object3D.visible = !!show.beams; if (show.beams) { const B = W.beams; B.set(V.norm(E), world.ground().pos, world.groundHour(), S.eclipse, NEAR.dist); place(B.object3D, E); B.material.uniforms.t.value = reduced ? 0.3 : now % 3600; B.dots.material.size = 11 * px; }
   if (W.relay) { const o = W.relay.object3D; o.visible = !!show.beams; if (o.visible) { const p = V.add(E, W.beams.relay); place(o, p); const z = new THREE.Vector3(...V.norm(V.mul(p, -1))), x = new THREE.Vector3(0, 1, 0).cross(z).normalize(); o.quaternion.setFromRotationMatrix(new THREE.Matrix4().makeBasis(x, z.clone().cross(x), z)); W.relay.update?.(ctx, { sunDirLocal: new THREE.Vector3(0, 0, 1) }); } }
   { const o = W.balance.object3D; o.visible = !!show.balance; if (o.visible) { if (dt) W.balance.step(dt); W.balance.moon(new THREE.Vector3(...V.sub(world.moon(), E)).applyAxisAngle(new THREE.Vector3(0, 1, 0), -earthAngle()).toArray()); place(o, E); o.rotation.y = earthAngle(); W.balance.points.material.size = 13 * px; } }
-  if (show.field && !W.field) W.makeField?.();
   if (W.field) { const o = W.field.object3D; o.visible = !!show.field; if (o.visible) { const f = world.ground(6), v = x => new THREE.Vector3(...x); place(o, V.add(E, f.pos)); o.quaternion.setFromRotationMatrix(new THREE.Matrix4().makeBasis(v(f.east), v(f.up), v(f.north).negate())); W.field.update(ctx, { sunDirLocal: v(V.norm(V.mul(E, -1))).applyQuaternion(o.quaternion.clone().invert()) }); } }
   hud(dSun); labels(E);
 }
@@ -338,7 +371,7 @@ for (const n of ['gesturestart', 'gesturechange']) canvas.addEventListener(n, e 
 addEventListener('resize', () => { if (flightAt) $('flight').style.bottom = Math.round(innerHeight - $('rail').getBoundingClientRect().top) + 'px'; });
 const covered = () => booting || document.hidden || !!flightAt || !!story || (!$('plan').hidden && innerWidth < 1100) || (!intro.hidden && !!tour?.covered);
 let introY = 0;
-const closeIntro = () => { world.scrolling = false; if (!intro.hidden) introY = intro.scrollTop; intro.hidden = true; document.body.classList.remove('intro'); };
+const closeIntro = () => { world.scrolling = false; if (nearPics) nearPics.visible = false; world.nearOff = null; document.body.classList.remove('near');      /* the small pictures of the trip belong to the start page only */ if (!intro.hidden) introY = intro.scrollTop; intro.hidden = true; document.body.classList.remove('intro'); };
 const openIntro = () => { intro.hidden = false; document.body.classList.add('intro'); world.scrolling = true; intro.scrollTop = introY;      // back to the line where the reader was
   const sec = [...intro.querySelectorAll('.live')].find(x => { const r = x.getBoundingClientRect(); return r.top <= innerHeight * 0.45 && r.bottom > innerHeight * 0.45; }); goId(sec?.dataset.live ?? 'sun'); keep(); };
 const goId = id => { const i = scenes.findIndex(s => s.id === id); if (i >= 0) go(i); else console.warn('No place called', id); }; world.goId = goId;
@@ -354,10 +387,10 @@ if (location.hash === '#simple') openSimple().catch(console.error);
 let slow = 0, pace = 0.016, tries = [], fixed = false;
 function frame(ms) {
   const raw = Math.min(0.1, (ms - last) / 1000 || 0.016); last = ms; pace = mix(pace, raw, raw > 0.09 ? 1 : 0.22); const rdt = pace; frameMs = mix(frameMs, raw * 1000, 0.06);   // even steps: one late frame must not make the motion lurch
-  if (!document.hidden && !travel && !fixed && !booting) { if (frameMs > 20.5) { if (++slow > 50 && resize.k > 0.5) { slow = 0; tries.push([resize.k, frameMs]);
+  if (!document.hidden && !travel && !fixed && !booting && !working) { if (frameMs > 20.5) { if (++slow > 50 && resize.k > 0.5) { slow = 0; tries.push([resize.k, frameMs]);
       if (tries.length > 2 && frameMs > tries.at(-3)[1] * 0.93) { fixed = true; resize(tries.at(-3)[0]); }     // fewer pixels did not help: the display itself is slower, so keep the sharp picture
       else resize(resize.k * 0.86); } } else slow = 0; }
-  syncFlight(); if (!intro.hidden) tour?.scroll(rdt); else tour?.tick(rdt); if (!covered()) { frameSubject(rdt); update(ms / 1000, rdt); render(ms); } requestAnimationFrame(frame);
+  syncFlight(); if (!intro.hidden) tour?.scroll(rdt); else tour?.tick(rdt); const wait = holding(); if (!covered() && !wait) { frameSubject(rdt); update(ms / 1000, rdt); render(ms); } requestAnimationFrame(frame);
 }
 function start() {
   $('rail').replaceChildren(...bar().map((s, i) => { const b = Object.assign(document.createElement('button'), { type: 'button', textContent: s.short }); b.onclick = () => { if (s === cur && s.flight) flightAt = flightWas = undefined; go(i); }; return b; })); dragbar($('rail'), { cls: 'dbrail' });
@@ -368,4 +401,4 @@ function start() {
 // Used by the project's own render tests: draws a chosen scene at a chosen time without the animation loop.
 window.__sim = { syncFlight, get flight() { return flight; }, film(sec, dt = 1 / 30) { this.clock ??= 100; for (let k = 0, n = Math.round(sec / dt); k < n; k++) { this.clock += dt; tour?.on && tour.tick(dt); frameSubject(dt); update(this.clock, dt); } render(Math.round(this.clock * 60)); renderer.getContext().finish(); }, step(n) { for (let k = 0; k < n; k++) { tour?.scroll(0.1); travel && (travel.k = Math.min(1, travel.k + 0.2)); stepCamera(0.1); } hudT = 0; frameSubject(0); update(performance.now() / 1000, 0.05); render(1); renderer.getContext().finish(); }, closeIntro, openIntro, get tour() { return tour; }, S, W, M, world, cam, go, get scenes() { return scenes; }, get travel() { return travel; }, shot(i, set = {}, n = 2) { W.sun?.finish?.(quality); go(i, true); travel = null; for (const k in glide) { S[k] = glide[k].b; delete glide[k]; } Object.assign(S, set.S ?? {}); if (set.dist) world.putDist(set.dist); if (set.drag) { drag = set.drag; aim.az = drag.az; aim.el = drag.el; } for (let k = 0; k < n; k++) { cam.ex = typeof cur.exposure === 'function' ? cur.exposure(cam.dist, S) : cur.exposure; cam.sunGain = typeof cur.sunGain === 'function' ? cur.sunGain(cam.dist, S) : cur.sunGain; cam.coronaGain = cur.coronaGain ?? 1; hudT = 0; frameSubject(0); update(10 + k * 0.016, 0.016); render(k); } renderer.getContext().finish(); return renderer.info.render; }, renderer, camera };
 const openPlan = initPlan(world, await isTeam()); $('openAsk').onclick = () => openPlan('Big questions');
-load().then(() => { window.__ready = true; }).catch(e => { console.error(e); document.body.classList.remove('booting'); fail('The simulator could not start: ' + e.message); window.__ready = 'error'; });
+load().then(() => MANUAL ? window.__ready = true : makeAll()).catch(e => { console.error(e); document.body.classList.remove('booting'); fail('The simulator could not start: ' + e.message); window.__ready = 'error'; });

@@ -1,6 +1,6 @@
 // Physics of the single scenes. No graphics here, so the same file runs in the page and in test/lsim_check.mjs. SI units.
 const { PI, sin, cos, min, max, sqrt, hypot, exp } = Math, G = 9.80665, D2R = PI / 180, cl = (x, a = 0, b = 1) => min(b, max(a, x)), sm = x => { x = cl(x); return x * x * (3 - 2 * x); };
-export const K = { EI: 1.508e6, boomKgM: 1.33, tip: 5, film: 5650 / 60025, body: 19.4e3, pack: 53.5e3, light: 4.54e-6 * 1.6, zeta: .005, clutch: 40, clewN: 35 };
+export const K = { EI: 1.508e6, boomKgM: 1.33, tip: 5, film: 5650 / 60025, body: 19.4e3, pack: 53.5e3, light: 4.54e-6 * 1.1 /* 15% thrown back, spread out */, zeta: .005, clutch: 40, clewN: 35 };
 /* 1. Nose cone: two stiff half shells, pushed sideways and turned, while the rocket keeps accelerating away from them */
 const prof = y => y < 13.4 ? 3.4 : 3.4 * sqrt(max(0, 1 - ((y - 13.4) / 8.3) ** 1.9));
 export function lid({ v = 1.8, w = 7, a = .8, n = 300, coarse = false }) {

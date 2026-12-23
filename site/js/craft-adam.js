@@ -62,18 +62,22 @@ export function headField(x, y, z) {
 }
 export function hairField(x, y, z) { let d = ell(x, y, z, 0, 1.659, -.020, .0835, .0915, .1025); d = smin(d, ell(x, y, z, .014, 1.732, .022, .058, .016, .052), .03); const front = 1.697 - 3.2 * x * x - .0025 * Math.sin(x * 160), line = z > .03 ? front : z > -.03 ? 1.640 + (front - 1.640) * (z + .03) / .06 : 1.640 - .062 * min(1, (-.03 - z) / .035); const c = (line - y) * .8, k = .012, h = max(k - abs(d - c), 0) / k; return max(d, c) + h * h * k * .25; }
 
-export function createAdam(_T, { quality = 1, pose = 'console' } = {}) {
+/** The figure in one go, or part by part with a rest after each part, so that the page does not stand still. */
+export function createAdam(_T, o) { const a = setup(o); a.todo.forEach(f => f()); return a.finish(); }
+export async function createAdamAsync(_T, o, rest) { const a = setup(o); for (const f of a.todo) { f(); await rest(); } return a.finish(); }
+function setup({ quality = 1, pose = 'console' } = {}) {
+  const todo = [];
   const P = POSES[pose] || POSES.console, inRoom = pose !== 'stand', root = new THREE.Group(); root.name = 'adam';
   const L = makeLighting({ mode: inRoom ? 2 : 1, pre: inRoom ? ROOM_MAT : SCALE_MAT }); L.root(root); root.userData.lighting = L; if (inRoom) roomLamps(L); else { craftLamps(L); L.uFilmHalf.value = 350; L.uBounce.value = 1; }
   const tag = canvasTexture(256, 64, (c, w, h) => { c.fillStyle = '#fff'; c.font = '700 50px "Helvetica Neue",Arial,sans-serif'; c.textAlign = 'center'; c.textBaseline = 'middle'; c.fillText('D A V I D', w / 2, h / 2 + 3); }, { srgb: false });
   const q = quality ? 1 : 1.35, mSuit = craftMaterial(L, { body: 1, name: 'suit', extraUniforms: { uTag: { value: tag } } }), mSkin = craftMaterial(L, { body: 2, name: 'skin' }), mHair = craftMaterial(L, { body: 3, name: 'hair' }), mKit = craftMaterial(L, { name: 'kit' });
   const blue = style(lin('#2a4f96'), .82), skin = style(lin('#c08a68'), .52), brown = style(lin('#3a281b'), .6), black = style(lin('#1b1c1f'), .55);
   const top = new THREE.Group(), hd = new THREE.Group(); hd.position.set(...HC); root.add(top); top.add(hd);
-  const part = (f, lo, hi, h, st, mat, name, to = top, off = null) => { const m = new THREE.Mesh(netGeometry(polygonise(f, lo, hi, h * q), st), mat); m.name = name; if (off) m.position.set(-off[0], -off[1], -off[2]); to.add(m); };
+  const part = (f, lo, hi, h, st, mat, name, to = top, off = null) => todo.push(() => { const m = new THREE.Mesh(netGeometry(polygonise(f, lo, hi, h * q), st), mat); m.name = name; if (off) m.position.set(-off[0], -off[1], -off[2]); to.add(m); });
   const zs = [-.15, .33], [ax, ay, az] = P.leg.A; part(suitField(P), [-.36, ay - .05, zs[0]], [.36, 1.50, zs[1]], .0125, blue, mSuit, 'suit'); part(bootField(P.leg.A), [-ax - .09, ay - .17, az - .10], [ax + .09, ay + .11, az + .21], .0105, black, mKit, 'boots');
   for (const m of P.arms) { const c = [0, 1, 2].map(i => m.W[i] + m.f[i] * .05); part(handField(m), c.map(v => v - .105), c.map(v => v + .105), .0042, skin, mSkin, 'hand'); }
   part(headField, [-.10, 1.44, -.13], [.10, 1.76, .125], .0050, skin, mSkin, 'head', hd, HC); part(hairField, [-.10, 1.55, -.135], [.10, 1.77, .10], .0055, brown, mHair, 'hair', hd, HC);
-  // eyes, brows and, at the console, a light headset
+  const finish = () => {      // eyes, brows and, at the console, a light headset
   const K = new Builder(M(-HC[0], -HC[1], -HC[2])); for (const s of [-1, 1]) { K.add(sphere(.0120, 18, 12), style(lin('#b9b3ab'), .25), M(s * .031, 1.6405, .0695)); K.add(sphere(.0074, 14, 10), style(lin('#2b1a10'), .12), M(s * .0306, 1.6396, .0752)); K.add(sphere(.0133, 20, 10, .42, Math.PI / 2), skin, M(s * .031, 1.6405, .0693, -Math.PI / 2 + .30)); K.add(pipe([[s * .016, 1.6605, .0835], [s * .031, 1.6655, .0805], [s * .047, 1.6605, .0685]], .0026, 6, 5), brown); }
   if (inRoom) { for (const s of [-1, 1]) { K.add(cyl(.030, .027, -.012, .012, 24, true, .004), black, M(s * .0885, 1.628, -.010, 0, s * Math.PI / 2)); K.add(torus(.021, .008, 0, 24, 8), S.dark, M(s * .079, 1.628, -.010, 0, Math.PI / 2)); }
     const band = []; for (let i = 0; i <= 12; i++) { const t = i / 12 * Math.PI; band.push([.0935 * Math.cos(t), 1.640 + .117 * Math.sin(t), -.012]); } K.add(pipe(band, .0055, 8, 4), black); K.add(pipe([[.092, 1.615, .0], [.088, 1.590, .045], [.055, 1.572, .088], [.028, 1.572, .098]], .0022, 6, 6), black); K.add(sphere(.006, 10, 8), black, M(.026, 1.572, .098)); }
@@ -81,5 +85,6 @@ export function createAdam(_T, { quality = 1, pose = 'console' } = {}) {
   const api = { object3D: root, height: 1.75, pose, head: hd, lighting: L,
     update(ctx, { sunDirLocal } = {}) { L.tick(ctx, inRoom ? null : sunDirLocal); const t = ctx?.reduced ? 0 : (ctx?.now || 0), w = Math.sin; hd.rotation.set((inRoom ? .02 : 0) + .022 * w(t * .37), .10 + .13 * w(t * .19) + .05 * w(t * .43 + 1), .012 * w(t * .31)); top.rotation.set(.0022 * w(t * .5), 0, .0030 * w(t * .33)); },
     dispose() { root.traverse(o => { o.geometry?.dispose(); o.material?.dispose?.(); }); tag.dispose(); } };
-  api.update({ now: 0, height: 900 }); return api;
+  api.update({ now: 0, height: 900 }); return api; };
+  return { todo, finish };
 }

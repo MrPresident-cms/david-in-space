@@ -29,25 +29,20 @@ dp=[(t,(pres(at(t-1)[1])-pres(at(t+1)[1]))/2) for t in T if 1<t<200]; R['dpmax']
 def coll(res=RES,argon=C['argon']):
     m=M; sp=(m['film']+m['tiles']+m['harness'])
     ne=C['engines']/(C['engines']+C['brake']); pan=C['area_wings']*3./1e3; w=m['radiators']
-    L=[('Film, small lasers, wiring on 4 spools',sp+m['stick'],1.225),('First sail: booms and drives',m['sail'],.4),('4 booms with drums',m['booms'],1.0),('Core and rings',m['core'],2.0),('88 engines with power units',m['engines']*ne,3.0),('8 brake engines',m['engines']*(1-ne),.3),('Cooling panels',pan,3.0),('Boiling loop, flaps, calm zone',w-pan,2.8),('Laser frame and fibres',m['frame']+m['fibres'],4.45),('Control',m['control'],.75),('Spools, gas, covers',m['misc'],1.5),('2 empty argon balls, 4 bottles',m['tanks'],2.245)]
-    L=[(n,a*res,z) for n,a,z in L]+[('Argon',argon,2.245)]; W=sum(a for _,a,_ in L); return L,W,sum(a*z for _,a,z in L)/W
+    L=[('Film, small lasers, wiring on 4 rolls',sp+m['stick'],1.225),('4 booms with drums',m['booms'],1.0),('Core and rings',m['core'],2.0),('52 engines in 8 pods',m['engines']*ne,.31),('8 engines, laser side',m['engines']*(1-ne),3.78),('Cooling panels',pan,3.0),('Boiling loop, flaps, calm zone',w-pan,2.8),('Laser frame and fibres',m['frame']+m['fibres'],4.45),('Control',m['control'],.75),('Spools, covers',m['misc'],1.5),('12 empty bottles, valves',m['tanks'],2.285)]
+    L=[(n,a*res,z) for n,a,z in L]+[('Argon gas',argon,2.285)]; W=sum(a for _,a,_ in L); return L,W,sum(a*z for _,a,z in L)/W
 R['cg1']=coll(); Wc,zc=R['cg1'][1:]
 dry1=coll(argon=0); R['cg1_dry']=dry1[1:]
-# kick stage: the same stage for one and two collectors (one empty weight)
-vk=370*g0; dS=C['s1'][1]
-def stg(pay,d=dS): return (pay+d*math.exp(C['dn']/vk))*math.exp(C['up']/vk)
-R['p1']=stg(C['wet']+.4); R['fuel1']=R['p1']-dS-C['wet']-.4
-R['growth']=(stg(C['wet']+.4+.001*(1+C['argon']/C['dryM']))-R['p1'])/.001   # t of package for each t of collector
-HS=3.2; ZS=1.75
-def pack(n):
-    f=R['fuel1']; it=[(dS+f,ZS)]+[(Wc+.4,HS+4.9*i+zc) for i in range(n)]; W=sum(a for a,_ in it); return W,sum(a*z for a,z in it)/W
+HS=.8   # height of the adapter under the craft, m. Belongs to the rocket, size not known, our guess
+R['growth']=(C['s1'][0]-.4)/C['dryM']   # t of package for each t of collector: argon grows with it
+def pack(n): W=Wc+.4; return W,(Wc*(HS+zc)+.4*HS)/W
 R['pack1']=pack(1)
 # ---------- sway: beam with bending and shear, fixed at the rocket
 E,G=68.9e9,26e9
 def sect(z,n,t,kstage=1.,skE=1.):
     """EI, GA at height z (m) in the package. t = smeared wall of the core, m. Shells: EI = E pi r^3 t; GA = G pi r t"""
     if z<HS:
-        r,tt=(2.0,.005); return E*pi*r**3*tt*kstage,G*pi*r*tt*kstage
+        r,tt=(2.2,.005); return E*pi*r**3*tt*kstage,G*pi*r*tt*kstage
     u=(z-HS)%4.9
     if u<.5: r=2.2-.7*u/.5; return E*pi*r**3*t,G*pi*r*t
     if u<4.0: return E*pi*1.5**3*t,G*pi*1.5*t
@@ -67,11 +62,9 @@ def sway(n,t=.0029,kl=1.2e9,kstage=1.,rigidtop=True,Dm=None,rt=0,skE=1.):
         for a,b,s in((2*j+1,2*j+1,1),(x,x,1),(2*j+1,x,-1),(x,2*j+1,-1)): K[a,b]+=s*kt
     def lump(m,z,I=0):
         i=min(N,int(round(z/h))); Ms[2*i,2*i]+=m; Ms[2*i+1,2*i+1]+=I
-    f=R['fuel1']
-    for i in range(12): z=.7+2.0*(i+.5)/12; lump((dS+f)*1e3/12,z,(dS+f)*1e3/12*1.2)
     for c in range(n):
         b=HS+4.9*c; lump(400,b)
-        spread={'Film, small lasers, wiring on 4 spools':(.55,1.9,2.39),'4 booms with drums':(.62,1.38,2.56),'Core and rings':(.5,4,1.5),'88 engines with power units':(2,4,2.67),'Cooling panels':(2,4,2),'Laser frame and fibres':(4.05,4.85,1.2),'Control':(.55,.95,1.15),'2 empty argon balls, 4 bottles':(1.37,3.12,.7),'Argon':(1.37,3.12,0),'First sail: booms and drives':(.2,.55,2.4),'8 brake engines':(.15,.4,1.25),'Boiling loop, flaps, calm zone':(2,4,1.8),'Spools, gas, covers':(.6,1.9,2.4)}
+        spread={'Film, small lasers, wiring on 4 rolls':(.55,1.9,2.39),'4 booms with drums':(.63,1.37,2.56),'Core and rings':(.5,4,1.5),'52 engines in 8 pods':(.09,.54,2.63),'8 engines, laser side':(3.55,4,2.5),'Cooling panels':(2,4,2),'Laser frame and fibres':(4.05,4.85,1.2),'Control':(.55,.95,1.15),'12 empty bottles, valves':(1.62,2.95,1.2),'Argon gas':(1.62,2.95,1.2),'Boiling loop, flaps, calm zone':(2,4,1.8),'Spools, covers':(.6,1.9,2.4)}
         for nme,m,_ in coll()[0]:
             a,bb,r=spread[nme]; k_=2 if 'rgon' in nme else 8
             for i in range(k_):
@@ -92,10 +85,9 @@ def hook(n,ax,lat,nh=24):   # pull on the worst of nh hooks spread evenly on 4 4
     Mb,Nn,_=ring(n,ax,lat); return 2*Mb/(nh*2.2)-Nn/nh
 def wall(n,ax,lat):   # N/mm, foot of the lowest core (z=0.5)
     W=n*(Wc+.4)*1e3; zz=zc-.5+4.9*(n-1)/2; return W*g0*ax/(pi*3)/1e3,4*W*g0*lat*zz/(pi*9)/1e3
-_q=2*pi*(C['ball_m']+.005+.035)**2*(.0175*205/.040+.6)+2*8*6; R['argon_boil']=(_q,_q/161e3*86400)   # on the pad: no foam, blanket of 40 mm filled with dry nitrogen (formula of trip_work/argon.py, our larger balls)
-# the trip after release: trip_check.py (way flown by the trip team, days of our craft)
-TRP=json.load(open('./trip_check.json')); SP=[(k+.5,hi-6371,0) for k,lo,m_,hi in TRP['daily']]   # highest point of each day
-R['trip']=dict(off=TRP['push'],argon=TRP['used'],days=TRP['arrive'],turns=TRP['turns_flown'],open=TRP['open']); EVT=dict(TRP['events']); R['belt']=EVT['first time above 20,000 km']; R['geo']=EVT['first time above 35,786 km']
+# the trip after release: trip_check.py (path of the one-design team)
+TRP=json.load(open('./trip_check.json')); SP=TRP['path']   # day, x to the Sun km, y km, distance km, speed km/s, push share, push x, push y
+R['trip']=dict(off=TRP['push'],argon=TRP['used'],days=TRP['arrive'])
 CH_=[('Sunlight on the film',1.,'C'),('Film with cells, not over the wings',.95*C['chain']['electric']/C['chain']['electric_all'],'A'),('Solar cells',.20,'A'),('Part that works at the start',C['share'],'A'),('Power electronics',.90,'A'),('Small lasers',.60,'A'),('Gathering the glass threads',.91,'A'),('Glass fibres',.97,'A'),('19 lasers in the frame',.85,'A'),('Lands on the relay',.75,'C'),('Laser light to electricity',.50,'A'),('Electricity to microwaves',.60,'A'),('Way down to the ground',.82,'A'),('Ground station to grid',.74,'A')]
 if __name__=='__main__':
     for k,v in R.items(): print(k,v)

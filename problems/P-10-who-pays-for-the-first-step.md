@@ -4,8 +4,9 @@
 The first tests cost about $2 to 10 million by our guess. Nobody has been asked yet.
 
 ## What we already tried
-- One shared fund of all countries, as with the particle lab CERN.
-- Sell small parts first, for example light sails or heat films.
+- One shared fund of all countries, as with the particle lab CERN. A good end, but nobody starts such a fund for an idea.
+- Cut the first step into pieces: about €200 for two days in a university vacuum chamber, then €20,000, then €100,000. The first piece answers one small question about thin film, and it does not need the word Dyson.
+- ESA takes ideas all year round (Open Discovery Ideas). The host must be a company or an institute.
 
 ## The goal
 One real organisation, one real programme, and the sentence that makes them say yes.

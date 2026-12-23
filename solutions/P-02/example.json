@@ -1,11 +1,12 @@
 {
   "name": "Arc One team",
-  "idea": "Turn the whole craft once in each round",
-  "where_do_the_numbers_come_from": "Independent check of the design book, point 2",
-  "dry_kg": 14700,
-  "argon_kg": 5400,
-  "push_days": 140,
+  "idea": "The rocket sends it straight away, just below escape speed",
+  "where_do_the_numbers_come_from": "research/night/onedesign.md and direct.c",
+  "dry_kg": 14300,
+  "argon_kg": 600,
+  "arrival_day": 42,
+  "days_of_push": 10,
   "exhaust_speed_m_s": 21500,
-  "power_kW": 443,
+  "power_kW": 700,
   "engine_efficiency": 0.5
 }

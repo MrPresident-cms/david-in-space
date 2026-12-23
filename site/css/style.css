@@ -89,7 +89,8 @@ button:active{transform:scale(.98)}
 #stage:not([hidden]),#card,#rail{animation:fade-in .9s ease-out}@keyframes fade-in{from{opacity:0}}
 .bars i,.track i{transition:width .7s cubic-bezier(.2,.7,.2,1)}
 
-#boot{position:fixed;inset:0;z-index:2;background:#000;transition:opacity 1.5s ease}#boot canvas{position:absolute;inset:0;width:100%;height:100%}#boot.gone{opacity:0;pointer-events:none}
+#boot{position:fixed;inset:0;z-index:2;background:#000;transition:opacity 1.5s ease}#boot canvas{position:absolute;inset:0;width:100%;height:100%}#boot.gone{opacity:0;pointer-events:none}body:not(.booting) #boot{z-index:0}
+#hold{position:fixed;left:50%;top:38%;transform:translateX(-50%);margin:0;padding:10px 16px;font-size:16px;background:#05070ddb;border-radius:4px;pointer-events:none;text-align:center}#hold[hidden]{display:none}.intro #hold{top:auto;bottom:max(20px,var(--sb));left:auto;right:20px;transform:none}@media(max-width:760px){#hold{top:22%;width:max-content}}
 #wait{display:flex;align-items:baseline;gap:14px;min-height:48px}#wait b{font:600 40px/1 "Saira Semi Condensed",sans-serif;color:var(--ha);min-width:2.2em}#wait span{color:var(--dim);font-size:17px}
 .booting #intro{overflow:hidden;pointer-events:none}.booting header,.booting #card,.booting #rail{visibility:hidden}
 /* topics in the research file */
@@ -149,9 +150,9 @@ header{padding-left:max(20px,var(--sl));padding-right:max(20px,var(--sr));paddin
  header{padding:calc(6px + var(--st)) max(10px,var(--sr)) 6px max(10px,var(--sl));gap:6px;flex-wrap:nowrap}.lg{display:none}.sm{display:inline}#home{font-size:20px;flex:1}#home::before{margin-right:5px}header button{padding:0 10px!important;font-size:15px}header #home{padding:0!important}
  #card{left:0;right:0;bottom:calc(var(--bar) - 1px);width:auto;max-height:42dvh;padding:10px max(16px,var(--sr)) 14px max(16px,var(--sl));border-radius:12px 12px 0 0;background:#05070df2}#card h2{font-size:23px;padding-right:96px;min-height:30px}#card p{font-size:16px}#fold{top:2px;right:6px}#card.folded{padding-bottom:10px}#rail button{padding:8px 11px}#rail{background:#05070dfa}input[type=range]{height:44px}#labels span{font-size:13px;max-width:52vw}
 }
-@media(max-height:500px) and (min-width:761px){
+@media(max-height:500px) and (min-width:560px){
  header{padding-top:calc(4px + var(--st));padding-bottom:2px;gap:8px}header button{padding:0 12px;font-size:15px}#home{font-size:20px;flex:1;text-align:left}#hud{display:none}
- #card{left:max(8px,var(--sl));width:min(310px,38vw);bottom:calc(var(--bar) + 4px);max-height:calc(100dvh - var(--bar) - 56px - var(--st));padding:8px 14px 10px}#card h2{font-size:21px;padding-right:84px}#card p{font-size:15px;margin:4px 0 8px}#fold{top:0;right:2px}#rail{padding-bottom:calc(2px + var(--sb))}#rail button{padding:6px 12px;font-size:15px}#trip{top:20%;left:66%;font-size:20px;max-width:56vw}input[type=range]{height:44px}
+ #card{left:max(8px,var(--sl));right:auto;border-radius:6px;width:min(310px,44vw);bottom:calc(var(--bar) + 4px);max-height:calc(100dvh - var(--bar) - 56px - var(--st));padding:8px 14px 10px}#card h2{font-size:21px;padding-right:84px}#card p{font-size:15px;margin:4px 0 8px}#fold{top:0;right:2px}#rail{padding-bottom:calc(2px + var(--sb))}#rail button{padding:6px 12px;font-size:15px}#trip{top:20%;left:66%;font-size:20px;max-width:56vw}input[type=range]{height:44px}
 }
 /* fly 1,000 missions */
 .ml .hlv canvas{cursor:pointer}.ml .hls{display:flex;flex-wrap:wrap;gap:4px 18px;min-height:0}.ml .hls span::before{content:"";display:inline-block;width:12px;height:12px;border-radius:50%;background:var(--c);margin-right:7px;box-shadow:0 0 0 1px #0003}#sheet .mlab{margin:0 0 6px;font-weight:600}.mseg{display:flex;margin:0 0 16px;border:1px solid var(--ink);border-radius:4px;overflow:hidden}#sheet .mseg button{flex:1;min-height:44px;background:none;color:var(--ink);font-weight:600;padding:0 8px}#sheet .mseg button+button{border-left:1px solid var(--ink)}#sheet .mseg button[aria-pressed=true]{background:var(--ink);color:#fff}#sheet .hlb .mgo{background:#ff5a36;color:#190300}.ml .hlb button:disabled{opacity:.45}

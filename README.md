@@ -12,7 +12,7 @@ It does not work yet. We flew the full mission 10,000 times on the computer, wit
 ## How it works
 1. **Pick a problem.** Each page says what is broken, what we tried, and the number you must reach.
 2. **Post your idea.** Strange ideas are welcome. One sentence is enough.
-3. **Test it.** Four problems have a robot judge. It checks your numbers against physics in a few seconds.
+3. **Test it.** Three problems have a robot judge. It checks your numbers against physics in a few seconds.
 4. **We try to break it together.** If it survives, it goes into Findings with your name. If it breaks, it goes into Fails with your name, and it still helps the next person.
 5. **The next version of the machine uses it.** Then we start again.
 
@@ -20,14 +20,14 @@ It does not work yet. We flew the full mission 10,000 times on the computer, wit
 | | Problem | The goal | Judge |
 |---|---|---|---|
 | P-01 | [The collector is too heavy](problems/P-01-the-collector-is-too-heavy.md) | All parts together, plus 20% reserve, stay at 14.7 t or less, and the film stays 245 m wide. | robot |
-| P-02 | [The engines can only push one way](problems/P-02-the-engines-can-only-push-one-way.md) | From 2,000 km high to the balance point with at most 4.7 t of argon and at most 150 days of push. | robot |
-| P-03 | [The argon boils away](problems/P-03-the-argon-boils-away.md) | At least 100 kg of argon left on day 226, with at most 40 kg of extra parts. | robot |
+| P-02 | [The way there takes too long](problems/P-02-the-way-there-takes-too-long.md) | A path to the balance point in at most 35 days, with at most 0.6 t of argon and a craft of at least 12 t without argon. | robot |
+| P-03 | [No second chance at the brakes](problems/P-03-no-second-chance-at-the-brakes.md) | A plan B that still reaches the balance point when the engines start 20 days late, with at most 200 kg more. | people |
 | P-04 | [The cooling is too heavy and too hot](problems/P-04-the-cooling-is-too-heavy-and-too-hot.md) | Lose 1.1 MW with a plate of 120 °C or less and with at most 3 t for everything: wings, pipes, liquid and pumps. | robot |
 | P-05 | [The film may stick after four months in its roll](problems/P-05-the-film-may-stick-after-four-months-in-its-roll.md) | A measured number for the stick after a long, warm, tight time in the roll. At or below 0.03 J for each m² is good. Above 0.12 is bad. | people |
 | P-06 | [Thousands of light threads must become one](problems/P-06-thousands-of-light-threads-must-become-one.md) | A way to bring the power from the film to the frame that loses less than 5%, brings less than 1 MW of heat into the frame, and weighs less than 1 tonne. | people |
 | P-07 | [The mirror that corrects the light must work while it is warm](problems/P-07-the-mirror-that-corrects-the-light-must-work-while-it-is-war.md) | Proof from a real test, or a paper, that a correcting mirror for space keeps its shape and its strength at 45 °C for more than a year. | people |
 | P-08 | [Is the far collector worth it at all?](problems/P-08-is-the-far-collector-worth-it-at-all.md) | A job that only a swarm far from the Earth can do, with a customer and with numbers. Or a proof that there is none. | people |
-| P-09 | [A dead collector cannot come down](problems/P-09-a-dead-collector-cannot-come-down.md) | A way to clean up a dead collector that needs no working computer on board, with at most 100 kg. | people |
+| P-09 | [A dead collector must not stay up](problems/P-09-a-dead-collector-must-not-stay-up.md) | A way for the large film to be safe also between 500 and 2,000 km, with nothing that needs power or a computer, and at most 100 kg. | people |
 | P-10 | [Who pays for the first step?](problems/P-10-who-pays-for-the-first-step.md) | One real organisation, one real programme, and the sentence that makes them say yes. | people |
 
 ## Findings
