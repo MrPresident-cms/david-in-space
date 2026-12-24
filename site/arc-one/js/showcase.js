@@ -33,7 +33,7 @@ export async function initShowcase(world, api) {
 
   box.innerHTML = `
   <section class="cover"><div><h1 class="dis">Arc One:<br>The Dyson swarm</h1>
-    <p>A plan for the first pieces of a Dyson swarm: solar collectors around the Sun. Nothing has been built yet.</p>
+    <p>A plan for the first pieces of a Dyson swarm: solar collectors around the Sun.</p>
     <div class="acts"><button type="button" class="filmcta" id="simple2"><span class="fpic"><img src="./img/film-cta.jpg" alt="" width="720" height="405"><i><svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M7 4.500v15a1 1 0 0 0 1.500.9l12.600-7.500a1 1 0 0 0 0-1.800L8.500 3.600A1 1 0 0 0 7 4.500z"/></svg></i></span><span class="ftxt"><b>Watch the film</b><span>The whole idea in 2 minutes, with voice</span></span></button>
     <p class="also"><button type="button" id="present">Show me in 13 steps</button><button type="button" id="explore">Look around in 3D</button><a href="#intro-idea">Read the story</a></p></div></div></section>
   <nav class="toc" aria-label="Introduction sections"><button type="button" id="tocFind" aria-label="Search the whole website"><svg width="17" height="17" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2.600" stroke-linecap="round" d="M10.5 4a6.500 6.500 0 1 0 0 13 6.500 6.500 0 0 0 0-13zM15.500 15.500 21 21"/></svg>Search</button>${[['idea', 'Idea'], ['why', 'Why'], ['build', 'Launch'], ['unfold', 'It opens'], ['trip', 'The trip'], ['gives', 'Power'], ['steps', 'First steps'], ['arc', 'Far goal'], ['theories', 'Theories'], ['scale', 'Robots'], ['works', 'Power home'], ['first', 'First plan'], ['simulator', 'Try it'], ['money', 'Money'], ['risk', 'Risks'], ['proof', 'Check us'], ['questions', 'Questions'], ['ideas', 'Your idea']].filter(([i]) => (i !== 'why' || ask.why) && (i !== 'questions' || ask.groups)).map(([i, t]) => `<a href="#intro-${i}">${t}</a>`).join('')}</nav>
@@ -125,7 +125,7 @@ export async function initShowcase(world, api) {
 
   // ---------- presentation mode ----------
   const S = world.S, reduced = matchMedia('(prefers-reduced-motion:reduce)').matches, slides = [
-    ['sun', 'The Earth catches almost nothing of the Sun', 'Only about one part in two billion of its light reaches us. All the rest flies past into space. Arc One is a plan to catch a little more and turn it into electricity. Nothing has been built yet.'],
+    ['sun', 'The Earth catches almost nothing of the Sun', 'Only about one part in two billion of its light reaches us. All the rest flies past into space. Arc One is a plan to catch a little more and turn it into electricity.'],
     ['gravity', 'Why a swarm and not a shell', 'Everything near the Sun must go round it, or fall. No material could carry a solid shell. So a Dyson swarm is many separate collectors, each on its own path.'],
     ['launch', 'It starts with one collector', 'It leaves Earth folded inside a rocket. After about 4 minutes the nose cone falls away. After about 9 minutes the rocket circles the Earth, 200 km up.'],
     ['first', 'The rocket throws it away from the Earth', 'After one round the rocket pushes again. It throws the folded collector away, almost fast enough to leave the Earth for ever. Then it lets go.', () => { show3 = ['trip', 0.03, 0.26, 9]; }],
