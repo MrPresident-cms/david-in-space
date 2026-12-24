@@ -50,6 +50,8 @@ Both faces glow with 0.9. Cells: 22.7% cold, 11.5% at 300 °C (two-junction, [Ca
 **Farther out does not save us.** Outside the Earth (1.05 to 1.37 au) black cells reach only 108 °C, the ideal clear film 59 °C. Price: 21% of Mercury, 4.5 times more. And the Earth sits in the oven: 370 to 630 W/m² of heat glow, more than the 239 it takes from the Sun. At 2.6 au (one Mercury of film) still 70 to 120 W/m². At 10 au still 4 to 7 W/m², 1 to 2 °C, for 16 Mercuries.
 
 ## Does the heat glow push the wheels? Yes, strongly (C)
+- **Correction, 24 December:** the steering numbers in this section came from a program that gave a push in total darkness. With the repaired program (`../steering/hold.c`): heat in the plan: at most 1,748 km off. Plan wrong by 5%: 2,798 km. Wrong by 10%: 21,100 km. Heat forgotten: the wheels are **lost** (millions of km), not "none lost" as written below.
+
 - 10,000 rings, black cells: push outward is **35% of full sunlight push on average**, from -6% at the near point of steep rings to **+51% at the far point**. There it is up to **4 times the push of the sunlight** (13%). On half of the film heat pushes more than light. With the red-through film about half as much: 19%.
 - Reason: the glow of the whole sphere comes mostly from the inside. It is not the own glow; with equal faces that cancels. Faces that differ by 0.1 add 2 to 3%.
 - Sunlight alone could not cancel it at the far point. **It need not:** it is steady, smooth, and helps. Light pushes near the Sun, heat pushes far away; together they are more even. Without steering the oval turns 2.3 to 3.2 times less per lap.

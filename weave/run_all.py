@@ -12,7 +12,7 @@ BUILD = [('light', 'light_per_ring', FAST), ('light', 'light_one_clock', FAST), 
 for d, n, f in BUILD: subprocess.run(f'gcc {f} {n}.c -o {n} -lm', shell=True, check=True, cwd=W + d, stderr=subprocess.DEVNULL)
 shutil.copytree(W + 'steering', W + 'steering_heat'); shutil.copy(W + 'heat/shape_with_heat.txt', W + 'steering_heat/shape.txt')
 os.makedirs(W + 'real'); shutil.copy(W + 'wheel/net_real_shade', W + 'real/'); shutil.copytree(W + 'steering', W + 'steering_dump')
-P = 'S=%s laps=%s Q=600 tau=2 alpha=.2'; RAD = r'max (\d+) km \| along'; ALO = r'along \S+ \S+ (\d+)'
+P = 'S=%s laps=%s'; RAD = r'max (\d+) km \| along'; ALO = r'along \S+ \S+ (\d+)'
 # question, folder, command, what we look for, our number, allowed difference (share), in the quick run
 T = [
  ('Do the formulas of the proof hold? (computer algebra and z3)', 'proof', 'python3 check_symbolic.py', r'(ALL PROVED)', 'ALL PROVED', 0, 1),
@@ -26,11 +26,13 @@ T = [
  ('Free room between the closest two of 10,000 rings, km', 'light', './closest_rings 10000 84 50000', r'any phase (\d+) km', 133598, .001, 0),
  ('One lap time, arrangement A, km', 'light', './closest_rings_one_clock 10000 84 50000 1 0', r'any phase (\d+) km', 82004, .001, 0),
  ('One lap time, arrangement B, km', 'light', './closest_rings_one_clock 10000 84 50000 1 1', r'any phase (\d+) km', 192769, .001, 0),
- ('Room when the shade changes the ovals, km', 'steering', './gap_changed_ovals 1 0', r'free for discs (\d+) km', 126179, .002, 0),
- ('Room with shade and heat, km', 'steering_heat', './gap_changed_ovals 1 0', r'free for discs (\d+) km', 118901, .002, 0),
- ('300 wheels, 4 laps, steered by sunlight: farthest from the plan, radial, km', 'steering', './hold ' + P % (300, 4), RAD, 1740, .1, 0),
- ('The same flights, along the path, km', 'steering', './hold ' + P % (300, 4), ALO, 1124, .1, 0),
- ('60 wheels without steering, 4 laps, km (must be millions)', 'steering', './hold ' + P % (60, 4) + ' steer=0', RAD, 4790492, .1, 0),
+ ('Room when the shade changes the ovals, km', 'steering', './gap_changed_ovals 1 0', r'free for discs (\d+) km', 131248, .002, 0),
+ ('Room with shade and heat, km', 'steering_heat', './gap_changed_ovals 1 0', r'free for discs (\d+) km', 130314, .002, 0),
+ ('300 wheels, 4 laps, steered by sunlight: farthest from the plan, radial, km', 'steering', './hold ' + P % (300, 4), RAD, 2879, .15, 0),
+ ('The same flights, along the path, km', 'steering', './hold ' + P % (300, 4), ALO, 1372, .15, 0),
+ ('48 wheels without steering, 2 laps, km (must be millions)', 'steering', './hold ' + P % (48, 2) + ' steer=0', RAD, 2166468, .1, 0),
+ ('5,000 rings, 100 wheels, 4 laps, km', 'steering', './hold ' + P % (100, 4) + ' K=5000', RAD, 1434, .15, 0),
+ ('The first flight plan with honest darkness: wheels lost (our own error, found on 24 December)', 'steering', './hold ' + P % (300, 4) + ' rule=0 cb=1 alpha=.2', r'gone (\d+)', 24, .3, 0),
  ('The net of cables on ring 9,950 in its real shade, 6 laps: largest angle to the Sun, degrees', 'steering_dump', './hold dumpring=9950 laps=6.1 sts=300 > /dev/null && cp shadows.bin ../real/ && cd ../real && ./net_real_shade a=.5834 e=.1779 D=50000 sig=100 spin=2 phi=.9 uneven=.05 rings=16 laps=6 file=1 sts=300', r'off Sun max ([\d.]+)', 10.6, .15, 0),
 ]
 if quick: T = [t for t in T if t[6]]

@@ -14,12 +14,14 @@ Everything behind the papers [Kepler orbits that never cross](../paper/kepler-or
 | proof | The same with algebra programs | see [proof](proof/) | seconds |
 | light | How much sunlight hits a wheel, ring by ring? | `gcc -O3 -march=native -ffast-math light_per_ring.c -o light -lm && ./light 10000 84 50000 .565 .18 60000 .8` | 10 s |
 | light | How close do the closest two rings come? | `gcc -O3 -march=native closest_rings.c -o gap -lm && ./gap 10000 84 50000` | 1 to 2 min |
-| steering | Can a wheel stay on its path, steered only by sunlight, in the real moving shade of all rings, with five planets pulling? | `gcc -O3 -march=native -ffast-math hold.c -o hold -lm && ./hold S=300 laps=4 Q=600 tau=2 alpha=.2` | 5 min |
+| steering | Can a wheel stay on its path, steered only by sunlight, in the real moving shade of all rings, with five planets pulling? | `gcc -O3 -march=native -ffast-math hold.c -o hold -lm && ./hold S=300 laps=4` | 5 min |
 | steering | The same without steering | add `steer=0` | |
 | steering | Steering dead for 10 days from day 60 | add `foff=60 flen=10` | |
+| steering | The push of the heat glow: in the plan, 5% stronger than planned, forgotten | add `heat=1`, `heat=1 herr=.05`, `heat=2` | |
+| steering | The first flight plan, with honest darkness: loses 24 of 300 wheels | `./hold S=300 laps=4 rule=0 cb=1 alpha=.2` | |
 | steering | The other wheels are off their place by up to 1,750 km in each direction | add `jit=1750` | |
-| steering | Do the changed ovals still never meet? | `./hold S=400 shape=1 Q=600 alpha=.2 tau=2`, then `gcc -O3 -ffast-math gap_changed_ovals.c -o gapo -lm && ./gapo 1 0` | 6 min |
-| steering | And with the push of the heat (119,000 km)? | copy heat/shape_with_heat.txt to steering/shape.txt and run `./gapo 1 0` again | 2 min |
+| steering | Do the changed ovals still never meet? | `./hold S=400 shape=1`, then `gcc -O3 -ffast-math gap_changed_ovals.c -o gapo -lm && ./gapo 1 0` | 6 min |
+| steering | And with the push of the heat (130,000 km)? | `./hold S=400 shape=1 heat=1`, then `./gapo 1 0` again | 2 min |
 | heat | How hot do the wheels get? | see [heat](heat/) | |
 | wheel | Does a net of cables keep facing the Sun in random shade? | `gcc -O3 -march=native net.c -o net -lm`, then the python files | minutes |
 | wheel | And in its real shade, every shadow from the true motion of all rings? | in steering: `./hold dumpring=9950 laps=6.1 sts=300` writes shadows.bin; copy it to wheel, `gcc -O3 -march=native -ffast-math net_real_shade.c -o netreal -lm`, `./netreal a=.5834 e=.1779 D=50000 sig=100 spin=2 phi=.9 uneven=.05 rings=16 laps=6 file=1 sts=300` | 2 min |

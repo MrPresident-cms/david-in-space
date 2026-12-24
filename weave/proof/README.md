@@ -64,7 +64,7 @@ Nothing in the paper's proof is wrong. The new proof is shorter and gives "if an
 
 ## 5. Machine checks
 - `check_symbolic.py`: 12 identities (sympy) and 9 statements (z3, "no counterexample exists in the real numbers"). All proved.
-- `core.lean`: Lean 4.26 accepts two theorems with no gaps: `nested` (ellipses) and `one_orbit` (two orbits through one point are the same). They hold in every ordered ring, so for the real numbers. mathlib was **not** installed (its servers are blocked here), so the step from orbits to these formulas is by hand and sympy, not in Lean.
+- **Newer than this file:** `weave.lean` proves the main theorems completely by machine, from the orbit as a curve in space to the statement. See `LEAN.md`. (An earlier small file with two core steps was replaced by it.)
 - `check_attack.py`: an optimiser hunted for crossings. It found none inside the proved limits, and found one each time we allowed 0.2 to 3° more than the limit (Jenkins 54.9° and 58°; equal lap time F = 0.8 at 64°, F = 1 at 46°). 20,000 random points of the shell: each has its orbit. In 200 random pairs the true distance was always at least 1.34 times the proven lower limit.
 - Not machine-proved: Theorems 4, 7, 8, 9 and the bounds of Theorem 5 (paper proofs, some tested with numbers).
 
