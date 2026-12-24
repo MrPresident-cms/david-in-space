@@ -18,3 +18,4 @@ done
 gap heat 0: changed ovals 1 smooth 0: gap of lines 138896 km, free for discs 131248 km (rings 9925 9980), pairs not linked 0
 gap heat 1: changed ovals 1 smooth 0: gap of lines 137994 km, free for discs 130314 km (rings 9912 9967), pairs not linked 0
 done2
+jit3 | S=100 laps=2 jit=2900 | steer 1 S 100 laps 2.0 tau 2d c 0.50-1.60 side 0.30 | mean light 0.44 sat 0.003 | radial median 575 95% 1203 max 1456 km | along 215 456 810 | across 3 18 66 | longest dark (<10% lit) 0.4 0.5 0.7 d | darkest 20 days: median 0.15, 5% 0.11, min 0.10 | gone 0

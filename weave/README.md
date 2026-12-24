@@ -19,7 +19,7 @@ Everything behind the papers [Kepler orbits that never cross](../paper/kepler-or
 | steering | Steering dead for 10 days from day 60 | add `foff=60 flen=10` | |
 | steering | The push of the heat glow: in the plan, 5% stronger than planned, forgotten | add `heat=1`, `heat=1 herr=.05`, `heat=2` | |
 | steering | The first flight plan, with honest darkness: loses 24 of 300 wheels | `./hold S=300 laps=4 rule=0 cb=1 alpha=.2` | |
-| steering | The other wheels are off their place by up to 1,750 km in each direction | add `jit=1750` | |
+| steering | The other wheels are off their place by up to 2,900 km in each direction | add `jit=2900` | |
 | steering | Do the changed ovals still never meet? | `./hold S=400 shape=1`, then `gcc -O3 -ffast-math gap_changed_ovals.c -o gapo -lm && ./gapo 1 0` | 6 min |
 | steering | And with the push of the heat (130,000 km)? | `./hold S=400 shape=1 heat=1`, then `./gapo 1 0` again | 2 min |
 | heat | How hot do the wheels get? | see [heat](heat/) | |
