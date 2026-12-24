@@ -14,7 +14,7 @@ In symbols: all orbits share one size p, and an orbit with normal **n** gets the
 ## What we calculated with it
 | | |
 |---|---|
-| 10,000 rings, placed like the seeds of a sunflower | the closest two keep 126,000 km between them |
+| 10,000 rings, placed like the seeds of a sunflower | the closest two keep 119,000 km between them |
 | Solar wheels 50,000 km wide on them, between Mercury and Venus | 78% of all sunlight hits a wheel |
 | 300 wheels flown for 4 laps in the moving shade of all rings, with five planets pulling, steered only by sunlight | all stay within about 2,000 km of their path |
 | The same without steering | up to 2.4 million km off after 300 days |

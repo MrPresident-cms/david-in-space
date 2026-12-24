@@ -409,7 +409,8 @@ let calm = 0; const cost = ms => { const gl = renderer.getContext(), dot = new U
 function judge(ms) {
   if (document.hidden || travel || fixed || booting || working || ms - due > 3000) { seen = 0; since = ms; return; } seen++; if (ms - since < 900) return; const mean = (ms - since) / seen, most = LEVEL[level][3] > 20 ? 42 : 22; seen = 0; since = ms;
   if (mean < most) { late = 0; return; } if (ms < calm) return; if (++late < 2 && mean < most * 2.5) return; late = 0;
-  if (cost(ms) < most * 0.6) { calm = ms + 8000; return; }                 // the picture itself is quick: the browser holds the page back (window covered, battery). Fewer points would not help tries.push([level, mean]); const was = tries.at(-3);
+  if (cost(ms) < most * 0.6) { calm = ms + 8000; return; }                 // the picture itself is quick: the browser holds the page back (window covered, battery). Fewer points would not help
+  tries.push([level, mean]); const was = tries.at(-3);
   if (was && mean > was[1] * 0.93) { fixed = true; if (mean > 28) rest = 33; setLevel(was[0]); } else if (level < 5) setLevel(Math.min(5, level + (mean > most * 3 ? 3 : mean > most * 1.8 ? 2 : 1))); else fixed = true; }
 function frame(ms) {
   const raw = Math.min(0.1, (ms - last) / 1000 || 0.016); last = ms; pace = mix(pace, raw, raw > 0.09 ? 1 : 0.22); const rdt = pace; owed = Math.min(0.1, owed + rdt);   // even steps: one late frame must not make the motion lurch
