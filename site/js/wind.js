@@ -5,7 +5,8 @@ import * as THREE from 'three';
 const COUNT = [1300, 2700, 3800], NEAR = [0, 10, 16], CLUSTERS = 80;
 //            share, reach, brightness, seconds for one trip
 const KIND = [[.10, 1.25, .55, 52], [.42, 2.15, .80, 80], [.17, 1.75, .62, 60], [.17, 0, 1.15, 40], [.14, 0, 1.05, 38]];
-const AWAY = `uniform vec4 ava;uniform float avr;vec2 away(vec2 p){vec2 s=ava.zw-ava.xy,m=ava.xy+s*clamp(dot(p-ava.xy,s)/max(dot(s,s),1e-3),0.,1.),d=p-m;float l=length(d);if(avr<1.||l>avr*7.)return p;l=max(l,.01);float o=avr*avr*avr,n=pow(l*l*l+o,.33333);return m+d/l*mix(n,l,smoothstep(avr*4.,avr*7.,l));}
+const AWAY = `uniform vec4 ava;uniform float avr;vec2 away(vec2 p){vec2 s=ava.zw-ava.xy,m=ava.xy+s*clamp(dot(p-ava.xy,s)/max(dot(s,s),1e-3),0.,1.),d=p-m;float l=length(d);if(avr<1.||l>avr*2.6)return p;l=max(l,.01);float q=l/avr,n=avr*pow(q*q*q*q*q+1.,.2);return m+d/l*mix(n,l,smoothstep(1.7,2.6,q));}
+float clear(vec2 p){vec2 s=ava.zw-ava.xy;float l=length(p-ava.xy-s*clamp(dot(p-ava.xy,s)/max(dot(s,s),1e-3),0.,1.));return avr<1.?1.:smoothstep(.55,1.05,l/avr);}
 `;
 const VERT = `attribute vec4 a,b;uniform vec4 src[5];uniform float gain[5],phase[5];uniform vec3 push;uniform float px,all,wide;uniform vec2 plane;varying vec3 v;varying vec3 tint;
 ${AWAY}vec3 pull(vec3 p,vec4 k,float a,float twist,inout float on){vec3 d=p-k.xyz;float q=a*k.w,l=length(d),w=q*q/(q*q+l*l);float c=cos(twist*w*w),s=sin(twist*w*w);d.xy=mat2(c,s,-s,c)*d.xy;d*=1.-w*.86;on*=smoothstep(.30*k.w,1.15*k.w,length(d));return k.xyz+d;}
@@ -19,9 +20,9 @@ void main(){int k=int(a.w);float s=position.x,f=fract(a.x+phase[k]*(a.z>.8?2.:1.
 len*=1.5;
 #endif
 f=f*(1.+len);float g=clamp(f-len*s,0.,1.),h=clamp(f-len*s-.004,0.,1.);if(h==g)g=min(1.,h+.004);vec3 p=at(g,k,on),q=at(h,k,on2);p+=push*s;q+=push*(s+.08);
-vec4 A=viewMatrix*vec4(p,1.),B=viewMatrix*vec4(q,1.);vec4 P=projectionMatrix*A,Q=projectionMatrix*B;P.xy=away(P.xy/P.w*plane)/plane*P.w;Q.xy=away(Q.xy/Q.w*plane)/plane*Q.w;vec2 T=(P.xy/P.w-Q.xy/Q.w)*plane;float l=length(T);T=l>1e-6?T/l:vec2(1.,0.);
+vec4 A=viewMatrix*vec4(p,1.),B=viewMatrix*vec4(q,1.);vec4 P=projectionMatrix*A,Q=projectionMatrix*B;float cl=min(clear(P.xy/P.w*plane),clear(Q.xy/Q.w*plane));P.xy=away(P.xy/P.w*plane)/plane*P.w;Q.xy=away(Q.xy/Q.w*plane)/plane*Q.w;vec2 T=(P.xy/P.w-Q.xy/Q.w)*plane;float l=length(T);T=l>1e-6?T/l:vec2(1.,0.);
 float d=-A.z,w=max(px*wide*(.8+.5*a.y),.0011*plane.y/d*4.);P.xy+=vec2(-T.y,T.x)*position.y*w/plane*P.w;
-float shine=.10+.90*a.y*a.y*a.y;v=vec3(position.y,s,on*gain[k]*all*shine*smoothstep(.5,2.4,d)*(P.w>0.?1.:0.));
+float shine=.10+.90*a.y*a.y*a.y;v=vec3(position.y,s,cl*on*gain[k]*all*shine*smoothstep(.5,2.4,d)*(P.w>0.?1.:0.));
 #ifdef NEAR
 v.z*=smoothstep(-.6,.6,p.z-src[1].z);
 #endif

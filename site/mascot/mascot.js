@@ -31,8 +31,8 @@ export async function create({ THREE, quality = 1, things, size, base }) {
     update(dt, s) {
       fit(); if (!mind.things.length) return; const f = s.fly; mind.still = !!s.calm; mind.thingN = s.on || null; if (s.mouse) { mind.ptr.seen = true; if (!mind.drag) { mind.ptr.x = s.mouse[0]; mind.ptr.y = s.mouse[1]; } } else if (!mind.drag) mind.ptr.seen = false;
       if (state === 'wait') { if (s.calm) { mind.newGoal(); body.place(mind.goal); jump(); state = 'here'; group.visible = true; } else if (!f && (start += dt) > .25 || f?.back && !f.wait && f.e < .30) pop(f?.name || 'arc-two'); }
-      if (f && !f.back && state === 'here' && mind.mode !== 'suck' && !s.calm) { last = f.name; mind.suck(f.name); }
-      if (state === 'here' && mind.mode === 'suck' && (mind.gone() || f?.back || !f)) { state = 'wait'; start = 0; group.visible = false; mind.mode = 'free'; mind.scale = 1; mind.pull = mind.swirl = 0; if (!f || f.back) start = -.05; }
+      if (f && !f.back && state === 'here' && (mind.mode !== 'suck' || mind.worm) && !s.calm) { mind.worm = null; last = f.name; mind.suck(f.name); }
+      if (state === 'here' && mind.mode === 'suck' && !mind.worm && (mind.gone() || f?.back || !f)) { state = 'wait'; start = 0; group.visible = false; mind.mode = 'free'; mind.scale = 1; mind.pull = mind.swirl = 0; if (!f || f.back) start = -.05; }
       const place = s.place(); group.position.set(place.x, place.y, place.z); group.scale.setScalar(place.u * mind.ppm); if (state !== 'here') return;
       acc = Math.min(acc + dt, .067); let n = 0; while (acc >= 1 / 60) { step(); acc -= 1 / 60; if (++n > 4) break; } show(acc * 60);
     },
@@ -43,7 +43,11 @@ export async function create({ THREE, quality = 1, things, size, base }) {
     /** still something to see while nothing else moves (reduced motion) */
     busy() { if (state !== 'here') return false; if (mind.drag || Math.hypot(...body.vel()) > .03) rest = 0; return ++rest < 80; },
     /** the room he takes, for the stars that give way: head, feet, radius in window pixels; radius 0 while he is not there */
-    room() { if (state !== 'here') return [0, 0, 0, 0, 0]; const h = mind.pixel(body.at(1, sub([0, 1.74, 0], body.c0[1]))), a = body.at(11, [0, 0, 0]), b = body.at(14, [0, 0, 0]), f = mind.pixel([(a[0] + b[0]) / 2, (a[1] + b[1]) / 2, 0]), u = mind.scale, H_ = mind.pixel([mind.hole[0], mind.hole[1], 0]), v = Math.hypot(...body.vel()); if (u < 1) for (let i = 0; i < 2; i++) { h[i] = H_[i] + (h[i] - H_[i]) * u; f[i] = H_[i] + (f[i] - H_[i]) * u; } return [h[0], h[1], f[0], f[1], (.23 * mind.ppm + 26 + Math.min(18, v * 4)) * u]; },
+    room() { if (state !== 'here') return [0, 0, 0, 0, 0]; const h = mind.pixel(body.at(1, sub([0, 1.74, 0], body.c0[1]))), a = body.at(11, [0, 0, 0]), b = body.at(14, [0, 0, 0]), f = mind.pixel([(a[0] + b[0]) / 2, (a[1] + b[1]) / 2, 0]), u = mind.scale, H_ = mind.pixel([mind.hole[0], mind.hole[1], 0]), v = Math.hypot(...body.vel()); if (u < 1) for (let i = 0; i < 2; i++) { h[i] = H_[i] + (h[i] - H_[i]) * u; f[i] = H_[i] + (f[i] - H_[i]) * u; } return [h[0], h[1], f[0], f[1], (.17 * mind.ppm + 5 + Math.min(5, v) + 60 * mind.burst) * u]; },
+    /** is he in front of this box of the page? */
+    near(b) { if (state !== 'here' || !b) return false; const c = mind.pixel(mind.c), m = 1.35 * mind.ppm; return c[0] > b.left - m && c[0] < b.right + m && c[1] > b.top - m && c[1] < b.bottom + m; },
+    /** the thing that he plays with: {name, k: 0..1} or null */
+    touching() { return state === 'here' && mind.mode === 'play' ? { name: mind.pl.o.name, k: mind.pl.k } : null; },
     dispose() { fig.dispose(); },
   };
   return api;

@@ -14,7 +14,7 @@ const tell = (type, o) => { const d = { type, name: o?.name ?? null, open: o?.op
 function measure() {
   W = innerWidth; H = innerHeight;
   for (const o of things) { const b = o.li.getBoundingClientRect(); o.r0 = b.width / 2; o.x0 = b.left + o.r0; o.y0 = b.top + o.r0; o.lx = b.left + o.label.offsetLeft + o.label.offsetWidth; o.ly = b.top + o.label.offsetTop + o.label.offsetHeight; }
-  pal.names = [document.querySelector('h1').getBoundingClientRect(), ...things.map(o => { const b = o.li.getBoundingClientRect(), l = o.label, x = b.left + l.offsetLeft, y = b.top + l.offsetTop; return { left: x, top: y, right: x + l.offsetWidth, bottom: y + l.offsetHeight }; })].map(b => ({ x0: b.left, y0: b.top, x1: b.right, y1: b.bottom }));
+  pal.title = document.querySelector('h1').getBoundingClientRect(); pal.names = [...things.map(o => { const b = o.li.getBoundingClientRect(), l = o.label, x = b.left + l.offsetLeft, y = b.top + l.offsetTop; return { left: x, top: y, right: x + l.offsetWidth, bottom: y + l.offsetHeight }; })].map(b => ({ x0: b.left, y0: b.top, x1: b.right, y1: b.bottom }));
   const a = things[0], b = things[4], l = Math.hypot(b.x0 - a.x0, b.y0 - a.y0) || 1; measure.dir = [(b.x0 - a.x0) / l, (b.y0 - a.y0) / l];
   stage?.size();
 }
@@ -24,7 +24,8 @@ function speed(dt) { const k = dt > 0 ? 1 / dt : 0; for (const a of ['x', 'y', '
 function pose(dt) {
   const still = calm.matches, k = still ? 1 : 1 - Math.exp(-dt * 6.5), target = fly ? fly.i : on, any = target >= 0 && !(fly && fly.back);
   sx += ((seen && !still ? mx : 0) - sx) * (still ? 1 : 1 - Math.exp(-dt * 2.6)); sy += ((seen && !still ? my : 0) - sy) * (still ? 1 : 1 - Math.exp(-dt * 2.6));
-  for (const o of things) { const h = any && o.i === target ? 1 : 0; o.hover += (h - o.hover) * k; o.dim += ((any && !h ? 1 : 0) - o.dim) * k; }
+  const by = !still && !fly && pal.mod?.touching?.();                    // the thing that he plays with wakes up too
+  for (const o of things) { const h = any && o.i === target ? 1 : by && by.name === o.name ? by.k : 0; o.hover += (h - o.hover) * k; o.dim += ((any && !h ? 1 : 0) - o.dim) * k; }
   const f = fly && things[fly.i], g = soft(e);
   for (const o of things) {
     let x = o.x0, y = o.y0, r = o.r0;
@@ -143,7 +144,7 @@ pose(0); wake(); document.fonts?.ready.then(measure);
 /* ---- 3D ---- */
 async function build() {
   const THREE = await import('three'), { createPost } = await import('./js/post.js'), { STARS } = await import('./js/stars.js'), { createSpace } = await import('./js/wind.js');
-  const renderer = new THREE.WebGLRenderer({ canvas, antialias: false, powerPreference: 'high-performance', stencil: false });
+  const renderer = new THREE.WebGLRenderer({ canvas, alpha: true, premultipliedAlpha: true, antialias: false, powerPreference: 'high-performance', stencil: false });
   const gl = renderer.getContext(), info = gl.getExtension('WEBGL_debug_renderer_info'), chip = info ? gl.getParameter(info.UNMASKED_RENDERER_WEBGL) : '';
   if (!STILL && !Q.has('force') && /swiftshader|llvmpipe|software|basic render/i.test(chip)) { renderer.dispose(); throw Error('no graphics chip'); }
   renderer.toneMapping = THREE.NoToneMapping; renderer.outputColorSpace = THREE.LinearSRGBColorSpace; renderer.debug.checkShaderErrors = STILL;
@@ -178,9 +179,9 @@ async function build() {
         if (o.free) { if (fly?.i === o.i) { o.vx = o.vy = 0; o.turn.quaternion.copy(o.free).slerp(home, soft(Math.min(1, e * 1.15))); if (fly.back) { o.free = null; o.turn.quaternion.identity(); } } else o.turn.quaternion.copy(o.free); }
         if (o.holder.visible) o.ready.update(time, dt, { hover: o.hover, zoom: fly && fly.i === o.i ? e : 0, px: seen ? clamp((mouse[0] - o.px) / o.pr, -1, 1) : 0, py: seen ? clamp((o.py - mouse[1]) / o.pr, -1, 1) : 0, camera, light });
       }
-      space.render(renderer, camera); scene.updateMatrixWorld(); post.render(scene, camera, 1, (time * 60 % 97) | 0);
+      space.render(renderer, camera); scene.updateMatrixWorld(); post.render(scene, camera, 1, (time * 60 % 97) | 0, S.photo ? 1 : pal.mod && pal.mod.near(pal.title) ? pal.mod.group : 0);
     },
-    picture(clean) { const hide = clean ? [space.wind, space.near, pal.mod?.group].filter(m => m?.visible) : []; hide.forEach(m => { m.visible = false; }); S.draw(0); hide.forEach(m => { m.visible = true; }); const w = Math.min(clean ? 2000 : 1920, canvas.width), c = document.createElement('canvas'); c.width = w; c.height = Math.round(w * canvas.height / canvas.width); c.getContext('2d').drawImage(canvas, 0, 0, c.width, c.height); return c.toDataURL('image/jpeg', .86); },
+    picture(clean) { const hide = clean ? [space.wind, space.near, pal.mod?.group].filter(m => m?.visible) : []; hide.forEach(m => { m.visible = false; }); S.photo = true; S.draw(0); S.photo = false; hide.forEach(m => { m.visible = true; }); const w = Math.min(clean ? 2000 : 1920, canvas.width), c = document.createElement('canvas'); c.width = w; c.height = Math.round(w * canvas.height / canvas.width); c.getContext('2d').drawImage(canvas, 0, 0, c.width, c.height); return c.toDataURL('image/jpeg', .86); },
     renderer, scene, camera, post, space,
   };
   function dropPal() { if (!pal.mod) return; const m = pal.mod; pal.mod = null; pal.id = null; root.classList.remove('grabbing', 'on-david'); m.group.removeFromParent(); try { m.dispose(); } catch {} }
