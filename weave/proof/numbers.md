@@ -11,8 +11,9 @@ Old = `proof/theorem.tex`, `proof.md`, `uses.md`, `check_*.py`, `weave.lean`. Ne
 | **Lemma 6** | **Lemma 5** | orbits are lines |
 | **Theorem 7** | **Theorem 6** | all rules, now named "after Salvai" |
 | - | **Theorem 8** | new: room for equal periods (`equal_period.md`, Theorem E there) |
-| Theorem 8 | Theorem 9 | no continuous full sphere |
-| Theorem 9 | Theorem 10 | Hopf circles |
+| - | **Theorem 9** | new: the best constant (`best_constant.md`, Theorems 2 and 3 there) |
+| Theorem 8 | Theorem 10 | no continuous full sphere |
+| Theorem 9 | Theorem 11 | Hopf circles |
 
 Changed words and signs: tilt t = inclination i; largest tilt T = I; lap time = period; order A, B = arrangement (A), (B).
 

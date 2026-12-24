@@ -1,0 +1,12 @@
+I=10 sine law + hexagonal: 1.8974 ; straight hex bundle 1.9046cos I=1.8757 ; normals uniform on the cap: 1.8973
+I=30 sine law + hexagonal: 1.8413 ; straight hex bundle 1.9046cos I=1.6495 ; normals uniform on the cap: 1.8373
+I=45 sine law + hexagonal: 1.7683 ; straight hex bundle 1.9046cos I=1.3468 ; normals uniform on the cap: 1.7465
+I=60 sine law + hexagonal: 1.6797 ; straight hex bundle 1.9046cos I=0.9523 ; normals uniform on the cap: 1.6037
+I=75 sine law + hexagonal: 1.5960 ; straight hex bundle 1.9046cos I=0.4930 ; normals uniform on the cap: 1.3785
+I=84 sine law + hexagonal: 1.5628 ; straight hex bundle 1.9046cos I=0.1991 ; normals uniform on the cap: 1.1547
+I=90 sine law + hexagonal: 1.5551 ; straight hex bundle 1.9046cos I=0.0000 
+law i=0.3 r+(84deg-0.3) r^8 : constant 1.7220, with square lattices only 1.6361
+law i=0.1 r+(84deg-0.1) r^20 : constant 1.8124, with square lattices only 1.7240
+law i=0.03 r+(84deg-0.03) r^60 : constant 1.8638, with square lattices only 1.7574
+law i=0.01 r+(84deg-0.01) r^200 : constant 1.8890, with square lattices only 1.7680
+law i=0.003 r+(84deg-0.003) r^1000 : constant 1.9007, with square lattices only 1.7716

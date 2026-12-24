@@ -15,6 +15,8 @@ In symbols: all orbits share one size p, and an orbit with normal **n** gets the
 
 **Checked by a proof machine:** Lean 4 has verified the main theorems step by step, over all real numbers. [What exactly](weave/proof/LEAN.md). It checks the logic. It does not check if the result is new, and no human expert has read it.
 
+**The exact limit.** How far apart can K linked orbits of one size stay? For large K the best possible smallest gap is 1.9046 e / √K (e is the largest oval-ness, sizes in units of p). A slightly twisted honeycomb of lines reaches it, nothing can beat it. [Proof](weave/proof/best_constant.md), not yet checked by Lean or by a human.
+
 ## What we calculated with it
 | | |
 |---|---|

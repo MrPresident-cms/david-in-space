@@ -1,0 +1,36 @@
+o_F1_100.txt K=100 gap*sqrtK=1.8437 signs {np.float64(1.0)} max|e|=1.000000 max|e.n|=3.5e-18 max tilt 0.97 ceiling 2.2222
+o_F1_1000.txt K=1000 gap*sqrtK=1.4822 signs {np.float64(1.0)} max|e|=1.000000 max|e.n|=8.5e-17 max tilt 46.88 ceiling 2.0653
+o_F1_200.txt K=200 gap*sqrtK=1.8875 signs {np.float64(1.0)} max|e|=0.999996 max|e.n|=8.7e-19 max tilt 0.30 ceiling 2.1522
+o_F1_2000.txt K=2000 gap*sqrtK=1.9014 signs {np.float64(1.0)} max|e|=1.000000 max|e.n|=1.8e-17 max tilt 9.15 ceiling 2.0457
+o_F1_50.txt K=50 gap*sqrtK=2.0338 signs {np.float64(1.0)} max|e|=1.000000 max|e.n|=8.7e-19 max tilt 0.62 ceiling 2.3294
+o_F1_500.txt K=500 gap*sqrtK=1.9181 signs {np.float64(1.0)} max|e|=1.000000 max|e.n|=2.6e-18 max tilt 1.30 ceiling 2.0936
+o_F2_100.txt K=100 gap*sqrtK=1.9615 signs {np.float64(1.0)} max|e|=1.000000 max|e.n|=1.7e-18 max tilt 1.31 ceiling 2.2222
+o_F2_1000.txt K=1000 gap*sqrtK=1.7386 signs {np.float64(1.0)} max|e|=1.000000 max|e.n|=1.0e-16 max tilt 62.57 ceiling 2.0653
+o_F2_200.txt K=200 gap*sqrtK=1.8971 signs {np.float64(1.0)} max|e|=1.000000 max|e.n|=2.6e-18 max tilt 0.86 ceiling 2.1522
+o_F2_50.txt K=50 gap*sqrtK=1.9252 signs {np.float64(1.0)} max|e|=0.999934 max|e.n|=6.9e-18 max tilt 2.05 ceiling 2.3294
+o_F2_500.txt K=500 gap*sqrtK=1.4670 signs {np.float64(1.0)} max|e|=0.999995 max|e.n|=5.9e-17 max tilt 54.97 ceiling 2.0936
+o_S1_100.txt K=100 gap*sqrtK=1.5339 signs {np.float64(1.0)} max|e|=0.995291 max|e.n|=5.6e-17 max tilt 81.83 ceiling 2.2222
+o_S1_1000.txt K=1000 gap*sqrtK=1.5221 signs {np.float64(1.0)} max|e|=0.999979 max|e.n|=5.6e-17 max tilt 83.99 ceiling 2.0653
+o_S1_200.txt K=200 gap*sqrtK=1.5270 signs {np.float64(1.0)} max|e|=0.999722 max|e.n|=5.6e-17 max tilt 83.85 ceiling 2.1522
+o_S1_2000.txt K=2000 gap*sqrtK=1.5243 signs {np.float64(1.0)} max|e|=0.999914 max|e.n|=5.6e-17 max tilt 83.95 ceiling 2.0457
+o_S1_50.txt K=50 gap*sqrtK=1.5555 signs {np.float64(1.0)} max|e|=0.995780 max|e.n|=5.6e-17 max tilt 82.02 ceiling 2.3294
+o_S1_500.txt K=500 gap*sqrtK=1.5204 signs {np.float64(1.0)} max|e|=0.999733 max|e.n|=1.1e-16 max tilt 83.86 ceiling 2.0936
+o_U0_100.txt K=100 gap*sqrtK=0.9627 signs {np.float64(1.0)} max|e|=1.000000 max|e.n|=9.5e-17 max tilt 83.74 ceiling 2.2222
+o_U0_1000.txt K=1000 gap*sqrtK=0.8468 signs {np.float64(1.0)} max|e|=1.000000 max|e.n|=1.2e-16 max tilt 83.97 ceiling 2.0653
+o_U0_200.txt K=200 gap*sqrtK=0.9316 signs {np.float64(1.0)} max|e|=1.000000 max|e.n|=9.8e-17 max tilt 83.87 ceiling 2.1522
+o_U0_2000.txt K=2000 gap*sqrtK=0.7786 signs {np.float64(1.0)} max|e|=1.000000 max|e.n|=1.1e-16 max tilt 83.99 ceiling 2.0457
+o_U0_50.txt K=50 gap*sqrtK=1.0538 signs {np.float64(1.0)} max|e|=1.000000 max|e.n|=1.3e-16 max tilt 83.48 ceiling 2.3294
+o_U0_500.txt K=500 gap*sqrtK=0.8925 signs {np.float64(1.0)} max|e|=1.000000 max|e.n|=9.4e-17 max tilt 83.95 ceiling 2.0936
+twisted hex bundle K=100 largest tilt 2.9: 1.9018 signs {np.float64(1.0)}
+twisted hex bundle K=100 largest tilt 10.0: 1.8772 signs {np.float64(1.0)}
+twisted hex bundle K=100 largest tilt 30.0: 1.6646 signs {np.float64(1.0)}
+twisted hex bundle K=1000 largest tilt 2.9: 1.9008 signs {np.float64(1.0)}
+twisted hex bundle K=1000 largest tilt 10.0: 1.8743 signs {np.float64(1.0)}
+twisted hex bundle K=1000 largest tilt 30.0: 1.6486 signs {np.float64(1.0)}
+twisted hex bundle K=10000 largest tilt 2.9: 1.9025 signs {np.float64(1.0)}
+twisted hex bundle K=10000 largest tilt 10.0: 1.8761 signs {np.float64(1.0)}
+twisted hex bundle K=10000 largest tilt 30.0: 1.6516 signs {np.float64(1.0)}
+(1) worst relative error of the local formula at step 1e-5: 4.4e-10
+(2) chord integrals [1.0, 1.0, 1.0, 1.0] ball 5.309292 pi R^2 5.309292
+(3) K=200 lines: weighted share of the ball inside cylinders 0.5228 (exact K(g/2)^2/R^2=0.5247), largest number of cylinders at one point 1
+(4) smallest gap of the square lattice: 1.0

@@ -1,0 +1,40 @@
+limit 1.56279
+
+   n=8 r=0.96776 0.81866 0.72724 0.60371 0.48422 0.32303
+   n=2 r=0.10796
+K=50 (has 50 lines) constant 1.5199, direct check of all pairs 1.5199, 2 bands, 7 rings
+
+   n=12 r=0.95991 0.84830 0.76616 0.69321 0.61581 0.52926 0.42616 0.30412
+   n=6 r=0.15302
+   n=1 r=0.00016
+K=100 (has 103 lines) constant 1.5035, direct check of all pairs 1.5035, 3 bands, 10 rings
+
+   n=17 r=0.95940 0.87788 0.81388 0.75899 0.70784 0.65309 0.59802 0.53689 0.46777 0.38953 0.30193
+   n=11 r=0.19163
+   n=4 r=0.07514
+K=200 (has 202 lines) constant 1.4977, direct check of all pairs 1.4977, 3 bands, 13 rings
+
+   n=15 r=0.99219
+   n=26 r=0.92525 0.87858 0.83893 0.80420 0.77198 0.73726 0.70504 0.67032 0.63810 0.60337 0.56915 0.53193 0.49126 0.44684 0.39845 0.34607 0.28982
+   n=20 r=0.22235
+   n=14 r=0.15541
+   n=8 r=0.08847
+   n=1 r=0.00033
+K=500 (has 500 lines) constant 1.4969, direct check of all pairs 1.4969, 6 bands, 22 rings
+
+   n=16 r=0.99763
+   n=37 r=0.95018 0.91309 0.88040 0.85115 0.82461 0.80013 0.77716 0.75268 0.72971 0.70524 0.68227 0.65779 0.63482 0.61034 0.58616 0.56062 0.53355 0.50479 0.47422 0.44176 0.40733 0.37093 0.33258 0.29236
+   n=31 r=0.24481
+   n=25 r=0.19736
+   n=19 r=0.14992
+   n=13 r=0.10247
+   n=7 r=0.05502
+   n=1 r=0.00046
+K=1000 (has 1000 lines) constant 1.5004, direct check of all pairs 1.5004, 8 bands, 31 rings
+
+K=2000 (has 2001 lines) constant 1.5031, direct check of all pairs 1.5031, 9 bands, 44 rings
+limit 1.56279
+
+K=5000 (has 5002 lines) constant 1.5066, direct check of all pairs 1.5066, 18 bands, 53 rings
+
+K=10000 (has 10004 lines) constant 1.5137, direct check of all pairs 1.5137, 25 bands, 74 rings

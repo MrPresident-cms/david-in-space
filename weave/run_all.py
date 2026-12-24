@@ -8,7 +8,7 @@ here = os.path.dirname(os.path.abspath(__file__)); quick = 'quick' in sys.argv
 W = tempfile.mkdtemp(); shutil.copytree(here, W + '/w'); W += '/w/'
 FAST = '-O3 -march=native -ffast-math'
 BUILD = [('light', 'light_per_ring', FAST), ('light', 'light_one_clock', FAST), ('light', 'closest_rings', '-O3 -march=native'), ('light', 'closest_rings_one_clock', '-O3 -march=native'),
-         ('steering', 'hold', FAST), ('steering', 'gap_changed_ovals', FAST), ('wheel', 'net_real_shade', FAST), ('three', 'three', FAST)]
+         ('steering', 'hold', FAST), ('steering', 'gap_changed_ovals', FAST), ('wheel', 'net_real_shade', FAST), ('three', 'three', FAST), ('proof/best', 'rings', FAST)]
 for d, n, f in BUILD: subprocess.run(f'gcc {f} {n}.c -o {n} -lm', shell=True, check=True, cwd=W + d, stderr=subprocess.DEVNULL)
 shutil.copytree(W + 'steering', W + 'steering_heat'); shutil.copy(W + 'heat/shape_with_heat.txt', W + 'steering_heat/shape.txt')
 os.makedirs(W + 'real'); shutil.copy(W + 'wheel/net_real_shade', W + 'real/'); shutil.copytree(W + 'steering', W + 'steering_dump')
@@ -19,6 +19,7 @@ T = [
  ('Do the formulas of the proof hold? (computer algebra and z3)', 'proof', 'python3 check_symbolic.py', r'(ALL PROVED)', 'ALL PROVED', 0, 1),
  ('Smallest gap of 10,000 rings, arrangement B, equal size (Table 1)', 'proof', 'python3 gaps.py', r'10000 B equal p \d+ ([\d.]+)', 1.269, .002, 1),
  ('... and with one lap time', 'proof', 'python3 gaps.py', r'10000 B equal a \d+ ([\d.]+)', 1.077, .002, 1),
+ ('The ring arrangement (H), 10,000 rings, all pairs checked (Table 1)', 'proof/best', './rings 84 40 10000', r'all pairs ([\d.]+)', 1.514, .01, 0),
  ("A computer hunts for a crossing in Jenkins' family just below the exact limit (must be above 0)", 'proof', 'python3 check_attack.py', r'Jenkins up to 54\.6 .*?: ([+-][\d.]+)', .00105, .5, 0),
  ('... and just above the limit (must be below 0: a crossing)', 'proof', 'python3 check_attack.py', r'Jenkins up to 54\.9 .*?: ([+-][\d.]+)', -.00496, .5, 0),
  ('Share of sunlight that hits one of 10,000 rings, %', 'light', './light_per_ring 10000 84 50000 .565 .18 60000 .8', r'light ([\d.]+)%', 78.2, .01, 1),
