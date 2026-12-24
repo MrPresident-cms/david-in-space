@@ -14,7 +14,7 @@
 <link rel="modulepreload" href="js/loops.js"><link rel="modulepreload" href="js/model.js"><link rel="modulepreload" href="js/camera.js"><link rel="modulepreload" href="js/sky.js"><link rel="modulepreload" href="js/stars.js"><link rel="modulepreload" href="js/post.js">
 <link rel="modulepreload" href="js/sun.js"><link rel="modulepreload" href="js/sun-data.js"><link rel="modulepreload" href="js/sun-field.js"><link rel="modulepreload" href="js/sun-bake.js"><link rel="modulepreload" href="js/sun-shader.js"><link rel="modulepreload" href="js/sun-plasma.js">
 <link rel="modulepreload" href="js/rings.js"><link rel="modulepreload" href="js/marks.js"><link rel="modulepreload" href="js/orbits.js"><link rel="modulepreload" href="js/scenes.js"><link rel="modulepreload" href="js/format.js"><link rel="modulepreload" href="js/dragbar.js"><link rel="modulepreload" href="js/places.js"><link rel="modulepreload" href="js/machine.js"><link rel="modulepreload" href="js/extra.js">
-</head>
+<style>@media(max-width:1100px){#openSphere{display:none}}</style></head>
 <body class="booting loading">
 <div id="boot" aria-hidden="true"><canvas id="bootSky"></canvas></div>
 <div id="loader" role="progressbar" aria-label="Loading Arc Two" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><div>
@@ -34,6 +34,7 @@
   <p id="hud" aria-live="off"></p>
   <button id="openFind" type="button" aria-label="Search" title="Search (press /)"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" d="M10.5 4a6.500 6.500 0 1 0 0 13 6.500 6.500 0 0 0 0-13zM15.500 15.500 21 21"/></svg><span class="lg">Search</span></button>
   <a id="openStory" class="btn" href="story/"><span class="lg">Simple version</span><span class="sm">Simple</span></a>
+  <a id="openSphere" class="btn" href="../sphere/">Woven sphere</a>
   <a id="openFilm" class="btn" href="film/">Film</a>
   <button id="openAsk" type="button"><span class="lg">Big questions</span><span class="sm">Questions</span></button>
   <a id="openPlan" class="btn" href="science/"><span class="lg">Research file</span><span class="sm">Research</span></a>
