@@ -46,6 +46,7 @@ function go(i, focus) { const y = Math.max(0, mid[i]); scrollTo({ top: y, behavi
 tabs.forEach((a, n) => a.addEventListener('click', e => { e.preventDefault(); const i = steps.findIndex(s => parts[n].contains(s)); history.replaceState(null, '', a.hash); go(i, e.detail === 0); }));
 addEventListener('keydown', e => { if (e.altKey || e.ctrlKey || e.metaKey || e.target.closest('summary,.src')) return; const d = { ArrowDown: 1, ArrowRight: 1, PageDown: 1, ArrowUp: -1, ArrowLeft: -1, PageUp: -1 }[e.key] || (e.key === ' ' && e.target === document.body ? (e.shiftKey ? -1 : 1) : 0); if (!d) return; e.preventDefault(); const p = place(want ?? scrollY), i = clamp(d > 0 ? Math.floor(p + .02) + 1 : Math.ceil(p - .02) - 1, 0, steps.length - 1); want = mid[i]; clearTimeout(wt); wt = setTimeout(() => want = null, 700); go(i); });
 let want = null, wt = 0;
+const spot = { p: 0, v: 0, ball: 0 }; let guest; const david = THREE => guest ??= import('./david.js').then(m => m.david({ THREE, keys, txt, now: spot, state })).catch(() => {});   // the small astronaut; without him the page is the same
 
 // ---------- the film of the study, matched to the star ----------
 let F = null; const pic = [];
@@ -61,7 +62,7 @@ function filmAt(p, sx, sy) {                          // returns the radius the 
 
 // ---------- stills: reduced motion, or no WebGL ----------
 let stillsOn = false;
-function useStills() { if (stillsOn) return; stillsOn = true; view.style.display = film.style.display = 'none'; const f = () => { const p = Math.round(place(scrollY)); words(calm.matches ? p : place(scrollY)); [p, p + 1].forEach(i => { if (!keys[i]) return; let im = stills.querySelector(`[data-i="${i}"]`); if (!im) { im = new Image(); im.alt = ''; im.dataset.i = i; im.src = `img/${tall ? 't' : 'w'}/${keys[i]}.webp`; stills.append(im); } im.classList.toggle('on', i === p); }); stills.querySelectorAll('.on').forEach(m => +m.dataset.i !== p && m.classList.remove('on')); }; addEventListener('scroll', f, { passive: true }); addEventListener('resize', () => { const t = tall; measure(); if (t !== tall) stills.replaceChildren(); f(); }); f(); window.DIS?.ready?.(); }
+function useStills() { if (stillsOn) return; stillsOn = true; view.style.display = film.style.display = 'none'; const f = () => { const p = Math.round(place(scrollY)); spot.p = p; words(calm.matches ? p : place(scrollY)); [p, p + 1].forEach(i => { if (!keys[i]) return; let im = stills.querySelector(`[data-i="${i}"]`); if (!im) { im = new Image(); im.alt = ''; im.dataset.i = i; im.src = `img/${tall ? 't' : 'w'}/${keys[i]}.webp`; stills.append(im); } im.classList.toggle('on', i === p); }); stills.querySelectorAll('.on').forEach(m => +m.dataset.i !== p && m.classList.remove('on')); }; addEventListener('scroll', f, { passive: true }); addEventListener('resize', () => { const t = tall; measure(); if (t !== tall) stills.replaceChildren(); f(); }); f(); window.DIS?.ready?.(); david(); }
 
 // ---------- 3D ----------
 async function start() {
@@ -80,7 +81,7 @@ async function start() {
   function size() { measure(); R.setPixelRatio(1); const w = Math.round(W * scale), h = Math.round(H * scale); R.setSize(w, h, false); post.size(w, h, phone ? 2 : 4, phone || scale < 1); U.px.value = scale; U.pv.value = h / 900; }
   let ptr = [0, 0], ps = [0, 0], awake = 0, lit = root.dataset.fromHub === undefined ? .5 : 1; if (!phone) addEventListener('pointermove', e => ptr = [e.clientX / W * 2 - 1, e.clientY / H * 2 - 1], { passive: true });
   function draw(p, t, dt = 0) {
-    const c = state(p), sx = tall ? .5 : c.x, sy = tall ? c.ty : c.y; U.t.value = t; const starPx = c.film > 0 ? filmAt(p, sx, sy) : (film.style.opacity = 0);
+    const c = state(p), sx = tall ? .5 : c.x, sy = tall ? c.ty : c.y; U.t.value = t; const starPx = c.film > 0 ? filmAt(p, sx, sy) : (film.style.opacity = 0); spot.p = p; spot.ball = starPx;
     if (c.film > .995 && F?.ball && pic.some(Boolean)) return;
     const f = Math.tan(cam.fov * Math.PI / 360), one = H / 2 / f; let dist = one / (tall ? c.tr * W : c.r * H); if (starPx > 0) dist = lerp(dist, one * X.RS / starPx, sm(0, .35, c.film));   // one: px of a thing of size 1 at distance 1
     ps[0] += (ptr[0] - ps[0]) * Math.min(1, dt * 2.5); ps[1] += (ptr[1] - ps[1]) * Math.min(1, dt * 2.5); if (!still) awake = Math.min(1, awake + dt / 3); const sway = still ? 0 : awake * awake;
@@ -96,11 +97,11 @@ async function start() {
   }
   let loading; function load() { loading ??= Promise.all([X.tex('earth.webp', true), X.tex('clouds.webp')]).then(([a, b]) => { U.tE.value = a; U.tC.value = b; earthOn = true; }); return loading; }
   size(); let tm; addEventListener('resize', () => { const w = innerWidth; if (phone && w === W && Math.abs(innerHeight - H) < 130) return; clearTimeout(tm); size(); });
-  if (still) { view.classList.add('on'); document.getElementById('stage').style.backgroundImage = 'none'; await Promise.all([load(), filmLoad(), document.fonts.ready]); globalThis.__d = { keys, U, go: (p, t = 20, w = true) => { if (w) { scrollTo(0, lerp(mid[Math.floor(p)], mid[Math.min(Math.ceil(p), mid.length - 1)], p % 1)); words(p); } draw(p, t); return cur; }, mid }; return; }
-  let p = place(scrollY), v0 = 0, last = performance.now(), t = window.DIS?.kept?.('dyson-sphere')?.t ?? 20, slow = 0, nF = 0, lost = false; draw(p, t); words(p); view.classList.add('on'); setTimeout(() => document.getElementById('stage').style.backgroundImage = 'none', 900); await document.fonts.ready; window.DIS?.ready?.();
+  if (still) { view.classList.add('on'); document.getElementById('stage').style.backgroundImage = 'none'; await Promise.all([load(), filmLoad(), document.fonts.ready]); globalThis.__d = { keys, U, go: (p, t = 20, w = true) => { if (w) { scrollTo(0, lerp(mid[Math.floor(p)], mid[Math.min(Math.ceil(p), mid.length - 1)], p % 1)); words(p); } draw(p, t); return cur; }, mid }; await david(THREE); return; }
+  let p = place(scrollY), v0 = 0, last = performance.now(), t = window.DIS?.kept?.('dyson-sphere')?.t ?? 20, slow = 0, nF = 0, lost = false; draw(p, t); words(p); view.classList.add('on'); setTimeout(() => document.getElementById('stage').style.backgroundImage = 'none', 900); await document.fonts.ready; window.DIS?.ready?.(); setTimeout(() => lost || david(THREE), root.dataset.fromHub === undefined ? 900 : 1700);
   addEventListener('scroll', () => { const q = place(scrollY); if (q > .6) filmLoad(); }, { passive: true }); if (p > .6) filmLoad();
   view.addEventListener('webglcontextlost', e => { e.preventDefault(); lost = true; useStills(); });
-  R.setAnimationLoop(now => { if (lost) return R.setAnimationLoop(null); const dt = Math.min(.05, (now - last) / 1000), raw = now - last; last = now; t += dt; const q = place(scrollY), k = 26, d = 2 * Math.sqrt(k); if (Math.abs(q - p) > 2.5) { p = q - Math.sign(q - p) * 2.5; v0 = 0; } v0 += (k * (q - p) - d * v0) * dt; p += v0 * dt; words(q); draw(clamp(p, 0, steps.length - 1), t, dt);
+  R.setAnimationLoop(now => { if (lost) return R.setAnimationLoop(null); const dt = Math.min(.05, (now - last) / 1000), raw = now - last; last = now; t += dt; const q = place(scrollY), k = 26, d = 2 * Math.sqrt(k); if (Math.abs(q - p) > 2.5) { p = q - Math.sign(q - p) * 2.5; v0 = 0; } v0 += (k * (q - p) - d * v0) * dt; p += v0 * dt; spot.v = v0; words(q); draw(clamp(p, 0, steps.length - 1), t, dt);
     if (raw < 200) { slow += raw; if (++nF === 50) { const ms = slow / nF; if (ms > 27 && scale > .6) { scale = Math.max(.6, scale * .8); size(); } else if (ms > 75 && !Q.has('force')) { R.setAnimationLoop(null); lost = true; useStills(); } slow = nF = 0; } } });
 }
 calm.addEventListener('change', () => location.reload());

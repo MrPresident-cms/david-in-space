@@ -164,7 +164,7 @@ export class Mind {
     else if (this.mode === 'suck' || this.mode === 'pop') { const r = this.travel(dt); want = r.want; face = r.face; kf = r.kf ?? 8; hand = r.hand; }
     else if (this.mode === 'play') { const r = this.play(dt); if (r) { want = r.want; face = r.face; kf = r.kf ?? 14; hand = r.hand; eye = r.eye; } }
     if (this.mode === 'free') {
-      const a = this.act, t = this.at; if (t > this.T) { this.next(); } const A = this.act; want = A.p(this.at, this, this.T); b.tone = A.tone ?? 1; hand = A.hand; if (A.spin !== undefined) b.spin = A.spin;
+      const t = this.at; if (t > this.T || !this.act.p) this.next(); const A = this.act; want = A.p(this.at, this, this.T); b.tone = A.tone ?? 1; hand = A.hand; if (A.spin !== undefined) b.spin = A.spin;
       if (!A.free?.(this.at)) { face = A.face ? A.face(this) : A.upright ? eul(0, (A.turn || 24) * this.way, 6 * sin(this.t * .5)) : eul(6 * sin(this.t * .27), 26 * sin(this.t * .17 + 1), 24 * sin(this.t * .11) + 14 * sin(this.t * .19 + 2)); kf = A.kf ?? (A.face || A.free ? 1.6 : .7); } eye = typeof A.eye === 'function' ? A.eye(this.at) : A.eye; if (eye === undefined) eye = this.thingN ? 'thing' : P_.seen && this.t % 9 < 5 ? 'ptr' : null;
       if (this.thingN && A.eye === undefined) { const o = this.things.find(o => o.name === this.thingN); if (o) this.thing = this.world(o.x, o.y, .6); }
       // drifting: slow, but never quite still, and away from the names
@@ -230,9 +230,11 @@ export class Mind {
   }
   /** a strong, soft hand that carries him to p (velocity u is what he should have there) */
   carry(p, k = 26, u = [0, 0]) { const c = this.c, v = this.v, W = this.b.wall, x = clamp(p[0], -W.hw + .62, W.hw - .62), y = clamp(p[1], -W.hh + .8, W.hh - .8), z = 2 * sqrt(k); this.b.acc[0] += clamp((x - c[0]) * k + (u[0] - v[0]) * z, -60, 60); this.b.acc[1] += clamp((y - c[1]) * k + (u[1] - v[1]) * z, -60, 60); }
+  /** a small role from outside (roles.js, for the project pages): run(m, p, dt) gives {want, face, kf, hand, eye}, or null when it is over */
+  enact(name, o, run) { this.b.tieUp = 0; this.b.tieHand = null; this.hit = null; this.quiet = 0; this.mode = 'play'; this.name = name; this.act = {}; this.at = 0; this.from = this.cur; this.fade = 0; if (this.log.length < 4000) this.log.push(name); this.news.push(name); this.pl = { o, kind: name, run, t: 0, k: 0 }; }
   after(n) { this.mode = 'free'; this.pull = this.swirl = 0; this.begin(n, AFTER[n] ? AFTER : FREE); this.newGoal(); }
   play(dt) {
-    const p = this.pl, b = this.b, t = p.t += dt, m = this; b.drag = .2; b.spin = 1; b.vmax = 12;
+    const p = this.pl, b = this.b, t = p.t += dt, m = this; b.drag = .2; b.spin = 1; b.vmax = 12; if (p.run) return p.run(this, p, dt);
     if (p.kind === 'loop') {
       const T = 1.15 * p.n + .1, u = clamp(t / T), a = p.a + p.s * TAU * p.n * u, w = p.s * TAU * p.n / T; this.carry([p.m[0] + cos(a) * p.r, p.m[1] + sin(a) * p.r], 90, [-sin(a) * p.r * w, cos(a) * p.r * w]); b.tone = 1.8; b.vmax = 26; if (u >= 1) { b.kick([-this.v[0] * .75, -this.v[1] * .75, 0]); this.after('salute'); return null; }
       return { want: this.S(Z.super), face: look([.1, .1, 1], [-sin(a) * p.s, cos(a) * p.s, .05]), kf: 130, hand: [1, 1] };
@@ -274,4 +276,4 @@ export class Mind {
     const up = t < .55 || this.first === 'feet' ? [-n[0], -n[1], .1] : [n[0], n[1], .1]; if (t > 1.6) this.scale = 0; if (this.worm && this.scale < .02) { const x = this.worm; this.worm = null; this.rest = { [x]: 9, ...Object.fromEntries(this.things.map(q => [q.name, 9])) }; this.popOut(x); this.burst = .6; } return { want: this.B(fight, this.first === 'feet' ? feet : head, soft((t - .5) / .3)), face: look([.2 * this.way, .15, 1], up), kf: 40, hand: [2, 2] };
   }
 }
-export { FREE, HELD, THROWN, HIT, AFTER };
+export { FREE, HELD, THROWN, HIT, AFTER, stroke, look, bell, soft, mix };

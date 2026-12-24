@@ -13,7 +13,7 @@ export async function create({ THREE, quality = 1, things, size, base }) {
   const A = Q.map(q => q.clone()), B = Q.map(q => q.clone()); let W = 0, H = 0, acc = 0, state = 'wait', last = null, flying = null, start = 0, rest = 0, fpx = 100;
   body.bones(A); body.bones(B); group.visible = false; mind.sub = quality ? 4 : 3;
   const height = (w, h) => w < 600 || h < 500 ? Math.max(90, h * .13) : Math.max(110, Math.min(250, h * .19));
-  const fit = () => { const s = size(); if (s.W !== W || s.H !== H) { W = s.W; H = s.H; fpx = height(W, H); mind.size(W, H, fpx); } mind.avoid = s.names || []; mind.things = things(); };
+  const fit = () => { const s = size(); if (s.W !== W || s.H !== H) { W = s.W; H = s.H; fpx = s.px || height(W, H); mind.size(W, H, fpx); } mind.avoid = s.names || []; mind.things = things(); };
   const step = () => { for (let i = 0; i < 42; i++) A[i].copy(B[i]); mind.tick(); body.bones(B); };
   const jump = () => { body.bones(B); for (let i = 0; i < 42; i++) A[i].copy(B[i]); };
   const pop = name => { mind.popOut(name); jump(); state = 'here'; group.visible = true; };
@@ -23,7 +23,7 @@ export async function create({ THREE, quality = 1, things, size, base }) {
     L.uHole.value.set(mind.hole[0], mind.hole[1], 0, 1.15); L.uPull.value.set(mind.pull, mind.swirl, mind.scale, 0);
     const D = body.wall.D; L.uEye.value.set(0, 0, D);
     // light: the Sun of Arc One and the star of the Weave, a little in front of the row so that they light his side
-    mind.things.forEach((o, i) => { const g = GLOW[o.name] || GLOW.wormhole, p = mind.world(o.x, o.y, -.8); L.uGlow.value[i]?.set(p[0], p[1], p[2], o.r / mind.ppm * g[3]); L.uGlowC.value[i]?.set(g[0], g[1], g[2]); if (o.name === 'arc-one') L.uSunP.value.set(p[0], p[1], 2.6); if (o.name === 'arc-two') L.uStarP.value.set(p[0], p[1], 3.0); });
+    mind.things.forEach((o, i) => { const g = o.glow || GLOW[o.name] || GLOW.wormhole, p = mind.world(o.x, o.y, -.8); L.uGlow.value[i]?.set(p[0], p[1], p[2], o.r / mind.ppm * g[3]); L.uGlowC.value[i]?.set(g[0], g[1], g[2]); if (o.name === 'arc-one') L.uSunP.value.set(p[0], p[1], 2.6); if (o.name === 'arc-two') L.uStarP.value.set(p[0], p[1], 3.0); });
     const W_ = body.wall, touch = body.touch[0].n === 5 ? 1 : 0; fig.press.set(.13, bub[0], bub[1], fig.press.w + (touch - fig.press.w) * .15);
   }
   const api = {
