@@ -1,0 +1,18 @@
+// The spot on the ground, from above, after the published values of 1978 (see calc.py). Only what lands where.
+import D from './data.js';
+const { P0, W2, total, ring } = D.beam, SPAN = 13;
+export const power = r => P0 * Math.exp(-r * r / W2) + ring[0] * Math.exp(-(((r - ring[1]) / ring[2]) ** 2) / 2);
+const sums = [0]; for (let i = 1; i <= 1300; i++) { const r = (i - .5) / 100; sums[i] = sums[i - 1] + power(r) * 2 * Math.PI * r * .01 / 1000; } // gigawatts within i/100 km
+export const caught = r => sums[Math.round(Math.min(13, r) * 100)] / total;
+const stops = [[0, 0, 0, 0], [.10, 44, 26, 92], [.32, 128, 70, 178], [.58, 240, 128, 84], [.82, 255, 200, 126], [1, 255, 248, 232]];
+const heat = v => { v = Math.min(1, Math.max(0, v)); let i = 1; while (i < stops.length - 1 && v > stops[i][0]) i++; const a = stops[i - 1], b = stops[i], f = (v - a[0]) / (b[0] - a[0]); return [1, 2, 3].map(k => a[k] + (b[k] - a[k]) * f); };
+export function beam(cv, curve) {
+  const N = 640, g = cv.getContext('2d'); const pic = [1, 100].map(gain => { const c = document.createElement('canvas'); c.width = c.height = N; const x = c.getContext('2d'), im = x.createImageData(N, N), lut = Array.from({ length: 1000 }, (_, i) => heat(power(i / 1000 * SPAN * 1.45) * gain / P0)); for (let j = 0; j < N; j++) for (let i = 0; i < N; i++) { const r = Math.hypot(i - N / 2 + .5, j - N / 2 + .5) / (N / 2) * SPAN, c = lut[Math.min(999, Math.floor(r / (SPAN * 1.45) * 1000))], o = (j * N + i) * 4, d = Math.random() * 3; im.data[o] = 13 + c[0] * .95 + d; im.data[o + 1] = 12 + c[1] * .95 + d; im.data[o + 2] = 20 + c[2] * .92 + d; im.data[o + 3] = 255; } x.putImageData(im, 0, 0); return c; });
+  const px = 460, py = 230, x0 = 44, x1 = 452, y0 = 190, y1 = 14, LX = l => x0 + (x1 - x0) * l / 460, LY = s => y0 + (y1 - y0) * s;
+  let d = ''; for (let r = 0; r <= 12; r += .1) d += (d ? 'L' : 'M') + LX(Math.PI * r * r).toFixed(1) + ' ' + LY(caught(r)).toFixed(1);
+  curve.innerHTML = `<g stroke="#ffffff26">${[0, .5, 1].map(s => `<path d="M${x0} ${LY(s)}H${x1}"/>`).join('')}</g><text x="${x0 - 8}" y="${LY(1) + 5}" text-anchor="end">100</text><text x="${x0 - 8}" y="${LY(.5) + 5}" text-anchor="end">50</text><text x="${x0 - 8}" y="${LY(0) + 5}" text-anchor="end">0</text>${[100, 200, 300, 400].map(l => `<text x="${LX(l)}" y="${y0 + 21}" text-anchor="middle">${l}</text>`).join('')}<text x="${x1}" y="${y0 + 40}" text-anchor="end">Land, km²</text><text x="${x0 + 8}" y="${LY(1) - 5}">Units caught</text><path d="${d}" fill="none" stroke="#f0b06a" stroke-width="3"/><path class="v" stroke="#f3effa" stroke-dasharray="3 5"/><circle class="p" r="8" fill="#f3effa"/>`;
+  const vl = curve.querySelector('.v'), pt = curve.querySelector('.p');
+  return (r, faint) => { g.drawImage(pic[faint ? 1 : 0], 0, 0); const c = N / 2, k = N / 2 / SPAN; g.save(); g.beginPath(); g.arc(c, c, r * k, 0, 7); g.clip(); g.strokeStyle = '#ffffff1f'; g.lineWidth = 1; for (let y = 4; y < N; y += 9) { g.beginPath(); g.moveTo(0, y); g.lineTo(N, y); g.stroke(); } g.restore();
+    g.strokeStyle = '#000'; g.lineWidth = faint ? 9 : 5; g.beginPath(); g.arc(c, c, r * k, 0, 7); g.stroke(); g.strokeStyle = '#f3effa'; g.lineWidth = 3; g.stroke(); g.lineWidth = 2; g.beginPath(); g.moveTo(24, N - 30); g.lineTo(24 + 5 * k, N - 30); g.moveTo(24, N - 37); g.lineTo(24, N - 23); g.moveTo(24 + 5 * k, N - 37); g.lineTo(24 + 5 * k, N - 23); g.stroke(); g.fillStyle = '#f3effa'; g.font = '600 24px Figtree,sans-serif'; g.fillText('5 km', 36 + 5 * k, N - 22);
+    const l = Math.PI * r * r, s = caught(r); vl.setAttribute('d', `M${LX(l)} ${y0}V${LY(s)}`); pt.setAttribute('cx', LX(l)); pt.setAttribute('cy', LY(s)); return { land: l, share: s, edge: power(r) }; };
+}

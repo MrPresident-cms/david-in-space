@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Bringing it home: power from space | Arc Two</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="description" content="How much of the sunlight caught in space reaches a plug on Earth? Every step, every loss, the shape of the radio wave, rain, night, and an honest look at solar panels on the ground.">
+<meta name="theme-color" content="#000000">
+<link rel="icon" href="../img/icon.svg" type="image/svg+xml">
+<link rel="preload" href="../../fonts/bodoni-moda-500.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../fonts/figtree-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<style>@font-face{font-family:DISB;src:url(../../fonts/bodoni-moda-500.woff2) format("woff2");font-weight:500;font-display:swap}.dis-back{display:inline-flex!important;align-items:center;gap:12px;min-height:44px;flex:none;color:#f3effa!important;text-decoration:none!important;border:0!important;background:none!important;padding:0!important;font:500 22px/1 DISB,Georgia,serif!important;letter-spacing:0;white-space:nowrap;pointer-events:auto;text-shadow:0 0 12px #000}.dis-back svg{flex:none;width:24px;height:14px;transition:transform .25s}.dis-back:hover svg{transform:translateX(-5px)}@media(max-width:760px){.dis-back span{display:none}.dis-back{min-width:38px;justify-content:center}}header nav{margin-left:auto}@media(max-width:1400px){.dis-back span{display:none}}</style></head>
+<body>
+<a class="skip" href="#donut">Skip to the text</a>
+<header><a class="dis-back" href="../../#arc-two" aria-label="David in Space, all projects"><svg width="24" height="14" viewBox="0 0 24 14" aria-hidden="true"><path d="M8 1 2 7l6 6M2 7h21" fill="none" stroke="currentColor" stroke-width="1.5"/></svg><span>David in Space</span></a><a class="name" href="../">Arc Two</a>
+<nav aria-label="Parts of this page"><a href="#donut">The donut</a><a href="#chain">The losses</a><a href="#field">The field</a><a href="#weather">Rain and night</a><a href="#ground">Panels</a><a href="#space">Use it there</a><a href="#open">Unsolved</a><a href="#ideas">Ideas</a></nav></header>
+<main>
+
+<section id="top" aria-labelledby="t0">
+  <div class="intro">
+    <h1 id="t0">Bringing it home</h1>
+    <p id="say" aria-live="polite">Start with 100 units of sunlight on a wheel near the Sun. Less than a tenth of one unit reaches a plug on Earth.</p>
+  </div>
+  <div class="flow"><canvas id="flow" role="img" aria-label="A stream of 100 threads of light. At every step threads turn away as heat, and only a few reach the lights of a town."></canvas><div id="marks" aria-hidden="true"></div></div>
+  <div class="bar">
+    <fieldset class="seg" id="route"><legend>Where the power comes from</legend>
+      <label><input type="radio" name="route" value="wheel" checked><span>A wheel near the Sun</span></label>
+      <label><input type="radio" name="route" value="near"><span>A station near the Earth</span></label></fieldset>
+    <button id="pause" type="button" aria-pressed="false">Pause</button>
+    <p class="key" aria-hidden="true"><i class="k1"></i>light <i class="k2"></i>electricity <i class="k3"></i>radio waves <i class="k4"></i>lost as heat</p>
+  </div>
+</section>
+
+<section id="donut" aria-labelledby="t1">
+  <div class="head"><h2 id="t1">Is the wave a donut?</h2>
+    <p class="lead">No. In published plans the wave is strongest exactly in the middle and fades to the edge. There is no empty hole that we could fill.</p></div>
+  <div class="two">
+    <figure><canvas id="beam" width="640" height="640" role="img" aria-label="The spot of radio power on the ground, seen from above. Bright in the middle, dark at the edge."></canvas>
+      <figcaption><span id="scale">26 km from side to side</span>
+      <label class="tick"><input type="checkbox" id="faint"><span>Turn the faint light up 100 times</span></label></figcaption></figure>
+    <div class="side">
+      <label class="range" for="size"><span>Size of the field</span><output id="sizeOut" for="size">10 km across</output></label>
+      <input id="size" type="range" min="1" max="12" step="0.25" value="5">
+      <dl class="big"><div><dt>Caught</dt><dd id="got">89 of 100</dd></div><div><dt>Land</dt><dd id="land">79 km²</dd></div></dl>
+      <p id="edge" aria-live="polite"></p>
+      <svg id="curve" viewBox="0 0 460 230" role="img" aria-label="Curve: the share that is caught rises fast up to 80 square kilometres and then hardly at all."></svg>
+      <p class="fine">After the 1978 study of NASA and the US Department of Energy: 5 gigawatts from one field. At the equator the spot is round.</p>
+    </div>
+  </div>
+  <h3 class="mid">Three rings that are real</h3>
+  <ul class="rings">
+    <li><svg viewBox="0 0 220 120" aria-hidden="true"><g fill="none" stroke="#8f7bff"><ellipse cx="110" cy="22" rx="24" ry="6" opacity=".35"/><ellipse cx="110" cy="40" rx="40" ry="10" opacity=".45"/><ellipse cx="110" cy="62" rx="58" ry="14" stroke="#f3effa" stroke-width="3"/><ellipse cx="110" cy="88" rx="78" ry="19" opacity=".45"/></g></svg>
+      <h4>One crest of the wave</h4><p>Like one ripple on a pond. The next one follows 5 cm behind.</p></li>
+    <li><svg viewBox="0 0 220 120" aria-hidden="true"><defs><radialGradient id="g1"><stop offset="0" stop-color="#fff3dc"/><stop offset=".35" stop-color="#f0b06a"/><stop offset=".8" stop-color="#5b3fb0" stop-opacity=".5"/><stop offset="1" stop-color="#5b3fb0" stop-opacity="0"/></radialGradient></defs><ellipse cx="110" cy="60" rx="50" ry="29" fill="url(#g1)"/><ellipse cx="110" cy="60" rx="88" ry="51" fill="none" stroke="#8f7bff" stroke-width="7" opacity=".28"/></svg>
+      <h4>A faint ring outside</h4><p>9 km from the middle lies a weak ring, about 290 times weaker than the middle. It holds 1 or 2 of 100 units. Turn up the light in the picture to see it.</p></li>
+    <li><svg viewBox="0 0 220 120" aria-hidden="true"><g fill="none" stroke="#8f7bff" stroke-width="2"><ellipse cx="68" cy="60" rx="40" ry="30"/><ellipse cx="152" cy="60" rx="40" ry="30"/><ellipse cx="82" cy="60" rx="24" ry="19" opacity=".5"/><ellipse cx="138" cy="60" rx="24" ry="19" opacity=".5"/></g><path d="M110 14V106" stroke="#f0b06a" stroke-width="5" stroke-linecap="round"/></svg>
+      <h4>The stick antenna</h4><p>One bare stick sends out a true donut, with nothing from its two ends. A power station in orbit is not a stick. It is a wide plate.</p></li>
+  </ul>
+  <div class="split">
+    <div><h3>What would a bigger field bring?</h3><p>Make it twice as wide and it needs four times the land. It then catches only 6% more. The last 5 units are spread so thin that they lie over at least 3,400 km².</p></div>
+    <div><h3>When does one more square metre pay?</h3><p>We guess that a net costs 25 euro for each square metre. At the edge of the field it earns that back in 4 years. Where the wave is ten times weaker, in 40 years. A hundred times weaker: 400 years.</p></div>
+    <div><h3>And our own field?</h3><p>It is far weaker, about 3.4 watts on a square metre in the middle. Half the full width catches 60 of 100 units. The full width would catch 82, on four times the land.</p></div>
+  </div>
+</section>
+
+<section id="chain" aria-labelledby="t2">
+  <div class="head"><h2 id="t2">Where 100 units go</h2>
+    <p class="lead">The ring round the spot is not the big loss. The big losses come each time energy changes its form. Open a step to see why.</p></div>
+  <fieldset class="seg" id="route2"><legend>Which way home</legend>
+    <label><input type="radio" name="route2" value="wheel" checked><span>From a wheel near the Sun</span></label>
+    <label><input type="radio" name="route2" value="near"><span>From a station near the Earth</span></label></fieldset>
+  <fieldset class="seg small" id="ring"><legend>Where the wheel is on its ring</legend>
+    <label><input type="radio" name="ring" value="near"><span>Nearest</span></label><label><input type="radio" name="ring" value="mean" checked><span>On average</span></label><label><input type="radio" name="ring" value="far"><span>Farthest</span></label></fieldset>
+  <ol id="steps"></ol>
+  <p id="sum" class="sum" aria-live="polite"></p>
+</section>
+
+<section id="field" aria-labelledby="t3">
+  <div class="head"><h2 id="t3">A field as big as a city</h2>
+    <p class="lead">The wave arrives wide, so the net must be wide. Far from the equator it comes in at a slant, and the spot gets longer.</p></div>
+  <fieldset class="seg place"><legend>Where the field stands</legend></fieldset>
+  <div class="two">
+    <svg id="spot" viewBox="0 0 560 330" role="img" aria-label="The outline of the field from above, longer the further it is from the equator."></svg>
+    <div class="side"><dl class="big"><div><dt>Station above the horizon</dt><dd id="upOut"></dd></div><div><dt>Land for 2 gigawatts</dt><dd id="landOut"></dd></div></dl>
+      <p id="spotSay" aria-live="polite"></p>
+      <table><caption>What studies planned, at the equator or on average</caption><thead><tr><th scope="col">Study</th><th scope="col">Power</th><th scope="col">Field</th></tr></thead><tbody>
+      <tr><th scope="row">NASA 2024</th><td>2 GW</td><td>28 km²</td></tr><tr><th scope="row">United Kingdom 2021</th><td>1.4 GW</td><td>50 km²</td></tr><tr><th scope="row">USA 1978</th><td>5 GW</td><td>79 km²</td></tr><tr><th scope="row">Our own, Kourou</th><td>0.007 GW</td><td>9 km²</td></tr></tbody></table></div>
+  </div>
+  <div class="split">
+    <div><h3>What can grow there</h3><p>The net is mostly holes. About three quarters of the daylight comes through, and in our own drawing 88 of 100 raindrops. Grass, hay, sheep and berries should do well. Maize would not: with 40% less light it loses over half of its harvest.</p></div>
+    <div><h3>Who can live there</h3><p>Nobody. In the middle of a published field the wave has about 230 watts on a square metre, a quarter of noon sunlight. The limit for the public is 10. The net needs a fence.</p></div>
+    <div><h3>What nobody has tested</h3><p>Years of farming under such a wave. A few short tests with birds and bees found no harm, but not at the wavelength we plan. That is not enough to promise anything.</p></div>
+  </div>
+</section>
+
+<section id="weather" aria-labelledby="t4">
+  <div class="head"><h2 id="t4">Rain, night and winter</h2>
+    <p class="lead">Here the sky is strong. A station that high sees the Sun almost all the time. The Earth hides it for 72 minutes at most, around midnight, in spring and autumn.</p></div>
+  <div class="ctl"><fieldset class="seg place"><legend>Place</legend></fieldset>
+  <fieldset class="seg" id="season"><legend>Time of year</legend><label><input type="radio" name="season" value="mean"><span>A normal day</span></label><label><input type="radio" name="season" value="dark" checked><span>Darkest month</span></label></fieldset></div>
+  <svg id="day" viewBox="0 0 900 330" role="img" aria-labelledby="daySay"></svg>
+  <p id="daySay" class="sum" aria-live="polite"></p>
+  <div class="split wide">
+    <div class="rainbox"><h3>How hard does it rain?</h3>
+      <label class="range" for="rain"><span id="rainWord">Heavy rain</span><output id="rainOut" for="rain">25 mm in an hour</output></label>
+      <input id="rain" type="range" min="0" max="100" step="1" value="25">
+      <dl class="bars"><div><dt>Lost, 5 cm waves</dt><dd id="r1"></dd><i id="b1"></i></div><div><dt>Lost, 12 cm waves</dt><dd id="r2"></dd><i id="b2"></i></div></dl>
+      <p class="fine">Worst case: it rains that hard all the way up to 5 km.</p></div>
+    <div><h3>Rain is rare, wet nets are not</h3><p>Even in rainy Kourou, falling rain would take only about 0.1% of a year. Clouds without rain hardly matter. The open question is water that stays on the net, and ice. We found no test of a large wet net.</p>
+      <h3>Our own station blinks</h3><p>It has to turn over twice a day. For about 3.7 hours it sends nothing. The best NASA plan works 99.7% of the time, the simpler one 60%.</p></div>
+  </div>
+</section>
+
+<section id="ground" aria-labelledby="t5">
+  <div class="head"><h2 id="t5">Why not panels on the ground?</h2>
+    <p class="lead">For almost every place on Earth, panels with a battery are the better answer today. The sky wins on land and on winter. It loses on money.</p></div>
+  <div class="cmp" id="cmp"></div>
+  <div class="split">
+    <div><h3 class="up">The sky is better</h3><ul class="plain"><li>It works at night without a battery.</li><li>It works in a dark northern winter, when panels in Belgium make five times less than on average.</li><li>It needs 2 to 6 times less land than panels, if the big published fields work as planned.</li></ul></div>
+    <div><h3 class="down">The ground is better</h3><ul class="plain"><li>One dollar buys about 6 times more electricity.</li><li>You can start with one roof. A field needs everything at once.</li><li>A broken panel is changed in an hour. A broken station is 36,000 km away.</li><li>Our own weak field gives 15 times less from its land than panels would.</li></ul></div>
+    <div><h3>One steady gigawatt</h3><p>On the ground in Las Vegas: 5 GW of panels on about 57 km² and a battery of 17 GWh. That covers 97% of all hours. From space: a net of 14 km² and about 2,900 tonnes of satellite to launch.</p><p>In a model of Europe in 2050, the better NASA design lowers the cost of all power by 7 to 15%. But only if it gets as cheap as NASA hopes. The simpler design is never chosen.</p></div>
+  </div>
+</section>
+
+<section id="space" aria-labelledby="t6">
+  <div class="head"><h2 id="t6">Or use it where it is caught</h2>
+    <p class="lead">Nothing is lost on the way if there is no way. Put the machine beside the wheel and send home only what weighs little.</p></div>
+  <fieldset class="seg" id="where"><legend>Where a computer of 20 megawatts stands</legend><label><input type="radio" name="where" value="wheel" checked><span>At the wheel</span></label><label><input type="radio" name="where" value="near"><span>On Earth, wheel nearest</span></label><label><input type="radio" name="where" value="mean"><span>On Earth, on average</span></label><label><input type="radio" name="where" value="far"><span>On Earth, wheel farthest</span></label></fieldset>
+  <div class="count"><p><b id="wn">1</b><span id="wt">wheel is enough</span></p><canvas id="wheels" role="img" aria-label="One small wheel drawn for every wheel that is needed"></canvas></div>
+  <div class="split">
+    <div><h3>Thinking</h3><p>An answer weighs nothing. Google wants to test two small computer satellites by early 2027. It says a panel in the right orbit gives up to 8 times more than on the ground. The price of a rocket must fall below 200 dollars for each kilogram first.</p></div>
+    <div><h3>Making</h3><p>One wheel could melt and clean about 10 tonnes of silicon a day, enough for new cells. The sand has to come from the Moon or from asteroids, not from Earth.</p></div>
+    <div><h3>What is still lost</h3><p>Every machine turns its power into heat in the end. In space only light carries heat away. One megawatt of chips needs about 800 m² of cooling wing. And a far wheel answers after 7 to 26 minutes, too slow for a chat.</p></div>
+  </div>
+</section>
+
+<section id="open" aria-labelledby="t7">
+  <div class="head"><h2 id="t7">What is still unsolved</h2><p class="lead">In order. The first one stops everything today.</p></div>
+  <ol class="rank">
+    <li><h3>The price</h3><p>NASA counts 61 cents for a kilowatt-hour. It would have to fall about 15 times, to 4 cents, with cheaper rockets, better cells and parts that last longer, all at once.</p></li>
+    <li><h3>The long road from the Sun</h3><p>From a wheel, 9 times more would have to arrive before it beats panels of the same size lying in Kourou.</p></li>
+    <li><h3>A sheet that weighs almost nothing</h3><p>It must turn sunlight into radio waves and weigh about 200 grams for each square metre. Tested sheets weigh 1,000 grams and more.</p></li>
+    <li><h3>Turning weak waves into electricity</h3><p>Someone would have to measure a whole net that gives back 60 of 100 units at 1 to 4 watts on a square metre, with diodes for 4 cents each.</p></li>
+    <li><h3>Years in the heat</h3><p>Cells, chips and film would have to last 15 years or more with strong radiation, and with about 80 falls from over 100 °C to minus 190 °C each year.</p></li>
+    <li><h3>One big piece of land and a yes</h3><p>People would have to agree to 10 to 100 km² in one piece, a place in orbit and a radio channel, before the first test at full size.</p></li>
+    <li><h3>Wet nets and ice</h3><p>A test net would have to stand outside for a year, in rain, snow and salt, and lose only a few percent.</p></li>
+  </ol>
+</section>
+
+<section id="ideas" aria-labelledby="t8">
+  <div class="head"><h2 id="t8">Ideas, tested with a number</h2><p class="lead">We keep the ones that failed. Next time nobody has to try them again.</p></div>
+  <fieldset class="seg" id="filter"><legend>Show</legend><label><input type="radio" name="filter" value="all" checked><span>All 12</span></label><label><input type="radio" name="filter" value="no"><span>Failed</span></label><label><input type="radio" name="filter" value="yes"><span>Helps</span></label></fieldset>
+  <ul class="ideas" id="ideaList"></ul>
+</section>
+
+<section id="critic" aria-labelledby="t9">
+  <div class="head"><h2 id="t9">Three hard questions</h2><p class="lead">What a strict engineer would say about our numbers, and what we answer.</p></div>
+  <div class="qa">
+    <div><h3>“You mix parts from different decades. No single machine has ever done 13 of 100.”</h3><p>True. 13 is a plan, not a measurement. The best complete test on a bench reached 54 of 100, from cable to cable, in 1975. It had no sunlight, no space and almost no distance. If every step falls anywhere between its worst and best published value, the result lies mostly between 3 and 14, with 7 in the middle. The 1978 study also said 7.</p></div>
+    <div><h3>“Your spot is too tidy. A real one is not smooth.”</h3><p>Right. We drew a smooth hill through three published points. Counted back from the 5 gigawatts in the grid, 6% more must land in the field than our hill gives. So read the shares as good to about 5 units. The answer stays: the middle is the fullest part.</p></div>
+    <div><h3>“You compare a paper station of 2024 with panels that are on sale. And you leave batteries for a whole winter out.”</h3><p>Both true. The first makes space look better than it is. The second helps the ground: in Belgium, panels and a battery alone would cost about as much as our field without its station, near 500 euro for a megawatt-hour. But nobody would build that. Wind, sun and a battery together cost about 80 to 90.</p></div>
+  </div>
+</section>
+
+<section id="sources" aria-labelledby="t10">
+  <div class="head"><h2 id="t10">Sources and sums</h2></div>
+  <div class="src">
+    <p><b>How sure we are.</b> Published numbers carry a link. Our own sums are good to about 5% where they only multiply published numbers. Prices of our own net and field are guesses.</p>
+    <p><b>The spot on the ground, 1978.</b> 230 W/m² in the middle, 10 at the edge, 0.8 in the first ring at 9 km, 78.5 km² of net, 5 GW, about 7% from sunlight to grid, a wire net that lets 75 to 80% of the light through: <a href="https://nss.org/wp-content/uploads/2017/07/SSP-DOE-1978-space-solar-power-Reference-System-Report.pdf">US Department of Energy and NASA, Reference System Report</a>. The study gives 89 or 98% as the share that is caught, and its print is hard to read there. We use 89. NASA used 95 in 2024.</p>
+    <p><b>The 13 units, the prices and the sizes.</b> Steps 35, 90, 70 × 90, 98, 95, 78 and 90%. Field 6 km wide for 2 GW. 0.61 and 1.59 dollars for a kilowatt-hour, 0.04 in the best case. 26 and 40 g of CO₂. 5,900 t to launch for 2 GW in the better design: <a href="https://www.nasa.gov/wp-content/uploads/2024/01/otps-sbsp-report-final-tagged-approved-1-8-24-tagged-v2.pdf">NASA, Space-Based Solar Power, 2024</a>.</p>
+    <p><b>10 to 15 of 100.</b> What Europe’s space agency expects from panel to grid: <a href="https://www.esa.int/Enabling_Support/Space_Engineering_Technology/SOLARIS/FAQ_Frequently_Asked_Questions_on_Space-Based_Solar_Power">ESA Solaris</a>.</p>
+    <p><b>Tests.</b> 54% from cable to cable in 1975, over 80% in one receiver at Goldstone in 1975, 42% for a whole receiver in Japan in 2015: <a href="https://alert5.com/wp-content/uploads/2021/04/09318744.pdf">Rodenbeck and others, review of 2021</a>.</p>
+    <p><b>British study.</b> 1.44 GW, about 50 km² for a field: <a href="https://editor.fnc.co.uk/media/fi4pvbgv/space-based-solar-power-final-report.pdf">Frazer-Nash, 2021</a>. 23.6 g of CO₂ for a kilowatt-hour, panels 8 to 83 g: <a href="https://strathprints.strath.ac.uk/86213/1/Wilson_etal_JBIS_2023_Life_cycle_assessment_of_the_UK_space_energy_initiative_technology_roadmap.pdf">Wilson and others, 2023</a>. Our sum with the fuel from the same paper: it holds less than a thousandth of the energy that comes back.</p>
+    <p><b>Europe in 2050.</b> 7 to 15% lower cost with the better design, none with the simpler one. Solar cells of up to 47%: <a href="https://arxiv.org/abs/2504.05052">He and others, 2025</a>.</p>
+    <p><b>Panels and batteries.</b> 5 kW of panels and 17 kWh for each steady kilowatt, 97% of the hours, 104 dollars for a megawatt-hour in Las Vegas: <a href="https://ember-energy.org/latest-insights/solar-electricity-every-hour-of-every-day-is-here-and-it-changes-everything/">Ember, 2025</a>. 65 to 82 dollars in sunny lands for 95% of the hours: <a href="https://www.irena.org/-/media/Files/IRENA/Agency/Publication/2026/May/IRENA_TEC_24-7_renewables_2026.pdf">IRENA, 2026</a>. Land, 1.10 GWh a year from one hectare: <a href="https://www.energy.gov/sites/default/files/2022-01/lbnl_ieee-land-requirements-for-utility-scale-pv.pdf">Bolinger and Bolinger, 2022</a>.</p>
+    <p><b>Rain.</b> Loss for each kilometre after <a href="https://www.itu.int/dms_pubrec/itu-r/rec/p/R-REC-P.838-3-200503-I!!MSW-E.docx">ITU-R P.838-3</a>, for waves of 5.2 and 12.2 cm. The year in Kourou: 3,000 mm of rain, and how much of it falls hard is our guess.</p>
+    <p><b>Sun in Belgium.</b> 0.545 kWh on a square metre on a December day, 2.9 on average: <a href="https://www.meteo.be/nl/klimaat/klimaat-van-belgie/klimaatatlas/klimaatkaarten/zonnestraling/globale-zonnestraling/dec">Royal Meteorological Institute</a>. The other places are calculated from hours of sunshine, or estimates. The curve of the day is a simple arch.</p>
+    <p><b>Farming with less light.</b> <a href="https://link.springer.com/article/10.1007/s13593-022-00783-7">Laub and others, 2022</a>. Limit for the public: <a href="https://modgov.sefton.gov.uk/documents/s125303/ICNIRPrfgdl2020.pdf">ICNIRP 2020</a>. Birds: <a href="https://ssi.org/wp-content/fbs/ssisp_v06n02_1986/3">sparrows</a>. Bees: <a href="https://www.osti.gov/biblio/6600584">test of up to 500 W/m²</a>.</p>
+    <p><b>Computers in orbit.</b> <a href="https://research.google/blog/exploring-a-space-based-scalable-ai-infrastructure-system-design/">Google Research, 2025</a>.</p>
+    <p><b>The wheel and our own station.</b> One wheel makes about 20 MW and 0.10 MW of it arrives on average, as on the <a href="../">page of Arc Two</a> and in its <a href="../science/">research file</a>. Those start with 100 units of electricity on the wheel. Here we start one step earlier, with sunlight. So the 0.5 of 100 there is 0.09 of 100 here.</p>
+  </div>
+</section>
+</main>
+<footer><a href="../">Back to Arc Two</a></footer>
+<script type="module" src="js/main.js"></script>
+<noscript><style>.flow,.bar,.seg,#cmp,.count{display:none}</style></noscript>
+</body>
+</html>
