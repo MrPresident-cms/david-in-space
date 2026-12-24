@@ -13,6 +13,8 @@ In symbols: all orbits share one size p, and an orbit with normal **n** gets the
 
 **Run it again:** `cd weave && pip install numpy scipy sympy z3-solver && python3 run_all.py`. GitHub does the same after every change: [see the last runs](https://github.com/MrPresident-cms/david-in-space/actions/workflows/weave.yml).
 
+**Checked by a proof machine:** Lean 4 has verified the main theorems step by step, over all real numbers. [What exactly](weave/proof/LEAN.md). It checks the logic. It does not check if the result is new, and no human expert has read it.
+
 ## What we calculated with it
 | | |
 |---|---|

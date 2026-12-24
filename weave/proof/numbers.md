@@ -1,5 +1,5 @@
 # Theorem numbers: proof files to paper
-Old = `proof/theorem.tex`, `proof.md`, `uses.md`, `check_*.py`, `core.lean`. New = `v3/kepler.tex` (the combined `v3/weave.tex` has the same new numbers).
+Old = `proof/theorem.tex`, `proof.md`, `uses.md`, `check_*.py`, `weave.lean`. New = `v3/kepler.tex` (the combined `v3/weave.tex` has the same new numbers).
 
 | Old | New | What |
 |---|---|---|
@@ -10,8 +10,9 @@ Old = `proof/theorem.tex`, `proof.md`, `uses.md`, `check_*.py`, `core.lean`. New
 | **Theorem 5** | **Theorem 7** | room. New (a) = old formula and lower bound; new (b) = K orbits with c p/sqrt K; new (c) = upper bound |
 | **Lemma 6** | **Lemma 5** | orbits are lines |
 | **Theorem 7** | **Theorem 6** | all rules, now named "after Salvai" |
-| Theorem 8 | Theorem 8 | no continuous full sphere |
-| Theorem 9 | Theorem 9 | Hopf circles |
+| - | **Theorem 8** | new: room for equal periods (`equal_period.md`, Theorem E there) |
+| Theorem 8 | Theorem 9 | no continuous full sphere |
+| Theorem 9 | Theorem 10 | Hopf circles |
 
 Changed words and signs: tilt t = inclination i; largest tilt T = I; lap time = period; order A, B = arrangement (A), (B).
 

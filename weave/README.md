@@ -10,7 +10,8 @@ Everything behind the papers [Kepler orbits that never cross](../paper/kepler-or
 
 | Folder | Question | Run it | Time |
 |---|---|---|---|
-| proof | Do two rings ever meet? | see [proof](proof/) | seconds |
+| proof | Do two rings ever meet? The machine proof | [what it proves](proof/LEAN.md); `lean weave.lean` with Lean 4.26.0 | 3 min |
+| proof | The same with algebra programs | see [proof](proof/) | seconds |
 | light | How much sunlight hits a wheel, ring by ring? | `gcc -O3 -march=native -ffast-math light_per_ring.c -o light -lm && ./light 10000 84 50000 .565 .18 60000 .8` | 10 s |
 | light | How close do the closest two rings come? | `gcc -O3 -march=native closest_rings.c -o gap -lm && ./gap 10000 84 50000` | 1 to 2 min |
 | steering | Can a wheel stay on its path, steered only by sunlight, in the real moving shade of all rings, with five planets pulling? | `gcc -O3 -march=native -ffast-math hold.c -o hold -lm && ./hold S=300 laps=4 Q=600 tau=2 alpha=.2` | 5 min |

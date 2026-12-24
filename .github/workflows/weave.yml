@@ -19,3 +19,23 @@ jobs:
       - run: pip install numpy scipy sympy z3-solver
       - run: python3 run_all.py
         working-directory: weave
+  proof:
+    name: The proof machine Lean accepts the main theorems
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with: { persist-credentials: false }
+      - name: Get Lean 4.26.0
+        run: |
+          curl -sSfL -o /tmp/lean.zip https://github.com/leanprover/lean4/releases/download/v4.26.0/lean-4.26.0-linux.zip
+          unzip -q /tmp/lean.zip -d /tmp
+      - name: Check every step of the proof
+        working-directory: weave/proof
+        run: |
+          set -o pipefail
+          ! grep -nE "sorry|^axiom|native_decide" <(sed 's/no sorry//' weave.lean)
+          /tmp/lean-4.26.0-linux/bin/lean weave.lean | tee /tmp/log.txt
+          test "$(grep -c 'depends on axioms: \[propext, Classical.choice, Quot.sound\]' /tmp/log.txt)" = 25
+          test "$(grep -c 'depends on axioms' /tmp/log.txt)" = 25
+          { echo '# The proof'; echo 'Lean 4.26.0 accepted 25 of 25 listed theorems, with its three usual axioms only. What each one says: weave/proof/LEAN.md'; } >> "$GITHUB_STEP_SUMMARY"
