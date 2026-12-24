@@ -106,9 +106,9 @@ function enter(o) {
   fly = { i: o.i, t: 0, back: false }; root.classList.add('flying'); tell('fly', o); wake();
 }
 function leave(o) {
-  if (gone) return; gone = true; let pic = null;
-  try { if (stage && !calm.matches && fly) { e = 1; pose(0); speed(0); pic = stage.picture(); } } catch {}
-  DIS.keep(o.name, pic, time); history.replaceState(null, '', '#' + o.name); location.href = o.a.href;
+  if (gone) return; gone = true; let pic = null, clean = null;
+  try { if (stage && !calm.matches && fly) { e = 1; pose(0); speed(0); pic = stage.picture(); if (o.name !== 'dyson-sphere') clean = stage.picture(true); } } catch {}
+  DIS.keep(o.name, pic, time, clean); history.replaceState(null, '', '#' + o.name); location.href = o.a.href;
 }
 function back(name) { const i = things.findIndex(o => o.name === name && o.open); if (i < 0) return; fly = { i, t: 0, back: true, wait: true }; e = 1; on = -1; mark(); }
 function takeOff() { if (!fly?.wait) return; fly.wait = false; DIS.ready(); tell('back', things[fly.i]); wake(); setTimeout(() => { root.classList.remove('flying'); delete root.dataset.near; }, STILL ? 0 : 850); }
@@ -180,7 +180,7 @@ async function build() {
       }
       space.render(renderer, camera); scene.updateMatrixWorld(); post.render(scene, camera, 1, (time * 60 % 97) | 0);
     },
-    picture() { S.draw(0); const w = Math.min(1920, canvas.width), c = document.createElement('canvas'); c.width = w; c.height = Math.round(w * canvas.height / canvas.width); c.getContext('2d').drawImage(canvas, 0, 0, c.width, c.height); return c.toDataURL('image/jpeg', .86); },
+    picture(clean) { const hide = clean ? [space.wind, space.near, pal.mod?.group].filter(m => m?.visible) : []; hide.forEach(m => { m.visible = false; }); S.draw(0); hide.forEach(m => { m.visible = true; }); const w = Math.min(clean ? 2000 : 1920, canvas.width), c = document.createElement('canvas'); c.width = w; c.height = Math.round(w * canvas.height / canvas.width); c.getContext('2d').drawImage(canvas, 0, 0, c.width, c.height); return c.toDataURL('image/jpeg', .86); },
     renderer, scene, camera, post, space,
   };
   function dropPal() { if (!pal.mod) return; const m = pal.mod; pal.mod = null; pal.id = null; root.classList.remove('grabbing', 'on-david'); m.group.removeFromParent(); try { m.dispose(); } catch {} }

@@ -8,10 +8,10 @@
   var own = { 'arc-one': { wide: { x: .609, y: .5, r: .34 } }, 'arc-two': { wide: { x: .61, y: .5, r: .4 }, tall: { x: .5, y: .34, r: .46 } } };
   var store = { get: function (k) { try { return sessionStorage.getItem(k); } catch (e) { return null; } }, set: function (k, v) { try { sessionStorage.setItem(k, v); return true; } catch (e) { return false; } }, del: function (k) { try { sessionStorage.removeItem(k); } catch (e) {} } };
   var D = window.DIS = {
-    names: ['dyson-sphere', 'arc-one', 'arc-two'], store: store,
+    page: page, base: S ? new URL('.', S.src).href : './', names: ['dyson-sphere', 'arc-one', 'arc-two'], store: store,
     place: function (n, w, h) { var t = h > w, o = (own[n] || {})[t ? 'tall' : 'wide'] || (t ? tall : wide); return { x: o.x * w, y: o.y * h, r: o.r * (t ? w : h) }; },
-    keep: function (n, pic, t) { store.set('dis', JSON.stringify({ n: n, t: t, w: innerWidth, h: innerHeight, at: Date.now() })); if (!pic || !store.set('dis-pic', pic)) store.del('dis-pic'); },
-    kept: function (n) { var o; try { o = JSON.parse(store.get('dis')); } catch (e) {} if (!o || o.n !== n) return null; o.pic = Math.abs(o.w - innerWidth) < 24 && Math.abs(o.h - innerHeight) < 90 ? store.get('dis-pic') : null; return o; },
+    keep: function (n, pic, t, clean) { store.set('dis', JSON.stringify({ n: n, t: t, w: innerWidth, h: innerHeight, at: Date.now() })); if (!pic || !store.set('dis-pic', pic)) store.del('dis-pic'); if (!clean || !store.set('dis-clean', clean)) store.del('dis-clean'); },
+    kept: function (n) { var o; try { o = JSON.parse(store.get('dis')); } catch (e) {} if (!o || o.n !== n) return null; o.pic = Math.abs(o.w - innerWidth) < 24 && Math.abs(o.h - innerHeight) < 90 ? store.get('dis-pic') : null; o.clean = o.pic && Date.now() - o.at < 15000 ? store.get('dis-clean') : null; return o; },
     cover: null, ready: function () { var c = D.cover; if (!c) return; D.cover = null; c.style.opacity = 0; setTimeout(function () { c.remove(); }, 800); }
   };
   css.textContent = '@media (prefers-reduced-motion:no-preference){@view-transition{navigation:auto}}::view-transition-group(root){animation-duration:.35s}.dis-cover{position:fixed;inset:0;z-index:2147483000;background:#000 center/cover no-repeat;transition:opacity .7s ease;pointer-events:none}@media print{.dis-cover{display:none}}';

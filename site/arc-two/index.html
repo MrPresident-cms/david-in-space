@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
-<head><script src="../enter.js" data-page="arc-two"></script><script>addEventListener("DOMContentLoaded",function(){setTimeout(function(){window.DIS&&DIS.ready()},500)})</script>
+<head><script src="../enter.js" data-page="arc-two"></script>
 <meta charset="utf-8">
 <title>Arc Two: The Weave</title>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -14,17 +14,17 @@
 <link rel="modulepreload" href="js/loops.js"><link rel="modulepreload" href="js/model.js"><link rel="modulepreload" href="js/camera.js"><link rel="modulepreload" href="js/sky.js"><link rel="modulepreload" href="js/stars.js"><link rel="modulepreload" href="js/post.js">
 <link rel="modulepreload" href="js/sun.js"><link rel="modulepreload" href="js/sun-data.js"><link rel="modulepreload" href="js/sun-field.js"><link rel="modulepreload" href="js/sun-bake.js"><link rel="modulepreload" href="js/sun-shader.js"><link rel="modulepreload" href="js/sun-plasma.js">
 <link rel="modulepreload" href="js/rings.js"><link rel="modulepreload" href="js/marks.js"><link rel="modulepreload" href="js/orbits.js"><link rel="modulepreload" href="js/scenes.js"><link rel="modulepreload" href="js/format.js"><link rel="modulepreload" href="js/dragbar.js"><link rel="modulepreload" href="js/places.js"><link rel="modulepreload" href="js/machine.js"><link rel="modulepreload" href="js/extra.js">
-<style>@media(max-width:1280px){#openSphere{display:none}}</style></head>
+<style>@media(min-width:761px) and (orientation:landscape){#loader>div{width:max(290px,min(520px,calc(61vw - 43vh - max(24px,(100vw - 1160px)/2))))!important}}</style><style>@media(max-width:1280px){#openSphere{display:none}}</style></head>
 <body class="booting loading">
 <div id="boot" aria-hidden="true"><canvas id="bootSky"></canvas></div>
 <div id="loader" role="progressbar" aria-label="Loading Arc Two" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><div>
-  <p class="lh">Arc Two: The Weave</p>
+  <p class="lh" style="white-space:nowrap">Arc Two:<br>The Weave</p>
   <p class="lsub">A Dyson sphere, but better</p>
   <p class="lnow"><b class="lnum">0%</b><span class="lwhat">Getting the files</span></p>
   <div class="lbar" aria-hidden="true"></div>
   <p class="lfact" aria-live="off"></p>
 </div></div>
-<script src="js/boot.js"></script>
+<script src="../boot.js"></script>
 <script src="js/loader.js"></script>
 <canvas id="view" tabindex="0" aria-label="Three-dimensional view. Drag to turn, scroll or pinch to come closer."></canvas>
 <div id="labels" aria-hidden="true"></div>
