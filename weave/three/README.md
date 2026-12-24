@@ -52,6 +52,6 @@ Spin 1.5: 3,538 km, 9.7°. Spin 3: 11,137 km, 32.7°. Rim of mirrors 15%: no gai
 **Mirrors warm the others:** at 30% mirrors the hottest film goes from 200 to 207 °C with 10,000 rings; no change with 5,000.
 
 ## Not shown
-Rigid disc here, net alone elsewhere, never both together. Other wheels follow old ellipses. Room between the new ovals (up to 47,000 km off the ellipse) not calculated for this plan. Heat glow push left out. The strips must sense their own light; without the waiting rule a delay of 10 to 30 minutes loses wheels. Time step 10 instead of 30 minutes: same result. Few wheels, 3 laps.
+Rigid disc here, net alone elsewhere, never both together. Other wheels follow old ellipses. Room between the new ovals: 179,000 km for 5,000 rings (plan 0.6, calculated later by the lead); not calculated for 10,000 with this plan. Heat glow push left out. The strips must sense their own light; without the waiting rule a delay of 10 to 30 minutes loses wheels. Time step 10 instead of 30 minutes: same result. Few wheels, 3 laps.
 
 Run: `./run_all.sh` (1 hour), `./run_net.sh`, `./run_steer5000.sh`, `python3 -B heatmix.py`. Results: main, rings, jobs, repairs, extra, limits, heatmix, net_more, net_spin, steer5000 (.txt).

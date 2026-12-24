@@ -8,12 +8,13 @@ here = os.path.dirname(os.path.abspath(__file__)); quick = 'quick' in sys.argv
 W = tempfile.mkdtemp(); shutil.copytree(here, W + '/w'); W += '/w/'
 FAST = '-O3 -march=native -ffast-math'
 BUILD = [('light', 'light_per_ring', FAST), ('light', 'light_one_clock', FAST), ('light', 'closest_rings', '-O3 -march=native'), ('light', 'closest_rings_one_clock', '-O3 -march=native'),
-         ('steering', 'hold', FAST), ('steering', 'gap_changed_ovals', FAST), ('wheel', 'net_real_shade', FAST)]
+         ('steering', 'hold', FAST), ('steering', 'gap_changed_ovals', FAST), ('wheel', 'net_real_shade', FAST), ('three', 'three', FAST)]
 for d, n, f in BUILD: subprocess.run(f'gcc {f} {n}.c -o {n} -lm', shell=True, check=True, cwd=W + d, stderr=subprocess.DEVNULL)
 shutil.copytree(W + 'steering', W + 'steering_heat'); shutil.copy(W + 'heat/shape_with_heat.txt', W + 'steering_heat/shape.txt')
 os.makedirs(W + 'real'); shutil.copy(W + 'wheel/net_real_shade', W + 'real/'); shutil.copytree(W + 'steering', W + 'steering_dump')
 P = 'S=%s laps=%s'; RAD = r'max (\d+) km \| along'; ALO = r'along \S+ \S+ (\d+)'
 # question, folder, command, what we look for, our number, allowed difference (share), in the quick run
+E5 = 'S=40 laps=2 open=open5000.txt plan=.6 K=5000 epos=10 evel=1e-4 eax=1 erate=.1 delay=6 uneven=.05 ldelay=.5 quiet=1'
 T = [
  ('Do the formulas of the proof hold? (computer algebra and z3)', 'proof', 'python3 check_symbolic.py', r'(ALL PROVED)', 'ALL PROVED', 0, 1),
  ('Smallest gap of 10,000 rings, arrangement B, equal size (Table 1)', 'proof', 'python3 gaps.py', r'10000 B equal p \d+ ([\d.]+)', 1.269, .002, 1),
@@ -33,6 +34,8 @@ T = [
  ('48 wheels without steering, 2 laps, km (must be millions)', 'steering', './hold ' + P % (48, 2) + ' steer=0', RAD, 2166468, .1, 0),
  ('5,000 rings, 100 wheels, 4 laps, km', 'steering', './hold ' + P % (100, 4) + ' K=5000', RAD, 1434, .15, 0),
  ('The first flight plan with honest darkness: wheels lost (our own error, found on 24 December)', 'steering', './hold ' + P % (300, 4) + ' rule=0 cb=1 alpha=.2', r'gone (\d+)', 24, .3, 0),
+ ('5,000 rings, one film for all three jobs, with sensor errors, 40 wheels: lost', 'three', './three ' + E5, r'gone (\d+)', 0, 0, 0),
+ ('... largest radial error, km', 'three', './three ' + E5, r'rad \d+ \d+ (\d+)', 611, .25, 0),
  ('The net of cables on ring 9,950 in its real shade, 6 laps: largest angle to the Sun, degrees', 'steering_dump', './hold dumpring=9950 laps=6.1 sts=300 > /dev/null && cp shadows.bin ../real/ && cd ../real && ./net_real_shade a=.5834 e=.1779 D=50000 sig=100 spin=2 phi=.9 uneven=.05 rings=16 laps=6 file=1 sts=300', r'off Sun max ([\d.]+)', 10.6, .15, 0),
 ]
 if quick: T = [t for t in T if t[6]]
