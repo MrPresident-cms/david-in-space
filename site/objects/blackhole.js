@@ -29,7 +29,7 @@ float a0=atan(-e1.y/(abs(e2.y)<1e-6?1e-6:e2.y));if(a0<0.)a0+=3.14159265;
 float nz=cross(e1,e2).y;vec3 col=vec3(0.);float through=1.;
 vec2 PA[NK],XA[NK],YA[NK];float rA[NK],fA[NK];bool iA[NK];
 for(int k=0;k<NK;k++){float a=a0+3.14159265*float(k),p=a+ph;bool in_=p<end;float u=path(min(p/end,1.),j0,jf),r=1./max(in_?u:0.,1e-3);vec2 P=(cos(a)*e1+sin(a)*e2).xz*r;PA[k]=P;rA[k]=r;iA[k]=in_;fA[k]=max(fwidth(r),1e-4);XA[k]=dFdx(P);YA[k]=dFdy(P);}
-for(int k=0;k<NK;k++){bool in_=iA[k];float r=rA[k],fr=fA[k];vec2 P=PA[k],Dx=XA[k],Dy=YA[k];float cover=clamp((min(r+fr*.5,ROUT)-max(r-fr*.5,RIN))/fr,0.,1.);if(k>0)cover*=1.-(k>1?1.:smoothstep(1.2,3.2,fr))*smoothstep(.025,.07,fb);
+for(int k=0;k<NK;k++){bool in_=iA[k];float r=rA[k],fr=fA[k];vec2 P=PA[k],Dx=XA[k],Dy=YA[k];float cover=clamp((min(r+fr*.5,ROUT)-max(r-fr*.5,RIN))/fr,0.,1.);if(k>0)cover*=1.-(k>1?1.:smoothstep(1.2,3.2,fr))*smoothstep(.010,.025,fb);
  if(!in_||cover<=0.||through<.004)continue;r=clamp(r,RIN+.01,ROUT);
  float om=sqrt(.5/(r*r*r)),g=sqrt(1.-1.5/r)*pow(1./(1.+om*b*nz),.42);
  float az=atan(P.y,P.x),lr=log(r),spin=1.15*pow(r/RIN,-1.5),sp0=.30,A=0.,B=0.,C=0.,D=0.;vec2 gx=vec2(P.x*Dx.y-P.y*Dx.x,dot(P,Dx))/(r*r),gy=vec2(P.x*Dy.y-P.y*Dy.x,dot(P,Dy))/(r*r);gx.x=gx.x*.15915494+gx.y*.55;gy.x=gy.x*.15915494+gy.y*.55;

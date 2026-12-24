@@ -1,19 +1,28 @@
 // David in Space, the hub: five things, one scene, one renderer. The places come from hub.css; without WebGL the pictures move instead.
 const Q = new URLSearchParams(location.search), STILL = Q.has('still'), root = document.documentElement, body = document.body, DIS = window.DIS;
 const calm = matchMedia('(prefers-reduced-motion:reduce)'), canvas = document.getElementById('space');
-const DIST = 10, GAIN = .72, T = Math.tan(14 * Math.PI / 180), FLY = 1.6, clamp = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x)), mix = (a, b, x) => a + (b - a) * x;
+const DIST = 10, T = Math.tan(14 * Math.PI / 180), FLY = 1.6, clamp = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x)), mix = (a, b, x) => a + (b - a) * x;
 const ease = x => x < .5 ? 8 * x ** 4 : 1 - (-2 * x + 2) ** 4 / 2, soft = x => x * x * (3 - 2 * x);
 const things = [...document.querySelectorAll('#row li')].map((li, i) => ({ i, li, a: li.firstElementChild, img: li.querySelector('img'), label: li.querySelector('.label'), name: li.dataset.name, file: li.dataset.module, open: li.firstElementChild.hasAttribute('href'), hover: 0, dim: 0, vx: 0, vy: 0, z: .8 - i * .5 }));
 let W = 1, H = 1, on = -1, time = 12, fly = null, e = 0, gone = false, mx = 0, my = 0, sx = 0, sy = 0, seen = false, stage = null;
+
+/* ---- the mascot: a sixth thing without a page. Markup: button#mascot in index.html, place: hub.css, rules: HANDOVER.md ---- */
+const pal = { el: document.getElementById('mascot'), hover: 0, over: false, z: 1.1, i: 9, mod: null };
+if (pal.el && Q.has('mascot')) { pal.el.dataset.module = Q.get('mascot'); pal.el.hidden = false; }
+const palOn = () => pal.el && !pal.el.hidden;
+const tell = (type, o) => { const d = { type, name: o?.name ?? null, open: o?.open ?? null }; try { pal.mod?.event?.(type, d); } catch (err) { console.error(err); } dispatchEvent(new CustomEvent('hub', { detail: d })); };
 
 /* ---- places: everything is thought in window pixels, then turned into the world ---- */
 function measure() {
   W = innerWidth; H = innerHeight;
   for (const o of things) { const b = o.li.getBoundingClientRect(); o.r0 = b.width / 2; o.x0 = b.left + o.r0; o.y0 = b.top + o.r0; o.lx = b.left + o.label.offsetLeft + o.label.offsetWidth; o.ly = b.top + o.label.offsetTop + o.label.offsetHeight; }
+  if (palOn()) { const b = pal.el.getBoundingClientRect(); pal.r0 = b.width / 2; pal.x0 = b.left + pal.r0; pal.y0 = b.top + b.height / 2; }
   const a = things[0], b = things[4], l = Math.hypot(b.x0 - a.x0, b.y0 - a.y0) || 1; measure.dir = [(b.x0 - a.x0) / l, (b.y0 - a.y0) / l];
   stage?.size();
 }
-const cam = { x: 0, y: 0, z: DIST };
+const cam = { x: 0, y: 0, z: DIST, v: { x: 0, y: 0, z: 0 } }, was = { x: 0, y: 0, z: DIST };
+/** speed of the camera, for the streaks of the wind */
+function speed(dt) { const k = dt > 0 ? 1 / dt : 0; for (const a of ['x', 'y', 'z']) { const v = clamp((cam[a] - was[a]) * k, -30, 30); cam.v[a] = fly && !fly.wait ? v : 0; was[a] = cam[a]; } }
 function pose(dt) {
   const still = calm.matches, k = still ? 1 : 1 - Math.exp(-dt * 6.5), target = fly ? fly.i : on, any = target >= 0 && !(fly && fly.back);
   sx += ((seen && !still ? mx : 0) - sx) * (still ? 1 : 1 - Math.exp(-dt * 2.6)); sy += ((seen && !still ? my : 0) - sy) * (still ? 1 : 1 - Math.exp(-dt * 2.6));
@@ -26,11 +35,13 @@ function pose(dt) {
     if (f && o !== f) { const s = Math.sign(o.i - f.i), q = g * g * Math.max(W, H) * .42; x += measure.dir[0] * s * q; y += measure.dir[1] * s * q; }
     const d = DIST - o.z, u = d * T / (H / 2); o.X = (x - W / 2) * u; o.Y = -(y - H / 2) * u; o.Z = o.z; o.R = r * u; o.x = x; o.y = y;
   }
+  if (palOn()) { pal.hover += ((pal.over && !fly ? 1 : 0) - pal.hover) * k; const q = f ? g * Math.max(W, H) * .5 : 0, u = (DIST - pal.z) * T / (H / 2); pal.x = pal.x0 + q; pal.y = pal.y0 + q * .6; pal.X = (pal.x - W / 2) * u; pal.Y = -(pal.y - H / 2) * u; pal.Z = pal.z; pal.R = pal.r0 * u; }
   cam.x = sx * .2; cam.y = -sy * .13; cam.z = DIST;
   if (f) {                                                             // one straight flight: the distance shrinks evenly, the thing glides to its place on the next page
     const n = DIS.place(f.name, W, H), d0 = DIST - f.Z, d1 = f.R * (H / 2) / (T * n.r), d = d0 * (d1 / d0) ** e, u = d * T / (H / 2);
     const X = f.X - (mix(f.x, n.x, e) - W / 2) * u, Y = f.Y + (mix(f.y, n.y, e) - H / 2) * u; cam.x = X + cam.x * (1 - e); cam.y = Y + cam.y * (1 - e); cam.z = f.Z + d;
   }
+  if (palOn()) { const u = (cam.z - pal.Z) * T / (H / 2); pal.px = W / 2 + (pal.X - cam.x) / u; pal.py = H / 2 - (pal.Y - cam.y) / u; pal.pr = pal.R / u; const im = pal.el.firstElementChild; if (im && !pal.mod) im.style.transform = `translate(${(pal.px - pal.x0).toFixed(2)}px,${(pal.py - pal.y0).toFixed(2)}px)`; }
   for (const o of things) {
     const u = (cam.z - o.Z) * T / (H / 2); o.px = W / 2 + (o.X - cam.x) / u; o.py = H / 2 - (o.Y - cam.y) / u; o.pr = o.R / u;
     if (e < .4) {                                                      // the name goes with its thing, but never over the edge of the window
@@ -43,7 +54,7 @@ function pose(dt) {
 /* ---- choosing ---- */
 const rest = things.findIndex(o => o.li.classList.contains('main'));
 function mark() { const m = on < 0 ? rest : on; things.forEach(o => o.li.classList.toggle('on', o.i === m)); }
-function choose(i) { if (fly || on === i) return; on = i; mark(); wake(); if (i >= 0 && things[i].open) fetchPage(things[i]); }
+function choose(i) { if (fly || on === i) return; on = i; mark(); wake(); tell(i < 0 ? 'leave' : 'hover', things[i]); if (i >= 0 && things[i].open) fetchPage(things[i]); }
 const asked = new Set();
 function fetchPage(o) { if (asked.has(o.name) || navigator.connection?.saveData) return; asked.add(o.name); const l = document.createElement('link'); l.rel = 'prefetch'; l.href = o.a.href; document.head.append(l); }
 let touchTimer, grab = null, dropped = -1e9;
@@ -64,7 +75,7 @@ for (const o of things) {
   o.a.addEventListener('pointerup', drop); o.a.addEventListener('pointercancel', drop);
   o.a.addEventListener('click', ev => {
     if (performance.now() - dropped < 350) { ev.preventDefault(); ev.stopImmediatePropagation(); return; }
-    if (!o.open) { ev.preventDefault(); choose(o.i); clearTimeout(touchTimer); if (!o.a.matches(':hover')) touchTimer = setTimeout(() => choose(-1), 1800); return; }
+    if (!o.open) { ev.preventDefault(); tell('soon', o); choose(o.i); clearTimeout(touchTimer); if (!o.a.matches(':hover')) touchTimer = setTimeout(() => choose(-1), 1800); return; }
     if (ev.metaKey || ev.ctrlKey || ev.shiftKey || ev.altKey || ev.button) return;
     if (fly && !fly.back) return;                                      // second click: go at once
     ev.preventDefault(); ev.stopPropagation(); enter(o);
@@ -77,21 +88,26 @@ document.getElementById('row').addEventListener('keydown', ev => {
 addEventListener('pointermove', ev => { if (ev.pointerType !== 'mouse') return; seen = true; mx = ev.clientX / W * 2 - 1; my = ev.clientY / H * 2 - 1; mouse[0] = ev.clientX; mouse[1] = ev.clientY; if (on < 0 && !fly) { const a = ev.target.closest?.('#row a'); if (a) choose(things.findIndex(o => o.a === a)); } }, { passive: true });
 root.addEventListener('pointerleave', () => { seen = false; });
 const mouse = [0, 0];
+if (pal.el) {
+  pal.el.addEventListener('pointerenter', ev => { if (ev.pointerType === 'mouse') { pal.over = true; wake(); } }); pal.el.addEventListener('pointerleave', () => { pal.over = pal.el.matches(':focus-visible'); wake(); });
+  pal.el.addEventListener('focus', () => { pal.over = pal.el.matches(':focus-visible'); wake(); }); pal.el.addEventListener('blur', () => { pal.over = false; wake(); });
+  pal.el.addEventListener('click', ev => { if (fly) return; ev.stopPropagation(); tell('click'); wake(); });
+}
 
 /* ---- the flight ---- */
 function enter(o) {
   if (fly?.back) finishBack();
   on = o.i; mark(); fetchPage(o); if (calm.matches) return leave(o);
-  fly = { i: o.i, t: 0, back: false }; root.classList.add('flying'); wake();
+  fly = { i: o.i, t: 0, back: false }; root.classList.add('flying'); tell('fly', o); wake();
 }
 function leave(o) {
   if (gone) return; gone = true; let pic = null;
-  try { if (stage && !calm.matches && fly) { e = 1; pose(0); pic = stage.picture(); } } catch {}
+  try { if (stage && !calm.matches && fly) { e = 1; pose(0); speed(0); pic = stage.picture(); } } catch {}
   DIS.keep(o.name, pic, time); history.replaceState(null, '', '#' + o.name); location.href = o.a.href;
 }
 function back(name) { const i = things.findIndex(o => o.name === name && o.open); if (i < 0) return; fly = { i, t: 0, back: true, wait: true }; e = 1; on = -1; mark(); }
-function takeOff() { if (!fly?.wait) return; fly.wait = false; DIS.ready(); wake(); setTimeout(() => { root.classList.remove('flying'); delete root.dataset.near; }, STILL ? 0 : 850); }
-function finishBack() { const i = fly?.i ?? rest; fly = null; e = 0; root.classList.remove('flying'); delete root.dataset.near; history.replaceState(null, '', location.pathname + location.search); if (document.activeElement === body) things[i].a.focus({ focusVisible: false, preventScroll: true }); }
+function takeOff() { if (!fly?.wait) return; fly.wait = false; DIS.ready(); tell('back', things[fly.i]); wake(); setTimeout(() => { root.classList.remove('flying'); delete root.dataset.near; }, STILL ? 0 : 850); }
+function finishBack() { const i = fly?.i ?? rest; if (fly) tell('home', things[i]); fly = null; e = 0; root.classList.remove('flying'); delete root.dataset.near; history.replaceState(null, '', location.pathname + location.search); if (document.activeElement === body) things[i].a.focus({ focusVisible: false, preventScroll: true }); }
 function advance(dt) {
   if (!fly || fly.wait || gone) return; fly.t = Math.min(1, fly.t + dt / FLY); e = fly.back ? 1 - ease(fly.t) : ease(fly.t);
   if (fly.t >= 1) fly.back ? finishBack() : leave(things[fly.i]);
@@ -106,7 +122,7 @@ let raf = 0, last = 0, slow = 0, count = 0;
 function tick(now) {
   raf = 0; const gap = (now - last) / 1000 || .016, dt = Math.min(.05, gap); last = now;
   if (gap < .5) stage?.pace(gap);
-  if (!calm.matches) time += dt; advance(dt); pose(dt); stage?.draw(dt);
+  if (!calm.matches) time += dt; advance(dt); pose(dt); speed(dt); stage?.draw(dt);
   if (!document.hidden && !gone && (!calm.matches || fly || count-- > 0)) raf = requestAnimationFrame(tick);
 }
 function wake() { count = 3; if (!raf && !STILL) { last = performance.now(); raf = requestAnimationFrame(tick); } }
@@ -121,48 +137,35 @@ pose(0); wake(); document.fonts?.ready.then(measure);
 
 /* ---- 3D ---- */
 async function build() {
-  const THREE = await import('three'), { createPost } = await import('./js/post.js'), { STARS } = await import('./js/stars.js');
+  const THREE = await import('three'), { createPost } = await import('./js/post.js'), { STARS } = await import('./js/stars.js'), { createSpace } = await import('./js/wind.js');
   const renderer = new THREE.WebGLRenderer({ canvas, antialias: false, powerPreference: 'high-performance', stencil: false });
   const gl = renderer.getContext(), info = gl.getExtension('WEBGL_debug_renderer_info'), chip = info ? gl.getParameter(info.UNMASKED_RENDERER_WEBGL) : '';
   if (!STILL && !Q.has('force') && /swiftshader|llvmpipe|software|basic render/i.test(chip)) { renderer.dispose(); throw Error('no graphics chip'); }
   renderer.toneMapping = THREE.NoToneMapping; renderer.outputColorSpace = THREE.LinearSRGBColorSpace; renderer.debug.checkShaderErrors = STILL;
   const small = Math.min(innerWidth, innerHeight) < 600 || matchMedia('(pointer:coarse)').matches, quality = Q.has('q') ? +Q.get('q') : small ? 0 : (navigator.hardwareConcurrency || 4) >= 8 ? 2 : 1;
-  const scene = new THREE.Scene(), camera = new THREE.PerspectiveCamera(28, 1, .05, 400), post = createPost(renderer), far = new THREE.Group(); scene.add(far);
-  const load = async (u, srgb) => { const t = await new THREE.TextureLoader().loadAsync(u); t.colorSpace = srgb ? THREE.SRGBColorSpace : THREE.NoColorSpace; return t; };
-  const [band, sky] = await Promise.all([load('img/band.jpg', true), load(quality ? 'img/sky.jpg' : 'img/sky_phone.jpg', true)]);
-  sky.wrapS = THREE.RepeatWrapping; sky.anisotropy = 4;
-  // the Milky Way: a flat plate far away, exactly in the direction in which the lensing things look it up
-  const plate = new THREE.Mesh(new THREE.PlaneGeometry(2 * .62 * 200, 2 * .40 * 200), new THREE.ShaderMaterial({ depthWrite: false, depthTest: false, uniforms: { t: { value: band }, k: { value: 1 } },
-    vertexShader: 'varying vec2 u;void main(){u=uv;gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.);}', fragmentShader: 'varying vec2 u;uniform sampler2D t;uniform float k;void main(){vec3 c=texture2D(t,u).rgb;vec2 q=smoothstep(vec2(0.),vec2(.08),min(u,1.-u));gl_FragColor=vec4(c*k*q.x*q.y,1.);}' }));
-  plate.position.z = -200; plate.renderOrder = -20; plate.frustumCulled = false; far.add(plate);
-  const n = STARS.length / 5, sp = new Float32Array(n * 3), sc = new Float32Array(n * 4);
-  for (let i = 0; i < n; i++) { const [x, y, z, m, bv] = STARS.slice(i * 5, i * 5 + 5), l = 150 / Math.hypot(x, y, z); sp.set([x * l, y * l, z * l], i * 3); const c = Math.max(-.3, Math.min(1.9, bv)); sc.set([clamp(.78 + .34 * c, 0, 1.1), clamp(1 - .13 * Math.abs(c - .45), 0, 1), clamp(1.16 - .42 * c, .3, 1.25), 10 ** (-.4 * (m - 3))], i * 4); }
-  const sg = new THREE.BufferGeometry(); sg.setAttribute('position', new THREE.BufferAttribute(sp, 3)); sg.setAttribute('c', new THREE.BufferAttribute(sc, 4));
-  const stars = new THREE.Points(sg, new THREE.ShaderMaterial({ transparent: true, depthWrite: false, depthTest: false, blending: THREE.AdditiveBlending, uniforms: { px: { value: 1 }, k: { value: 1 } },
-    vertexShader: 'attribute vec4 c;varying vec3 v;uniform float px;void main(){float s=2.1+1.5*pow(c.a,.33);v=c.rgb*(.16+1.5*pow(c.a,.72));gl_PointSize=s*max(px,.8);gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.);}', fragmentShader: 'varying vec3 v;uniform float k;void main(){vec2 q=gl_PointCoord*2.-1.;float d=dot(q,q);gl_FragColor=vec4(v*k*(exp(-d*4.)-.018)*step(d,1.),1.);}' }));
-  stars.renderOrder = -19; stars.frustumCulled = false; far.add(stars);
-  // dust between us and the things, so that the pointer and the flight have depth
-  const dn = quality ? 420 : 200, dp = new Float32Array(dn * 4); for (let i = 0; i < dn; i++) dp.set([Math.random(), Math.random(), Math.random(), Math.random()], i * 4);
-  const dg = new THREE.BufferGeometry(); dg.setAttribute('position', new THREE.BufferAttribute(new Float32Array(dn * 3), 3)); dg.setAttribute('q', new THREE.BufferAttribute(dp, 4));
-  const dust = new THREE.Points(dg, new THREE.ShaderMaterial({ transparent: true, depthWrite: false, blending: THREE.AdditiveBlending, uniforms: { t: { value: 0 }, px: { value: 1 }, a: { value: 1 }, s: { value: new THREE.Vector3() } },
-    vertexShader: 'attribute vec4 q;uniform float t,px;uniform vec3 s;varying float v;void main(){vec3 p=fract(q.xyz+vec3(.0016,.0009,.0004)*t*(q.w-.3))-.5;p*=s;p.z+=2.2;vec4 m=viewMatrix*vec4(p,1.);float d=-m.z;gl_Position=projectionMatrix*m;gl_PointSize=clamp((.5+q.w)*9./d,1.,9.)*px;v=(.25+q.w)*smoothstep(.2,1.6,d)*(.6+.4*sin(t*.4+q.w*40.));}', fragmentShader: 'varying float v;uniform float a;void main(){vec2 c=gl_PointCoord*2.-1.;gl_FragColor=vec4(vec3(1.,.82,.62)*.055*v*a*exp(-dot(c,c)*3.),1.);}' }));
-  dust.renderOrder = 60; dust.frustumCulled = false; scene.add(dust);
+  const scene = new THREE.Scene(), camera = new THREE.PerspectiveCamera(28, 1, .05, 400), post = createPost(renderer), far = new THREE.Group();
+  const space = createSpace({ quality, stars: STARS, far }); scene.add(space.show, space.near);
   const veilGeo = new THREE.PlaneGeometry(2.9, 2.9), veil = () => new THREE.Mesh(veilGeo, new THREE.ShaderMaterial({ transparent: true, depthWrite: false, depthTest: false, uniforms: { a: { value: 0 } }, vertexShader: 'varying vec2 p;void main(){p=position.xy;gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.);}', fragmentShader: 'varying vec2 p;uniform float a;void main(){gl_FragColor=vec4(0.,0.,0.,a*(1.-smoothstep(.9,1.42,length(p))));}' }));
   const light = new THREE.Vector3(-.55, .5, .67);
   await Promise.all(things.map(async o => {
-    try { const m = await (await import(`./objects/${o.file}.js`)).create({ renderer, quality: o.file === 'weave' ? 0 : quality, sky, skyGain: GAIN, plate: band, plateSize: [.62, .40] }); o.holder = new THREE.Group(); o.turn = new THREE.Group(); o.turn.add(m.group); o.holder.add(o.turn); o.veil = veil(); o.veil.renderOrder = 40 + o.i; o.holder.add(o.veil); scene.add(o.holder); o.ready = m; }
+    try { const m = await (await import(`./objects/${o.file}.js`)).create({ renderer, quality: o.file === 'weave' ? 0 : quality, plate: space.rt.texture, plateSize: [1, 1] }); o.holder = new THREE.Group(); o.turn = new THREE.Group(); o.turn.add(m.group); o.holder.add(o.turn); o.veil = veil(); o.veil.renderOrder = 40 + o.i; o.holder.add(o.veil); scene.add(o.holder); o.ready = m; }
     catch (err) { console.error(o.file, err); }
   }));
-  const loose = things.filter(o => o.ready); if (!loose.length) throw Error('no things');
+  const loose = things.filter(o => o.ready), lens = []; loose.forEach(o => o.ready.group.traverse(m => { const p = m.material?.uniforms?.plateSize; if (p) lens.push(p.value); })); if (!loose.length) throw Error('no things');
   const steps = [1, .85, .7, .56, .45]; let level = Q.has('dpr') ? 0 : quality ? 0 : 1, avg = 0, n2 = 0, dead = false;
   const home = new THREE.Quaternion(), qa = new THREE.Quaternion(), ax = new THREE.Vector3();
   const S = {
     turn(o, a, b) { const l = Math.hypot(a, b); if (!l || !o.turn) return; o.free ||= o.turn.quaternion.clone(); o.free.premultiply(qa.setFromAxisAngle(ax.set(b / l, a / l, 0), l)).normalize(); },
-    size() { const ratio = Q.has('dpr') ? +Q.get('dpr') : Math.min(devicePixelRatio || 1, quality === 2 ? 2 : 1.6) * steps[level]; renderer.setPixelRatio(ratio); renderer.setSize(W, H, false); const w = Math.round(W * ratio), h = Math.round(H * ratio); post.size(w, h, quality ? 4 : 2, quality < 2); camera.aspect = W / H; camera.updateProjectionMatrix(); stars.material.uniforms.px.value = dust.material.uniforms.px.value = h / 900; dust.material.uniforms.s.value.set(9 * Math.max(.6, W / H), 9, 11); },
+    size() { const ratio = Q.has('dpr') ? +Q.get('dpr') : Math.min(devicePixelRatio || 1, quality === 2 ? 2 : 1.6) * steps[level]; renderer.setPixelRatio(ratio); renderer.setSize(W, H, false); const w = Math.round(W * ratio), h = Math.round(H * ratio); post.size(w, h, quality ? 4 : 2, quality < 2); camera.aspect = W / H; camera.updateProjectionMatrix(); space.size(w, h, ratio); lens.forEach(p => p.set(T * W / H, T)); },
     pace(gap) { if (dead || STILL || Q.has('force')) return; avg += gap; if (++n2 < 40) return; const f = avg / n2; avg = n2 = 0; if (fly) return; if (f > 1 / 42) { if (level < steps.length - 1) { level++; S.size(); } else if (f > 1 / 14) { dead = true; quit(); } } },
     draw(dt) {
       camera.position.set(cam.x, cam.y, cam.z); camera.updateMatrixWorld(); far.position.copy(camera.position);
-      const g = 1 - .45 * soft(e); plate.material.uniforms.k.value = g * GAIN; stars.material.uniforms.k.value = 1; dust.material.uniforms.t.value = time;
+      space.update(time, dt, things, cam.v);
+      if (pal.mod) {
+        pal.holder.position.set(pal.X, pal.Y, pal.Z); pal.holder.scale.setScalar(pal.R); pal.holder.visible = pal.px - pal.pr * 3 < W && pal.py - pal.pr * 3 < H;
+        const m = pal.s; m.hover = pal.hover; m.px = seen ? clamp((mouse[0] - pal.px) / pal.pr, -20, 20) : 0; m.py = seen ? clamp((pal.py - mouse[1]) / pal.pr, -20, 20) : 0; m.seen = seen; m.on = on < 0 ? null : things[on].name; m.fly = fly ? { name: things[fly.i].name, e, back: !!fly.back } : null; m.calm = calm.matches;
+        if (pal.holder.visible) try { pal.mod.update(time, dt, m); } catch (err) { console.error('mascot', err); dropPal(); }
+      }
       for (const o of loose) {
         o.holder.position.set(o.X, o.Y, o.Z); o.holder.scale.setScalar(o.R); o.holder.visible = o.px + o.pr * 1.6 > 0 && o.px - o.pr * 1.6 < W && o.py + o.pr * 1.6 > 0 && o.py - o.pr * 1.6 < H;
         o.veil.position.z = 1.05; o.veil.material.uniforms.a.value = .58 * o.dim; o.veil.visible = o.dim > .01;
@@ -170,20 +173,30 @@ async function build() {
         if (o.free) { if (fly?.i === o.i) { o.vx = o.vy = 0; o.turn.quaternion.copy(o.free).slerp(home, soft(Math.min(1, e * 1.15))); if (fly.back) { o.free = null; o.turn.quaternion.identity(); } } else o.turn.quaternion.copy(o.free); }
         if (o.holder.visible) o.ready.update(time, dt, { hover: o.hover, zoom: fly && fly.i === o.i ? e : 0, px: seen ? clamp((mouse[0] - o.px) / o.pr, -1, 1) : 0, py: seen ? clamp((o.py - mouse[1]) / o.pr, -1, 1) : 0, camera, light });
       }
-      scene.updateMatrixWorld(); post.render(scene, camera, 1, (time * 60 % 97) | 0);
+      space.render(renderer, camera); scene.updateMatrixWorld(); post.render(scene, camera, 1, (time * 60 % 97) | 0);
     },
     picture() { S.draw(0); const w = Math.min(1920, canvas.width), c = document.createElement('canvas'); c.width = w; c.height = Math.round(w * canvas.height / canvas.width); c.getContext('2d').drawImage(canvas, 0, 0, c.width, c.height); return c.toDataURL('image/jpeg', .86); },
-    renderer, scene, camera, post,
+    renderer, scene, camera, post, space,
   };
-  const quit = () => { stage = null; loose.forEach(o => { o.mod = null; o.li.classList.remove('has3d'); }); root.classList.remove('live'); setTimeout(() => { loose.forEach(o => o.ready.dispose()); renderer.dispose(); }, 1000); };
+  function dropPal() { if (!pal.mod) return; const m = pal.mod; pal.mod = null; pal.holder.removeFromParent(); pal.el.classList.remove('has3d'); try { m.dispose?.(); } catch {} }
+  async function addPal() {                                             // after the five things, never in their way
+    if (!palOn() || !pal.el.dataset.module) return;
+    try {
+      const m = await (await import(new URL(pal.el.dataset.module, document.baseURI).href)).create({ THREE, renderer, quality, light });
+      pal.holder = new THREE.Group(); pal.holder.add(m.group); pal.s = { camera, light, things, /** window pixels -> place in the group of the mascot */ at(x, y, out = new THREE.Vector3(), z = pal.Z) { const u = (cam.z - z) * T / (H / 2); return out.set(((x - W / 2) * u + cam.x - pal.X) / pal.R, ((H / 2 - y) * u + cam.y - pal.Y) / pal.R, (z - pal.Z) / pal.R); } };
+      if (!STILL) await renderer.compileAsync(pal.holder, camera, scene); if (!stage) return; scene.add(pal.holder); pal.mod = m; pal.el.classList.add('has3d'); wake();
+    } catch (err) { console.error('mascot', err); }
+  }
+  const quit = () => { stage = null; dropPal(); loose.forEach(o => { o.mod = null; o.li.classList.remove('has3d'); }); root.classList.remove('live'); setTimeout(() => { loose.forEach(o => o.ready.dispose()); space.dispose(); renderer.dispose(); }, 1000); };
   canvas.addEventListener('webglcontextlost', ev => { ev.preventDefault(); quit(); });
   stage = S; S.size(); loose.forEach(o => { o.mod = o.ready; });
   if (!STILL) await renderer.compileAsync(scene, camera);
   pose(0); S.draw(0); loose.forEach(o => o.li.classList.add('has3d')); root.classList.add('live');
+  if (STILL) await addPal(); else setTimeout(addPal, 300);
   if (fly?.wait) setTimeout(takeOff, 60); wake();
 }
 const ready = (async () => {
   if (fly?.wait) setTimeout(takeOff, 2600);
   try { if (Q.has('posters')) throw Error('posters only'); await build(); } catch (err) { if (STILL) console.error(err.message); if (fly?.wait) takeOff(); }
 })();
-if (STILL) window.__hub = { ready, things, get stage() { return stage; }, measure, set(s) { if ('t' in s) time = s.t; if ('on' in s) { on = s.on; mark(); things.forEach(o => { o.hover = +(o.i === on); o.dim = +(on >= 0 && o.i !== on); }); } if ('mouse' in s) { seen = !!s.mouse; if (s.mouse) { [mouse[0], mouse[1]] = s.mouse; sx = mx = mouse[0] / W * 2 - 1; sy = my = mouse[1] / H * 2 - 1; } } if ('fly' in s) { fly = s.fly == null ? null : { i: s.fly, t: 0, back: !!s.back }; e = s.e || 0; if (fly) { things.forEach(o => { o.hover = +(o.i === s.fly); o.dim = +(o.i !== s.fly); }); on = s.fly; mark(); } root.classList.toggle('flying', !!fly && e > .02); } pose(0); stage?.draw(0); } };
+if (STILL) window.__hub = { ready, things, get stage() { return stage; }, measure, set(s) { if ('t' in s) time = s.t; if ('on' in s) { on = s.on; mark(); things.forEach(o => { o.hover = +(o.i === on); o.dim = +(on >= 0 && o.i !== on); }); } if ('mouse' in s) { seen = !!s.mouse; if (s.mouse) { [mouse[0], mouse[1]] = s.mouse; sx = mx = mouse[0] / W * 2 - 1; sy = my = mouse[1] / H * 2 - 1; } } if ('fly' in s) { fly = s.fly == null ? null : { i: s.fly, t: 0, back: !!s.back }; e = s.e || 0; if (fly) { things.forEach(o => { o.hover = +(o.i === s.fly); o.dim = +(o.i !== s.fly); }); on = s.fly; mark(); } root.classList.toggle('flying', !!fly && e > .02); } if (fly && e > 0 && e < 1) { const x = e; e = Math.max(0, x - .02); pose(0); speed(0); e = x; pose(0); speed(.02 / (8 * Math.min(x, 1 - x) ** .75 * .84 / FLY)); } else { pose(0); speed(0); } stage?.draw(0); } };
