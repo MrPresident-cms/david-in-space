@@ -1,0 +1,4 @@
+#!/bin/bash
+# steering program with the darkness repair (hold2_fixed.c = ../hold/hold2.c + one repair), old flight plan, 5,000 rings; last block: the unrepaired program, wrong, only for comparison
+cd "$(dirname "$0")"; mkdir -p tmp/s; [ -x hold2 ] || gcc -O3 -march=native -ffast-math ../hold/hold2.c -o hold2 -lm; [ -x hold2 ] || gcc -O3 -march=native -ffast-math ../hold/hold2.c -o hold2 -lm; [ -x hold2_fixed ] || gcc -O3 -march=native -ffast-math hold2_fixed.c -o hold2_fixed -lm
+cd tmp/s; { for a in "K=5000" "K=5000 light=.66"; do echo "== REPAIRED hold2_fixed $a S=100 laps=2 Q=600 tau=2 alpha=.2"; nice -n 10 ../../hold2_fixed $a S=100 laps=2 Q=600 tau=2 alpha=.2; done; echo "== NOT VALID, old hold2 with free push in the dark, K=5000"; nice -n 10 ../../hold2 K=5000 S=100 laps=2 Q=600 tau=2 alpha=.2; } > ../../steer5000.txt 2>&1

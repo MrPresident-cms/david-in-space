@@ -23,6 +23,7 @@ In symbols: all orbits share one size p, and an orbit with normal **n** gets the
 | Two wheels that follow each other on one ring | as near as 12,500 km: the tightest place |
 | Solar wheels 50,000 km wide on them, between Mercury and Venus | 78% of all sunlight hits a wheel |
 | 300 wheels flown for 4 laps in the moving shade of all rings, with five planets pulling, steered only by sunlight | at most 2,879 km toward or away from the Sun, 1,372 km along the path, none lost |
+| The same strips hold the place, turn the wheel to the Sun and cool it, with sensor errors | 5,000 rings: works, at most 611 km off (40 wheels, 2 laps). 10,000 rings: only just, 1 of 40 lost |
 | The same without steering | up to 2.2 million km off after 300 days |
 
 ## An error we found in our own work
@@ -32,7 +33,7 @@ On 24 December 2026 we found that our steering program gave a wheel its full pus
 - Steering dead for 20 days: some wheels are lost. The push of the heat must be known to about 5%.
 - No human expert has checked it. AI programs made it, other AI programs attacked it.
 - Bob Jenkins showed nested orbits that never meet, for a Dyson swarm, [before us](https://burtleburtle.net/bob/scifi/dyson.html). Our proof for all tilts, the exact limit of his family, the lines and the law for the room: we did not find them in older work, but our search was short.
-- Heat, broken parts, sensors with errors, and all wheels at the same time.
+- Broken parts, all wheels at the same time, and the net of cables together with everything else.
 - Nothing has been built. The rings are the result. The sphere is only one use of them.
 
 ## How you can help
@@ -49,3 +50,6 @@ David Cismas, a business student in Cluj-Napoca, asked the questions and made th
 
 ## Licence
 Code: MIT. Text, drawings and data: CC BY 4.0.
+
+## Credits
+The Earth pictures in the films and in Arc One are the files earth-blue-marble.jpg (NASA Blue Marble) and earth-water.png from the open package [three-globe](https://github.com/vasturiano/three-globe) by Vasco Asturiano, MIT licence. 3D: [three.js](https://threejs.org), MIT.

@@ -1,0 +1,19 @@
+# known limits
+groups 48 states 13 newton steps per call 10.7
+300 random cases, 46 can be met exactly by the linear program
+in these: our largest miss of any of the 6 demands 0.0011 (mean 0.0004); power minus best power: mean 0.0010, worst -0.0015 .. 0.0156
+in the 254 others: best possible largest miss 0.2718 on average, ours 0.2843
+unit: push of full sunlight on a black disc of the same size; moment: that push x radius
+most push away from the Sun     program 1.7100   hand phi(1+rho) = 1.7100
+most push sideways, any hinge   hand phi*2rho*max(cos^2 sin) = phi*2rho*2/(3 sqrt3) = 0.6235; strips with one fixed hinge, half radial half round: mean of |cos| = 2/pi -> 0.3970   program 0.3888 (steps of 12 to 14 degrees in tilt)
+most turning moment             hand phi(1+rho)*2/(3 pi) = 0.3629 (half disc mirror, half open)   program 0.3505 / 0.3505 (12 sectors)
+most moment about the spin axis hand phi/2*0.693*mean radius 2/3 = 0.2078   program 0.2014
+moment needed at middle point 0.565 au: 1/2 M R^2 x spin (2 per lap) x turning speed = 0.0386 = 11% of the most in full Sun; not possible below 0.11 mean light
+moment needed at near point 0.479 au: 1/2 M R^2 x spin (2 per lap) x turning speed = 0.0386 = 11% of the most in full Sun; not possible below 0.11 mean light
+moment needed at far point 0.689 au: 1/2 M R^2 x spin (2 per lap) x turning speed = 0.0386 = 11% of the most in full Sun; not possible below 0.11 mean light
+== three noshade=1 heat=0 S=1 ring=5000 plan=1 rule=0 lfloor=0 laps=2
+SUM S 1 gone 0 | rad 3 3 3 | along 2 2 2 | across 5 5 5 km | axis max 0.0 0.0 0.0 rms 0.0 deg | not met push 0.00 moment 0.00 any 0.00 longest 0.0 / 0.0 d | light 1.000 power 0.675 mirror 0.24 open 0.03 
+== three noshade=1 heat=0 S=1 ring=5000 laps=2
+SUM S 1 gone 0 | rad 2 2 2 | along 2 2 2 | across 5 5 5 km | axis max 0.0 0.0 0.0 rms 0.0 deg | not met push 0.00 moment 0.00 any 0.00 longest 0.0 / 0.0 d | light 1.000 power 0.491 mirror 0.13 open 0.40 
+== three noshade=1 heat=0 turn=0 S=1 ring=5000 plan=1 alpha=0 rule=0 lfloor=0 laps=2
+SUM S 1 gone 0 | rad 3 3 3 | along 3 3 3 | across 5 5 5 km | axis max 0.1 0.1 0.1 rms 0.0 deg | not met push 0.00 moment 0.00 any 0.00 longest 0.0 / 0.0 d | light 1.000 power 0.788 mirror 0.12 open 0.00 

@@ -1,0 +1,6 @@
+== netreal ring 9950 laps 3 spin=2
+a=0.58 D=50 e=0.18 sig=100 spin=2.0 phi=0.90 un=0.05 laps=3 N=817 | off Sun max 10.1 rms 3.8 deg | flat max 1.66e-01 rms 1.4e-02 width 0.945..1.000 | light angle min 0.984 mean 0.999 dark 0.464 | stress 769 MPa slack 0.255 | push rms 3.50 of 22.85 need 4.00 saturated 0.16 | middle push 7.99e-05 m/s2, all blinds closed/open at full light 2.41e-04/1.33e-05 | light on blinds used as mirror 0.076, let through 0.077, loss
+== netreal ring 9950 laps 3 spin=1.5
+a=0.58 D=50 e=0.18 sig=100 spin=1.5 phi=0.90 un=0.05 laps=3 N=817 | off Sun max 4.6 rms 1.7 deg | flat max 1.03e-01 rms 5.3e-03 width 0.761..1.039 | light angle min 0.997 mean 1.000 dark 0.464 | stress 984 MPa slack 0.617 | push rms 2.55 of 22.85 need 3.00 saturated 0.09 | middle push 8.00e-05 m/s2, all blinds closed/open at full light 2.41e-04/1.33e-05 | light on blinds used as mirror 0.055, let through 0.056, loss 
+== netreal ring 9950 laps 3 spin=1
+a=0.58 D=50 e=0.18 sig=100 spin=1.0 phi=0.90 un=0.05 laps=3 N=817 | off Sun max 5.7 rms 3.1 deg | flat max 4.49e-02 rms 4.5e-03 width 0.466..1.012 | light angle min 0.995 mean 0.999 dark 0.791 | stress 1.68e+03 MPa slack 0.977 | push rms 2.30 of 22.85 need 2.00 saturated 0.13 FOLDED at lap 0.50 | middle push 2.19e-05 m/s2, all blinds closed/open at full light 2.41e-04/1.33e-05 | light on blinds used as mirror 0.118, 

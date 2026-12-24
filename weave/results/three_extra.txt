@@ -1,0 +1,13 @@
+# 5,000 rings, 20 wheels, 2 laps, spin 2: other plan, black cells, two-sided strips (film=2), clear cells with separate mirror strips (film=1 mirror=share)
+== three S=20 K=5000 open=open5000.txt plan=.7 alpha=-.2
+SUM S 20 gone 0 | rad 708 1403 1403 | along 176 459 459 | across 4 13 13 km | axis max 0.3 0.6 0.6 rms 0.1 deg | not met push 0.24 moment 0.56 any 0.56 longest 0.6 / 1.5 d | light 0.637 power 0.313 mirror 0.34 open 0.23 
+== three S=20 K=5000 plan=.6 open=open5000_black.txt
+SUM S 20 gone 0 | rad 573 1212 1212 | along 93 220 220 | across 4 12 12 km | axis max 0.3 0.7 0.7 rms 0.1 deg | not met push 0.24 moment 0.56 any 0.56 longest 0.5 / 1.9 d | light 0.637 power 0.299 mirror 0.16 open 0.37 
+== three S=20 open=open5000.txt plan=.6 K=5000 film=2
+SUM S 20 gone 0 | rad 570 1210 1210 | along 90 217 217 | across 4 12 12 km | axis max 0.3 0.7 0.7 rms 0.1 deg | not met push 0.24 moment 0.57 any 0.57 longest 0.4 / 1.9 d | light 0.637 power 0.336 mirror 0.04 open 0.38 
+== three S=20 open=open5000.txt plan=.6 K=5000 film=1 mirror=.4
+SUM S 20 gone 0 | rad 1037 18773 18773 | along 188 16459 16459 | across 10 117 117 km | axis max 0.9 8.6 8.6 rms 0.4 deg | not met push 0.30 moment 0.58 any 0.59 longest 7.6 / 35.8 d | light 0.637 power 0.303 mirror 0.24 open 0.30 
+== three S=20 open=open5000.txt plan=.6 K=5000 film=1 mirror=.5
+SUM S 20 gone 0 | rad 744 8219 8219 | along 132 3850 3850 | across 6 74 74 km | axis max 0.7 3.3 3.3 rms 0.2 deg | not met push 0.27 moment 0.57 any 0.57 longest 1.6 / 13.8 d | light 0.637 power 0.258 mirror 0.35 open 0.32 
+== three S=20 open=open5000.txt plan=.6 K=5000 film=1 mirror=.6
+SUM S 20 gone 0 | rad 642 3072 3072 | along 113 811 811 | across 4 23 23 km | axis max 0.5 1.5 1.5 rms 0.2 deg | not met push 0.26 moment 0.57 any 0.57 longest 1.1 / 12.6 d | light 0.637 power 0.209 mirror 0.44 open 0.34 

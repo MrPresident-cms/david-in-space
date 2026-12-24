@@ -1,0 +1,10 @@
+10000 black cells: open mean 0.38 max 0.68
+10000 clear film, mirror share 0.00: mean film 157 C, hottest lit spot (mix of strips) 200 C
+10000 clear film, mirror share 0.15: mean film 160 C, hottest lit spot (mix of strips) 203 C
+10000 clear film, mirror share 0.30: mean film 163 C, hottest lit spot (mix of strips) 207 C
+10000 clear film, mirror share 0.50: mean film 169 C, hottest lit spot (mix of strips) 214 C
+5000 black cells: open mean 0.13 max 0.40
+5000 clear film, mirror share 0.00: mean film 140 C, hottest lit spot (mix of strips) 202 C
+5000 clear film, mirror share 0.15: mean film 138 C, hottest lit spot (mix of strips) 201 C
+5000 clear film, mirror share 0.30: mean film 137 C, hottest lit spot (mix of strips) 201 C
+5000 clear film, mirror share 0.50: mean film 137 C, hottest lit spot (mix of strips) 202 C

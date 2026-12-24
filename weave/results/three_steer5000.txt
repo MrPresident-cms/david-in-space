@@ -1,0 +1,9 @@
+== REPAIRED hold2_fixed K=5000 S=100 laps=2 Q=600 tau=2 alpha=.2
+changed oval differs by up to 93647 km, side push used by plan 0.16, light left for power 0.44 of full
+steer 1 S 100 laps 2.0 tau 2d c 0.50-1.60 side 0.30 | mean light 0.64 sat 0.373 | radial median 3170 95% 76410 max 4686831 km | along 660 42677 19159837 | across 11 224 1349 | longest dark (<10% lit) 0.1 0.3 0.4 d | darkest 20 days: median 0.39, 5% 0.34, min 0.33 | gone 0
+== REPAIRED hold2_fixed K=5000 light=.66 S=100 laps=2 Q=600 tau=2 alpha=.2
+changed oval differs by up to 93464 km, side push used by plan 0.16, light left for power 0.44 of full
+steer 1 S 100 laps 2.0 tau 2d c 0.50-1.60 side 0.30 | mean light 0.64 sat 0.373 | radial median 3368 95% 62972 max 4407804 km | along 745 36650 17643449 | across 11 239 1392 | longest dark (<10% lit) 0.1 0.2 0.3 d | darkest 20 days: median 0.38, 5% 0.34, min 0.33 | gone 0
+== NOT VALID, old hold2 with free push in the dark, K=5000
+changed oval differs by up to 93647 km, side push used by plan 0.16, light left for power 0.45 of full
+steer 1 S 100 laps 2.0 tau 2d c 0.50-1.60 side 0.30 | mean light 0.64 sat 0.341 | radial median 1018 95% 2495 max 2759 km | along 212 430 462 | across 5 34 41 | longest dark (<10% lit) 0.1 0.2 0.4 d | darkest 20 days: median 0.39, 5% 0.34, min 0.33 | gone 0

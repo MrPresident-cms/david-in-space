@@ -1,0 +1,12 @@
+== 10000 rings, ring 800, a=0.565827 e=0.0382, spin 1.5, 2 laps
+a=0.57 D=50 e=0.04 sig=100 spin=1.5 phi=0.90 un=0.05 laps=2 N=817 | off Sun max 1.6 rms 0.7 deg | flat max 3.29e-02 rms 4.8e-03 width 0.999..1.000 | light angle min 1.000 mean 1.000 dark 0.660 | stress 95.2 MPa slack 0.304 | push rms 2.86 of 22.16 need 3.00 saturated 0.08 | middle push 4.63e-05 m/s2, all blinds closed/open at fu
+== 10000 rings, ring 5000, a=0.570972 e=0.1023, spin 1.5, 2 laps
+a=0.57 D=50 e=0.10 sig=100 spin=1.5 phi=0.90 un=0.05 laps=2 N=817 | off Sun max 2.2 rms 1.1 deg | flat max 3.06e-02 rms 4.5e-03 width 0.983..1.007 | light angle min 0.999 mean 1.000 dark 0.600 | stress 258 MPa slack 0.359 | push rms 2.85 of 22.36 need 3.00 saturated 0.09 | middle push 5.68e-05 m/s2, all blinds closed/open at ful
+== 10000 rings, ring 9500, a=0.580854 e=0.1652, spin 2, 2 laps
+a=0.58 D=50 e=0.17 sig=100 spin=2.0 phi=0.90 un=0.05 laps=2 N=817 | off Sun max 6.0 rms 2.5 deg | flat max 1.75e-01 rms 1.3e-02 width 0.943..1.000 | light angle min 0.995 mean 0.999 dark 0.501 | stress 540 MPa slack 0.243 | push rms 3.49 of 22.75 need 4.00 saturated 0.16 | middle push 7.35e-05 m/s2, all blinds closed/open at ful
+== 10000 rings, ring 9500, a=0.580854 e=0.1652, spin 1.5, 2 laps
+a=0.58 D=50 e=0.17 sig=100 spin=1.5 phi=0.90 un=0.05 laps=2 N=817 | off Sun max 2.1 rms 1.3 deg | flat max 8.36e-02 rms 4.8e-03 width 0.877..1.022 | light angle min 0.999 mean 1.000 dark 0.501 | stress 923 MPa slack 0.515 | push rms 2.66 of 22.75 need 3.00 saturated 0.09 | middle push 7.36e-05 m/s2, all blinds closed/open at ful
+== 5000 rings, ring 400, a=0.565828 e=0.0382, spin 2, 2 laps
+a=0.57 D=50 e=0.04 sig=100 spin=2.0 phi=0.90 un=0.05 laps=2 N=817 | off Sun max 1.5 rms 0.5 deg | flat max 2.49e-02 rms 4.0e-03 width 1.000..1.000 | light angle min 1.000 mean 1.000 dark 0.421 | stress 91.5 MPa slack 0.182 | push rms 2.87 of 22.16 need 4.00 saturated 0.03 | middle push 7.85e-05 m/s2, all blinds closed/open at fu
+== 5000 rings, ring 4975, a=0.583459 e=0.1779, spin 2, 2 laps
+a=0.58 D=50 e=0.18 sig=100 spin=2.0 phi=0.90 un=0.05 laps=2 N=817 | off Sun max 1.4 rms 0.8 deg | flat max 1.50e-02 rms 3.6e-03 width 0.999..1.000 | light angle min 1.000 mean 1.000 dark 0.334 | stress 111 MPa slack 0.179 | push rms 2.63 of 22.85 need 4.00 saturated 0.03 | middle push 9.22e-05 m/s2, all blinds closed/open at ful

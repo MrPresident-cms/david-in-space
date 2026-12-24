@@ -1,0 +1,25 @@
+# possible repairs, 10,000 rings, spin 2, 20 wheels, 2 laps
+== three S=20 hinge=0
+SUM S 20 gone 0 | rad 783 7551 7551 | along 183 5518 5518 | across 12 443 443 km | axis max 3.2 15.7 15.7 rms 1.4 deg | not met push 0.36 moment 0.71 any 0.72 longest 1.3 / 48.7 d | light 0.439 power 0.131 mirror 0.26 open 0.50 
+== three S=20 mirror=.3
+SUM S 20 gone 12 | rad 77594 314024 314024 | along 106539 276317 276317 | across 460 8974 8974 km | axis max 90.0 90.1 90.1 rms 20.1 deg | not met push 0.78 moment 0.92 any 0.95 longest 74.3 / 158.5 d | light 0.390 power 0.119 mirror 0.21 open 0.49 
+== three S=20 mirror=.5
+SUM S 20 gone 0 | rad 1411 16098 16098 | along 1692 27875 27875 | across 76 1171 1171 km | axis max 9.0 21.1 21.1 rms 3.1 deg | not met push 0.48 moment 0.75 any 0.76 longest 13.3 / 65.6 d | light 0.438 power 0.103 mirror 0.28 open 0.53 
+== three S=20 rim=.15
+SUM S 20 gone 0 | rad 762 7336 7336 | along 224 6077 6077 | across 18 367 367 km | axis max 3.2 14.5 14.5 rms 1.3 deg | not met push 0.36 moment 0.71 any 0.72 longest 2.1 / 48.7 d | light 0.439 power 0.124 mirror 0.27 open 0.51 
+== three S=20 film=1
+SUM S 20 gone 0 | rad 786 7325 7325 | along 230 6087 6087 | across 16 424 424 km | axis max 3.1 15.2 15.2 rms 1.3 deg | not met push 0.37 moment 0.72 any 0.73 longest 2.4 / 48.7 d | light 0.439 power 0.147 mirror 0.22 open 0.47 
+== three S=20 film=2
+SUM S 20 gone 0 | rad 785 7373 7373 | along 236 6143 6143 | across 19 431 431 km | axis max 3.2 15.2 15.2 rms 1.3 deg | not met push 0.36 moment 0.71 any 0.72 longest 2.4 / 49.0 d | light 0.439 power 0.146 mirror 0.11 open 0.54 
+== three S=20 spin=1.7
+SUM S 20 gone 0 | rad 681 4937 4937 | along 149 3615 3615 | across 7 230 230 km | axis max 1.9 11.6 11.6 rms 0.8 deg | not met push 0.34 moment 0.72 any 0.72 longest 0.6 / 36.9 d | light 0.439 power 0.133 mirror 0.26 open 0.50 
+== three S=20 spin=1.5
+SUM S 20 gone 0 | rad 679 3538 3538 | along 143 2437 2437 | across 7 171 171 km | axis max 1.4 9.7 9.7 rms 0.6 deg | not met push 0.33 moment 0.73 any 0.73 longest 0.6 / 32.5 d | light 0.439 power 0.136 mirror 0.26 open 0.49 
+== three S=20 spin=3
+SUM S 20 gone 0 | rad 4685 11137 11137 | along 2048 14625 14625 | across 280 1591 1591 km | axis max 23.2 32.7 32.7 rms 6.7 deg | not met push 0.48 moment 0.72 any 0.73 longest 14.4 / 100.9 d | light 0.436 power 0.097 mirror 0.30 open 0.54 
+== three S=20 open=open10000_black.txt
+SUM S 20 gone 2 | rad 1809 115349 115349 | along 1452 100813 100813 | across 62 822 822 km | axis max 5.9 90.0 90.0 rms 4.7 deg | not met push 0.52 moment 0.78 any 0.78 longest 7.9 / 101.8 d | light 0.435 power 0.049 mirror 0.31 open 0.62 
+== three S=20 open=open5000.txt plan=.6 K=5000 film=1
+SUM S 20 gone 0 | rad 574 1213 1213 | along 93 219 219 | across 4 12 12 km | axis max 0.3 0.7 0.7 rms 0.1 deg | not met push 0.25 moment 0.56 any 0.57 longest 0.5 / 1.9 d | light 0.637 power 0.386 mirror 0.10 open 0.25 
+== three S=20 open=open5000.txt plan=.6 K=5000 film=1 mirror=.3
+SUM S 20 gone 2 | rad 1396 122064 122064 | along 539 125615 125615 | across 14 3122 3122 km | axis max 1.8 90.1 90.1 rms 3.5 deg | not met push 0.39 moment 0.62 any 0.62 longest 24.8 / 103.4 d | light 0.627 power 0.337 mirror 0.18 open 0.27 
