@@ -2,26 +2,28 @@
 
 # The Weave
 
-**Thousands of orbits round one star, in every direction, and no two ever cross.**
+**Thousands of orbits round one star, in almost every plane, and no two ever cross.**
 
 **[See it in 3D](https://davidinspace.com)** · **[Paper (draft)](paper/kepler-orbits-that-never-cross.pdf)** · **[Programs](weave/README.md)** · **[Simulator](https://davidinspace.com/sphere/)** · **[Tell us what is wrong](https://github.com/MrPresident-cms/david-in-space/issues)**
 
 ## The rule
 Whoever climbs flies a little closer to the Sun. Whoever sinks flies a little farther out.
 
-In symbols: all orbits share one size p, and an orbit with normal **n** gets the eccentricity vector **e** = F (**z** × **n**). Then two orbits with a tilt below 90° never meet, every two are linked like a chain, and through every point of a thick shell runs exactly one of them. The [paper](paper/kepler-orbits-that-never-cross.pdf) proves it, and shows that every such orbit is a straight line in disguise.
+In symbols: all orbits share one size p, and an orbit with normal **n** gets the eccentricity vector **e** = F (**z** × **n**). F may grow with the tilt, as it does in our pictures. Then two orbits with a tilt below 90° never meet, every two are linked like a chain, and through every point of a thick shell runs exactly one of them. The [paper](paper/kepler-orbits-that-never-cross.pdf) proves it, and shows that every such orbit is a straight line in disguise.
 
 ## What we calculated with it
 | | |
 |---|---|
-| 10,000 rings, placed like the seeds of a sunflower | the closest two keep 119,000 km between them |
+| 10,000 rings, placed like the seeds of a sunflower | the closest two keep 134,000 km between them |
+| The same, pushed out of shape by light and heat | still 119,000 km (400 rings calculated, the others filled in between) |
+| Two wheels that follow each other on one ring | as near as 12,500 km: the tightest place |
 | Solar wheels 50,000 km wide on them, between Mercury and Venus | 78% of all sunlight hits a wheel |
-| 300 wheels flown for 4 laps in the moving shade of all rings, with five planets pulling, steered only by sunlight | all stay within about 2,000 km of their path |
+| 300 wheels flown for 4 laps in the moving shade of all rings, with five planets pulling, steered only by sunlight | at most 1,740 km toward or away from the Sun, 1,124 km along the path |
 | The same without steering | up to 2.4 million km off after 300 days |
 
 ## What is not solved
 - No human expert has checked it. AI programs made it, other AI programs attacked it.
-- Bob Jenkins showed nested orbits that never meet, for a Dyson swarm, [before us](https://burtleburtle.net/bob/scifi/dyson.html). We did not find the proof for all tilts, the sunflower order or these numbers. We may have missed them.
+- Bob Jenkins showed nested orbits that never meet, for a Dyson swarm, [before us](https://burtleburtle.net/bob/scifi/dyson.html). Our proof for all tilts, the exact limit of his family, the lines and the law for the room: we did not find them in older work, but our search was short.
 - Heat, broken parts, sensors with errors, and all wheels at the same time.
 - Nothing has been built. The rings are the result. The sphere is only one use of them.
 

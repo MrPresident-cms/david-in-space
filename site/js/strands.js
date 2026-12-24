@@ -1,4 +1,4 @@
-// The weave: every ring is one flat band on its own Kepler oval. Rule: 1/r = (1 + F climb)/p. Nothing is faked: the bands pass each other with the real gaps.
+// The weave: every ring is one flat band on its own Kepler oval. Rule: 1/r = (1 + F climb)/p. The bands pass each other with the real gaps.
 import * as THREE from '../vendor/three.module.min.js';
 const { PI, sin, cos, sqrt, asin } = Math, G = PI * (3 - sqrt(5));
 export function rings(K, T, em = .18) { const O = [], st = sin(T * PI / 180), sh = sin(T * PI / 360); for (let k = 0; k < K; k++) { const s = st * sqrt((k + .5) / K), t = asin(s), a = k * G, e = em * sin(t / 2) / sh, n = [s * cos(a), s * sin(a), cos(t)], x = [-sin(a), cos(a), 0], y = [n[1] * x[2] - n[2] * x[1], n[2] * x[0] - n[0] * x[2], n[0] * x[1] - n[1] * x[0]]; O.push({ n, x, y, e, a: 1 / (1 - e * e) }); } return O; }

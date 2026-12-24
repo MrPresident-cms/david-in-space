@@ -4,7 +4,7 @@
 
 **An open project to plan and build the first piece of a real Dyson swarm:** machines that catch sunlight in space and send the power to where people need it. Everything is open: the plan, the code, the drawings, the mistakes.
 
-**[See it in 3D](https://davidinspace.com)** · **[Pick a problem](#pick-a-problem)** · **[Findings](#findings)** · **[Fails](#fails)** · **[Scoreboard](SCOREBOARD.md)**
+**[See it in 3D](https://davidinspace.com/arc-one/)** · **[Pick a problem](#pick-a-problem)** · **[Findings](#findings)** · **[Fails](#fails)** · **[Scoreboard](SCOREBOARD.md)**
 
 ## Where we are
 We are at the third version, and it exists only on paper.

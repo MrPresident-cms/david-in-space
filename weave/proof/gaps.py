@@ -1,24 +1,23 @@
-# smallest node gap p|1/r1-1/r2| over all pairs, in units of e_max*p/sqrt(K); and radial gap |r1-r2| in km
+# smallest gap where two planes cut each other, over all pairs of K orbits. Order A or B, equal size p or equal lap time (equal a).
+# prints: K, order, mode, linear gap |r1-r2| in km, gap |1/r1-1/r2|*L in units of eps/sqrt(K) (L = p or a), pairs with the wrong sign (not linked)
 import numpy as np
-G=np.pi*(3-5**.5); P=.565*1.495978707e8; EM=.18; T=np.radians(84)
+G=np.pi*(3-5**.5); L=.565*1.495978707e8; EM=.18; T=np.radians(84)
 def fam(K,rule):
     k=np.arange(K)+.5
-    if rule=='A': s=np.sin(T)*np.sqrt(k/K); t=np.arcsin(s); e=EM*np.sin(t/2)/np.sin(T/2)
-    else: c=np.cbrt(1-(1-np.cos(T)**3)*k/K); t=np.arccos(c); e=EM*np.sin(t)/np.sin(T)
-    b=np.arange(K)*G; n=np.c_[np.sin(t)*np.cos(b),np.sin(t)*np.sin(b),np.cos(t)]; E=e[:,None]*np.c_[-np.sin(b),np.cos(b),0*b]
-    return n,E
-def gaps(n,E,p):
-    K=len(n); g=km=9e99
+    if rule=='A': t=np.arcsin(np.sin(T)*np.sqrt(k/K)); e=EM*np.sin(t/2)/np.sin(T/2)
+    else: t=np.arccos(np.cbrt(1-(1-np.cos(T)**3)*k/K)); e=EM*np.sin(t)/np.sin(T)
+    b=np.arange(K)*G; n=np.c_[np.sin(t)*np.cos(b),np.sin(t)*np.sin(b),np.cos(t)]
+    return n,e[:,None]*np.c_[-np.sin(b),np.cos(b),0*b]
+def gaps(n,E,clock):
+    K=len(n); q=1/(1-(E**2).sum(1)) if clock else np.ones(K); g=km=9e99; bad=0; k=E*q[:,None]
     for i in range(K-1):
         d=np.cross(n[i],n[i+1:]); d/=np.linalg.norm(d,axis=1)[:,None]
-        x=d@E[i]; y=np.einsum('ij,ij->i',d,E[i+1:]); g=min(g,abs(x-y).min())
-        for s in(1,-1): km=min(km,abs(p/(1+s*x)-p/(1+s*y)).min())
-        # sign test: all pairs linked means always the same sign
-        assert (np.sign(x-y)==np.sign((x-y)[0])).all()
-    return g,km
+        w=d@k[i]-np.einsum('ij,ij->i',d,k[i+1:]); u=q[i]-q[i+1:]; bad+=int((abs(w)<=abs(u)).sum())
+        g=min(g,(abs(w)-abs(u)).min()); x=d@k[i]; y=np.einsum('ij,ij->i',d,k[i+1:])
+        for s in(1,-1): km=min(km,abs(L/(q[i]+s*x)-L/(q[i+1:]+s*y)).min())
+    return km,g*K**.5/EM,bad
 if __name__=='__main__':
-    for K in(12,100,300,1200,5000,10000):
-        out=[K]
+    for K in(100,1200,5000,10000):
+        print(K,'circles',round(2*EM/(1-EM**2)*L/(K-1)))
         for r in'AB':
-            g,km=gaps(*fam(K,r),P); out+=[round(g*K**.5/EM,3),round(km)]
-        out.append(round(2*EM/(1-EM**2)*P/(K-1))); print(*out,flush=True)
+            for c in(0,1): km,g,b=gaps(*fam(K,r),c); print(K,r,'equal a' if c else 'equal p',round(km),round(g,3),b,flush=True)
