@@ -50,7 +50,7 @@ function pose(dt) {
 
 /* ---- choosing ---- */
 const rest = things.findIndex(o => o.li.classList.contains('main'));
-function mark() { const m = on < 0 ? rest : on; things.forEach(o => o.li.classList.toggle('on', o.i === m)); }
+function mark() { things.forEach(o => o.li.classList.toggle('on', o.i === on)); }
 function choose(i) { if (fly || on === i) return; on = i; mark(); wake(); tell(i < 0 ? 'leave' : 'hover', things[i]); if (i >= 0 && things[i].open) fetchPage(things[i]); }
 const asked = new Set();
 function fetchPage(o) { if (asked.has(o.name) || navigator.connection?.saveData) return; asked.add(o.name); const l = document.createElement('link'); l.rel = 'prefetch'; l.href = o.a.href; document.head.append(l); }
