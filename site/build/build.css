@@ -1,0 +1,48 @@
+/* section "How it would be built". Everything is inside #build. */
+#build{--th:120px;--pn:190px;--k:46px;--gold:#ffc48e;--ok:#9be7d8;--lil:#d5c4ff;position:relative;background:#20100f;overflow:clip}
+#build .defs{position:absolute}
+.bhead{padding:clamp(56px,8vw,120px) max(5vw,18px) 40px;max-width:1240px}.bhead>p{max-width:62ch;font-size:19px}
+.key{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:6px 34px;margin-top:26px}.key li{margin:0;color:#dccbc4}
+.m{font-style:normal;font-weight:700}.m.k{color:var(--ok)}.m.c{color:var(--gold)}.m.g{color:var(--lil);text-decoration:underline dotted 2px;text-underline-offset:4px}
+.yrs{display:flex;height:14px;margin-top:34px;max-width:1100px;gap:2px}.yrs i{border-radius:2px}.y-ground{background:#b07a52}.y-near{background:#6fb1de}.y-way{background:#a78be0}.y-rock{background:#cfc7bd}.y-sun{background:linear-gradient(90deg,#e39a6b,#ffe0a6)}
+#build .ys{font-size:16px;color:#dccbc4;max-width:78ch}.ys span{white-space:nowrap}.ys span i{display:inline-block;width:11px;height:11px;border-radius:2px;margin-right:6px;vertical-align:-1px}
+.road{position:relative}
+.ride{position:absolute;z-index:2;top:0;bottom:0;left:calc(max(5vw,18px) + var(--pn));width:var(--th);pointer-events:none}.ride i{position:sticky;top:42vh;display:block;height:210px;margin:0 -45px;background:radial-gradient(closest-side,#ffe9c480,#ffc98040 34%,#ffc98000)}
+.ph{position:relative;display:grid;grid-template-columns:var(--pn) minmax(0,1fr);padding:0 max(5vw,18px)}.ph ol{list-style:none;margin:0;padding:0}
+.pn{padding-top:62px;position:relative;z-index:1}.pn>div{position:sticky;top:96px;padding-bottom:40px}.pn b{display:block;font-size:20px;line-height:1.2}.pn span{display:block;color:var(--soft);font-size:16px;margin-top:4px;max-width:16ch}
+/* the way: earth, air, space, star */
+.ph{--soft:#e3d2c6;--rule:#ffffff30}
+.p-ground{background:radial-gradient(170% 26% at 50% 0,#20100f 99%,#0000),radial-gradient(170% 52% at 50% 0,#2b1712 99.6%,#0000),radial-gradient(170% 78% at 50% 0,#382013 99.7%,#0000),#452a18}
+.p-air{--soft:#e6eef8;--gold:#ffd9b0;--ok:#c4fff3;--lil:#ece3ff;background:linear-gradient(#452a18 40px,#a9d2ec 40px,#4f8dbd 90px,#24598c 250px,#173f6d 60%,#0c2242)}.p-air a{color:#ffd9b0}
+.p-air::before{content:"";position:absolute;inset:-3px -20% auto;height:152px;background:#452a18;border-radius:0 0 50% 50%/0 0 100% 100%;box-shadow:0 6px 34px #d8f0ffcc;clip-path:inset(0 0 -60px)}
+.p-near{--soft:#c9d3ea;background:linear-gradient(#0c2242,#070b1c 340px,#07050d)}
+.p-way{--soft:#c9bfe0;background:#07050d}.p-sun{--soft:#dccbc4;background:linear-gradient(#07050d,#150a0c 50%,#2a1410)}
+.p-near,.p-way,.p-sun{background-color:#07050d}
+.p-air .pn,.p-air ol{padding-top:200px}
+#build ol>li[id]{position:relative;margin:0;max-width:none;padding-left:calc(var(--th) + 36px);padding-bottom:64px}
+.th{position:absolute;z-index:1;left:0;top:0;bottom:0;width:var(--th);display:flex;flex-direction:column;overflow:visible}.th svg{display:block;width:100%;overflow:visible}.up{flex:none;height:var(--k)}.kn{flex:none;height:calc(var(--th)*1.25)}.dn{flex:1 1 0;min-height:0;height:0;margin-bottom:-1px}.p-sun li:last-child .dn{-webkit-mask:linear-gradient(#000 40%,#0000);mask:linear-gradient(#000 40%,#0000)}
+.p-air li:first-child .th{top:-200px}.p-air li:first-child .up{height:calc(var(--k) + 200px)}
+/* closed step */
+#build summary{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:24px 48px;align-items:center;color:inherit;font-weight:400;margin:0;padding:52px 0 14px;list-style:none;min-height:calc(var(--k) + var(--th)*1.1)}#build summary::before{content:none}#build summary::-webkit-details-marker{display:none}
+.tx{display:block;max-width:640px}.when{display:block;color:var(--soft);font-size:17px}#build h3{font:500 clamp(30px,3.3vw,48px)/1.06 "Bodoni Moda",Didot,Georgia,serif;margin:4px 0 0;text-wrap:balance}.one{display:block;font-size:20px;line-height:1.45;margin-top:12px;max-width:44ch}
+.more{display:inline-block;margin-top:14px;font-weight:600;color:var(--gold);border-bottom:2px solid;padding-bottom:2px}.more::after{content:"Open the details"}details[open] .more::after{content:"Close the details"}#build summary:hover h3{color:var(--gold)}
+#build summary img{display:block;width:clamp(260px,29vw,440px);aspect-ratio:1280/544;object-fit:cover;border-radius:3px;background:#0003}
+/* open step */
+.in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.08fr);gap:36px clamp(32px,5vw,84px);padding:14px 0 30px;max-width:1180px}
+.say p{max-width:56ch;margin:0 0 14px}.say dl{margin:22px 0 0}.say dl>div{padding:12px 0;border-top:1px solid var(--rule)}.say dt{font-weight:700}.say dd{margin:2px 0 0;max-width:58ch}.say .worry{border-top:2px solid var(--gold)}.say .worry dt{color:var(--gold)}
+#build h4{margin:0;font:700 18px/1.3 Figtree,system-ui,sans-serif}.num ul{list-style:none;margin:8px 0 0;padding:0}.num ul>li{margin:0;max-width:none;display:grid;grid-template-columns:minmax(118px,8.2em) minmax(0,1fr);gap:4px 18px;padding:13px 0;border-top:1px solid var(--rule);align-items:baseline}
+.num b{font-size:23px;line-height:1.15;font-weight:600;letter-spacing:-.01em;font-variant-numeric:tabular-nums}.num small{display:block;font-size:16px;line-height:1.42;color:var(--soft);margin-top:3px}.num ul a,.say a,.end a{color:var(--gold)}
+.lay{margin-top:30px}.lay ol{list-style:none;margin:10px 0 0;padding:0}#build .lay li{position:relative;display:grid;grid-template-columns:minmax(0,1fr) auto 3.2em;gap:14px;margin:0 0 3px;padding:5px 10px;max-width:none;font-size:16px}.lay li i{position:absolute;inset:0 auto 0 0;background:#e39a6b3d;border-radius:2px}.lay li>*:not(i){position:relative}.lay li b{font-size:16px;text-align:right}.lay p{font-size:16px;color:var(--soft);margin-top:10px}
+/* the star at the end */
+.end{position:relative;background:linear-gradient(#2a1410,#1b0c0c 60%,#07050d);min-height:clamp(640px,77vw,1170px);padding:0 max(5vw,18px)}.star{position:absolute;left:calc(max(5vw,18px) + var(--pn) + var(--th)/2);top:0;width:clamp(760px,92vw,1400px);transform:translateX(-50%)}.star svg{display:block;width:100%;height:auto;overflow:visible}
+.end p{position:absolute;right:max(5vw,18px);bottom:clamp(40px,6vw,90px);max-width:36ch;font-size:19px;padding:16px 18px;background:#07050dd0;border-radius:4px}
+@media(max-width:1180px){#build{--pn:0px;--th:96px}.ph{display:block}.pn{padding:34px 0 0 calc(var(--th) + 28px)}.pn>div{position:static;padding:0}.pn span{max-width:none}#build ol>li[id]{padding-left:calc(var(--th) + 28px)}
+/* the thread also runs past the name of each part */
+.ph{--gap:96px}.pn{height:var(--gap)}.p-air .pn{height:calc(200px + var(--gap));padding-top:234px}.p-air ol{padding-top:0}
+.ph li:first-child .th,.p-air li:first-child .th{top:calc(-1*var(--gap))}.ph li:first-child .up,.p-air li:first-child .up{height:calc(var(--k) + var(--gap))}
+.p-air li:first-child .th{top:calc(-200px - var(--gap))}.p-air li:first-child .up{height:calc(var(--k) + 200px + var(--gap))}
+.in{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:900px){#build summary{grid-template-columns:minmax(0,1fr)}#build summary img{width:100%;max-width:520px}}
+@media(max-width:600px){#build{--th:50px;--k:40px}.bhead>p{font-size:17px}.ys span{white-space:normal}.pn,#build ol>li[id]{padding-left:calc(var(--th) + 16px)}.p-ground .pn,.p-near .pn,.p-way .pn,.p-sun .pn{padding-left:calc(var(--th) + 16px)}#build summary{padding-top:44px}.one{font-size:18px}.ride i{height:110px;margin:0 -28px}#build ol>li[id]{padding-bottom:44px}
+.num ul>li{grid-template-columns:minmax(0,1fr)}.num b{font-size:25px}.key{display:block}.key li{margin-bottom:8px}.end{min-height:640px}.end p{left:18px;right:18px;bottom:30px;max-width:none;font-size:17px}.star{top:0}}
+@media print{.ride{display:none}}
