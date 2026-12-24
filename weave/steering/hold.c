@@ -31,6 +31,10 @@ int main(int c,char**v){K=arg(c,v,"K",10000);double T=arg(c,v,"T",84)*M_PI/180,D
  double thr=R*2.2/(p/(1+em));for(int i=0;i<part*S;i++)U();
  double wr=0,wa=0,wc=0,sumL=0,sat=0;long cnt=0;double *mr=malloc(S*8),*ma=malloc(S*8),*mc=malloc(S*8),*sp=malloc(S*8),*w20=malloc(S*8);int lost=0;double worstV=0;
 
+
+ if(arg(c,v,"dumpring",-1)>=0){int k=arg(c,v,"dumpring",0);double sts=arg(c,v,"sts",200),t0=arg(c,v,"t0",1e8);FILE*o=fopen("shadows.bin","wb");double per=2*M_PI/n0[k];long n_=laps*per/sts;double mean=0;t0+=remainder(-(M0[k]+n0[k]*t0),2*M_PI)/n0[k];for(long i=0;i<=n_;i++){double t=t0+i*sts;V r;pos(k,M0[k]+n0[k]*t,r,0);double rr=sqrt(dot(r,r)),d[3]={r[0]/rr,r[1]/rr,r[2]/rr};double y[3]={NN[k][1]*d[2]-NN[k][2]*d[1],NN[k][2]*d[0]-NN[k][0]*d[2],NN[k][0]*d[1]-NN[k][1]*d[0]};float out[3*24];int m=0;
+   for(int q=0;q<K;q++){if(q==k||fabs(nx[q]*d[0]+ny[q]*d[1]+nz[q]*d[2])>thr*1.15)continue;double x=dot(X[q],d),yy=dot(Y[q],d),f=atan2(yy,x),rb=a[q]*(1-e[q]*e[q])/(1+e[q]*cos(f));if(rb>=rr)continue;double E=2*atan(sqrt((1-e[q])/(1+e[q]))*tan(f/2)),w=((E-e[q]*sin(E))-M0[q]-n0[q]*t)/(2*M_PI)*N[q],j=floor(w);for(int g=-1;g<3;g++){V p;pos(q,M0[q]+n0[q]*t+(j+g)/N[q]*2*M_PI,p,0);double pr=sqrt(dot(p,p)),z=dot(p,d);if(z<=0)continue;double A=dot(p,y)/z*rr,B=dot(p,NN[k])/z*rr,Rb=R*rr/pr;if(hypot(A,B)>R*1.1+Rb||m>=24)continue;out[3*m]=A;out[3*m+1]=B;out[3*m+2]=Rb;m++;}}
+   int mm=m;fwrite(&mm,4,1,o);fwrite(out,4,3*m,o);}fclose(o);printf("ring %d e %.4f a %.6f au lap %.3f days steps %ld dt %.0f\n",k,e[k],a[k]/AU,per/86400,n_,sts);return 0;}
  double eta=arg(c,v,"eta",.75),al0=arg(c,v,"alpha",.35),*dev=malloc(S*8),*gam=malloc(S*8),*pw=malloc(S*8),*off=malloc(S*8);int NB=48,Q=arg(c,v,"Q",60),TB=7200;double*tx=malloc(TB*8+8),*ty=malloc(TB*8+8);FILE*prof=fopen("profile.txt",part?"a":"w");int nofix=arg(c,v,"nofix",0);
  for(int s=0;s<S;s++){int k=(int)((s+U())/S*K);if(k>=K)k=K-1;double B0=A0*AU*AU,Lb[64]={0};
   // 1. mean light along this ring

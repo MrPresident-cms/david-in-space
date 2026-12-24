@@ -1,6 +1,6 @@
 # The Weave: programs, start values, results
 
-Everything behind the paper [The woven sphere](../paper/the-woven-sphere.pdf). Calculated, not tested in space, not checked by an expert.
+Everything behind the paper [Kepler orbits that never cross](../paper/kepler-orbits-that-never-cross.pdf). Calculated, not tested in space, not checked by an expert.
 
 **The rule.** All rings share one size p. A ring with normal n gets the eccentricity vector e = F (z x n). Then 1/r = (1 + F climb)/p, and no two rings with a tilt below 90 degrees meet.
 
@@ -15,7 +15,9 @@ Everything behind the paper [The woven sphere](../paper/the-woven-sphere.pdf). C
 | steering | The other wheels are off their place by up to 1,750 km in each direction | add `jit=1750` | |
 | steering | Do the changed ovals still never meet? | `./hold S=400 shape=1 Q=600 alpha=.2 tau=2`, then `gcc -O3 -ffast-math gap_changed_ovals.c -o gapo -lm && ./gapo 1 0` | 6 min |
 | heat | How hot do the wheels get? | see [heat](heat/) | |
-| wheel | Does a net of cables keep facing the Sun in the shade? | `gcc -O3 -march=native net.c -o net -lm`, then the python files | minutes |
+| wheel | Does a net of cables keep facing the Sun in random shade? | `gcc -O3 -march=native net.c -o net -lm`, then the python files | minutes |
+| wheel | And in its real shade, every shadow from the true motion of all rings? | in steering: `./hold dumpring=9950 laps=6.1 sts=300` writes shadows.bin; copy it to wheel, `gcc -O3 -march=native -ffast-math net_real_shade.c -o netreal -lm`, `./netreal a=.5834 e=.1779 D=50000 sig=100 spin=2 phi=.9 uneven=.05 rings=16 laps=6 file=1 sts=300` | 2 min |
+| light | One lap time for all rings, and the better order | `gcc -O3 -march=native -ffast-math light_one_clock.c -o l1 -lm && ./l1 10000 84 50000 .565 .18 60000 .8 1 1`; the same with closest_rings_one_clock.c and `10000 84 50000 1 1` | 30 s |
 
 The random numbers start from a fixed seed inside each program, so you get our numbers again.
 

@@ -4,12 +4,12 @@
 
 **Thousands of orbits round one star, in every direction, and no two ever cross.**
 
-**[See it in 3D](https://davidinspace.com)** · **[Paper (draft)](paper/the-woven-sphere.pdf)** · **[Programs](weave/README.md)** · **[Simulator](https://davidinspace.com/sphere/)** · **[Tell us what is wrong](https://github.com/MrPresident-cms/david-in-space/issues)**
+**[See it in 3D](https://davidinspace.com)** · **[Paper (draft)](paper/kepler-orbits-that-never-cross.pdf)** · **[Programs](weave/README.md)** · **[Simulator](https://davidinspace.com/sphere/)** · **[Tell us what is wrong](https://github.com/MrPresident-cms/david-in-space/issues)**
 
 ## The rule
 Whoever climbs flies a little closer to the Sun. Whoever sinks flies a little farther out.
 
-In symbols: all orbits share one size p, and an orbit with normal **n** gets the eccentricity vector **e** = F (**z** × **n**). Then two orbits with a tilt below 90° never meet, every two are linked like a chain, and through every point of a thick shell runs exactly one of them.
+In symbols: all orbits share one size p, and an orbit with normal **n** gets the eccentricity vector **e** = F (**z** × **n**). Then two orbits with a tilt below 90° never meet, every two are linked like a chain, and through every point of a thick shell runs exactly one of them. The [paper](paper/kepler-orbits-that-never-cross.pdf) proves it, and shows that every such orbit is a straight line in disguise.
 
 ## What we calculated with it
 | | |
