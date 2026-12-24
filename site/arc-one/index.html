@@ -77,7 +77,7 @@
 <link rel="modulepreload" href="flight/parts.js">
 <link rel="modulepreload" href="flight/thermal.js">
 <link rel="modulepreload" href="flight/ui.js">
-<style>h1.dis{font-size:clamp(34px,6vw,96px)!important;line-height:1.02!important}</style><style>@media(min-width:761px) and (orientation:landscape){#loader>div{width:max(290px,min(520px,calc(61vw - 38vh - max(24px,(100vw - 1160px)/2))))!important}}</style></head>
+<style>h1.dis{font-size:clamp(34px,6vw,96px)!important;line-height:1.02!important}</style><style>@media(min-width:761px) and (orientation:landscape){#loader>div{width:max(290px,min(520px,calc(61vw - 38vh - max(24px,(100vw - 1160px)/2))))!important}}</style><style>@font-face{font-family:DISB;src:url(../fonts/bodoni-moda-500.woff2) format("woff2");font-weight:500;font-display:swap}.dis-back{display:inline-flex!important;align-items:center;gap:12px;min-height:44px;flex:none;color:#f3effa!important;text-decoration:none!important;border:0!important;background:none!important;padding:0!important;font:500 22px/1 DISB,Georgia,serif!important;letter-spacing:0;white-space:nowrap;pointer-events:auto;text-shadow:0 0 12px #000}.dis-back svg{flex:none;width:24px;height:14px;transition:transform .25s}.dis-back:hover svg{transform:translateX(-5px)}@media(max-width:760px){.dis-back span{display:none}.dis-back{min-width:38px;justify-content:center}}.dis-back{position:fixed!important;left:max(20px,env(safe-area-inset-left));top:calc(4px + env(safe-area-inset-top));z-index:31}body:has(#plan:not([hidden])) .dis-back,body:has(#stage:not([hidden])) .dis-back,body:has(#story:not([hidden])) .dis-back{display:none!important}@media(min-width:761px){header{padding-left:232px!important}#intro .toc{padding-left:226px!important}#intro .dbtoc .dba.l{left:214px!important}}@media(max-width:760px){.dis-back{left:6px;top:4px}header{padding-left:48px!important}#intro .toc{padding-left:46px!important}#intro .dbtoc .dba.l{left:44px!important}}</style></head>
 <body class="intro booting loading">
 <div id="boot" aria-hidden="true"><canvas id="bootSky"></canvas></div>
 <div id="loader" role="progressbar" aria-label="Loading Arc One" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><div>
@@ -119,5 +119,5 @@
 <div id="story" hidden></div>
 <p id="fail" hidden></p>
 <script type="module" src="js/main.js"></script>
-<a href="../#arc-one" id="toweave" style="position:fixed;left:50%;top:8px;transform:translateX(-50%);z-index:30;background:#1c2234;color:#f3effa;font:600 15px/1.2 system-ui,sans-serif;text-decoration:none;border-radius:6px;padding:9px 14px">All projects</a></body>
+<a class="dis-back" href="../#arc-one" aria-label="David in Space, all projects"><svg width="24" height="14" viewBox="0 0 24 14" aria-hidden="true"><path d="M8 1 2 7l6 6M2 7h21" fill="none" stroke="currentColor" stroke-width="1.5"/></svg><span>David in Space</span></a></body>
 </html>

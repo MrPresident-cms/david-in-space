@@ -32,7 +32,7 @@ export async function initShowcase(world, api) {
   const [polHead, polRest] = cut(pol.headline?.text), GIT = 'https://github.com/MrPresident-cms/david-in-space';
 
   box.innerHTML = `
-  <section class="cover"><div><h1>Arc One</h1>
+  <section class="cover"><div><h1 class="dis">Arc One:<br>The Dyson swarm</h1>
     <p>A plan for the first pieces of a Dyson swarm: solar collectors around the Sun. Nothing has been built yet.</p>
     <div class="acts"><button type="button" class="filmcta" id="simple2"><span class="fpic"><img src="./img/film-cta.jpg" alt="" width="720" height="405"><i><svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M7 4.500v15a1 1 0 0 0 1.500.9l12.600-7.500a1 1 0 0 0 0-1.800L8.500 3.600A1 1 0 0 0 7 4.500z"/></svg></i></span><span class="ftxt"><b>Watch the film</b><span>The whole idea in 2 minutes, with voice</span></span></button>
     <p class="also"><button type="button" id="present">Show me in 13 steps</button><button type="button" id="explore">Look around in 3D</button><a href="#intro-idea">Read the story</a></p></div></div></section>
