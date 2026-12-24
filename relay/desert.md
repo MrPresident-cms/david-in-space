@@ -69,3 +69,9 @@ Sums: `desert.py`, numbers: `desert.json`. D = documented, C = calculated, G = o
 **Could be asked (not done):** Saudi Space Agency, KAUST (dust, antennas), KACST, NEOM, the power buyer SPPC. None has shown interest.
 
 **First step:** one module for a year in real dust, with a small sender.
+
+## 24 December: David asks about dust and the sunniest place
+- NTIA report 81-76 (1981), section 6.2: model sandstorm at a Mojave field, 2.45 GHz: same as clear air. D (read through a page tool).
+- Sunniest: Altiplano of the Atacama, 308 W/m² mean (Cordero 2023). The field does not need sun.
+- Spot on the ground gets longer with latitude (C, same meridian): 0 deg 1.00, 23 deg 1.12, 25 deg 1.15, 37 deg 1.37, 46.8 deg 1.69, 51 deg 1.91.
+- Idea to test later: the best place may be near the equator, cloudy, dear electricity, close to a city.
