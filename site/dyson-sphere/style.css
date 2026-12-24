@@ -1,20 +1,20 @@
-@font-face{font-family:Goldman;font-weight:700;font-display:swap;src:url(fonts/goldman-700.woff2) format("woff2")}
-@font-face{font-family:Figtree;font-weight:500;font-display:swap;src:url(fonts/figtree-500.woff2) format("woff2")}
+@font-face{font-family:"Bodoni Moda";font-weight:500;font-display:swap;src:url(fonts/bodoni-moda-500.woff2) format("woff2")}
+@font-face{font-family:Figtree;font-weight:400;font-display:swap;src:url(fonts/figtree-400.woff2) format("woff2")}
 @font-face{font-family:Figtree;font-weight:600;font-display:swap;src:url(fonts/figtree-600.woff2) format("woff2")}
 :root{--ink:#f3effa;--dim:#b8b0bf;--copper:#f0b06a;--hot:#ff5a36;color-scheme:dark;--side:clamp(20px,5vw,84px);--rail:64px}
-*{box-sizing:border-box;min-width:0}html{background:#000;scroll-behavior:auto}body{margin:0;color:var(--ink);font:500 18px/1.5 Figtree,system-ui,sans-serif;font-variant-numeric:lining-nums;overflow-x:hidden}
+*{box-sizing:border-box;min-width:0}html{background:#000;scroll-behavior:auto}body{margin:0;color:var(--ink);font:18px/1.5 Figtree,system-ui,sans-serif;font-variant-numeric:lining-nums;overflow-x:hidden}
 a{color:inherit}:focus-visible{outline:2px solid var(--copper);outline-offset:4px;border-radius:2px}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
 #stage,#stage canvas,#stills,#stills img,#scrim{position:fixed;inset:0;width:100%;height:100%;display:block}
 #stage{z-index:-2;background:#000 url(img/w/hero.webp) center/cover}#view{opacity:0;transition:opacity .5s}#view.on{opacity:1}#film{opacity:0}#stills img{object-fit:cover;opacity:0;transition:opacity .5s linear}#stills img.on{opacity:1}
 #scrim{z-index:-1;background:linear-gradient(90deg,#000000d9 0,#000000b0 24%,#00000000 52%)}
-header{position:fixed;z-index:3;inset:0 0 auto;padding:14px var(--side);pointer-events:none}header a{pointer-events:auto;display:inline-flex;align-items:center;gap:12px;min-height:44px;text-decoration:none;font:700 18px/1 Goldman,"Arial Black",system-ui,sans-serif;text-shadow:0 0 12px #000}header a svg{transition:transform .25s}header a:hover svg{transform:translateX(-5px)}
+header{position:fixed;z-index:3;inset:0 0 auto;padding:14px var(--side);pointer-events:none}header a{pointer-events:auto;display:inline-flex;align-items:center;gap:12px;min-height:44px;text-decoration:none;font:500 22px/1 "Bodoni Moda",Georgia,serif;text-shadow:0 0 12px #000}header a svg{transition:transform .25s}header a:hover svg{transform:translateX(-5px)}
 .step{height:125vh;height:125lvh}#history .step{height:105vh;height:105lvh}
 .txt{position:sticky;top:0;height:100vh;height:100svh;padding:90px 0 calc(var(--rail) + 30px) var(--side);width:min(calc(var(--side) + 440px),46vw);display:flex;flex-direction:column;justify-content:center;pointer-events:none}.txt a,.txt details{pointer-events:auto}.txt.off a,.txt.off details{pointer-events:none}
-.txt>*{margin:0}h1,h2:not(.sr),h3{font:700 clamp(26px,2.45vw,38px)/1.08 Goldman,"Arial Black",system-ui,sans-serif;text-wrap:balance}h1{font-size:clamp(46px,6.8vw,104px);line-height:1.02}
-.txt p,.txt ul{margin-top:18px;max-width:27em;text-wrap:pretty}h1+p{font-size:21px;max-width:20em!important;text-wrap:balance!important}
-.txt .year{margin:0 0 6px;font:700 clamp(56px,6.6vw,108px)/1.02 Goldman,"Arial Black",system-ui,sans-serif;color:var(--copper)}.year+h3{font-size:clamp(22px,1.95vw,31px)}
-.txt .num{font:700 clamp(21px,1.95vw,30px)/1.1 Goldman,"Arial Black",system-ui,sans-serif;color:var(--copper);margin-top:14px;max-width:none}.num+p{margin-top:12px}
+.txt>*{margin:0}h1,h2:not(.sr),h3{font:500 clamp(34px,3.5vw,54px)/1.06 "Bodoni Moda",Georgia,serif;text-wrap:balance;letter-spacing:-.005em}h1{font-size:clamp(50px,6.4vw,100px);line-height:.98}
+.txt p,.txt ul{margin-top:18px;max-width:27em;text-wrap:pretty}h1+p{font-size:21px;max-width:20em!important}
+.txt .year{margin:0 0 6px;font:500 clamp(64px,7.4vw,118px)/.95 "Bodoni Moda",Georgia,serif;color:var(--copper)}.year+h3{font-size:clamp(27px,2.3vw,35px)}
+.txt .num{font:500 clamp(29px,2.6vw,40px)/1.12 "Bodoni Moda",Georgia,serif;color:var(--copper);margin-top:14px;max-width:none}.num+p{margin-top:12px}
 .txt ul{padding:0;list-style:none}.txt li{padding:11px 0;border-top:1px solid #ffffff2e}.txt li:last-child{border-bottom:1px solid #ffffff2e}
 .go{display:inline-flex;align-items:center;min-height:52px;padding:0 26px;background:var(--hot);color:#160400;font-weight:600;text-decoration:none;border-radius:4px;transition:background-color .2s}.go:hover{background:#ff7a5b}
 details{margin-top:26px!important;font-size:15px;color:var(--dim)}summary{cursor:pointer;min-height:44px;display:flex;align-items:center;width:max-content;text-decoration:underline;text-underline-offset:4px}summary:hover{color:var(--ink)}.src{max-height:38vh;overflow:auto;padding-right:14px;scrollbar-width:thin}.src p{margin:0 0 10px;max-width:none}
@@ -24,9 +24,8 @@ details{margin-top:26px!important;font-size:15px;color:var(--dim)}summary{cursor
 @keyframes come{from{opacity:0}}[data-from-hub] #what .step:first-child .txt>*,[data-from-hub] #rail,[data-from-hub] header{animation:come .9s .6s both}
 @media(max-aspect-ratio:1/1){#stage{background-image:url(img/t/hero.webp)}body{font-size:17px}
 #scrim{background:linear-gradient(0deg,#000 0,#000000d0 34%,#00000000 60%)}
-.txt{width:auto;padding:0 20px calc(var(--rail) + 22px);justify-content:flex-end}.txt p,.txt ul{margin-top:12px;max-width:34em}h1+p{font-size:19px}h2:not(.sr),h3{font-size:27px}.txt .year{font-size:54px;margin-bottom:2px}.year+h3{font-size:22px}.txt .num{font-size:22px;margin-top:8px}.num+p{margin-top:8px}.txt li{padding:8px 0;font-size:16px}
+.txt{width:auto;padding:0 20px calc(var(--rail) + 22px);justify-content:flex-end}.txt p,.txt ul{margin-top:12px;max-width:34em}h1+p{font-size:19px}h2:not(.sr),h3{font-size:33px}.txt .year{font-size:60px;margin-bottom:2px}.year+h3{font-size:26px}.txt .num{font-size:28px;margin-top:8px}.num+p{margin-top:8px}.txt li{padding:8px 0;font-size:16px}
 #rail{padding:0 20px;gap:4px}#rail a{padding:12px 0;font-size:0;min-height:52px}#rail a+a{padding-left:0}#rail a[aria-current]{font-size:13px;white-space:nowrap;overflow:visible;flex:1}#rail a:nth-child(n+4)[aria-current]{direction:rtl}.src{max-height:19vh}}
-@media(min-width:700px) and (max-aspect-ratio:1/1){h1{font-size:72px}h2:not(.sr),h3{font-size:36px}.txt .year{font-size:78px}.year+h3,.txt .num{font-size:28px}}
 @media(max-width:900px) and (min-aspect-ratio:1/1){#rail a{font-size:13px}}
-@media(max-height:600px) and (min-aspect-ratio:1/1){.txt{padding-top:60px;padding-bottom:56px;width:47vw}h1+p{font-size:17px}.txt .year{font-size:42px}h2:not(.sr),h3{font-size:22px}.year+h3,.txt .num{font-size:18px}body{font-size:15px}.txt p,.txt ul{margin-top:8px}.txt li{padding:4px 0}.src{max-height:26vh}details{margin-top:4px!important}.go{min-height:44px}#rail a{white-space:nowrap;min-height:44px;padding-top:9px;padding-bottom:6px;font-size:11.5px}#rail a+a{padding-left:4px}}
+@media(max-height:600px) and (min-aspect-ratio:1/1){.txt{padding-top:60px;padding-bottom:56px;width:47vw}h1+p{font-size:17px}.txt .year{font-size:44px}h2:not(.sr),h3{font-size:27px}body{font-size:15px}.txt p,.txt ul{margin-top:8px}.txt li{padding:4px 0}.src{max-height:26vh}details{margin-top:4px!important}.go{min-height:44px}#rail a{white-space:nowrap;min-height:44px;padding-top:9px;padding-bottom:6px;font-size:11.5px}#rail a+a{padding-left:4px}}
 @media(prefers-reduced-motion:reduce){#stills img{transition:opacity .2s linear}header a svg{transition:none}}
