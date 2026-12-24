@@ -34,14 +34,12 @@ header,.label{opacity:1}
 .js header,.js .label{transition:opacity .45s ease,background-color .22s,color .22s}
 .flying header,.flying .label,[data-near] header,[data-near] .label{opacity:0}
 .flying a{cursor:pointer}
-/* the mascot: only its place and size, see HANDOVER.md */
-#mascot{position:absolute;left:85vw;top:78svh;width:calc(2*var(--m));height:calc(2*var(--m));margin:calc(-1*var(--m)) 0 0 calc(-1*var(--m));--m:min(7.5vw,12svh);background:none;border:0;border-radius:50%;cursor:pointer;color:inherit;font:inherit;-webkit-tap-highlight-color:transparent}
-#mascot[hidden]{display:none}#mascot img{inset:0;left:0;top:0;width:100%;height:100%;object-fit:contain}#mascot:focus-visible{outline:3px solid var(--copper);outline-offset:3px}
-.flying #mascot{pointer-events:none}.flying #mascot img{opacity:0;transition:opacity .3s}
+/* David in his suit (mascot/) can be taken anywhere in the window: the page itself never slides under a finger */
+html,body{overscroll-behavior:none;touch-action:pinch-zoom}.on-david,.on-david *{cursor:grab!important}
 /* tall windows: the same path, steeper */
-@media (max-aspect-ratio:1/1){:root{--sx:min(15vw,13svh);--sy:min(15.4svh,24vw);--y0:54.6svh;--u:min(10.4vw,7svh);--R:calc(min(15.5vw,10.4svh)*var(--size));--space:url(img/space-tall.webp);--bx:4.2;--by:12;--bw:12.5}#mascot{left:80vw;top:86svh;--m:min(11vw,8svh)}h1{font-size:min(12vw,9svh)}.label b{font-size:24px}.main .label b{font-size:30px}.label i{font-size:16px}}
+@media (max-aspect-ratio:1/1){:root{--sx:min(15vw,13svh);--sy:min(15.4svh,24vw);--y0:54.6svh;--u:min(10.4vw,7svh);--R:calc(min(15.5vw,10.4svh)*var(--size));--space:url(img/space-tall.webp);--bx:4.2;--by:12;--bw:12.5}h1{font-size:min(12vw,9svh)}.label b{font-size:24px}.main .label b{font-size:30px}.label i{font-size:16px}}
 /* phone: from the bottom to the top, names beside the things */
-@media (max-width:600px) and (max-aspect-ratio:1/1){:root{--sx:8vw;--x0:35.5vw;--sy:15.1svh;--y0:59.5svh;--size:.75;--u:min(13vw,6.1svh);--R:calc(min(20vw,9.2svh)*var(--size));--space:url(img/space-phone.webp);--bx:3.2;--by:14.5;--bw:10.5}#mascot{left:86vw;top:91svh;--m:min(11vw,6svh)}
+@media (max-width:600px) and (max-aspect-ratio:1/1){:root{--sx:8vw;--x0:35.5vw;--sy:15.1svh;--y0:59.5svh;--size:.75;--u:min(13vw,6.1svh);--R:calc(min(20vw,9.2svh)*var(--size));--space:url(img/space-phone.webp);--bx:3.2;--by:14.5;--bw:10.5}
   h1{font-size:min(11.4vw,6.2svh);line-height:1}h1 span{display:inline}header p{margin-top:.35em}
   .label,.main .label,li:nth-child(2) .label{left:100%;top:50%;margin:-1.75em 0 0 .3em;width:max-content;max-width:58vw}.label b{font-size:22px}.main .label b{font-size:min(6.4vw,25px)}.label i{font-size:15px;text-wrap:balance}.main .label{margin-top:-2.9em;padding-right:.4em;max-width:41vw}}
 @media (max-width:600px) and (max-aspect-ratio:1/1) and (max-height:700px){.label b{font-size:20px}.label i{font-size:14px}}

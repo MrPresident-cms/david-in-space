@@ -6,17 +6,15 @@ const ease = x => x < .5 ? 8 * x ** 4 : 1 - (-2 * x + 2) ** 4 / 2, soft = x => x
 const things = [...document.querySelectorAll('#row li')].map((li, i) => ({ i, li, a: li.firstElementChild, img: li.querySelector('img'), label: li.querySelector('.label'), name: li.dataset.name, file: li.dataset.module, open: li.firstElementChild.hasAttribute('href'), hover: 0, dim: 0, vx: 0, vy: 0, z: .8 - i * .5 }));
 let W = 1, H = 1, on = -1, time = 12, fly = null, e = 0, gone = false, mx = 0, my = 0, sx = 0, sy = 0, seen = false, stage = null;
 
-/* ---- the mascot: a sixth thing without a page. Markup: button#mascot in index.html, place: hub.css, rules: HANDOVER.md ---- */
-const pal = { el: document.getElementById('mascot'), hover: 0, over: false, z: 1.1, i: 9, mod: null };
-if (pal.el && Q.has('mascot')) { pal.el.dataset.module = Q.get('mascot'); pal.el.hidden = false; }
-const palOn = () => pal.el && !pal.el.hidden;
-const tell = (type, o) => { const d = { type, name: o?.name ?? null, open: o?.open ?? null }; try { pal.mod?.event?.(type, d); } catch (err) { console.error(err); } dispatchEvent(new CustomEvent('hub', { detail: d })); };
+/* ---- David in his suit: mascot/mascot.js, drawn in the same scene, lives in the whole window. ?nomascot leaves him out ---- */
+const pal = { on: !Q.has('nomascot'), mod: null, names: [], id: null, took: -1e9 };
+const tell = (type, o) => { const d = { type, name: o?.name ?? null, open: o?.open ?? null }; dispatchEvent(new CustomEvent('hub', { detail: d })); };
 
 /* ---- places: everything is thought in window pixels, then turned into the world ---- */
 function measure() {
   W = innerWidth; H = innerHeight;
   for (const o of things) { const b = o.li.getBoundingClientRect(); o.r0 = b.width / 2; o.x0 = b.left + o.r0; o.y0 = b.top + o.r0; o.lx = b.left + o.label.offsetLeft + o.label.offsetWidth; o.ly = b.top + o.label.offsetTop + o.label.offsetHeight; }
-  if (palOn()) { const b = pal.el.getBoundingClientRect(); pal.r0 = b.width / 2; pal.x0 = b.left + pal.r0; pal.y0 = b.top + b.height / 2; }
+  pal.names = [document.querySelector('h1').getBoundingClientRect(), ...things.map(o => { const b = o.li.getBoundingClientRect(), l = o.label, x = b.left + l.offsetLeft, y = b.top + l.offsetTop; return { left: x, top: y, right: x + l.offsetWidth, bottom: y + l.offsetHeight }; })].map(b => ({ x0: b.left, y0: b.top, x1: b.right, y1: b.bottom }));
   const a = things[0], b = things[4], l = Math.hypot(b.x0 - a.x0, b.y0 - a.y0) || 1; measure.dir = [(b.x0 - a.x0) / l, (b.y0 - a.y0) / l];
   stage?.size();
 }
@@ -35,13 +33,11 @@ function pose(dt) {
     if (f && o !== f) { const s = Math.sign(o.i - f.i), q = g * g * Math.max(W, H) * .42; x += measure.dir[0] * s * q; y += measure.dir[1] * s * q; }
     const d = DIST - o.z, u = d * T / (H / 2); o.X = (x - W / 2) * u; o.Y = -(y - H / 2) * u; o.Z = o.z; o.R = r * u; o.x = x; o.y = y;
   }
-  if (palOn()) { pal.hover += ((pal.over && !fly ? 1 : 0) - pal.hover) * k; const q = f ? g * Math.max(W, H) * .5 : 0, u = (DIST - pal.z) * T / (H / 2); pal.x = pal.x0 + q; pal.y = pal.y0 + q * .6; pal.X = (pal.x - W / 2) * u; pal.Y = -(pal.y - H / 2) * u; pal.Z = pal.z; pal.R = pal.r0 * u; }
   cam.x = sx * .2; cam.y = -sy * .13; cam.z = DIST;
   if (f) {                                                             // one straight flight: the distance shrinks evenly, the thing glides to its place on the next page
     const n = DIS.place(f.name, W, H), d0 = DIST - f.Z, d1 = f.R * (H / 2) / (T * n.r), d = d0 * (d1 / d0) ** e, u = d * T / (H / 2);
     const X = f.X - (mix(f.x, n.x, e) - W / 2) * u, Y = f.Y + (mix(f.y, n.y, e) - H / 2) * u; cam.x = X + cam.x * (1 - e); cam.y = Y + cam.y * (1 - e); cam.z = f.Z + d;
   }
-  if (palOn()) { const u = (cam.z - pal.Z) * T / (H / 2); pal.px = W / 2 + (pal.X - cam.x) / u; pal.py = H / 2 - (pal.Y - cam.y) / u; pal.pr = pal.R / u; const im = pal.el.firstElementChild; if (im && !pal.mod) im.style.transform = `translate(${(pal.px - pal.x0).toFixed(2)}px,${(pal.py - pal.y0).toFixed(2)}px)`; }
   for (const o of things) {
     const u = (cam.z - o.Z) * T / (H / 2); o.px = W / 2 + (o.X - cam.x) / u; o.py = H / 2 - (o.Y - cam.y) / u; o.pr = o.R / u;
     if (e < .4) {                                                      // the name goes with its thing, but never over the edge of the window
@@ -88,11 +84,20 @@ document.getElementById('row').addEventListener('keydown', ev => {
 addEventListener('pointermove', ev => { if (ev.pointerType !== 'mouse') return; seen = true; mx = ev.clientX / W * 2 - 1; my = ev.clientY / H * 2 - 1; mouse[0] = ev.clientX; mouse[1] = ev.clientY; if (on < 0 && !fly) { const a = ev.target.closest?.('#row a'); if (a) choose(things.findIndex(o => o.a === a)); } }, { passive: true });
 root.addEventListener('pointerleave', () => { seen = false; });
 const mouse = [0, 0];
-if (pal.el) {
-  pal.el.addEventListener('pointerenter', ev => { if (ev.pointerType === 'mouse') { pal.over = true; wake(); } }); pal.el.addEventListener('pointerleave', () => { pal.over = pal.el.matches(':focus-visible'); wake(); });
-  pal.el.addEventListener('focus', () => { pal.over = pal.el.matches(':focus-visible'); wake(); }); pal.el.addEventListener('blur', () => { pal.over = false; wake(); });
-  pal.el.addEventListener('click', ev => { if (fly) return; ev.stopPropagation(); tell('click'); wake(); });
-}
+// David first: whoever takes him by an arm does not turn or open the thing behind him
+const mine = ev => { ev.preventDefault(); ev.stopImmediatePropagation(); };
+addEventListener('pointerdown', ev => {
+  if (ev.button || fly || gone || grab || pal.id !== null || !pal.mod) return; const x = ev.clientX, y = ev.clientY, touch = ev.pointerType !== 'mouse';
+  if (!pal.mod.down(x, y, ev.timeStamp, touch && !ev.target.closest?.('#row a') ? 10 : 2)) return;            // fingers get a little more, but not beside a thing
+  mine(ev); pal.id = ev.pointerId; try { root.setPointerCapture(ev.pointerId); } catch {} root.classList.add('grabbing'); wake();
+}, true);
+addEventListener('pointermove', ev => {
+  if (pal.id === ev.pointerId) { mine(ev); pal.mod?.move(ev.clientX, ev.clientY, ev.timeStamp); wake(); }
+  else if (pal.id === null && ev.pointerType === 'mouse' && !ev.buttons) root.classList.toggle('on-david', !fly && !!pal.mod?.hit(ev.clientX, ev.clientY, 2));
+}, true);
+const drop = ev => { if (pal.id !== ev.pointerId) return; mine(ev); pal.id = null; pal.took = performance.now(); root.classList.remove('grabbing'); pal.mod?.up(); wake(); };
+addEventListener('pointerup', drop, true); addEventListener('pointercancel', drop, true);
+addEventListener('click', ev => { if (ev.detail && performance.now() - pal.took < 350) mine(ev); }, true);
 
 /* ---- the flight ---- */
 function enter(o) {
@@ -123,7 +128,7 @@ function tick(now) {
   raf = 0; const gap = (now - last) / 1000 || .016, dt = Math.min(.05, gap); last = now;
   if (gap < .5) stage?.pace(gap);
   if (!calm.matches) time += dt; advance(dt); pose(dt); speed(dt); stage?.draw(dt);
-  if (!document.hidden && !gone && (!calm.matches || fly || count-- > 0)) raf = requestAnimationFrame(tick);
+  if (!document.hidden && !gone && (!calm.matches || fly || count-- > 0 || pal.mod?.busy())) raf = requestAnimationFrame(tick);
 }
 function wake() { count = 3; if (!raf && !STILL) { last = performance.now(); raf = requestAnimationFrame(tick); } }
 document.addEventListener('visibilitychange', () => { if (document.hidden) { cancelAnimationFrame(raf); raf = 0; } else wake(); });
@@ -160,12 +165,12 @@ async function build() {
     pace(gap) { if (dead || STILL || Q.has('force')) return; avg += gap; if (++n2 < 40) return; const f = avg / n2; avg = n2 = 0; if (fly) return; if (f > 1 / 42) { if (level < steps.length - 1) { level++; S.size(); } else if (f > 1 / 14) { dead = true; quit(); } } },
     draw(dt) {
       camera.position.set(cam.x, cam.y, cam.z); camera.updateMatrixWorld(); far.position.copy(camera.position);
-      space.update(time, dt, things, cam.v);
       if (pal.mod) {
-        pal.holder.position.set(pal.X, pal.Y, pal.Z); pal.holder.scale.setScalar(pal.R); pal.holder.visible = pal.px - pal.pr * 3 < W && pal.py - pal.pr * 3 < H;
-        const m = pal.s; m.hover = pal.hover; m.px = seen ? clamp((mouse[0] - pal.px) / pal.pr, -20, 20) : 0; m.py = seen ? clamp((pal.py - mouse[1]) / pal.pr, -20, 20) : 0; m.seen = seen; m.on = on < 0 ? null : things[on].name; m.fly = fly ? { name: things[fly.i].name, e, back: !!fly.back } : null; m.calm = calm.matches;
-        if (pal.holder.visible) try { pal.mod.update(time, dt, m); } catch (err) { console.error('mascot', err); dropPal(); }
+        const m = pal.s; m.on = on < 0 ? null : things[on].name; m.fly = fly ? { name: things[fly.i].name, e, back: !!fly.back, wait: !!fly.wait } : null; m.calm = calm.matches; m.mouse = seen ? mouse : null;
+        try { pal.mod.update(dt, m); } catch (err) { console.error('mascot', err); dropPal(); }
       }
+      space.avoid?.(...(pal.mod ? pal.mod.room() : [0, 0, 0, 0, 0]), W, H);                               // the stars give way to him
+      space.update(time, dt, things, cam.v);
       for (const o of loose) {
         o.holder.position.set(o.X, o.Y, o.Z); o.holder.scale.setScalar(o.R); o.holder.visible = o.px + o.pr * 1.6 > 0 && o.px - o.pr * 1.6 < W && o.py + o.pr * 1.6 > 0 && o.py - o.pr * 1.6 < H;
         o.veil.position.z = 1.05; o.veil.material.uniforms.a.value = .58 * o.dim; o.veil.visible = o.dim > .01;
@@ -178,13 +183,13 @@ async function build() {
     picture() { S.draw(0); const w = Math.min(1920, canvas.width), c = document.createElement('canvas'); c.width = w; c.height = Math.round(w * canvas.height / canvas.width); c.getContext('2d').drawImage(canvas, 0, 0, c.width, c.height); return c.toDataURL('image/jpeg', .86); },
     renderer, scene, camera, post, space,
   };
-  function dropPal() { if (!pal.mod) return; const m = pal.mod; pal.mod = null; pal.holder.removeFromParent(); pal.el.classList.remove('has3d'); try { m.dispose?.(); } catch {} }
+  function dropPal() { if (!pal.mod) return; const m = pal.mod; pal.mod = null; pal.id = null; root.classList.remove('grabbing', 'on-david'); m.group.removeFromParent(); try { m.dispose(); } catch {} }
   async function addPal() {                                             // after the five things, never in their way
-    if (!palOn() || !pal.el.dataset.module) return;
+    if (!pal.on) return;
     try {
-      const m = await (await import(new URL(pal.el.dataset.module, document.baseURI).href)).create({ THREE, renderer, quality, light });
-      pal.holder = new THREE.Group(); pal.holder.add(m.group); pal.s = { camera, light, things, /** window pixels -> place in the group of the mascot */ at(x, y, out = new THREE.Vector3(), z = pal.Z) { const u = (cam.z - z) * T / (H / 2); return out.set(((x - W / 2) * u + cam.x - pal.X) / pal.R, ((H / 2 - y) * u + cam.y - pal.Y) / pal.R, (z - pal.Z) / pal.R); } };
-      if (!STILL) await renderer.compileAsync(pal.holder, camera, scene); if (!stage) return; scene.add(pal.holder); pal.mod = m; pal.el.classList.add('has3d'); wake();
+      const m = await (await import('./mascot/mascot.js')).create({ THREE, renderer, quality, things: () => things.map(o => ({ name: o.name, x: o.px, y: o.py, r: o.pr, open: o.open })), size: () => ({ W, H, names: pal.names }) }), D = 3;
+      pal.s = { place: () => ({ x: cam.x, y: cam.y, z: cam.z - D, u: D * T / (H / 2) }) };   // he keeps his distance to the eye, also during the flight
+      if (!STILL) await renderer.compileAsync(m.group, camera, scene); if (!stage) return m.dispose(); scene.add(m.group); pal.mod = m; wake();
     } catch (err) { console.error('mascot', err); }
   }
   const quit = () => { stage = null; dropPal(); loose.forEach(o => { o.mod = null; o.li.classList.remove('has3d'); }); root.classList.remove('live'); setTimeout(() => { loose.forEach(o => o.ready.dispose()); space.dispose(); renderer.dispose(); }, 1000); };
@@ -199,4 +204,4 @@ const ready = (async () => {
   if (fly?.wait) setTimeout(takeOff, 2600);
   try { if (Q.has('posters')) throw Error('posters only'); await build(); } catch (err) { if (STILL) console.error(err.message); if (fly?.wait) takeOff(); }
 })();
-if (STILL) window.__hub = { ready, things, get stage() { return stage; }, measure, set(s) { if ('t' in s) time = s.t; if ('on' in s) { on = s.on; mark(); things.forEach(o => { o.hover = +(o.i === on); o.dim = +(on >= 0 && o.i !== on); }); } if ('mouse' in s) { seen = !!s.mouse; if (s.mouse) { [mouse[0], mouse[1]] = s.mouse; sx = mx = mouse[0] / W * 2 - 1; sy = my = mouse[1] / H * 2 - 1; } } if ('fly' in s) { fly = s.fly == null ? null : { i: s.fly, t: 0, back: !!s.back }; e = s.e || 0; if (fly) { things.forEach(o => { o.hover = +(o.i === s.fly); o.dim = +(o.i !== s.fly); }); on = s.fly; mark(); } root.classList.toggle('flying', !!fly && e > .02); } if (fly && e > 0 && e < 1) { const x = e; e = Math.max(0, x - .02); pose(0); speed(0); e = x; pose(0); speed(.02 / (8 * Math.min(x, 1 - x) ** .75 * .84 / FLY)); } else { pose(0); speed(0); } stage?.draw(0); } };
+if (STILL || Q.has('force')) window.__hub = { ready, things, pal, get stage() { return stage; }, measure, set(s) { if ('t' in s) time = s.t; if ('on' in s) { on = s.on; mark(); things.forEach(o => { o.hover = +(o.i === on); o.dim = +(on >= 0 && o.i !== on); }); } if ('mouse' in s) { seen = !!s.mouse; if (s.mouse) { [mouse[0], mouse[1]] = s.mouse; sx = mx = mouse[0] / W * 2 - 1; sy = my = mouse[1] / H * 2 - 1; } } if ('fly' in s) { fly = s.fly == null ? null : { i: s.fly, t: 0, back: !!s.back }; e = s.e || 0; if (fly) { things.forEach(o => { o.hover = +(o.i === s.fly); o.dim = +(o.i !== s.fly); }); on = s.fly; mark(); } root.classList.toggle('flying', !!fly && e > .02); } if (fly && e > 0 && e < 1) { const x = e; e = Math.max(0, x - .02); pose(0); speed(0); e = x; pose(0); speed(.02 / (8 * Math.min(x, 1 - x) ** .75 * .84 / FLY)); } else { pose(0); speed(0); } stage?.draw(0); } };
