@@ -7,10 +7,11 @@
   Inclination below 90°: 0 < dot n zhat. z×n = sin i · N points to the ascending node. cos θ = dot n₁ n₂.
   "Orbit" and "meet" are defined as point sets in space (OnOrbit, Meet), so the theorems are about the curves, not about derived formulas.
 
-  FULLY COVERED: Theorem 1(a),(b); Lemma 5 (linking as the order on the two rays); Corollary 3(a),(b); Theorem 7(a) with (8) and (9);
-     Theorem 2 as a pairwise criterion without continuity; new: gap and lower bound for equal periods.
-  NOT COVERED: the continuity step in "only if" of Theorem 2; Theorem 4; Theorem 6; Theorem 7(b),(c); Theorem 8; Theorem 9;
-     the linking number as topology; that a body under gravity moves on such a curve; all numbers in the table.
+  FULLY COVERED: Theorem 1(a),(b); Theorem 2, both directions, for any function e(i), continuous or not (theorem2_full);
+     Theorem 4 (linking as the order on the two rays), also without continuity; Lemma 5 (linking in the same sense); Corollary 3(a),(b);
+     Theorem 7(a) with (8) and (9); Theorem 8: formulas (10), (11), (12); from the lower bound of Theorem 9: sign and distance of the twisted lines.
+  NOT COVERED: Theorem 6; Theorem 7(b),(c); the last sentence of Theorem 8; the rest of Theorem 9 (counting lattice points, limit, upper bound);
+     Theorem 10; Theorem 11; the linking number as topology; that a body under gravity moves on such a curve; all numbers in the table.
 -/
 set_option linter.unusedSectionVars false
 set_option linter.unusedVariables false
@@ -1025,7 +1026,7 @@ theorem semi_pos {ecc : α → α} (ha : Admissible ecc) {a c : α} (hp : 0 < a)
 
 /-- THEOREM 2 in a form that needs no continuity: equal a, any set D of inclinations below 90° that contains 0.
 No two orbits meet iff for any two inclinations of D one has both the larger e and the larger h.
-For continuous e(i) on an interval this is "e and h strictly increasing"; that last step (two sentences in the paper, intermediate value theorem) is NOT formalised. -/
+That this is the same as "e and h strictly increasing" is `theorem2_full` in part 10. -/
 theorem theorem2 (hsq : HasSqrt α) {ecc : α → α} (ha : Admissible ecc) {a : α} (hp : 0 < a) (D : α → Prop)
     (D1 : D 1) (DD : ∀ c, D c → 0 < c ∧ c ≤ 1) :
     NoCrossA a ecc D ↔ ∀ c₁ c₂, D c₁ → D c₂ → c₂ < c₁ → Nested ecc c₁ c₂ := by
@@ -1601,7 +1602,7 @@ theorem formula9 {F p D : α} {n₁ n₂ x₁ x₂ : V α} (hF : 0 < F) (hF1 : F
   clear K3 K1 K2 G2 N2 R A2 P K4 K5 K6 K7 hM
   grind
 
-/-! ## 9. New: equal periods, exact node gap and lower bound -/
+/-! ## 9. Theorem 8: equal periods, exact node gap and lower bound -/
 
 theorem abs_ex (x : α) : ∃ A : α, 0 ≤ A ∧ x ≤ A ∧ -x ≤ A ∧ A * A = x * x ∧ (A = x ∨ A = -x) := by
   rcases (show 0 ≤ x ∨ 0 ≤ -x by grind) with h | h
@@ -1625,7 +1626,7 @@ theorem climb_unit {n d : V α} (hn : dot n n = 1) (hd : dot d d = 1) (h : dot n
 /-- semi-latus rectum for e = F sin i and semi-major axis a -/
 def pA (a F : α) (n : V α) : α := a * (1 - F * F * (1 - dot n zhat * dot n zhat))
 
-/-- NEW, equal periods: exact node gap, the counterpart of (8). wⱼ = (z×nⱼ)·d, d.z = sine of the latitude of d, s = sin θ, T = (1-cos θ)/sin θ = tan(θ/2). -/
+/-- THEOREM 8, equal periods: exact node gap, the counterpart of (8). wⱼ = (z×nⱼ)·d, d.z = sine of the latitude of d, s = sin θ, T = (1-cos θ)/sin θ = tan(θ/2). -/
 theorem gap_equal_period {a F r₁ r₂ s T : α} {n₁ n₂ d : V α} (h₁ : dot n₁ n₁ = 1) (h₂ : dot n₂ n₂ = 1)
     (hd : dot d d = 1) (hs : 0 < s) (hdn : cross n₁ n₂ = smul s d) (hT : s * T = 1 - dot n₁ n₂)
     (k₁ : 0 < pA a F n₁) (k₂ : 0 < pA a F n₂)
@@ -1942,7 +1943,7 @@ theorem formula10_core (hsq : HasSqrt α) {a F S κ μ T U σ D : α} {n₁ n₂
   exact fin3 ha hF cpos hT hU hμ eS ε1 hD pos2 w2.1 B main' W hσ
     (fin2 hF hT hU U1 hμ eS ε1 hD bD L g1y (fin1 hF hT hμ hμ2 eS ε1 hb0 hg0 ga C Δ))
 
-/-- NEW, lower bound for equal periods (open question 2). e = F sin i, equal a, both inclinations have sine ≤ S, ε = F S, κ = √2, κε < 1, μ = √(2(1+ε²)), T = sin(θ/2).
+/-- THEOREM 8, FORMULA (11): lower bound for equal periods. e = F sin i, equal a, both inclinations have sine ≤ S, ε = F S, κ = √2, κε < 1, μ = √(2(1+ε²)), T = sin(θ/2).
 D is the distance of ANY two points of the two orbits. Paper proof: equal_period.md. -/
 theorem formula10 (hsq : HasSqrt α) {a F S κ μ T D : α} {n₁ n₂ x₁ x₂ : V α} (ha : 0 < a) (hF : 0 < F)
     (hS : 0 ≤ S) (hκ : 0 ≤ κ) (hκ2 : κ * κ = 2) (hε : κ * (F * S) < 1) (hμ : 0 ≤ μ) (hμ2 : μ * μ = 2 * (1 + (F * S) * (F * S)))
@@ -1989,6 +1990,541 @@ theorem formula10 (hsq : HasSqrt α) {a F S κ μ T D : α} {n₁ n₂ x₁ x₂
     · have : dot x₂ (smul (-1) d) = -dot x₂ d := by simp only [dot, smul]; grind
       rw [this]; exact h
 
+/-! ## 10. Theorem 2 complete and Theorem 4, without continuity -/
+
+/-- The inequality that makes continuity unnecessary: for i₁ < i₂ the case e₁ > e₂, h₁ > h₂ is impossible, because
+e₁ > e₂ gives h₁² = (1-e₁²) sin² i₁ < (1-e₂²) sin² i₂ = h₂². So "nested" means e₁ < e₂ and h₁ < h₂. -/
+theorem nested_order {ecc : α → α} (ha : Admissible ecc) {c₁ c₂ : α} (g2 : 0 < c₂) (lt : c₂ < c₁) (l1 : c₁ ≤ 1)
+    (h : Nested ecc c₁ c₂) : ecc c₁ < ecc c₂ ∧ h2 ecc c₁ < h2 ecc c₂ := by
+  rcases h with h | ⟨hE, hH⟩
+  · exact h
+  · exfalso
+    have A1 := ha.2 c₁ (by grind) l1
+    have A2 := ha.2 c₂ g2 (by grind)
+    have e := sq_lt A2.1 hE
+    have c := sq_lt (show 0 ≤ c₂ by grind) lt
+    have q := le_one_sq (show 0 < c₁ by grind) l1
+    have p := sq1 A1.1 A1.2
+    have u := mpos (show 0 < 1 - ecc c₁ * ecc c₁ by grind) (show 0 < c₁ * c₁ - c₂ * c₂ by grind)
+    have v := mpos (show 0 < ecc c₁ * ecc c₁ - ecc c₂ * ecc c₂ by grind) (show 0 < 1 - c₂ * c₂ by grind)
+    simp only [h2] at hH
+    generalize ecc c₁ * ecc c₁ = a at *
+    generalize ecc c₂ * ecc c₂ = b at *
+    generalize c₁ * c₁ = x at *
+    generalize c₂ * c₂ = y at *
+    grind
+
+/-- THEOREM 2, complete, for any set D of inclinations below 90° that contains 0 (for example all i in [0,I]). -/
+theorem theorem2_on (hsq : HasSqrt α) {ecc : α → α} (ha : Admissible ecc) {a : α} (hp : 0 < a) (D : α → Prop)
+    (D1 : D 1) (DD : ∀ c, D c → 0 < c ∧ c ≤ 1) :
+    NoCrossA a ecc D ↔ ∀ c₁ c₂, D c₁ → D c₂ → c₂ < c₁ → ecc c₁ < ecc c₂ ∧ h2 ecc c₁ < h2 ecc c₂ := by
+  rw [theorem2 hsq ha hp D D1 DD]
+  constructor
+  · intro H c₁ c₂ d1 d2 lt
+    exact nested_order ha (DD _ d2).1 lt (DD _ d1).2 (H c₁ c₂ d1 d2 lt)
+  · intro H c₁ c₂ d1 d2 lt
+    exact Or.inl (H c₁ c₂ d1 d2 lt)
+
+/-- THEOREM 2, complete, both directions, no continuity: equal a, all inclinations below 90°, an arbitrary function e(i).
+No two orbits with different normals meet iff e(i) and h(i) are both strictly increasing on [0,90°).
+(h2 is h²; as h ≥ 0, h increases strictly iff h² does.) -/
+theorem theorem2_full (hsq : HasSqrt α) {ecc : α → α} (ha : Admissible ecc) {a : α} (hp : 0 < a) :
+    NoCrossA a ecc (fun c => 0 < c ∧ c ≤ 1) ↔ Increasing ecc ∧ Increasing (h2 ecc) := by
+  rw [theorem2_on hsq ha hp _ (by grind) (by grind)]
+  constructor
+  · intro H
+    exact ⟨fun c₁ c₂ a b c => (H c₁ c₂ (by grind) (by grind) b).1, fun c₁ c₂ a b c => (H c₁ c₂ (by grind) (by grind) b).2⟩
+  · rintro ⟨H, K⟩ c₁ c₂ d1 d2 lt
+    exact ⟨H c₁ c₂ d2.1 lt d1.2, K c₁ c₂ d2.1 lt d1.2⟩
+
+/-- what an orbit gives on the ray of a unit vector d: n·d = 0 and r(1 + e·d) = p -/
+theorem on_ray {p r : α} {n e d : V α} (hd : dot d d = 1) (hr : 0 < r) (o : OnOrbit p n e (smul r d)) :
+    dot n d = 0 ∧ r * (1 + dot e d) = p := by
+  obtain ⟨z, r', h0, a1, a2⟩ := o
+  have s : dot (smul r d) (smul r d) = r * r := by
+    have : dot (smul r d) (smul r d) = r * r * dot d d := by simp only [dot, smul]; grind
+    rw [this, hd]; grind
+  have : r' = r := eq_of_sq h0 (by grind) (by rw [a1, s])
+  subst this
+  have z1 : dot n (smul r' d) = r' * dot n d := by simp only [dot, smul]; grind
+  have z2 : dot e (smul r' d) = r' * dot e d := by simp only [dot, smul]; grind
+  rw [z1] at z; rw [z2] at a2
+  exact ⟨cancel (by grind) z, by grind⟩
+
+/-- Two different planes with inclinations below 90° have a common unit vector d. -/
+theorem common_line (hsq : HasSqrt α) {n₁ n₂ : V α} (h₁ : dot n₁ n₁ = 1) (h₂ : dot n₂ n₂ = 1)
+    (t₁ : 0 < dot n₁ zhat) (t₂ : 0 < dot n₂ zhat) (hne : n₁ ≠ n₂) : ∃ d : V α, dot d d = 1 ∧ dot n₁ d = 0 ∧ dot n₂ d = 0 := by
+  have hw : cross n₁ n₂ ≠ zero := by
+    intro h; apply hne
+    have a := congrArg V.x h; have b := congrArg V.y h; have c := congrArg V.z h
+    obtain ⟨x, y, z⟩ := n₁
+    obtain ⟨x', y', z'⟩ := n₂
+    simp only [cross, zero, dot, zhat] at *
+    have t₁ : 0 < z := by grind
+    have t₂ : 0 < z' := by grind
+    have : z * z = z' * z' := by grind
+    have : z = z' := eq_of_sq (by grind) (by grind) this
+    subst this
+    apply V.ext <;> simp only <;> grind
+  obtain ⟨s, hs, hss⟩ := pos_sqrt hsq (dot_pos hw)
+  have i1 : 1 / s * s = 1 := div_mul (by grind)
+  generalize 1 / s = i at *
+  refine ⟨smul i (cross n₁ n₂), ?_, ?_, ?_⟩
+  · have : dot (smul i (cross n₁ n₂)) (smul i (cross n₁ n₂)) = i * i * dot (cross n₁ n₂) (cross n₁ n₂) := by
+      generalize cross n₁ n₂ = v; simp only [dot, smul]; grind
+    rw [this, ← hss]
+    have : i * i * (s * s) = (i * s) * (i * s) := by grind
+    rw [this, i1]; grind
+  · simp only [dot, smul, cross]; grind
+  · simp only [dot, smul, cross]; grind
+
+/-- Every orbit with |e| < 1 meets every ray of its plane from the focus. -/
+theorem ray_meets {p : α} (hp : 0 < p) {n e d : V α} (he : dot e e < 1) (hd : dot d d = 1) (h : dot n d = 0) :
+    ∃ r : α, 0 < r ∧ OnOrbit p n e (smul r d) := by
+  have q := cs_lt he (s := 1) (d := d) (by grind) (by grind)
+  exact ⟨p / (1 + dot e d), dpos hp q, ray_point hp he h (by grind) (by grind)⟩
+
+theorem neg_unit {d : V α} (hd : dot d d = 1) : dot (smul (-1) d) (smul (-1) d) = 1 := by
+  have : dot (smul (-1) d) (smul (-1) d) = dot d d := by clear hd; simp only [dot, smul]; grind
+  rw [this, hd]
+
+/-- The distances r at d and q at -d of one orbit are the two roots of one quadratic (the ray z = r sin φ cuts the curve (4)):
+for every t, h²(a-t)² + e²(t sin φ)² - a²h²e² = L (t-r)(t-q), L > 0. The left side depends on d only through sin²φ. -/
+theorem two_roots {ecc : α → α} (ha : Admissible ecc) {a : α} (hp : 0 < a) {n e d : V α} {r q : α} (hn : dot n n = 1) (ht : 0 < dot n zhat)
+    (hc : dot n zhat < 1) (R : Rule ecc n e) (hd : dot d d = 1) (hr : 0 < r) (hq : 0 < q)
+    (o : OnOrbit (semi a (ecc (dot n zhat))) n e (smul r d)) (o' : OnOrbit (semi a (ecc (dot n zhat))) n e (smul q (smul (-1) d))) :
+    0 < h2 ecc (dot n zhat) + ecc (dot n zhat) * ecc (dot n zhat) * (d.z * d.z) ∧ ∀ t : α,
+      h2 ecc (dot n zhat) * ((a - t) * (a - t)) + ecc (dot n zhat) * ecc (dot n zhat) * (t * t * (d.z * d.z))
+        - a * a * (h2 ecc (dot n zhat) * (ecc (dot n zhat) * ecc (dot n zhat)))
+      = (h2 ecc (dot n zhat) + ecc (dot n zhat) * ecc (dot n zhat) * (d.z * d.z)) * ((t - r) * (t - q)) := by
+  have A := ha.2 _ ht (cos_le hn)
+  obtain ⟨z, k⟩ := on_ray hd hr o
+  obtain ⟨-, k'⟩ := on_ray (d := smul (-1) d) (neg_unit hd) hq o'
+  have m : dot e (smul (-1) d) = -dot e d := by simp only [dot, smul]; grind
+  rw [m] at k'
+  have C := climb_unit hn hd z
+  obtain ⟨N, s, hs, hN, hcr, he⟩ := R
+  have S := sin_sq hn hN hcr
+  have T : dot (cross zhat n) d = s * dot N d := by rw [hcr]; simp only [dot, smul]; grind
+  have U : dot e d = ecc (dot n zhat) * dot N d := by rw [he]; simp only [dot, smul]; grind
+  have hh := h2_pos ht hc A.1 A.2
+  have L0 := mnn (sq0 (ecc (dot n zhat))) (sq0 d.z)
+  refine ⟨by grind, ?_⟩
+  rw [T, ← S] at C; rw [U] at k k'
+  have sp : 0 < s * s := by rw [S]; exact one_sub_sq_pos (by grind) hc
+  simp only [semi, h2] at *
+  rw [← S]
+  generalize ecc (dot n zhat) = E at *
+  generalize dot N d = w at *
+  generalize d.z = Y at *
+  have S0 : s * s ≠ 0 := by grind
+  clear hh L0 A m U T he hcr hN o o' z S ht hc hn hd hs sp
+  -- L = S (1 - X²), X = E w
+  have L : (1 - E * E) * (s * s) + E * E * (Y * Y) = s * s * ((1 + E * w) * (1 - E * w)) := by
+    have : Y * Y = s * s - s * w * (s * w) := by grind
+    rw [this]; grind
+  have P : ((1 + E * w) * (1 - E * w)) * (r * q) = a * (1 - E * E) * (a * (1 - E * E)) := by
+    have : ((1 + E * w) * (1 - E * w)) * (r * q) = (r * (1 + E * w)) * (q * (1 + -(E * w))) := by clear k k' L C; grind
+    rw [this, k, k']
+  have Q : ((1 + E * w) * (1 - E * w)) * (r + q) = 2 * (a * (1 - E * E)) := by
+    have : ((1 + E * w) * (1 - E * w)) * (r + q) = (r * (1 + E * w)) * (1 - E * w) + (q * (1 + -(E * w))) * (1 + E * w) := by clear k k' L C P; grind
+    rw [this, k, k']; clear k k' L C P; grind
+  intro t
+  have R1 : ((1 - E * E) * (s * s) + E * E * (Y * Y)) * ((t - r) * (t - q))
+      = ((1 - E * E) * (s * s) + E * E * (Y * Y)) * (t * t) - s * s * (((1 + E * w) * (1 - E * w)) * (r + q)) * t
+        + s * s * (((1 + E * w) * (1 - E * w)) * (r * q)) := by rw [L]; grind
+  rw [R1, P, Q]; clear R1 P Q L k k' C S0; grind
+
+/-- a common point of the smaller curve lies strictly inside the larger one -/
+theorem inside {A₁ A₂ B₁ B₂ x y k : α} (hk : 0 < k) (hA₁ : 0 < A₁) (hA : A₁ < A₂) (hB₁ : 0 < B₁) (hB : B₁ < B₂)
+    (hx : 0 ≤ x) (hy : 0 ≤ y) (h₁ : B₁ * x + A₁ * y = k * (B₁ * A₁)) : B₂ * x + A₂ * y - k * (B₂ * A₂) < 0 := by
+  rcases (show B₂ * x + A₂ * y - k * (B₂ * A₂) < 0 ∨ 0 ≤ B₂ * x + A₂ * y - k * (B₂ * A₂) by grind) with h | h
+  · exact h
+  · exfalso
+    have AB := mpos hA₁ hB₁
+    have p := mnn (show 0 ≤ A₁ * B₁ by grind) h
+    have key : A₁ * B₁ * (B₂ * x + A₂ * y - k * (B₂ * A₂))
+        = -(x * (B₁ * B₂ * (A₂ - A₁)) + y * (A₁ * A₂ * (B₂ - B₁))) + A₂ * B₂ * (B₁ * x + A₁ * y - k * (B₁ * A₁)) := by grind
+    have z : B₁ * x + A₁ * y - k * (B₁ * A₁) = 0 := by grind
+    rw [z] at key
+    have p1 := mpos (mpos hB₁ (show 0 < B₂ by grind)) (show 0 < A₂ - A₁ by grind)
+    have p2 := mpos (mpos hA₁ (show 0 < A₂ by grind)) (show 0 < B₂ - B₁ by grind)
+    have q1 := mnn hx (show 0 ≤ B₁ * B₂ * (A₂ - A₁) by grind)
+    have q2 := mnn hy (show 0 ≤ A₁ * A₂ * (B₂ - B₁) by grind)
+    have x0 : (B₁ * B₂ * (A₂ - A₁)) * x = 0 := by grind
+    have y0 : (A₁ * A₂ * (B₂ - B₁)) * y = 0 := by grind
+    have x0 := cancel (by grind) x0
+    have y0 := cancel (by grind) y0
+    subst x0 y0
+    have := mpos hk AB; grind
+
+theorem between {L t r q : α} (hL : 0 < L) (h : L * ((t - r) * (t - q)) < 0) : (r < t ∧ t < q) ∨ (q < t ∧ t < r) := by
+  rcases (show (r < t ∧ t < q) ∨ (q < t ∧ t < r) ∨ (0 ≤ t - r ∧ 0 ≤ t - q) ∨ (0 ≤ r - t ∧ 0 ≤ q - t) by grind) with k | k | k | k
+  · exact Or.inl k
+  · exact Or.inr k
+  · have := mnn (show 0 ≤ L by grind) (mnn k.1 k.2); grind
+  · have := mnn (show 0 ≤ L by grind) (mnn k.1 k.2); grind
+
+/-- different inclinations: both distances of the inner orbit 1 lie strictly between those of the outer orbit 2 -/
+theorem reversal_nested {ecc : α → α} (ha : Admissible ecc) {a : α} (hp : 0 < a) {n₁ n₂ e₁ e₂ d : V α} {r₁ r₂ q₁ q₂ : α}
+    (u₁ : dot n₁ n₁ = 1) (u₂ : dot n₂ n₂ = 1) (t₁ : 0 < dot n₁ zhat) (t₂ : 0 < dot n₂ zhat)
+    (R₁ : Rule ecc n₁ e₁) (R₂ : Rule ecc n₂ e₂) (lt : dot n₂ zhat < dot n₁ zhat)
+    (lE : ecc (dot n₁ zhat) < ecc (dot n₂ zhat)) (lH : h2 ecc (dot n₁ zhat) < h2 ecc (dot n₂ zhat))
+    (z₁ : dot n₁ zhat < 1 → 0 < ecc (dot n₁ zhat))
+    (hd : dot d d = 1) (h₁ : 0 < r₁) (h₂ : 0 < r₂) (g₁ : 0 < q₁) (g₂ : 0 < q₂)
+    (o₁ : OnOrbit (semi a (ecc (dot n₁ zhat))) n₁ e₁ (smul r₁ d)) (o₂ : OnOrbit (semi a (ecc (dot n₂ zhat))) n₂ e₂ (smul r₂ d))
+    (v₁ : OnOrbit (semi a (ecc (dot n₁ zhat))) n₁ e₁ (smul q₁ (smul (-1) d)))
+    (v₂ : OnOrbit (semi a (ecc (dot n₂ zhat))) n₂ e₂ (smul q₂ (smul (-1) d))) :
+    (r₂ < r₁ ∧ q₁ < q₂ ∧ r₂ < q₁ ∧ r₁ < q₂) ∨ (r₁ < r₂ ∧ q₂ < q₁ ∧ q₁ < r₂ ∧ q₂ < r₁) := by
+  have A1 := ha.2 _ t₁ (cos_le u₁)
+  have A2 := ha.2 _ t₂ (cos_le u₂)
+  have k : 0 < a * a := mpos hp hp
+  have c2 : dot n₂ zhat < 1 := by have := cos_le u₁; grind
+  obtain ⟨L2, F2⟩ := two_roots ha hp u₂ t₂ c2 R₂ hd h₂ g₂ o₂ v₂
+  have H2 := h2_pos t₂ c2 A2.1 A2.2
+  have E2 : 0 < ecc (dot n₂ zhat) := by grind
+  have neg : ∀ t : α, (t = r₁ ∨ t = q₁) →
+      h2 ecc (dot n₂ zhat) * ((a - t) * (a - t)) + ecc (dot n₂ zhat) * ecc (dot n₂ zhat) * (t * t * (d.z * d.z))
+        - a * a * (h2 ecc (dot n₂ zhat) * (ecc (dot n₂ zhat) * ecc (dot n₂ zhat))) < 0 := by
+    intro t ht
+    rcases (show dot n₁ zhat = 1 ∨ dot n₁ zhat < 1 by have := cos_le u₁; grind) with h | h
+    · obtain ⟨z, w⟩ := on_ray hd h₁ o₁
+      obtain ⟨-, w'⟩ := on_ray (d := smul (-1) d) (neg_unit hd) g₁ v₁
+      have z0 : d.z = 0 := by rw [eq_zhat u₁ h] at z; simp only [dot, zhat] at z; grind
+      obtain ⟨N, s, _, _, _, he⟩ := R₁
+      rw [h, ha.1] at he w w'
+      have e0 : ∀ v : V α, dot e₁ v = 0 := by intro v; rw [he]; simp only [dot, smul]; grind
+      rw [e0] at w w'
+      have ta : t = a := by simp only [semi] at w w'; grind
+      have := mpos k (mpos H2 (mpos E2 E2))
+      rw [ta, z0]; grind
+    · obtain ⟨-, F1⟩ := two_roots ha hp u₁ t₁ h R₁ hd h₁ g₁ o₁ v₁
+      have f := F1 t
+      have e1 := z₁ h
+      have z : (t - r₁) * (t - q₁) = 0 := by rcases ht with h | h <;> rw [h] <;> grind
+      rw [z] at f
+      exact inside k (mpos e1 e1) (sq_lt A1.1 lE) (h2_pos t₁ h A1.1 A1.2) lH (sq0 (a - t)) (mnn (sq0 t) (sq0 d.z)) (by grind)
+  have b1 := neg r₁ (Or.inl rfl)
+  have b2 := neg q₁ (Or.inr rfl)
+  rw [F2] at b1 b2
+  have := between L2 b1
+  have := between L2 b2
+  grind
+
+/-- equal inclination, different normals: the two orbits have the same two distances, in exchanged order -/
+theorem reversal_same {ecc : α → α} {p : α} {n₁ n₂ e₁ e₂ d : V α} {r₁ r₂ q₁ q₂ : α}
+    (u₁ : dot n₁ n₁ = 1) (u₂ : dot n₂ n₂ = 1) (t₁ : 0 < dot n₁ zhat) (h : dot n₁ zhat = dot n₂ zhat) (hne : n₁ ≠ n₂)
+    (z : dot n₁ zhat < 1 → 0 < ecc (dot n₁ zhat)) (R₁ : Rule ecc n₁ e₁) (R₂ : Rule ecc n₂ e₂)
+    (hd : dot d d = 1) (h₁ : 0 < r₁) (h₂ : 0 < r₂) (g₁ : 0 < q₁) (g₂ : 0 < q₂)
+    (o₁ : OnOrbit p n₁ e₁ (smul r₁ d)) (o₂ : OnOrbit p n₂ e₂ (smul r₂ d))
+    (v₁ : OnOrbit p n₁ e₁ (smul q₁ (smul (-1) d))) (v₂ : OnOrbit p n₂ e₂ (smul q₂ (smul (-1) d))) :
+    r₁ = q₂ ∧ r₂ = q₁ ∧ r₁ ≠ r₂ := by
+  have c1 : dot n₁ zhat < 1 := by
+    rcases (show dot n₁ zhat = 1 ∨ dot n₁ zhat < 1 by have := cos_le u₁; grind) with h' | h'
+    · exact absurd (by rw [eq_zhat u₁ h', eq_zhat u₂ (by grind)]) hne
+    · exact h'
+  have E := z c1
+  have hd' : dot (smul (-1) d) (smul (-1) d) = 1 := neg_unit hd
+  obtain ⟨z1, k1⟩ := on_ray hd h₁ o₁
+  obtain ⟨z2, k2⟩ := on_ray hd h₂ o₂
+  obtain ⟨-, l1⟩ := on_ray hd' g₁ v₁
+  obtain ⟨-, l2⟩ := on_ray hd' g₂ v₂
+  have m : ∀ e : V α, dot e (smul (-1) d) = -dot e d := by intro e; simp only [dot, smul]; grind
+  rw [m] at l1 l2
+  have C1 := climb_unit u₁ hd z1
+  have C2 := climb_unit u₂ hd z2
+  have nt : dot (cross zhat n₁) d ≠ dot (cross zhat n₂) d := by
+    intro q
+    exact hne (one_orbit (F := 1) (x := d) (by grind) u₁ u₂ t₁ (by grind) (dot_zero_ne (by grind)) z1 z2 (by rw [q]))
+  have op : dot (cross zhat n₁) d = - dot (cross zhat n₂) d := by
+    have : (dot (cross zhat n₁) d - dot (cross zhat n₂) d) * (dot (cross zhat n₁) d + dot (cross zhat n₂) d) = 0 := by grind
+    have := cancel (by grind) this; grind
+  obtain ⟨N, s, hs, hN, hc, he⟩ := R₁
+  obtain ⟨N', s', hs', hN', hc', he'⟩ := R₂
+  have S := sin_sq u₁ hN hc
+  have S' := sin_sq u₂ hN' hc'
+  have : s' = s := eq_of_sq hs' hs (by grind)
+  subst this
+  have T : dot (cross zhat n₁) d = s' * dot N d := by rw [hc]; simp only [dot, smul]; grind
+  have T' : dot (cross zhat n₂) d = s' * dot N' d := by rw [hc']; simp only [dot, smul]; grind
+  have s0 : s' ≠ 0 := ne_of_sq (by rw [S]; exact one_sub_sq_pos (by grind) c1)
+  have U : dot e₁ d = ecc (dot n₁ zhat) * dot N d := by rw [he]; simp only [dot, smul]; grind
+  have U' : dot e₂ d = ecc (dot n₁ zhat) * dot N' d := by rw [he', h]; simp only [dot, smul]; grind
+  have NN : dot N d = - dot N' d := by
+    have : s' * (dot N d + dot N' d) = 0 := by rw [T, T'] at op; grind
+    have := cancel s0 this; grind
+  have ne : dot N d ≠ dot N' d := by intro q; apply nt; rw [T, T', q]
+  have X : dot e₁ d = - dot e₂ d := by rw [U, U', NN]; grind
+  have X0 : dot e₁ d ≠ dot e₂ d := by
+    intro q; rw [U, U'] at q
+    have : ecc (dot n₁ zhat) * (dot N d - dot N' d) = 0 := by grind
+    have := cancel (by grind) this; grind
+  rw [X] at k1 l1 X0
+  generalize dot e₂ d = x at *
+  clear U U' he he' T T' S S' C1 C2 op nt NN ne o₁ o₂ v₁ v₂ hc hc'
+  have f : 1 + -x ≠ 0 := by
+    intro q; rw [q] at k1; have : p = 0 := by grind
+    have : 1 + x = 0 := by
+      have : r₂ * (1 + x) = 0 := by grind
+      exact cancel (by grind) this
+    grind
+  have g : 1 + x ≠ 0 := by
+    intro q; rw [q] at k2; have : p = 0 := by grind
+    have : r₁ * (1 + -x) = 0 := by grind
+    exact f (cancel (by grind) this)
+  have a1 : (1 + -x) * (r₁ - q₂) = 0 := by grind
+  have a2 : (1 + x) * (r₂ - q₁) = 0 := by grind
+  have b1 := cancel f a1
+  have b2 := cancel g a2
+  refine ⟨by grind, by grind, ?_⟩
+  intro q
+  have : r₁ * (2 * x) = 0 := by rw [← q] at k2; grind
+  have := cancel (by grind) this
+  grind
+
+/-- THEOREM 4, equal period, no continuity. If no two orbits of the family meet (inclinations in D), then for any two orbits with different normals,
+on the common line of the planes the order of the distances at d is the reverse of the order at -d. r₁,r₂ are the distances at d, q₁,q₂ at -d.
+That this order reversal means "linked once" (linking number ±1) is the criterion of the paper and is not formalised. -/
+theorem theorem4_equal_a (hsq : HasSqrt α) {ecc : α → α} (ha : Admissible ecc) {a : α} (hp : 0 < a) (D : α → Prop)
+    (D1 : D 1) (DD : ∀ c, D c → 0 < c ∧ c ≤ 1) (H : NoCrossA a ecc D) {n₁ n₂ e₁ e₂ d : V α} {r₁ r₂ q₁ q₂ : α}
+    (u₁ : dot n₁ n₁ = 1) (u₂ : dot n₂ n₂ = 1) (d₁ : D (dot n₁ zhat)) (d₂ : D (dot n₂ zhat))
+    (R₁ : Rule ecc n₁ e₁) (R₂ : Rule ecc n₂ e₂) (hne : n₁ ≠ n₂)
+    (hd : dot d d = 1) (h₁ : 0 < r₁) (h₂ : 0 < r₂) (g₁ : 0 < q₁) (g₂ : 0 < q₂)
+    (o₁ : OnOrbit (semi a (ecc (dot n₁ zhat))) n₁ e₁ (smul r₁ d)) (o₂ : OnOrbit (semi a (ecc (dot n₂ zhat))) n₂ e₂ (smul r₂ d))
+    (v₁ : OnOrbit (semi a (ecc (dot n₁ zhat))) n₁ e₁ (smul q₁ (smul (-1) d)))
+    (v₂ : OnOrbit (semi a (ecc (dot n₂ zhat))) n₂ e₂ (smul q₂ (smul (-1) d))) :
+    (r₁ < r₂ ∧ q₂ < q₁) ∨ (r₂ < r₁ ∧ q₁ < q₂) := by
+  have M := (theorem2_on hsq ha hp D D1 DD).1 H
+  have Z : ∀ c, D c → c < 1 → 0 < ecc c := by
+    intro c hc h; have := (M 1 c D1 hc h).1; rw [ha.1] at this; exact this
+  have B1 := DD _ d₁
+  have B2 := DD _ d₂
+  rcases (show dot n₂ zhat < dot n₁ zhat ∨ dot n₁ zhat < dot n₂ zhat ∨ dot n₁ zhat = dot n₂ zhat by grind) with h | h | h
+  · have m := M _ _ d₁ d₂ h
+    have := reversal_nested ha hp u₁ u₂ B1.1 B2.1 R₁ R₂ h m.1 m.2 (Z _ d₁) hd h₁ h₂ g₁ g₂ o₁ o₂ v₁ v₂
+    grind
+  · have m := M _ _ d₂ d₁ h
+    have := reversal_nested ha hp u₂ u₁ B2.1 B1.1 R₂ R₁ h m.1 m.2 (Z _ d₂) hd h₂ h₁ g₂ g₁ o₂ o₁ v₂ v₁
+    grind
+  · rw [← h] at o₂ v₂
+    have := reversal_same u₁ u₂ B1.1 h hne (Z _ d₁) R₁ R₂ hd h₁ h₂ g₁ g₂ o₁ o₂ v₁ v₂
+    grind
+
+/-- THEOREM 4, equal p, no continuity: the same statement (this case is Lemma 5 for the family). -/
+theorem theorem4_equal_p {ecc : α → α} (ha : Admissible ecc) {p : α} (hp : 0 < p) (hi : Increasing ecc)
+    {n₁ n₂ e₁ e₂ d : V α} {r₁ r₂ q₁ q₂ : α}
+    (u₁ : dot n₁ n₁ = 1) (u₂ : dot n₂ n₂ = 1) (t₁ : 0 < dot n₁ zhat) (t₂ : 0 < dot n₂ zhat)
+    (R₁ : Rule ecc n₁ e₁) (R₂ : Rule ecc n₂ e₂) (hne : n₁ ≠ n₂)
+    (hd : dot d d = 1) (h₁ : 0 < r₁) (h₂ : 0 < r₂) (g₁ : 0 < q₁) (g₂ : 0 < q₂)
+    (o₁ : OnOrbit p n₁ e₁ (smul r₁ d)) (o₂ : OnOrbit p n₂ e₂ (smul r₂ d))
+    (v₁ : OnOrbit p n₁ e₁ (smul q₁ (smul (-1) d))) (v₂ : OnOrbit p n₂ e₂ (smul q₂ (smul (-1) d))) :
+    (r₁ < r₂ ∧ q₂ < q₁) ∨ (r₂ < r₁ ∧ q₁ < q₂) :=
+  linked hp hd h₁ h₂ g₁ g₂ o₁ o₂ v₁ v₂ (thm1a_if ha.1 hi hp u₁ u₂ t₁ t₂ R₁ R₂ hne)
+
+/-- The hypotheses of the two Theorems 4 can always be met: two members with different normals have a common line, and both cross both of its rays.
+p₁, p₂ > 0 are any semi-latera recta. -/
+theorem theorem4_points (hsq : HasSqrt α) {ecc : α → α} (ha : Admissible ecc) {p₁ p₂ : α} (hp₁ : 0 < p₁) (hp₂ : 0 < p₂) {n₁ n₂ e₁ e₂ : V α}
+    (u₁ : dot n₁ n₁ = 1) (u₂ : dot n₂ n₂ = 1) (t₁ : 0 < dot n₁ zhat) (t₂ : 0 < dot n₂ zhat)
+    (R₁ : Rule ecc n₁ e₁) (R₂ : Rule ecc n₂ e₂) (hne : n₁ ≠ n₂) :
+    ∃ (d : V α) (r₁ r₂ q₁ q₂ : α), dot d d = 1 ∧ 0 < r₁ ∧ 0 < r₂ ∧ 0 < q₁ ∧ 0 < q₂ ∧ OnOrbit p₁ n₁ e₁ (smul r₁ d) ∧ OnOrbit p₂ n₂ e₂ (smul r₂ d) ∧
+      OnOrbit p₁ n₁ e₁ (smul q₁ (smul (-1) d)) ∧ OnOrbit p₂ n₂ e₂ (smul q₂ (smul (-1) d)) := by
+  obtain ⟨d, hd, z1, z2⟩ := common_line hsq u₁ u₂ t₁ t₂ hne
+  have A1 := ha.2 _ t₁ (cos_le u₁)
+  have A2 := ha.2 _ t₂ (cos_le u₂)
+  have E1 : dot e₁ e₁ < 1 := by rw [unit_e R₁]; exact sq1 A1.1 A1.2
+  have E2 : dot e₂ e₂ < 1 := by rw [unit_e R₂]; exact sq1 A2.1 A2.2
+  have hd' : dot (smul (-1) d) (smul (-1) d) = 1 := neg_unit hd
+  have m : ∀ e : V α, dot e d = 0 → dot e (smul (-1) d) = 0 := by intro e h; simp only [dot, smul] at *; grind
+  obtain ⟨r₁, a1, a2⟩ := ray_meets hp₁ E1 hd z1
+  obtain ⟨r₂, b1, b2⟩ := ray_meets hp₂ E2 hd z2
+  obtain ⟨q₁, c1, c2⟩ := ray_meets hp₁ E1 hd' (m _ z1)
+  obtain ⟨q₂, d1, d2⟩ := ray_meets hp₂ E2 hd' (m _ z2)
+  exact ⟨d, r₁, r₂, q₁, q₂, hd, a1, b1, c1, d1, a2, b2, c2, d2⟩
+
+/-! ## 11. Theorem 9, lower bound: the twisted bundle of lines -/
+
+/-- Direction z + b z×x of the line through the point x of the plane ⊥ z. -/
+def bundleN (b : α) (x : V α) : V α := add zhat (smul b (cross zhat x))
+
+/-- x is the foot of its line (so e = x in the dictionary) and tan i = b|x|. -/
+theorem bundle_foot (b : α) {x : V α} (hx : x.z = 0) : dot x (bundleN b x) = 0 ∧ (bundleN b x).z = 1 ∧
+    (bundleN b x).x * (bundleN b x).x + (bundleN b x).y * (bundleN b x).y = (b * b) * dot x x := by
+  refine ⟨?_, ?_, ?_⟩ <;> simp only [bundleN, dot, add, smul, cross, zhat] <;> grind
+
+/-- THEOREM 9, all pairs have the same sign: v·(n₁×n₂) = b|v|² with v = x₁-x₂. For b > 0 it is positive for every pair x₁ ≠ x₂. -/
+theorem bundle_sign (b : α) {x₁ x₂ : V α} (h₁ : x₁.z = 0) (h₂ : x₂.z = 0) :
+    dot (sub x₁ x₂) (cross (bundleN b x₁) (bundleN b x₂)) = b * dot (sub x₁ x₂) (sub x₁ x₂) := by
+  simp only [bundleN, dot, add, sub, smul, cross, zhat]; grind
+
+theorem bundle_normal (b : α) {x₁ x₂ : V α} (h₁ : x₁.z = 0) (h₂ : x₂.z = 0) :
+    dot (cross (bundleN b x₁) (bundleN b x₂)) (cross (bundleN b x₁) (bundleN b x₂)) =
+      (b * b) * (dot (sub x₁ x₂) (sub x₁ x₂) + b * b * dot (cross x₁ (sub x₁ x₂)) (cross x₁ (sub x₁ x₂))) := by
+  simp only [bundleN, dot, add, sub, smul, cross, zhat]; grind
+
+/-- THEOREM 9, distance: with v = x₁-x₂ ≠ 0 and M = |v|² + b²|x₁×v|² > 0, any two points P, Q of the two lines have |v|⁴ ≤ M |P-Q|²,
+with equality for one pair. So the squared distance of the lines is |v|⁴/(|v|² + b²|x₁×v|²). -/
+theorem bundle_distance {b : α} (hb : b ≠ 0) {x₁ x₂ : V α} (h₁ : x₁.z = 0) (h₂ : x₂.z = 0) (hne : x₁ ≠ x₂) :
+    let v := sub x₁ x₂
+    let M := dot v v + b * b * dot (cross x₁ v) (cross x₁ v)
+    let PQ : α → α → V α := fun s t => sub (add x₁ (smul s (bundleN b x₁))) (add x₂ (smul t (bundleN b x₂)))
+    0 < M ∧ (∀ s t, dot v v * dot v v / M ≤ dot (PQ s t) (PQ s t)) ∧ ∃ s t, dot (PQ s t) (PQ s t) = dot v v * dot v v / M := by
+  intro v M PQ
+  have v0 : v ≠ zero := by
+    intro h; apply hne
+    have a := congrArg V.x h; have b := congrArg V.y h; have c := congrArg V.z h
+    simp only [v, sub, zero] at a b c
+    apply V.ext <;> grind
+  have vp := dot_pos v0
+  have bb := sqpos hb
+  have M0 : 0 < M := by
+    have := mnn (show 0 ≤ b * b by grind) (dot_nonneg (cross x₁ v)); grind
+  have N := bundle_normal b h₁ h₂
+  have S := bundle_sign b h₁ h₂
+  have bM := mpos bb M0
+  have w0 : cross (bundleN b x₁) (bundleN b x₂) ≠ zero := by
+    apply dot_zero_ne; rw [N]; grind
+  obtain ⟨D1, s, t, D2⟩ := lines_distance (e₁ := x₁) (e₂ := x₂) w0
+  have key : ∀ y : α, b * dot v v * (b * dot v v) - b * b * M * y = (b * b * M) * (dot v v * dot v v / M - y) := by
+    intro y
+    have := div_mul (a := dot v v * dot v v) (b := M) (by grind)
+    generalize dot v v * dot v v / M = q at *; grind
+  have le : ∀ s t, dot v v * dot v v / M ≤ dot (PQ s t) (PQ s t) := by
+    intro s t
+    have d := D1 s t
+    rw [N, S] at d
+    have k := key (dot (PQ s t) (PQ s t))
+    have d' : b * dot v v * (b * dot v v) - b * b * M * dot (PQ s t) (PQ s t) ≤ 0 := by
+      have : b * dot v v * (b * dot v v) ≤ b * b * M * dot (PQ s t) (PQ s t) := d
+      grind
+    rw [k] at d'
+    generalize dot v v * dot v v / M - dot (PQ s t) (PQ s t) = y at *
+    rcases (show dot v v * dot v v / M ≤ dot (PQ s t) (PQ s t) ∨ 0 < dot v v * dot v v / M - dot (PQ s t) (PQ s t) by grind) with g | g
+    · exact g
+    · have := mpos bM g; grind
+  refine ⟨M0, le, s, t, ?_⟩
+  rw [N, S] at D2
+  have D2' : b * dot v v * (b * dot v v) = b * b * M * dot (PQ s t) (PQ s t) := D2
+  have k := key (dot (PQ s t) (PQ s t))
+  have : (b * b * M) * (dot v v * dot v v / M - dot (PQ s t) (PQ s t)) = 0 := by grind
+  have := cancel (by grind) this
+  grind
+
+/-- THEOREM 9, the bound used there: for |x₁| ≤ ε any two points of the lines have |P-Q|² (1 + b²ε²) ≥ |x₁-x₂|²,
+that is distance ≥ |x₁-x₂| cos I with tan I = bε. -/
+theorem bundle_lower {b ε : α} (hb : b ≠ 0) {x₁ x₂ : V α} (h₁ : x₁.z = 0) (h₂ : x₂.z = 0) (hne : x₁ ≠ x₂) (hx : dot x₁ x₁ ≤ ε * ε) (s t : α) :
+    dot (sub x₁ x₂) (sub x₁ x₂) ≤ (1 + b * b * (ε * ε)) *
+      dot (sub (add x₁ (smul s (bundleN b x₁))) (add x₂ (smul t (bundleN b x₂)))) (sub (add x₁ (smul s (bundleN b x₁))) (add x₂ (smul t (bundleN b x₂)))) := by
+  obtain ⟨M0, le, -⟩ := bundle_distance hb h₁ h₂ hne
+  have d := le s t
+  have v0 : sub x₁ x₂ ≠ zero := by
+    intro h; apply hne
+    have a := congrArg V.x h; have b := congrArg V.y h; have c := congrArg V.z h
+    simp only [sub, zero] at a b c
+    apply V.ext <;> grind
+  have vp := dot_pos v0
+  have c : dot (cross x₁ (sub x₁ x₂)) (cross x₁ (sub x₁ x₂)) + dot x₁ (sub x₁ x₂) * dot x₁ (sub x₁ x₂) = dot x₁ x₁ * dot (sub x₁ x₂) (sub x₁ x₂) := by
+    generalize sub x₁ x₂ = v; simp only [dot, cross]; grind
+  have c' := sq0 (dot x₁ (sub x₁ x₂))
+  have p0 := dot_nonneg (sub (add x₁ (smul s (bundleN b x₁))) (add x₂ (smul t (bundleN b x₂))))
+  simp only at M0 d
+  generalize dot (sub (add x₁ (smul s (bundleN b x₁))) (add x₂ (smul t (bundleN b x₂)))) (sub (add x₁ (smul s (bundleN b x₁))) (add x₂ (smul t (bundleN b x₂)))) = P at *
+  generalize dot (cross x₁ (sub x₁ x₂)) (cross x₁ (sub x₁ x₂)) = C at *
+  generalize dot x₁ (sub x₁ x₂) * dot x₁ (sub x₁ x₂) = G at *
+  generalize dot (sub x₁ x₂) (sub x₁ x₂) = v at *
+  generalize dot x₁ x₁ = X at *
+  clear le v0 hne h₁ h₂
+  have q : v * v / (v + b * b * C) * (v + b * b * C) = v * v := div_mul (by grind)
+  generalize v * v / (v + b * b * C) = y at *
+  have m := mnn (show 0 ≤ v + b * b * C by grind) (show 0 ≤ P - y by grind)
+  have k : v * v ≤ (v + b * b * C) * P := by grind
+  have k1 := mnn (show 0 ≤ v by grind) (show 0 ≤ ε * ε - X by grind)
+  have k2 := mnn (sq0 b) (show 0 ≤ ε * ε * v - C by grind)
+  have k3 := mnn k2 p0
+  have k4 : 0 ≤ v * ((1 + b * b * (ε * ε)) * P - v) := by grind
+  generalize (1 + b * b * (ε * ε)) * P = W at *
+  rcases (show v ≤ W ∨ 0 < v - W by grind) with g | g
+  · exact g
+  · have := mpos vp g; grind
+
+/-! ## 12. Theorem 8, formula (10) as printed -/
+
+/-- THEOREM 8, FORMULA (10) on the ray of n₁×n₂, with sign. s = sin θ, T = (1-cos θ)/sin θ = tan(θ/2), ε = F S, κ = √2. -/
+theorem formula_gapa (hsq : HasSqrt α) {a F S κ r₁ r₂ s T : α} {n₁ n₂ d : V α} (ha : 0 < a) (hF : 0 < F)
+    (hS : 0 ≤ S) (hκ : 0 ≤ κ) (hκ2 : κ * κ = 2) (hε : κ * (F * S) < 1) (h₁ : dot n₁ n₁ = 1) (h₂ : dot n₂ n₂ = 1)
+    (t₁ : 0 < dot n₁ zhat) (t₂ : 0 < dot n₂ zhat)
+    (s₁ : 1 - dot n₁ zhat * dot n₁ zhat ≤ S * S) (s₂ : 1 - dot n₂ zhat * dot n₂ zhat ≤ S * S)
+    (hd : dot d d = 1) (hs : 0 < s) (hdn : cross n₁ n₂ = smul s d) (hT : s * T = 1 - dot n₁ n₂) (q₁ : 0 < r₁) (q₂ : 0 < r₂)
+    (o₁ : OnOrbit (pA a F n₁) n₁ (eF F n₁) (smul r₁ d)) (o₂ : OnOrbit (pA a F n₂) n₂ (eF F n₂) (smul r₂ d)) :
+    F * (dot n₁ zhat + dot n₂ zhat) * T * ((1 - F * S) * (1 - κ * (F * S))) ≤ a / r₂ - a / r₁ := by
+  have eS := mnn (show 0 ≤ F by grind) hS
+  have k1 : 1 ≤ κ := by
+    rcases (show 1 ≤ κ ∨ κ < 1 by grind) with q | q
+    · exact q
+    · have := sq1 hκ q; grind
+  have ε1 : F * S < 1 := by have := mnn (show 0 ≤ κ - 1 by grind) eS; grind
+  have εε := sq1 eS ε1
+  have Qb : ∀ n : V α, dot n n = 1 → 0 < dot n zhat → 1 - dot n zhat * dot n zhat ≤ S * S →
+      0 < 1 - F * F * (1 - dot n zhat * dot n zhat) ∧ 1 - F * F * (1 - dot n zhat * dot n zhat) ≤ 1 := by
+    intro n u t h
+    have x := mnn (sq0 F) (show 0 ≤ S * S - (1 - dot n zhat * dot n zhat) by grind)
+    have y := mnn (sq0 F) (show 0 ≤ 1 - dot n zhat * dot n zhat by have := le_one_sq t (cos_le u); grind)
+    constructor <;> grind
+  have Q1 := Qb n₁ h₁ t₁ s₁
+  have Q2 := Qb n₂ h₂ t₂ s₂
+  have G := gap_equal_period h₁ h₂ hd hs hdn hT (mpos ha Q1.1) (mpos ha Q2.1) q₁ q₂ o₁ o₂
+  have c1 := climb_unit h₁ hd (on_ray hd q₁ o₁).1
+  have c2 := climb_unit h₂ hd (on_ray hd q₂ o₂).1
+  have B := bracket hsq (w₁ := dot (cross zhat n₁) d) (w₂ := dot (cross zhat n₂) d) (Y := d.z) hF hS hκ hκ2 (by grind) (by grind) (by grind)
+  have T0 : 0 ≤ T := by
+    have e : dot (sub n₁ n₂) (sub n₁ n₂) = 2 * (1 - dot n₁ n₂) := by
+      have : dot (sub n₁ n₂) (sub n₁ n₂) = dot n₁ n₁ + dot n₂ n₂ - 2 * dot n₁ n₂ := by simp only [dot, sub]; grind
+      rw [this, h₁, h₂]; grind
+    have := dot_nonneg (sub n₁ n₂)
+    rcases (show 0 ≤ T ∨ 0 < -T by grind) with g | g
+    · exact g
+    · have := mpos hs g; grind
+  have J0 : 0 ≤ F * (dot n₁ zhat + dot n₂ zhat) * T := mnn (by have := mpos hF (show 0 < dot n₁ zhat + dot n₂ zhat by grind); grind) T0
+  have b0 := mpos (show 0 < 1 - F * S by grind) (show 0 < 1 - κ * (F * S) by grind)
+  generalize F * (dot n₁ zhat + dot n₂ zhat) * T = J at *
+  generalize (1 - F * S) * (1 - κ * (F * S)) = β at *
+  generalize (1 + F * dot (cross zhat n₁) d) * (1 + F * dot (cross zhat n₂) d) - F * F * (d.z * d.z) = Br at *
+  generalize 1 - F * F * (1 - dot n₁ zhat * dot n₁ zhat) = u at *
+  generalize 1 - F * F * (1 - dot n₂ zhat * dot n₂ zhat) = v at *
+  generalize a / r₂ = x at *
+  generalize a / r₁ = y at *
+  have uv := mpos Q1.1 Q2.1
+  have uv1 : u * v ≤ 1 := by have := mnn (show 0 ≤ 1 - u by grind) (show 0 ≤ v by grind); grind
+  have k := mnn J0 (show 0 ≤ Br - β by grind)
+  have Jb := mnn J0 (show 0 ≤ β by grind)
+  have e : (x - y) * (u * v) = J * Br := by grind
+  generalize u * v = m at *
+  have xy : 0 ≤ x - y := by
+    rcases (show 0 ≤ x - y ∨ 0 < -(x - y) by grind) with g | g
+    · exact g
+    · have := mpos g uv; grind
+  have := mnn xy (show 0 ≤ 1 - m by grind)
+  grind
+
+/-- THEOREM 8, FORMULA (10) on both sides: r₁,r₂ on the ray of n₁×n₂, q₁,q₂ on the opposite ray. The signs differ, so the order reverses (linked). -/
+theorem formula_gapa_both (hsq : HasSqrt α) {a F S κ r₁ r₂ q₁ q₂ s T : α} {n₁ n₂ d : V α} (ha : 0 < a) (hF : 0 < F)
+    (hS : 0 ≤ S) (hκ : 0 ≤ κ) (hκ2 : κ * κ = 2) (hε : κ * (F * S) < 1) (h₁ : dot n₁ n₁ = 1) (h₂ : dot n₂ n₂ = 1)
+    (t₁ : 0 < dot n₁ zhat) (t₂ : 0 < dot n₂ zhat)
+    (s₁ : 1 - dot n₁ zhat * dot n₁ zhat ≤ S * S) (s₂ : 1 - dot n₂ zhat * dot n₂ zhat ≤ S * S)
+    (hd : dot d d = 1) (hs : 0 < s) (hdn : cross n₁ n₂ = smul s d) (hT : s * T = 1 - dot n₁ n₂)
+    (k₁ : 0 < r₁) (k₂ : 0 < r₂) (g₁ : 0 < q₁) (g₂ : 0 < q₂)
+    (o₁ : OnOrbit (pA a F n₁) n₁ (eF F n₁) (smul r₁ d)) (o₂ : OnOrbit (pA a F n₂) n₂ (eF F n₂) (smul r₂ d))
+    (v₁ : OnOrbit (pA a F n₁) n₁ (eF F n₁) (smul q₁ (smul (-1) d))) (v₂ : OnOrbit (pA a F n₂) n₂ (eF F n₂) (smul q₂ (smul (-1) d))) :
+    F * (dot n₁ zhat + dot n₂ zhat) * T * ((1 - F * S) * (1 - κ * (F * S))) ≤ a / r₂ - a / r₁ ∧
+    F * (dot n₁ zhat + dot n₂ zhat) * T * ((1 - F * S) * (1 - κ * (F * S))) ≤ a / q₁ - a / q₂ := by
+  refine ⟨formula_gapa hsq ha hF hS hκ hκ2 hε h₁ h₂ t₁ t₂ s₁ s₂ hd hs hdn hT k₁ k₂ o₁ o₂, ?_⟩
+  have e : cross n₂ n₁ = smul s (smul (-1) d) := by
+    have a := congrArg V.x hdn; have b := congrArg V.y hdn; have c := congrArg V.z hdn
+    simp only [cross, smul] at a b c
+    apply V.ext <;> simp only [cross, smul] <;> grind
+  have m : dot n₂ n₁ = dot n₁ n₂ := by simp only [dot]; grind
+  have := formula_gapa hsq ha hF hS hκ hκ2 hε h₂ h₁ t₂ t₁ s₂ s₁ (neg_unit hd) hs e (by rw [m]; exact hT) g₂ g₁ v₂ v₁
+  rw [show dot n₁ zhat + dot n₂ zhat = dot n₂ zhat + dot n₁ zhat by grind]; exact this
+
 /-! ## Sanity check: the assumptions on α can be met (here by the rational numbers of Lean core) -/
 example {F p : Rat} (hF : F ≠ 0) (hp : 0 < p) {n₁ n₂ : V Rat} (h₁ : dot n₁ n₁ = 1) (h₂ : dot n₂ n₂ = 1)
     (t₁ : 0 < dot n₁ zhat) (t₂ : 0 < dot n₂ zhat) (hne : n₁ ≠ n₂) :
@@ -2021,3 +2557,14 @@ end Weave
 #print axioms Weave.formula9
 #print axioms Weave.gap_equal_period
 #print axioms Weave.formula10
+#print axioms Weave.nested_order
+#print axioms Weave.theorem2_on
+#print axioms Weave.theorem2_full
+#print axioms Weave.theorem4_equal_a
+#print axioms Weave.theorem4_equal_p
+#print axioms Weave.theorem4_points
+#print axioms Weave.bundle_foot
+#print axioms Weave.bundle_sign
+#print axioms Weave.bundle_distance
+#print axioms Weave.bundle_lower
+#print axioms Weave.formula_gapa_both

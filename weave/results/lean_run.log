@@ -1,6 +1,6 @@
-date: Thu Dec 24 02:35:48 UTC 2026
+date: Thu Dec 24 06:02:42 UTC 2026
 $ sha256sum weave.lean
-217d3aa65b42f73cb8b7a4c03efc9d4d11295901fd83c49bb33694bc60105f30  weave.lean
+abc31ce1c5a302617bd32d593d29b7117835d49cd20a7798d3e9ceea8718d492  weave.lean
 $ lean --version
 Lean (version 4.26.0, x86_64-unknown-linux-gnu, commit d8204c9fd894f91bbb2cdfec5912ec8196fd8562, Release)
 $ nice -n 10 lean -j1 weave.lean
@@ -29,8 +29,19 @@ $ nice -n 10 lean -j1 weave.lean
 'Weave.formula9' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Weave.gap_equal_period' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Weave.formula10' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Weave.nested_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Weave.theorem2_on' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Weave.theorem2_full' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Weave.theorem4_equal_a' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Weave.theorem4_equal_p' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Weave.theorem4_points' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Weave.bundle_foot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Weave.bundle_sign' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Weave.bundle_distance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Weave.bundle_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Weave.formula_gapa_both' depends on axioms: [propext, Classical.choice, Quot.sound]
 
-real	3m4.692s
-user	2m14.763s
-sys	0m0.646s
+real	2m23.757s
+user	2m22.671s
+sys	0m0.787s
 exit code of lean: 0

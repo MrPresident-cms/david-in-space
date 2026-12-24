@@ -36,6 +36,8 @@ jobs:
           set -o pipefail
           ! grep -nE "sorry|^axiom|native_decide" <(sed 's/no sorry//' weave.lean)
           /tmp/lean-4.26.0-linux/bin/lean weave.lean | tee /tmp/log.txt
-          test "$(grep -c 'depends on axioms: \[propext, Classical.choice, Quot.sound\]' /tmp/log.txt)" = 25
-          test "$(grep -c 'depends on axioms' /tmp/log.txt)" = 25
-          { echo '# The proof'; echo 'Lean 4.26.0 accepted 25 of 25 listed theorems, with its three usual axioms only. What each one says: weave/proof/LEAN.md'; } >> "$GITHUB_STEP_SUMMARY"
+          n="$(grep -c '^#print axioms' weave.lean)"
+          test "$n" -ge 35
+          test "$(grep -c 'depends on axioms: \[propext, Classical.choice, Quot.sound\]' /tmp/log.txt)" = "$n"
+          test "$(grep -c 'depends on axioms' /tmp/log.txt)" = "$n"
+          { echo '# The proof'; echo 'Lean 4.26.0 accepted all listed theorems, with its three usual axioms only. What each one says: weave/proof/LEAN.md'; } >> "$GITHUB_STEP_SUMMARY"
