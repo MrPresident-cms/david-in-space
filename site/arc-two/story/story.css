@@ -43,11 +43,11 @@ header{background:var(--night)}#tabs{background:var(--night)}
 .film #tabs{background:linear-gradient(#04030600,#040306c4 45%,#040306e6)}
 .film #screen{display:block;position:fixed;inset:0 0 auto;height:100vh;height:100lvh;background:var(--night);overflow:hidden}
 .film #view{position:absolute;inset:0;width:100%;height:100%}
-.film #shade{position:absolute;inset:0;opacity:0;background:linear-gradient(90deg,#040306 17%,#040306b0 34%,#04030600 62%)}
+.film #shade{position:absolute;inset:0;opacity:0;background:linear-gradient(90deg,#040306d9,#040306cc 14%,#040306a3 28%,#04030657 44%,#04030617 58%,#04030600 68%)}
 .film #dust{position:absolute;inset:0;overflow:hidden;pointer-events:none}.film #dust>i{position:absolute;inset:-12% -10% -950px;will-change:transform}.film #dust b{position:absolute;inset:-900px;animation:drift 150s linear infinite}.film #dust i+i b{animation:drift2 130s linear infinite}@keyframes drift{to{transform:translate3d(640px,-640px,0)}}@keyframes drift2{to{transform:translate3d(-900px,-900px,0)}}
 .film #live3d{display:block;position:fixed;inset:0 0 auto;height:100vh;height:100lvh;z-index:1;opacity:0;pointer-events:none;transition:opacity .45s;touch-action:pan-y;cursor:grab;-webkit-user-select:none;user-select:none}.film #live3d.on{opacity:1;pointer-events:auto}.film #live3d.held{cursor:grabbing}#live3d canvas{display:block;width:100%;height:100%;outline-offset:-4px}
 .film #turn{display:block;position:fixed;z-index:3;right:var(--side);bottom:calc(var(--foot) + 22px);min-height:44px;padding:0;border:0;background:none;color:var(--cream);font:600 17px/1 Figtree,system-ui,sans-serif;text-shadow:0 0 14px #040306,0 0 4px #040306;opacity:0;pointer-events:none;transition:opacity .4s}.film #turn.on{opacity:1}.film #turn::before,.film #turn::after{display:inline-block;color:var(--gold);transition:transform .3s}.film #turn::before{content:"\2039";margin-right:12px;font-size:24px}.film #turn::after{content:"\203a";margin-left:12px;font-size:24px}.film #turn.wait{opacity:.55}
-.film #grain{position:absolute;inset:0;opacity:.042;pointer-events:none}
+.film #grain{position:absolute;inset:0;overflow:hidden;pointer-events:none}.film #grain b{position:absolute;inset:-256px;animation:grain .7s steps(1) infinite}@keyframes grain{0%{transform:translate(0,0)}14%{transform:translate(-97px,61px)}28%{transform:translate(73px,-119px)}42%{transform:translate(-31px,-83px)}57%{transform:translate(127px,37px)}71%{transform:translate(-151px,-17px)}85%{transform:translate(43px,109px)}}
 .film #live{display:flex}.film .hint{display:block}
 .film main{padding:0}.film section{padding:0;height:200vh;position:relative}
 .film section picture{display:none}
@@ -56,7 +56,7 @@ header{background:var(--night)}#tabs{background:var(--night)}
 .film .lt{left:var(--side);top:max(96px,15vh)}.film .lm{left:var(--side);top:50%;translate:0 -52%}
 .film .rm{right:var(--side);top:50%;translate:0 -52%;width:min(410px,24.5vw)}.film .rm h2{font-size:clamp(36px,4.3vw,72px)}.film .rl{right:var(--side);bottom:calc(var(--foot) + 3.5vh);width:min(520px,34vw)}.film .rl h2{font-size:clamp(38px,4.3vw,72px)}
 @media(max-width:1240px){#live span:nth-child(3){display:none}}
-@media(max-width:1000px){#live span:nth-child(2){display:none}}
+@media(max-width:1000px){#live span:nth-child(2){display:none}header{gap:22px}header nav{gap:19px}header nav span{display:none}header nav i{display:inline}}
 
 /* tall screens: picture above, words below on the night */
 @media(max-aspect-ratio:1/1){
@@ -69,7 +69,7 @@ header{background:var(--night)}#tabs{background:var(--night)}
  :root{--side:20px;--bar:84px;--foot:52px}
  body{font-size:17px;line-height:1.42}h2,.film h2{font-size:clamp(33px,9.4vw,44px)}h1,.film h1{font-size:clamp(38px,11.2vw,50px)}p{margin-top:12px}
  .num b{font-size:19px}.doors{margin-top:18px}.doors a{min-height:48px;padding:0 17px;font-size:16px}
- header{flex-wrap:wrap;gap:0 12px;padding-top:max(4px,env(safe-area-inset-top));padding-bottom:6px;align-content:center}header nav{gap:17px}#live+nav{margin-left:auto}header nav span{display:none}header nav i{display:inline}header nav a{font-size:15.5px;min-height:40px}.film h1 br{display:block}
+ header{flex-wrap:wrap;gap:0 12px;padding-top:max(4px,env(safe-area-inset-top));padding-bottom:6px;align-content:center}header nav{gap:clamp(8px,3vw,15px)}#live+nav{margin-left:auto}header nav span{display:none}header nav i{display:inline}header nav a{font-size:clamp(13.5px,3.8vw,15.5px);min-height:40px}.film h1 br{display:block}
  .name{font-size:19px}#live{order:3;flex-basis:100%;margin:0;gap:18px;font-size:13.5px;line-height:1.2}#live span:nth-child(2){display:inline}
  #tabs{padding-inline:8px}
 }

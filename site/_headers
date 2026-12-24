@@ -1,9 +1,63 @@
 /*
   X-Content-Type-Options: nosniff
   Referrer-Policy: strict-origin-when-cross-origin
+/arc-two/story/frames-*
+  Cache-Control: public, max-age=31536000, immutable
+/fonts/*
+  Cache-Control: public, max-age=2592000
 /vendor/*
+  Cache-Control: public, max-age=2592000
+/arc-one/fonts/*
   Cache-Control: public, max-age=2592000
 /arc-one/vendor/*
   Cache-Control: public, max-age=2592000
+/arc-two/fonts/*
+  Cache-Control: public, max-age=2592000
+/arc-two/vendor/*
+  Cache-Control: public, max-age=2592000
+/arc-two/explore/fonts/*
+  Cache-Control: public, max-age=2592000
+/arc-two/explore/vendor/*
+  Cache-Control: public, max-age=2592000
+/arc-two/science/fonts/*
+  Cache-Control: public, max-age=2592000
+/arc-two/science/vendor/*
+  Cache-Control: public, max-age=2592000
+/arc-two/story/fonts/*
+  Cache-Control: public, max-age=2592000
+/dyson-sphere/fonts/*
+  Cache-Control: public, max-age=2592000
+/dyson-sphere/vendor/*
+  Cache-Control: public, max-age=2592000
+/img/*
+  Cache-Control: public, max-age=3600, stale-while-revalidate=604800
+/objects/tex/*
+  Cache-Control: public, max-age=3600, stale-while-revalidate=604800
 /arc-one/img/*
-  Cache-Control: public, max-age=604800
+  Cache-Control: public, max-age=3600, stale-while-revalidate=604800
+/arc-one/audio/*
+  Cache-Control: public, max-age=3600, stale-while-revalidate=604800
+/arc-one/data/*
+  Cache-Control: public, max-age=3600, stale-while-revalidate=604800
+/arc-two/img/*
+  Cache-Control: public, max-age=3600, stale-while-revalidate=604800
+/arc-two/tex/*
+  Cache-Control: public, max-age=3600, stale-while-revalidate=604800
+/arc-two/models/*
+  Cache-Control: public, max-age=3600, stale-while-revalidate=604800
+/arc-two/data/*
+  Cache-Control: public, max-age=3600, stale-while-revalidate=604800
+/arc-two/film/*.mp4
+  Cache-Control: public, max-age=3600, stale-while-revalidate=604800
+/arc-two/explore/tex/*
+  Cache-Control: public, max-age=3600, stale-while-revalidate=604800
+/arc-two/explore/models/*
+  Cache-Control: public, max-age=3600, stale-while-revalidate=604800
+/arc-two/science/img/*
+  Cache-Control: public, max-age=3600, stale-while-revalidate=604800
+/arc-two/science/files/*
+  Cache-Control: public, max-age=3600, stale-while-revalidate=604800
+/arc-two/science/build/img/*
+  Cache-Control: public, max-age=3600, stale-while-revalidate=604800
+/dyson-sphere/img/*
+  Cache-Control: public, max-age=3600, stale-while-revalidate=604800

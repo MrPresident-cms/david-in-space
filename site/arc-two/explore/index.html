@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>The whole machine: Arc Two</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Turn the solar wheel of the Weave in 3D: the packed drum, the hub, the film and its hinges, the station and the receiving field.">
+<meta name="theme-color" content="#07050d">
+<link rel="preload" href="fonts/figtree-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="explore.css">
+<link rel="modulepreload" href="vendor/three.module.min.js"><link rel="modulepreload" href="vendor/three.core.min.js">
+</head>
+<body class="loading">
+<canvas id="view" tabindex="0" aria-label="Three-dimensional view. Drag to turn, scroll or pinch to come closer, click a part to see its name."></canvas>
+<svg id="lines" aria-hidden="true"></svg>
+<div id="labels" aria-hidden="true"></div>
+<div id="tag" role="status" hidden></div>
+<header>
+  <a id="home" href="../#first">&larr; Arc Two</a>
+  <p id="hud"></p>
+  
+</header>
+<section id="card" aria-live="polite">
+  <button id="fold" type="button" aria-expanded="true" aria-controls="cardBody">Hide panel</button>
+  <h1 id="title">The machine</h1>
+  <div id="cardBody"><p id="text"></p><div id="slide"><label for="range"><span id="rname"></span><output id="rout"></output></label><input id="range" type="range" min="0" max="1000" value="0"></div><div id="seg" role="group" aria-label="Views"></div><dl id="facts"></dl></div>
+</section>
+<nav id="rail" role="tablist" aria-label="Parts of the machine"></nav>
+<p id="load" role="status">Loading</p>
+<noscript><p id="fail">This page draws in 3D and needs JavaScript.</p></noscript>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>

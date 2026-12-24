@@ -1,5 +1,5 @@
 /* The scroll film. No libraries.
-   frames/manifest.js tells which pictures exist, frames/*.bin hold them (WebP pictures one after the other, coarse ones first).
+   frames-73f97a43/manifest.js tells which pictures exist, frames-73f97a43/*.bin hold them (WebP pictures one after the other, coarse ones first).
    The reader's scroll position is turned into a place in the film; a critically damped spring follows it, and the nearest picture is drawn. */
 (() => {
 'use strict';
@@ -8,7 +8,7 @@ if (!root.classList.contains('film')) return;
 if (!D) { root.classList.remove('film'); return; }
 const clamp = (x, a = 0, b = 1) => x < a ? a : x > b ? b : x, ease = x => (x = clamp(x), x * x * (3 - 2 * x)), mix = (a, b, t) => a + (b - a) * t;
 const cv = document.getElementById('view'), cx = cv.getContext('2d', { alpha: false }), NIGHT = '#040306';
-const net = navigator.connection || {}, slow = !!net.saveData || /(^|-)[23]g$/.test(net.effectiveType || '');
+const net = navigator.connection || {}, slow = !!net.saveData || /(^|-)[23]g$/.test(net.effectiveType || ''), modest = net.downlink < 2.5 || navigator.deviceMemory <= 2;
 
 /* ---------- the film: scenes, pictures, chapters ---------- */
 const scenes = D.scenes; let N = 0;
@@ -27,11 +27,20 @@ function layout() {
     c.y0 = c.scenes[0].y; const l = c.scenes.at(-1); c.y1 = l.y + l.h; c.el.style.height = (c.y1 - c.y0 + (i === chapters.length - 1 ? innerHeight : 0)) + 'px';
     [c.t0, c.t1] = c.el.dataset.text.split(' ').map(place); c.go = place(c.el.dataset.at);
   });
-  const dpr = Math.min(devicePixelRatio || 1, portrait ? 2 : 1.5), w = Math.round(vw * dpr), h = Math.round(vh * dpr);
-  if (cv.width !== w || cv.height !== h) { cv.width = w; cv.height = h; }
-  const want = vw < 700 && portrait ? 't' : 'w'; if (want !== set) { set = want; scenes.forEach(drop); }
+  const dpr = Math.min(devicePixelRatio || 1, 2, Math.max(1, Math.sqrt(8.3e6 / (vw * vh)))), w = Math.round(vw * dpr), h = Math.round(vh * dpr);
+  if (cv.width !== w || cv.height !== h) { cv.width = w; cv.height = h; } cx.imageSmoothingEnabled = true; cx.imageSmoothingQuality = 'high'; grain(dpr);
+  /* three sizes: t phones, w small windows and slow lines, x large windows (full size of the clips) */
+  const want = vw < 700 && portrait ? 't' : slow || modest || low || vw * dpr < 1100 ? 'w' : 'x'; if (want !== set && !(set === 'x' && want === 'w')) { hold(); set = want; scenes.forEach(drop); now = -1; }
   if (!first && oldW !== vw) { scrollTo(0, keep * total); ys = scrollY; }
   dirty = true; wake();
+}
+
+/* fine film grain, made here, one grain = one pixel of the screen. The clips have theirs taken out: it is lighter to send, and grain that is not stretched looks sharp. It moves (css). */
+let grained = 0;
+function grain(dpr) {
+  if (grained === dpr) return; grained = dpr; const n = 256, g = document.createElement('canvas'); g.width = g.height = n; const q = g.getContext('2d'), d = q.createImageData(n, n), a = d.data;
+  for (let i = 0; i < a.length; i += 4) { const z = (Math.random() + Math.random() + Math.random() - 1.5) / 1.5, v = z > 0 ? 255 : 0; a[i] = a[i + 1] = a[i + 2] = v; a[i + 3] = Math.abs(z) * (z > 0 ? 26 : 44); }
+  q.putImageData(d, 0, 0); const b = document.querySelector('#grain b').style; b.backgroundImage = `url(${g.toDataURL()})`; b.backgroundSize = n / dpr + 'px';
 }
 
 /* ---------- loading: the scene in view first, neighbours next, far ones are given back ---------- */
@@ -41,7 +50,7 @@ function drop(s) { s.ctl?.abort(); s.ctl = null; s.done = s.wait = false; for (l
 async function load(s) {
   const [name, sizes] = s[set], my = s.ctl = new AbortController(), most = Math.ceil(s.n / step());
   try {
-    const r = await fetch('frames/' + name, { signal: my.signal, headers: most < s.n ? { Range: `bytes=0-${sizes.slice(0, most).reduce((a, b) => a + b) - 1}` } : {} }); if (!r.ok) throw Error(r.status);
+    const r = await fetch('frames-73f97a43/' + name, { signal: my.signal, headers: most < s.n ? { Range: `bytes=0-${sizes.slice(0, most).reduce((a, b) => a + b) - 1}` } : {} }); if (!r.ok) throw Error(r.status);
     const rd = r.body.getReader(); let have = [], len = 0, k = 0;
     while (k < most) {
       const { done, value } = await rd.read(); if (done) break;
@@ -55,16 +64,16 @@ async function load(s) {
 }
 let now = -1, dir = 1;
 function plan() {
-  const c = owner[Math.round(clamp(pos, 0, N - 1))], list = [c]; if (moved) list.push(c + dir, c - dir, c + 2 * dir);
+  const c = owner[Math.round(clamp(pos, 0, N - 1))], list = [c]; if (moved) list.push(c + dir, c - dir, c + 2 * dir); else if (scenes[c].done && !slow && !modest) list.push(c + 1);
   for (const s of scenes) if (Math.abs(s.i - c) > 3 && (s.ctl || s.done || s.wait)) drop(s);
   let open = scenes.filter(s => s.ctl).length;
   for (const i of list) { const s = scenes[i]; if (!s || s.done || s.wait || s.ctl) continue; if (open >= 2 && i !== c) break; open++; load(s); }
 }
 
 /* ---------- decoding: only the pictures round the present one stay unpacked ---------- */
-const AHEAD = () => set === 't' ? 26 : 18, BACK = () => set === 't' ? 14 : 9;
+const AHEAD = () => set === 't' ? 26 : set === 'x' ? 12 : 18, BACK = () => set === 't' ? 14 : set === 'x' ? 6 : 9, FAR = () => set === 'x' ? 32 : 60;
 function near(g) { const d = (g - pos) * dir; return d >= 0 ? d <= AHEAD() : -d <= BACK(); }
-const rough = g => { const s = scenes[owner[g]]; return (g - s.at) % 8 === 0 && Math.abs(g - pos) < 60; };
+const rough = g => { const s = scenes[owner[g]]; return (g - s.at) % 8 === 0 && Math.abs(g - pos) < FAR(); };
 function decode() {
   for (const [g, m] of maps) if (!near(g) && !rough(g)) { m.close(); maps.delete(g); }
   while (busy.size < 3) {
@@ -85,11 +94,12 @@ function focus(f) {
 }
 let got = 1, cut = 0, liveBox = document.getElementById('live3d'), words = 0, old = null, oldA = 0, shown = -1;
 /* the picture is drawn a little larger than the screen, so it can move against the words and the dust */
-const LARGE = () => set === 't' ? 1.05 : 1.08; let rect = null;
+const LARGE = 1.045; let rect = null;
 function put(g, x, alpha) {
-  const m = maps.get(g), W = cv.width, T = cv.height, h = portrait ? T * mix(1, set === 't' ? .69 : .72, words) : T, k = Math.max(W / m.width, h / m.height) * LARGE(), w = m.width * k, t = m.height * k;
-  const l0 = clamp(set === 't' ? (W - w) / 2 : W / 2 - x * w, W - w, 0), t0 = (h - t) * .45, left = clamp(l0 - px * W * .022, W - w, 0) + aside * W, top = clamp(t0 - py * T * .016, h - t, 0);
-  cx.globalAlpha = alpha; cx.drawImage(m, left, top, w, t); cx.globalAlpha = 1; rect = [l0 + aside * W, t0, w, t]; return h;
+  const m = maps.get(g), W = cv.width, T = cv.height, h = portrait ? T * mix(1, set === 't' ? .69 : .72, words) : T, k = Math.max(W / m.width, h / m.height) * LARGE, w = m.width * k, t = m.height * k;
+  /* it always covers the whole window: it steps aside for the words and follows the hand only as far as it reaches */
+  const l0 = clamp(set === 't' ? (W - w) / 2 : W / 2 - x * w + aside * W, W - w, 0), t0 = (h - t) * .45, left = clamp(l0 - px * W * .022, W - w, 0), top = clamp(t0 - py * T * .016, h - t, 0);
+  cx.globalAlpha = alpha; cx.drawImage(m, left, top, w, t); cx.globalAlpha = 1; rect = [l0, t0, w, t]; return h;
 }
 /* where the whole film picture lies on the screen, for the live models */
 function filmRect(f) {
@@ -98,8 +108,8 @@ function filmRect(f) {
 }
 function draw() {
   const f = clamp(pos, 0, N - 1), a = Math.floor(f), g = pick(a); if (g < 0) return false;
-  const b = Math.min(a + 1, N - 1), x = focus(f); if (portrait && words > 0 || aside) { cx.fillStyle = NIGHT; cx.fillRect(0, 0, cv.width, cv.height); }
-  let h = put(g, x, 1); const t = ease((f - a - .22) / .56);
+  const b = Math.min(a + 1, N - 1), x = focus(f); if (portrait && words > 0) { cx.fillStyle = NIGHT; cx.fillRect(0, 0, cv.width, cv.height); }
+  let h = put(g, x, 1); const t = ease((f - a - .28) / .44);
   if (t > .01 && maps.has(b)) { if (g === a || t > .5) h = put(b, x, g === a ? t : 1); }
   if (portrait && words > 0) { const q = cx.createLinearGradient(0, h - cv.height * .2, 0, h + 1), A = Math.min(1, words * 2.5); q.addColorStop(0, '#04030600'); q.addColorStop(.55, `rgba(4,3,6,${.62 * A})`); q.addColorStop(1, `rgba(4,3,6,${A})`); cx.fillStyle = q; cx.fillRect(0, h - cv.height * .2, cv.width, cv.height * .2 + 2); cx.fillStyle = NIGHT; cx.fillRect(0, h, cv.width, cv.height - h); }
   if (portrait) { const c = words > .01 ? (h / cv.height * 100).toFixed(1) : 130; if (c !== cut) liveBox.style.setProperty('--cut', (cut = c) + '%'); }
@@ -172,23 +182,27 @@ function rest(dt, t, moving) {
 hint.addEventListener('click', () => { const h = holds.find(q => q.name === hint.dataset.at); if (h && grab?.state()?.name !== h.name) need(h); });
 
 /* ---------- the clock: runs only while something moves ---------- */
-let pos = 0, ys = scrollY, vel = 0, snap = 0, dirty = true, on = false, last = 0, still = 0, lastY = -1;
+let pos = 0, ys = scrollY, vel = 0, off = 0, offv = 0, dirty = true, on = false, last = 0, still = 0, lastY = -1;
 const WEIGHT = 9.5, HAND = 5;                                                           // critically damped followers: film settles in half a second, the hand's sway in one
 const follow = (x, v, goal, w, dt) => { const d = x - goal, e = Math.exp(-w * dt), q = (v + w * d) * dt; return [goal + (d + q) * e, (v - w * q) * e]; };
 function aim(y) { y = clamp(y, 0, total); let s = scenes[0]; for (const q of scenes) if (y >= q.y) s = q; return Math.min(s.at + clamp(inside(s, y)) * s.n, N - 1); }
+/* where the film may stand still: one whole picture, never a blend, and never the smeared pictures of a passage */
+function clean(f) { const g = Math.round(f), s = scenes[owner[g]], lo = s.at + s.calm[0], hi = s.at + s.calm[1]; if (g >= lo && g <= hi) return g; if (g > hi) { const n = scenes[s.i + 1]; return n && n.at + n.calm[0] - g < g - hi ? n.at + n.calm[0] : hi; } const p = scenes[s.i - 1]; return p && g - p.at - p.calm[1] < lo - g ? p.at + p.calm[1] : lo; }
 function wake() { if (!on) { on = true; last = performance.now(); requestAnimationFrame(tick); } }
 function tick(t) {
   const dt = clamp((t - last) / 1000, .001, .05); last = t; const y = clamp(scrollY, 0, total), moving = y !== lastY; still = moving ? 0 : still + dt; lastY = y;
   if (Math.abs(y - ys) > 5 * H) leap(y);
   [ys, vel] = follow(ys, vel, y, WEIGHT, dt); const settled = Math.abs(ys - y) < .4 && Math.abs(vel) < 4; if (settled) { ys = y; vel = 0; }
   [px, pvx] = follow(px, pvx, clamp(tx + dragX, -1, 1), HAND, dt); [py, pvy] = follow(py, pvy, ty, HAND, dt); const swaying = Math.abs(px - clamp(tx + dragX, -1, 1)) + Math.abs(py - ty) > .002 || Math.abs(pvx) + Math.abs(pvy) > .004;
-  snap = clamp(snap + (settled ? dt : -dt) * 4); const f = aim(ys); pos = mix(f, Math.round(f), ease(snap)); if (Math.abs(vel) > 8) dir = vel > 0 ? 1 : -1;   // at rest: one clean picture, no blend
+  const f = aim(ys), want = settled ? clean(f) - f : 0; [off, offv] = follow(off, offv, want, settled ? 7 : 5, dt); const stands = settled && Math.abs(off - want) < .012 && Math.abs(offv) < .05; if (stands) { off = want; offv = 0; }
+  pos = stands ? clean(f) : clamp(f + off, 0, N - 1); if (Math.abs(vel) > 8) dir = vel > 0 ? 1 : -1;
   words = texts(ys); values(clamp(pos, 0, N - 1)); const c = Math.round(pos); if (c !== now) { now = c; plan(); decode(); }
   const ok = draw(); got = clamp(got + (ok ? dt * 3 : -dt * 6)); if (ok && old) { oldA -= dt / .5; if (oldA <= 0) old = null; } drift(); const live = rect && rest(dt, t, moving || !settled);
-  dirty = false; if (moving || !settled || snap < 1 || swaying || old || live || got < 1 && ok || !ok && got > 0) requestAnimationFrame(tick); else on = false;
+  dirty = false; if (moving || !stands || swaying || old || live || got < 1 && ok || !ok && got > 0) requestAnimationFrame(tick); else on = false;
 }
 /* a far jump (tab, address): the present picture melts into the new place */
-function leap(y) { if (shown >= 0) { old ||= document.createElement('canvas'); if (!(oldA > 0) || !old.width) { old.width = cv.width >> 1; old.height = cv.height >> 1; old.getContext('2d').drawImage(cv, 0, 0, old.width, old.height); } oldA = 1; } ys = y; vel = 0; pos = aim(y); const c = owner[Math.round(pos)]; for (const s of scenes) if (s.ctl && Math.abs(s.i - c) > 2) drop(s); }
+function hold() { if (shown < 0) return; old ||= document.createElement('canvas'); if (!(oldA > 0) || !old.width) { old.width = cv.width >> 1; old.height = cv.height >> 1; old.getContext('2d').drawImage(cv, 0, 0, old.width, old.height); } oldA = 1; }
+function leap(y) { hold(); ys = y; vel = off = offv = 0; pos = aim(y); const c = owner[Math.round(pos)]; for (const s of scenes) if (s.ctl && Math.abs(s.i - c) > 2) drop(s); }
 function go(c, tell) { moved = true; const y = Math.round(c.go); if (Math.abs(y - ys) > 1.6 * H) leap(y); scrollTo(0, y); if (tell) history.replaceState(null, '', '#' + c.el.id); wake(); }
 
 addEventListener('scroll', () => { if (!moved && scrollY > 2) { moved = true; plan(); } wake(); }, { passive: true });
@@ -198,10 +212,7 @@ document.addEventListener('click', e => { const a = e.target.closest('a[href^="#
 document.addEventListener('focusin', e => { const c = chapters.find(c => c.say.contains(e.target)); if (c && strength(c, scrollY) < .5) go(c); });
 addEventListener('hashchange', () => { const c = chapters.find(c => '#' + c.el.id === location.hash); if (c) go(c); });
 
-/* film grain, made here: hides the size of the pictures and the steps in dark skies */
-{ const g = document.createElement('canvas'); g.width = g.height = 180; const q = g.getContext('2d'), d = q.createImageData(180, 180); for (let i = 0; i < d.data.length; i += 4) { d.data[i] = d.data[i + 1] = d.data[i + 2] = Math.random() * 255; d.data[i + 3] = 255; } q.putImageData(d, 0, 0); document.getElementById('grain').style.backgroundImage = `url(${g.toDataURL()})`; }
-
 layout(); const start = chapters.find(c => '#' + c.el.id === location.hash); if (start) requestAnimationFrame(() => go(start)); plan();
 document.fonts?.ready.then(wake);
-window.story = { show3d: async (name, camera) => { grab ||= await import('./grab.js'); return grab.show3d(name, camera); }, provide: async (name, make) => { grab ||= await import('./grab.js'); grab.provide(name, make); }, state: () => ({ pos, set, slow, shown, ys, px, live: grab?.state() || null, unpacked: maps.size, packed: blobs.filter(Boolean).length, bytes: blobs.reduce((a, b) => a + (b ? b.size : 0), 0), open: scenes.filter(s => s.ctl || s.done).map(s => s.id), resting: !on }), places: () => ({ H, total, scenes: scenes.map(s => [s.id, s.y, s.run, s.rest]), chapters: chapters.map(c => [c.el.id, c.t0, c.t1, c.go]) }) };
+window.story = { show3d: async (name, camera) => { grab ||= await import('./grab.js'); return grab.show3d(name, camera); }, provide: async (name, make) => { grab ||= await import('./grab.js'); grab.provide(name, make); }, state: () => ({ pos, set, px_: cv.width + 'x' + cv.height, pic: maps.get(shown)?.width, rect, slow, shown, ys, px, live: grab?.state() || null, unpacked: maps.size, packed: blobs.filter(Boolean).length, bytes: blobs.reduce((a, b) => a + (b ? b.size : 0), 0), open: scenes.filter(s => s.ctl || s.done).map(s => s.id), resting: !on }), places: () => ({ H, total, scenes: scenes.map(s => [s.id, s.y, s.run, s.rest]), chapters: chapters.map(c => [c.el.id, c.t0, c.t1, c.go]) }) };
 })();

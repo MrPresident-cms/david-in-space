@@ -1,0 +1,13 @@
+// David: baked colours in two pictures, cloth, skin, hair, metal and the clear bubble.
+import { THREE, TEX, texture } from './mats.js';
+const K = { skin: [.46, 0], hair: [.46, 0], cloth: [.78, 0], dmetal: [.28, 1], dblack: [.42, 0], dlens: [.06, .7] };
+export async function addFigure(root, list, register) {
+  const tex = {}; await Promise.all([...new Set(list.map(p => p.tex).filter(Boolean))].map(async n => { tex[n] = await texture(TEX + n + '.webp', true); })); for (const p of list) {
+    let m; if (p.mat === 'bubble') m = new THREE.ShaderMaterial({ transparent: true, depthWrite: false, side: THREE.DoubleSide, vertexShader: 'varying vec3 n,v,w;void main(){vec4 q=modelViewMatrix*vec4(position,1.);v=-q.xyz;n=normalMatrix*normal;w=mat3(modelMatrix)*normal;gl_Position=projectionMatrix*q;}', fragmentShader: 'varying vec3 n,v,w;void main(){vec3 N=normalize(n),V=normalize(v);float f=1.-abs(dot(N,V));vec3 q=normalize(w);float a=.012+pow(f,3.6)*.42;vec3 c=vec3(.80,.88,1.)*.8;float win=smoothstep(.90,.97,dot(q,normalize(vec3(-.62,-.62,.45))))+.6*smoothstep(.94,.98,dot(q,normalize(vec3(.75,-.45,.35))));c+=win;a+=win*.30;gl_FragColor=vec4(c,min(a,.8));\n#include <tonemapping_fragment>\n#include <colorspace_fragment>\n}' });
+    else { const t = tex[p.tex]; t.anisotropy = 4; const k = K[p.mat] || K.cloth; m = new THREE.MeshStandardMaterial({ map: t, color: p.mat === 'cloth' ? 0xc4c4c4 : 0xffffff, roughness: k[0], metalness: k[1], side: THREE.DoubleSide }); m.shadowSide = THREE.BackSide; if (p.mat === 'skin') { m.emissive.setRGB(.05, .014, .008); }
+      m.onBeforeCompile = s => { s.vertexShader = s.vertexShader.replace('#include <common>', '#include <common>\nattribute vec4 shade;varying float vAO;').replace('#include <begin_vertex>', '#include <begin_vertex>\nvAO=shade.w;'); s.fragmentShader = s.fragmentShader.replace('#include <common>', '#include <common>\nvarying float vAO;').replace('#include <aomap_fragment>', 'reflectedLight.indirectDiffuse*=vAO;reflectedLight.indirectSpecular*=vAO*vAO;reflectedLight.directDiffuse*=mix(.72,1.,vAO);'); }; m.customProgramCacheKey = () => 'figure'; }
+    const o = new THREE.Mesh(p.geometry, m); o.position.set(...p.pos); o.scale.setScalar(p.scale); o.castShadow = p.mat !== 'bubble'; o.receiveShadow = p.mat !== 'bubble'; if (p.mat === 'bubble') o.renderOrder = 5; o.frustumCulled = false; root.add(o);
+    register(o, 'david', id => new THREE.ShaderMaterial({ side: THREE.DoubleSide, uniforms: { uId: { value: id }, uFar: figFar }, vertexShader: 'varying float vZ;void main(){vec4 q=modelViewMatrix*vec4(position,1.);vZ=-q.z;gl_Position=projectionMatrix*q;}', fragmentShader: figF }));
+  }
+}
+import { PICK, PICKF } from './mats.js'; const figFar = PICK.far, figF = PICKF;
