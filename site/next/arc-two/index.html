@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta name="robots" content="noindex">
+<meta charset="utf-8">
+<title>Arc Two: The Weave</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="A Dyson sphere, but better. Ten thousand rings of solar wheels round the Sun that never touch each other, explained step by step in 3D: the old idea, the one rule, the sunflower, the wheel, and what can go wrong.">
+<meta name="theme-color" content="#000000">
+<link rel="icon" href="img/icon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/saira-semi-condensed-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/hanken-grotesk-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/style.css">
+<link rel="modulepreload" href="js/main.js"><link rel="modulepreload" href="vendor/three.module.min.js"><link rel="modulepreload" href="vendor/three.core.min.js">
+<link rel="modulepreload" href="js/loops.js"><link rel="modulepreload" href="js/model.js"><link rel="modulepreload" href="js/camera.js"><link rel="modulepreload" href="js/sky.js"><link rel="modulepreload" href="js/stars.js"><link rel="modulepreload" href="js/post.js">
+<link rel="modulepreload" href="js/sun.js"><link rel="modulepreload" href="js/sun-data.js"><link rel="modulepreload" href="js/sun-field.js"><link rel="modulepreload" href="js/sun-bake.js"><link rel="modulepreload" href="js/sun-shader.js"><link rel="modulepreload" href="js/sun-plasma.js">
+<link rel="modulepreload" href="js/rings.js"><link rel="modulepreload" href="js/marks.js"><link rel="modulepreload" href="js/orbits.js"><link rel="modulepreload" href="js/scenes.js"><link rel="modulepreload" href="js/format.js"><link rel="modulepreload" href="js/dragbar.js">
+</head>
+<body class="booting loading">
+<div id="boot" aria-hidden="true"><canvas id="bootSky"></canvas></div>
+<div id="loader" role="progressbar" aria-label="Loading Arc Two" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><div>
+  <p class="lh">Arc Two: The Weave</p>
+  <p class="lsub">A Dyson sphere, but better</p>
+  <p class="lnow"><b class="lnum">0%</b><span class="lwhat">Getting the files</span></p>
+  <div class="lbar" aria-hidden="true"></div>
+  <p class="lfact" aria-live="off"></p>
+</div></div>
+<script src="js/boot.js"></script>
+<script src="js/loader.js"></script>
+<canvas id="view" tabindex="0" aria-label="Three-dimensional view. Drag to turn, scroll or pinch to come closer."></canvas>
+<div id="labels" aria-hidden="true"></div>
+<header>
+  <a id="home" href="../#arc-two" aria-label="Back to all projects"><svg width="24" height="14" viewBox="0 0 24 14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.6" d="M24 7H2M8 1L2 7l6 6"/></svg></a>
+  <h1><b>Arc Two: The Weave</b><span>A Dyson sphere, but better</span></h1>
+  <p id="hud" aria-live="off"></p>
+  <button id="openFind" type="button" aria-label="Search" title="Search (press /)"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" d="M10.5 4a6.500 6.500 0 1 0 0 13 6.500 6.500 0 0 0 0-13zM15.500 15.500 21 21"/></svg><span class="lg">Search</span></button>
+  <a id="openStory" class="btn" href="story/"><span class="lg">Simple version</span><span class="sm">Simple</span></a>
+  <button id="openAsk" type="button"><span class="lg">Big questions</span><span class="sm">Questions</span></button>
+  <a id="openPlan" class="btn" href="/"><span class="lg">Research file</span><span class="sm">Research</span></a>
+</header>
+<section id="card" aria-live="polite" aria-labelledby="title">
+  <button id="fold" type="button" aria-expanded="true" aria-controls="cardBody">Hide panel</button>
+  <h2 id="title">The Sun</h2>
+  <div id="cardBody"><p id="real"></p><p id="text"></p><div id="controls"></div><div id="more"></div><dl id="facts"></dl><p id="note"></p><div id="next" class="seg"></div></div>
+</section>
+<nav id="rail" aria-label="Places"></nav>
+<div id="plan" hidden></div>
+<p id="fail" role="alert" hidden></p>
+<noscript><p id="nojs">This page draws in 3D and needs JavaScript. <a href="story/">Read the simple version</a> or <a href="/">the research file</a>.</p></noscript>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>

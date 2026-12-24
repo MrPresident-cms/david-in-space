@@ -1,0 +1,174 @@
+// David in Space, the hub: five things, one scene, one renderer. The places come from hub.css; without WebGL the pictures move instead.
+const Q = new URLSearchParams(location.search), STILL = Q.has('still'), root = document.documentElement, body = document.body, DIS = window.DIS;
+const calm = matchMedia('(prefers-reduced-motion:reduce)'), canvas = document.getElementById('space');
+const DIST = 10, GAIN = .72, T = Math.tan(14 * Math.PI / 180), FLY = 1.6, clamp = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x)), mix = (a, b, x) => a + (b - a) * x;
+const ease = x => x < .5 ? 8 * x ** 4 : 1 - (-2 * x + 2) ** 4 / 2, soft = x => x * x * (3 - 2 * x);
+const things = [...document.querySelectorAll('#row li')].map((li, i) => ({ i, li, a: li.firstElementChild, img: li.querySelector('img'), label: li.querySelector('.label'), name: li.dataset.name, file: li.dataset.module, open: li.firstElementChild.hasAttribute('href'), hover: 0, dim: 0, z: .8 - i * .5 }));
+let W = 1, H = 1, on = -1, time = 12, fly = null, e = 0, gone = false, mx = 0, my = 0, sx = 0, sy = 0, seen = false, stage = null;
+
+/* ---- places: everything is thought in window pixels, then turned into the world ---- */
+function measure() {
+  W = innerWidth; H = innerHeight;
+  for (const o of things) { const b = o.li.getBoundingClientRect(); o.r0 = b.width / 2; o.x0 = b.left + o.r0; o.y0 = b.top + o.r0; o.lx = b.left + o.label.offsetLeft + o.label.offsetWidth; o.ly = b.top + o.label.offsetTop + o.label.offsetHeight; }
+  const a = things[0], b = things[4], l = Math.hypot(b.x0 - a.x0, b.y0 - a.y0) || 1; measure.dir = [(b.x0 - a.x0) / l, (b.y0 - a.y0) / l];
+  stage?.size();
+}
+const cam = { x: 0, y: 0, z: DIST };
+function pose(dt) {
+  const still = calm.matches, k = still ? 1 : 1 - Math.exp(-dt * 6.5), target = fly ? fly.i : on, any = target >= 0 && !(fly && fly.back);
+  sx += ((seen && !still ? mx : 0) - sx) * (still ? 1 : 1 - Math.exp(-dt * 2.6)); sy += ((seen && !still ? my : 0) - sy) * (still ? 1 : 1 - Math.exp(-dt * 2.6));
+  for (const o of things) { const h = any && o.i === target ? 1 : 0; o.hover += (h - o.hover) * k; o.dim += ((any && !h ? 1 : 0) - o.dim) * k; }
+  const f = fly && things[fly.i], g = soft(e);
+  for (const o of things) {
+    let x = o.x0, y = o.y0, r = o.r0;
+    if (!still) { y += Math.sin(time * .55 + o.i * 1.9) * 2.2; r *= 1 + .007 * Math.sin(time * .8 + o.i * 2.4) + (o.open ? .13 : .06) * o.hover; }
+    for (const p of things) if (p !== o && !still) { const s = Math.sign(o.i - p.i), q = p.hover * p.r0 * (p.open ? .2 : .1) * .4 ** (Math.abs(o.i - p.i) - 1); x += measure.dir[0] * s * q; y += measure.dir[1] * s * q; }
+    if (f && o !== f) { const s = Math.sign(o.i - f.i), q = g * g * Math.max(W, H) * .42; x += measure.dir[0] * s * q; y += measure.dir[1] * s * q; }
+    const d = DIST - o.z, u = d * T / (H / 2); o.X = (x - W / 2) * u; o.Y = -(y - H / 2) * u; o.Z = o.z; o.R = r * u; o.x = x; o.y = y;
+  }
+  cam.x = sx * .2; cam.y = -sy * .13; cam.z = DIST;
+  if (f) {                                                             // one straight flight: the distance shrinks evenly, the thing glides to its place on the next page
+    const n = DIS.place(f.name, W, H), d0 = DIST - f.Z, d1 = f.R * (H / 2) / (T * n.r), d = d0 * (d1 / d0) ** e, u = d * T / (H / 2);
+    const X = f.X - (mix(f.x, n.x, e) - W / 2) * u, Y = f.Y + (mix(f.y, n.y, e) - H / 2) * u; cam.x = X + cam.x * (1 - e); cam.y = Y + cam.y * (1 - e); cam.z = f.Z + d;
+  }
+  for (const o of things) {
+    const u = (cam.z - o.Z) * T / (H / 2); o.px = W / 2 + (o.X - cam.x) / u; o.py = H / 2 - (o.Y - cam.y) / u; o.pr = o.R / u;
+    if (e < .4) {                                                      // the name goes with its thing, but never over the edge of the window
+      const lx = Math.min(o.px - o.x0, W - 10 - o.lx), ly = Math.min(o.py - o.y0 + (o.pr - o.r0) * (W < 600 && H > W ? 0 : .8), H - 8 - o.ly); o.label.style.transform = `translate(${lx.toFixed(2)}px,${ly.toFixed(2)}px)`;
+    }
+    if (!o.mod) { o.img.style.transform = `translate(${(o.px - o.x0).toFixed(2)}px,${(o.py - o.y0).toFixed(2)}px) scale(${(o.pr / o.r0).toFixed(4)})`; o.img.style.opacity = 1 - .5 * o.dim; }
+  }
+}
+
+/* ---- choosing ---- */
+const rest = things.findIndex(o => o.li.classList.contains('main'));
+function mark() { const m = on < 0 ? rest : on; things.forEach(o => o.li.classList.toggle('on', o.i === m)); }
+function choose(i) { if (fly || on === i) return; on = i; mark(); wake(); if (i >= 0 && things[i].open) fetchPage(things[i]); }
+const asked = new Set();
+function fetchPage(o) { if (asked.has(o.name) || navigator.connection?.saveData) return; asked.add(o.name); const l = document.createElement('link'); l.rel = 'prefetch'; l.href = o.a.href; document.head.append(l); }
+let touchTimer;
+for (const o of things) {
+  o.a.addEventListener('pointerenter', ev => { if (ev.pointerType === 'mouse') choose(o.i); });
+  o.a.addEventListener('pointerleave', ev => { if (ev.pointerType === 'mouse') choose(things.findIndex(q => q.a === document.activeElement && q.a.matches(':focus-visible'))); });
+  o.a.addEventListener('focus', () => { if (o.a.matches(':focus-visible')) choose(o.i); });
+  o.a.addEventListener('blur', () => { if (on === o.i) choose(-1); });
+  o.a.addEventListener('click', ev => {
+    if (!o.open) { ev.preventDefault(); choose(o.i); clearTimeout(touchTimer); if (!o.a.matches(':hover')) touchTimer = setTimeout(() => choose(-1), 1800); return; }
+    if (ev.metaKey || ev.ctrlKey || ev.shiftKey || ev.altKey || ev.button) return;
+    if (fly && !fly.back) return;                                      // second click: go at once
+    ev.preventDefault(); ev.stopPropagation(); enter(o);
+  });
+}
+document.getElementById('row').addEventListener('keydown', ev => {
+  const i = things.findIndex(o => o.a === document.activeElement), s = { ArrowRight: 1, ArrowUp: 1, ArrowLeft: -1, ArrowDown: -1 }[ev.key]; if (i < 0 || !s) return;
+  ev.preventDefault(); things[clamp(i + s, 0, 4)].a.focus();
+});
+addEventListener('pointermove', ev => { if (ev.pointerType !== 'mouse') return; seen = true; mx = ev.clientX / W * 2 - 1; my = ev.clientY / H * 2 - 1; mouse[0] = ev.clientX; mouse[1] = ev.clientY; if (on < 0 && !fly) { const a = ev.target.closest?.('#row a'); if (a) choose(things.findIndex(o => o.a === a)); } }, { passive: true });
+root.addEventListener('pointerleave', () => { seen = false; });
+const mouse = [0, 0];
+
+/* ---- the flight ---- */
+function enter(o) {
+  if (fly?.back) finishBack();
+  on = o.i; mark(); fetchPage(o); if (calm.matches) return leave(o);
+  fly = { i: o.i, t: 0, back: false }; root.classList.add('flying'); wake();
+}
+function leave(o) {
+  if (gone) return; gone = true; let pic = null;
+  try { if (stage && !calm.matches && fly) { e = 1; pose(0); pic = stage.picture(); } } catch {}
+  DIS.keep(o.name, pic, time); history.replaceState(null, '', '#' + o.name); location.href = o.a.href;
+}
+function back(name) { const i = things.findIndex(o => o.name === name && o.open); if (i < 0) return; fly = { i, t: 0, back: true, wait: true }; e = 1; on = -1; mark(); }
+function takeOff() { if (!fly?.wait) return; fly.wait = false; DIS.ready(); wake(); setTimeout(() => { root.classList.remove('flying'); delete root.dataset.near; }, STILL ? 0 : 850); }
+function finishBack() { const i = fly?.i ?? rest; fly = null; e = 0; root.classList.remove('flying'); delete root.dataset.near; history.replaceState(null, '', location.pathname + location.search); if (document.activeElement === body) things[i].a.focus({ focusVisible: false, preventScroll: true }); }
+function advance(dt) {
+  if (!fly || fly.wait || gone) return; fly.t = Math.min(1, fly.t + dt / FLY); e = fly.back ? 1 - ease(fly.t) : ease(fly.t);
+  if (fly.t >= 1) fly.back ? finishBack() : leave(things[fly.i]);
+}
+const skip = () => { if (fly && !fly.wait) { fly.t = 1; if (fly.back) finishBack(); else leave(things[fly.i]); } };
+addEventListener('keydown', ev => { if (ev.key === 'Escape' || (fly && (ev.key === 'Enter' || ev.key === ' '))) { if (fly) ev.preventDefault(); skip(); } });
+addEventListener('click', skip);
+addEventListener('pageshow', ev => { if (!ev.persisted) return; gone = false; if (calm.matches) { finishBack(); on = -1; mark(); return; } const n = location.hash.slice(1); if (n) { root.classList.add('flying'); back(n); requestAnimationFrame(takeOff); } });
+
+/* ---- the clock ---- */
+let raf = 0, last = 0, slow = 0, count = 0;
+function tick(now) {
+  raf = 0; const gap = (now - last) / 1000 || .016, dt = Math.min(.05, gap); last = now;
+  if (gap < .5) stage?.pace(gap);
+  if (!calm.matches) time += dt; advance(dt); pose(dt); stage?.draw(dt);
+  if (!document.hidden && !gone && (!calm.matches || fly || count-- > 0)) raf = requestAnimationFrame(tick);
+}
+function wake() { count = 3; if (!raf && !STILL) { last = performance.now(); raf = requestAnimationFrame(tick); } }
+document.addEventListener('visibilitychange', () => { if (document.hidden) { cancelAnimationFrame(raf); raf = 0; } else wake(); });
+let sizeTimer; addEventListener('resize', () => { clearTimeout(sizeTimer); sizeTimer = setTimeout(() => { measure(); wake(); }, 60); });
+calm.addEventListener('change', wake);
+
+measure(); mark();
+if (root.dataset.near) { root.classList.add('flying'); time = DIS.kept(root.dataset.near)?.t || 0; back(root.dataset.near); }
+else if (DIS.names.includes(location.hash.slice(1))) finishBack();
+pose(0); wake(); document.fonts?.ready.then(measure);
+
+/* ---- 3D ---- */
+async function build() {
+  const THREE = await import('three'), { createPost } = await import('./js/post.js'), { STARS } = await import('./js/stars.js');
+  const renderer = new THREE.WebGLRenderer({ canvas, antialias: false, powerPreference: 'high-performance', stencil: false });
+  const gl = renderer.getContext(), info = gl.getExtension('WEBGL_debug_renderer_info'), chip = info ? gl.getParameter(info.UNMASKED_RENDERER_WEBGL) : '';
+  if (!STILL && !Q.has('force') && /swiftshader|llvmpipe|software|basic render/i.test(chip)) { renderer.dispose(); throw Error('no graphics chip'); }
+  renderer.toneMapping = THREE.NoToneMapping; renderer.outputColorSpace = THREE.LinearSRGBColorSpace; renderer.debug.checkShaderErrors = STILL;
+  const small = Math.min(innerWidth, innerHeight) < 600 || matchMedia('(pointer:coarse)').matches, quality = Q.has('q') ? +Q.get('q') : small ? 0 : (navigator.hardwareConcurrency || 4) >= 8 ? 2 : 1;
+  const scene = new THREE.Scene(), camera = new THREE.PerspectiveCamera(28, 1, .05, 400), post = createPost(renderer), far = new THREE.Group(); scene.add(far);
+  const load = async (u, srgb) => { const t = await new THREE.TextureLoader().loadAsync(u); t.colorSpace = srgb ? THREE.SRGBColorSpace : THREE.NoColorSpace; return t; };
+  const [band, sky] = await Promise.all([load('img/band.jpg', true), load(quality ? 'img/sky.jpg' : 'img/sky_phone.jpg', true)]);
+  sky.wrapS = THREE.RepeatWrapping; sky.anisotropy = 4;
+  // the Milky Way: a flat plate far away, exactly in the direction in which the lensing things look it up
+  const plate = new THREE.Mesh(new THREE.PlaneGeometry(2 * .62 * 200, 2 * .40 * 200), new THREE.ShaderMaterial({ depthWrite: false, depthTest: false, uniforms: { t: { value: band }, k: { value: 1 } },
+    vertexShader: 'varying vec2 u;void main(){u=uv;gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.);}', fragmentShader: 'varying vec2 u;uniform sampler2D t;uniform float k;void main(){vec3 c=texture2D(t,u).rgb;vec2 q=smoothstep(vec2(0.),vec2(.08),min(u,1.-u));gl_FragColor=vec4(c*k*q.x*q.y,1.);}' }));
+  plate.position.z = -200; plate.renderOrder = -20; plate.frustumCulled = false; far.add(plate);
+  const n = STARS.length / 5, sp = new Float32Array(n * 3), sc = new Float32Array(n * 4);
+  for (let i = 0; i < n; i++) { const [x, y, z, m, bv] = STARS.slice(i * 5, i * 5 + 5), l = 150 / Math.hypot(x, y, z); sp.set([x * l, y * l, z * l], i * 3); const c = Math.max(-.3, Math.min(1.9, bv)); sc.set([clamp(.78 + .34 * c, 0, 1.1), clamp(1 - .13 * Math.abs(c - .45), 0, 1), clamp(1.16 - .42 * c, .3, 1.25), 10 ** (-.4 * (m - 3))], i * 4); }
+  const sg = new THREE.BufferGeometry(); sg.setAttribute('position', new THREE.BufferAttribute(sp, 3)); sg.setAttribute('c', new THREE.BufferAttribute(sc, 4));
+  const stars = new THREE.Points(sg, new THREE.ShaderMaterial({ transparent: true, depthWrite: false, depthTest: false, blending: THREE.AdditiveBlending, uniforms: { px: { value: 1 }, k: { value: 1 } },
+    vertexShader: 'attribute vec4 c;varying vec3 v;uniform float px;void main(){float s=2.1+1.5*pow(c.a,.33);v=c.rgb*(.16+1.5*pow(c.a,.72));gl_PointSize=s*max(px,.8);gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.);}', fragmentShader: 'varying vec3 v;uniform float k;void main(){vec2 q=gl_PointCoord*2.-1.;float d=dot(q,q);gl_FragColor=vec4(v*k*(exp(-d*4.)-.018)*step(d,1.),1.);}' }));
+  stars.renderOrder = -19; stars.frustumCulled = false; far.add(stars);
+  // dust between us and the things, so that the pointer and the flight have depth
+  const dn = quality ? 420 : 200, dp = new Float32Array(dn * 4); for (let i = 0; i < dn; i++) dp.set([Math.random(), Math.random(), Math.random(), Math.random()], i * 4);
+  const dg = new THREE.BufferGeometry(); dg.setAttribute('position', new THREE.BufferAttribute(new Float32Array(dn * 3), 3)); dg.setAttribute('q', new THREE.BufferAttribute(dp, 4));
+  const dust = new THREE.Points(dg, new THREE.ShaderMaterial({ transparent: true, depthWrite: false, blending: THREE.AdditiveBlending, uniforms: { t: { value: 0 }, px: { value: 1 }, a: { value: 1 }, s: { value: new THREE.Vector3() } },
+    vertexShader: 'attribute vec4 q;uniform float t,px;uniform vec3 s;varying float v;void main(){vec3 p=fract(q.xyz+vec3(.0016,.0009,.0004)*t*(q.w-.3))-.5;p*=s;p.z+=2.2;vec4 m=viewMatrix*vec4(p,1.);float d=-m.z;gl_Position=projectionMatrix*m;gl_PointSize=clamp((.5+q.w)*9./d,1.,9.)*px;v=(.25+q.w)*smoothstep(.2,1.6,d)*(.6+.4*sin(t*.4+q.w*40.));}', fragmentShader: 'varying float v;uniform float a;void main(){vec2 c=gl_PointCoord*2.-1.;gl_FragColor=vec4(vec3(1.,.82,.62)*.055*v*a*exp(-dot(c,c)*3.),1.);}' }));
+  dust.renderOrder = 60; dust.frustumCulled = false; scene.add(dust);
+  const veilGeo = new THREE.PlaneGeometry(2.9, 2.9), veil = () => new THREE.Mesh(veilGeo, new THREE.ShaderMaterial({ transparent: true, depthWrite: false, depthTest: false, uniforms: { a: { value: 0 } }, vertexShader: 'varying vec2 p;void main(){p=position.xy;gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.);}', fragmentShader: 'varying vec2 p;uniform float a;void main(){gl_FragColor=vec4(0.,0.,0.,a*(1.-smoothstep(.9,1.42,length(p))));}' }));
+  const light = new THREE.Vector3(-.55, .5, .67), stand = Q.has('standin') ? (await import('./standin.js')).create : null;
+  await Promise.all(things.map(async o => {
+    try { const m = stand && (!Q.get('standin') || Q.get('standin').includes(o.file)) ? await stand(o.file, { renderer, quality, sky }) : await (await import(`./objects/${o.file}.js`)).create({ renderer, quality: o.file === 'weave' ? 0 : quality, sky, skyGain: GAIN }); o.holder = new THREE.Group(); o.holder.add(m.group); o.veil = veil(); o.veil.renderOrder = 40 + o.i; o.holder.add(o.veil); scene.add(o.holder); o.ready = m; }
+    catch (err) { console.error(o.file, err); }
+  }));
+  const loose = things.filter(o => o.ready); if (!loose.length) throw Error('no things');
+  const steps = [1, .85, .7, .56, .45]; let level = Q.has('dpr') ? 0 : quality ? 0 : 1, avg = 0, n2 = 0, dead = false;
+  const S = {
+    size() { const ratio = Q.has('dpr') ? +Q.get('dpr') : Math.min(devicePixelRatio || 1, quality === 2 ? 2 : 1.6) * steps[level]; renderer.setPixelRatio(ratio); renderer.setSize(W, H, false); const w = Math.round(W * ratio), h = Math.round(H * ratio); post.size(w, h, quality ? 4 : 2, quality < 2); camera.aspect = W / H; camera.updateProjectionMatrix(); stars.material.uniforms.px.value = dust.material.uniforms.px.value = h / 900; dust.material.uniforms.s.value.set(9 * Math.max(.6, W / H), 9, 11); },
+    pace(gap) { if (dead || STILL || Q.has('force')) return; avg += gap; if (++n2 < 40) return; const f = avg / n2; avg = n2 = 0; if (fly) return; if (f > 1 / 42) { if (level < steps.length - 1) { level++; S.size(); } else if (f > 1 / 14) { dead = true; quit(); } } },
+    draw(dt) {
+      camera.position.set(cam.x, cam.y, cam.z); camera.updateMatrixWorld(); far.position.copy(camera.position);
+      const g = 1 - .45 * soft(e); plate.material.uniforms.k.value = g * GAIN; stars.material.uniforms.k.value = 1; dust.material.uniforms.t.value = time;
+      for (const o of loose) {
+        o.holder.position.set(o.X, o.Y, o.Z); o.holder.scale.setScalar(o.R); o.holder.visible = o.px + o.pr * 1.6 > 0 && o.px - o.pr * 1.6 < W && o.py + o.pr * 1.6 > 0 && o.py - o.pr * 1.6 < H;
+        o.veil.position.z = 1.05; o.veil.material.uniforms.a.value = .58 * o.dim; o.veil.visible = o.dim > .01;
+        if (o.holder.visible) o.ready.update(time, dt, { hover: o.hover, zoom: fly && fly.i === o.i ? e : 0, px: seen ? clamp((mouse[0] - o.px) / o.pr, -1, 1) : 0, py: seen ? clamp((o.py - mouse[1]) / o.pr, -1, 1) : 0, camera, light });
+      }
+      scene.updateMatrixWorld(); post.render(scene, camera, 1, (time * 60 % 97) | 0);
+    },
+    picture() { S.draw(0); const w = Math.min(1920, canvas.width), c = document.createElement('canvas'); c.width = w; c.height = Math.round(w * canvas.height / canvas.width); c.getContext('2d').drawImage(canvas, 0, 0, c.width, c.height); return c.toDataURL('image/jpeg', .86); },
+    renderer, scene, camera, post,
+  };
+  const quit = () => { stage = null; loose.forEach(o => { o.mod = null; o.li.classList.remove('has3d'); }); root.classList.remove('live'); setTimeout(() => { loose.forEach(o => o.ready.dispose()); renderer.dispose(); }, 1000); };
+  canvas.addEventListener('webglcontextlost', ev => { ev.preventDefault(); quit(); });
+  stage = S; S.size(); loose.forEach(o => { o.mod = o.ready; });
+  if (!STILL) await renderer.compileAsync(scene, camera);
+  pose(0); S.draw(0); loose.forEach(o => o.li.classList.add('has3d')); root.classList.add('live');
+  if (fly?.wait) setTimeout(takeOff, 60); wake();
+}
+const ready = (async () => {
+  if (fly?.wait) setTimeout(takeOff, 2600);
+  try { if (Q.has('posters')) throw Error('posters only'); await build(); } catch (err) { if (STILL) console.error(err.message); if (fly?.wait) takeOff(); }
+})();
+if (STILL) window.__hub = { ready, things, get stage() { return stage; }, measure, set(s) { if ('t' in s) time = s.t; if ('on' in s) { on = s.on; mark(); things.forEach(o => { o.hover = +(o.i === on); o.dim = +(on >= 0 && o.i !== on); }); } if ('mouse' in s) { seen = !!s.mouse; if (s.mouse) { [mouse[0], mouse[1]] = s.mouse; sx = mx = mouse[0] / W * 2 - 1; sy = my = mouse[1] / H * 2 - 1; } } if ('fly' in s) { fly = s.fly == null ? null : { i: s.fly, t: 0, back: !!s.back }; e = s.e || 0; if (fly) { things.forEach(o => { o.hover = +(o.i === s.fly); o.dim = +(o.i !== s.fly); }); on = s.fly; mark(); } root.classList.toggle('flying', !!fly && e > .02); } pose(0); stage?.draw(0); } };

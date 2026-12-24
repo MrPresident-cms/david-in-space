@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta name="robots" content="noindex">
+<meta charset="utf-8">
+<title>Dyson sphere</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="A machine around a whole star: what a Dyson sphere is, a short history, how it would work, and why nobody has built one.">
+<meta name="theme-color" content="#000000">
+<link rel="icon" href="data:,">
+<script src="../enter.js" data-page="dyson-sphere"></script>
+<link rel="preload" href="fonts/bodoni-moda-500.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/figtree-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script type="importmap">{"imports":{"three":"./vendor/three.module.min.js"}}</script>
+</head>
+<body>
+<div id="stage" aria-hidden="true"><canvas id="view"></canvas><canvas id="film"></canvas><div id="stills"></div></div>
+<div id="scrim" aria-hidden="true"></div>
+<header><a href="../#dyson-sphere" aria-label="David in Space, back to all projects"><svg width="24" height="14" viewBox="0 0 24 14" aria-hidden="true"><path d="M8 1 2 7l6 6M2 7h21" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>David in Space</a></header>
+
+<main>
+<section id="what" aria-label="What it is">
+  <div class="step" data-k="hero"><div class="txt"><h1>Dyson sphere</h1><p>The old idea of building something around a whole star.</p></div></div>
+  <div class="step" data-k="lost"><div class="txt"><h2>Almost all sunlight misses us</h2><p>The Sun shines in every direction. The Earth catches one part in 2.2 billion. The rest flies off into the dark.</p></div></div>
+  <div class="step" data-k="idea"><div class="txt"><h2>So surround the star</h2><p>Put something all around it and catch the light that is lost. That is the idea of a Dyson sphere.</p></div></div>
+</section>
+<section id="history" aria-label="History">
+  <h2 class="sr">A short history</h2>
+  <div class="step" data-k="y1937"><div class="txt"><p class="year">1937</p><h3>A novel has it first</h3><p>In <cite>Star Maker</cite>, Olaf Stapledon wraps every sun of an old galaxy in “a gauze of light traps”.</p></div></div>
+  <div class="step" data-k="y1960"><div class="txt"><p class="year">1960</p><h3>Freeman Dyson asks where to look</h3><p>The physicist writes a short paper in <cite>Science</cite>. An old civilisation could surround its star to get energy. We would not see the star any more, but we could see the heat. So look for warm, dark things in the sky.</p></div></div>
+  <div class="step" data-k="reply"><div class="txt"><p class="year">1960</p><h3>He did not mean a shell</h3><p>Letters come in, and Dyson answers in the same year. A solid shell or ring is impossible, he says. He meant a swarm, many objects that each fly on their own.</p></div></div>
+  <div class="step" data-k="y1964"><div class="txt"><p class="year">1964</p><h3>A scale for civilisations</h3><p>Nikolai Kardashev sorts them by the energy they use. Type II uses all the power of its star.</p></div></div>
+  <div class="step" data-k="y2009"><div class="txt"><p class="year">2009</p><h3>A search for the heat</h3><p>Richard Carrigan goes through the heat map of the satellite IRAS. Four good candidates are left. All four are probably giant red stars far away.</p></div></div>
+  <div class="step" data-k="y2024"><div class="txt"><p class="year">2024</p><h3>Seven strange stars</h3><p>A team checks about five million objects. Seven small red stars seem to give off more heat than they should.</p></div></div>
+  <div class="step" data-k="y2026"><div class="txt"><p class="year">2026</p><h3>Two are still open</h3><p>The list has grown to ten. The Webb telescope looked at two of them, and the heat came from galaxies far behind. For six more, something in the background is likely or possible. In December, two had no explanation yet. Nobody has found a Dyson sphere.</p></div></div>
+</section>
+<section id="how" aria-label="How it would work">
+  <h2 class="sr">How it would work</h2>
+  <div class="step" data-k="shell"><div class="txt"><h3>A shell</h3><p>One closed ball that would catch all the light.</p></div></div>
+  <div class="step" data-k="ring"><div class="txt"><h3>A ring</h3><p>One band around the star that would catch a narrow strip of the light.</p></div></div>
+  <div class="step" data-k="swarm"><div class="txt"><h3>A swarm</h3><p>Millions of separate collectors, each on its own path, and this is what Dyson meant.</p></div></div>
+</section>
+<section id="why" aria-label="Why nobody has built one">
+  <h2 class="sr">Why it does not work, and why nobody has built one</h2>
+  <div class="step" data-k="hold"><div class="txt"><h3>Nothing holds a shell in place</h3><p class="num">3,400 years</p><p>Star and shell do not pull on each other as a whole. The pulls from all sides cancel out. So after one push at walking speed the shell keeps drifting, and 3,400 years later it hits the star.</p></div></div>
+  <div class="step" data-k="strong"><div class="txt"><h3>No material is strong enough</h3><p class="num">1,700 times too weak</p><p>Every piece of the shell is pulled towards the star. A shell of strong steel would need to be about 1,700 times stronger. Making it thicker does not help, because it gets heavier too.</p></div></div>
+  <div class="step" data-k="mass"><div class="txt"><h3>It is too heavy</h3><p class="num">3.7 Earths</p><p>That is the weight of a steel shell one centimetre thick, as far from the Sun as we are. Mercury, Venus, Earth, Mars and the Moon together weigh only two Earths.</p></div></div>
+  <div class="step" data-k="cross"><div class="txt"><h3>A swarm crosses its own path</h3><p class="num">100 million crossings</p><p>Two circles of the same size around one star always cross, twice. With 10,000 circles that makes 100&nbsp;million crossings. Once the steering fails, every crash makes splinters, and splinters make more crashes, until the swarm is dust.</p></div></div>
+  <div class="step" data-k="launch"><div class="txt"><h3>There are not enough rockets</h3><p class="num">2.7 billion billion flights</p><p>So many large rockets would be needed for one thin layer of film around the Sun, as far out as we are. In 2025 the whole world tried 324 launches. They are the lines you see here.</p></div></div>
+  <div class="step" data-k="earth"><div class="txt"><h3>The Earth needs that light</h3><p class="num">1% less, 2&nbsp;°C colder</p><p>Only 1% less sunlight would cool the Earth by about 2&nbsp;°C, if no heat came back to us. A full sphere between us and the Sun would take all of the light.</p></div></div>
+</section>
+<section id="better" aria-label="What would have to be better">
+  <div class="step" data-k="weave"><div class="txt"><h2>Paths that never cross</h2><p>A better swarm needs one rule. Whoever flies north goes a little closer to the star. Whoever flies south goes a little farther out. Then any two rings hold each other like links of a chain, and they never touch.</p></div></div>
+  <div class="step" data-k="open"><div class="txt"><h2>What this does not solve</h2><ul>
+    <li>It would still need the material and the rockets.</li>
+    <li>5,000 rings would take two thirds of our sunlight. If we do nothing about that, 20 to 60 rings are the limit.</li>
+    <li>Broken parts would have to be fetched within about a month. We do not know how.</li>
+    <li>The proof is for perfect ovals. No expert has read it.</li></ul></div></div>
+  <div class="step" data-k="arc"><div class="txt"><h2>Arc Two: The Weave</h2><p>A Dyson sphere, but better.</p><p><a class="go" href="../arc-two/">Go to Arc Two</a></p>
+    <details><summary>Sources and sums</summary><div class="src"><p><b>The pictures.</b> Drawn by computer and not to scale. In truth the star would look tiny inside the shell, and the parts would be far too small to see.</p>
+      <p><b>2.2 billion.</b> The Earth’s disc against a full ball at our distance: (6,371 km / 149.6 million km)² / 4.</p>
+      <p><b>1937.</b> <a href="https://gutenberg.net.au/ebooks06/0601841h.html">Olaf Stapledon, Star Maker, chapter 10</a>.</p>
+      <p><b>1960 and 1964.</b> <a href="https://doi.org/10.1126/science.131.3414.1667">Dyson, Science 131, 1667</a> and his answer, Science 132, 250. Kardashev, Soviet Astronomy 8, 217. We used the summary by <a href="https://arxiv.org/abs/2006.16734">Jason Wright, 2020</a>, who also reports the searches up to 2009.</p>
+      <p><b>2009.</b> <a href="https://arxiv.org/abs/0811.2376">Carrigan, a search with IRAS data</a>.</p>
+      <p><b>2024.</b> <a href="https://arxiv.org/abs/2405.02927">Suazo and others, seven candidates</a>.</p>
+      <p><b>2026.</b> <a href="https://arxiv.org/abs/2607.09460">Zackrisson and others, Webb pictures of two candidates</a>. <a href="https://arxiv.org/abs/2607.03619">Ren and others, what stands in the background</a>. <a href="https://www.sciencealert.com/the-hunt-for-dyson-spheres-has-narrowed-to-2-particularly-weird-stars">Report of 11 December 2026</a>.</p>
+      <p><b>3,400 years.</b> Distance from the Sun to a shell as far out as we are, 149 million km, at 1.4 m/s. Inside an even shell gravity cancels out.</p>
+      <p><b>1,700 times.</b> Pressure in a thin shell under the pull of the Sun: density × G × mass of the Sun / (2 × distance). For steel 3,500 billion pascal. Strong steel holds about 2 billion. The shell would also buckle, which is worse.</p>
+      <p><b>3.7 Earths.</b> 4π × (149.6 million km)² × 1 cm × 7,850 kg/m³ = 2.2 × 10²⁵ kg.</p>
+      <p><b>100 million crossings.</b> 10,000 × 9,999 / 2 pairs, two crossings each. The chain of crashes: <a href="https://arxiv.org/abs/2504.21151">Lacki, 2025</a>. By his rule, in a swarm that covers a tenth of the sky each part would be hit about once in ten laps.</p>
+      <p><b>2.7 billion billion flights.</b> Film of 100 g for each square metre, 2.8 × 10²² kg, and 10.5 t for each flight away from the Earth (our estimate for a large rocket of today). 324 launches: <a href="https://aiaa.org/2026/01/05/spacex-and-china-power-record-breaking-year-for-orbital-launches/">AIAA</a>.</p>
+      <p><b>2 °C.</b> 1% of the sunlight that the Earth takes in is 2.4 watts per square metre. We count 0.8 °C for each watt, a middle value.</p>
+      <p><b>The Weave.</b> Our own sums and proof, not checked by an outside expert. All of it is on the page of Arc Two.</p>
+      <p><b>Earth picture.</b> NASA Blue Marble.</p></div></details></div></div>
+</section>
+</main>
+<nav id="rail" aria-label="Parts of this page"><a href="#what">What it is</a><a href="#history">History</a><a href="#how">How it would work</a><a href="#why">Why nobody has built one</a><a href="#better">What would be better</a></nav>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>

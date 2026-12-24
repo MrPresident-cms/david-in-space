@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head><meta name="robots" content="noindex">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>David in Space</title>
+<meta name="description" content="Five things in space, drawn in 3D and explained in simple words: the Dyson sphere, Arc One, Arc Two: The Weave, a black hole and a wormhole.">
+<meta name="theme-color" content="#000000">
+<link rel="icon" href="img/icon.svg" type="image/svg+xml">
+<meta property="og:title" content="David in Space">
+<meta property="og:description" content="Pick a thing and fly in.">
+<meta property="og:image" content="img/share.jpg">
+<script src="enter.js"></script>
+<script>
+(function(r,n){n=location.hash.slice(1);r.className='js';if(DIS.names.indexOf(n)>=0&&!matchMedia('(prefers-reduced-motion:reduce)').matches){r.dataset.near=n;var k=DIS.kept(n);if(k&&k.pic){var c=DIS.cover=document.createElement('div');c.className='dis-cover';c.style.backgroundImage='url('+k.pic+')';r.appendChild(c)}}})(document.documentElement);
+</script>
+<link rel="preload" href="fonts/bodoni-moda-500.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/figtree-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="hub.css">
+<script type="importmap">{"imports":{"three":"./vendor/three.module.min.js"}}</script>
+<script type="module" src="hub.js"></script>
+</head>
+<body>
+<canvas id="space" aria-hidden="true"></canvas>
+<header>
+  <h1>David <span>in Space</span></h1>
+  <p>Pick a thing and fly in.</p>
+</header>
+<nav aria-label="Projects">
+  <ol id="row">
+    <li data-name="dyson-sphere" data-module="dyson"><a href="dyson-sphere/"><img src="img/dyson.webp" alt="" width="640" height="640" decoding="async"><span class="label"><b>Dyson sphere</b> <i>The old idea</i></span></a></li>
+    <li data-name="arc-one" data-module="arcone"><a href="/arc-one/"><img src="img/arcone.webp" alt="" width="640" height="640" decoding="async"><span class="label"><b>Arc One</b> <i>The first plan</i></span></a></li>
+    <li data-name="arc-two" data-module="weave" class="main"><a href="arc-two/"><img src="img/weave.webp" alt="" width="640" height="640" decoding="async"><span class="label"><b>Arc Two: The Weave</b> <i>A Dyson sphere, but better</i></span></a></li>
+    <li data-name="black-hole" data-module="blackhole"><a role="link" aria-disabled="true" tabindex="0"><img src="img/blackhole.webp" alt="" width="640" height="640" decoding="async"><span class="label"><b>Black hole</b> <i>Coming soon</i></span></a></li>
+    <li data-name="wormhole" data-module="wormhole"><a role="link" aria-disabled="true" tabindex="0"><img src="img/wormhole.webp" alt="" width="640" height="640" decoding="async"><span class="label"><b>Wormhole</b> <i>Coming soon</i></span></a></li>
+  </ol>
+</nav>
+</body>
+</html>

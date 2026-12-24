@@ -7,3 +7,5 @@
   Cache-Control: public, max-age=2592000
 /arc-one/img/*
   Cache-Control: public, max-age=604800
+/next/*
+  X-Robots-Tag: noindex
