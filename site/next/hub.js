@@ -3,7 +3,7 @@ const Q = new URLSearchParams(location.search), STILL = Q.has('still'), root = d
 const calm = matchMedia('(prefers-reduced-motion:reduce)'), canvas = document.getElementById('space');
 const DIST = 10, GAIN = .72, T = Math.tan(14 * Math.PI / 180), FLY = 1.6, clamp = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x)), mix = (a, b, x) => a + (b - a) * x;
 const ease = x => x < .5 ? 8 * x ** 4 : 1 - (-2 * x + 2) ** 4 / 2, soft = x => x * x * (3 - 2 * x);
-const things = [...document.querySelectorAll('#row li')].map((li, i) => ({ i, li, a: li.firstElementChild, img: li.querySelector('img'), label: li.querySelector('.label'), name: li.dataset.name, file: li.dataset.module, open: li.firstElementChild.hasAttribute('href'), hover: 0, dim: 0, z: .8 - i * .5 }));
+const things = [...document.querySelectorAll('#row li')].map((li, i) => ({ i, li, a: li.firstElementChild, img: li.querySelector('img'), label: li.querySelector('.label'), name: li.dataset.name, file: li.dataset.module, open: li.firstElementChild.hasAttribute('href'), hover: 0, dim: 0, vx: 0, vy: 0, z: .8 - i * .5 }));
 let W = 1, H = 1, on = -1, time = 12, fly = null, e = 0, gone = false, mx = 0, my = 0, sx = 0, sy = 0, seen = false, stage = null;
 
 /* ---- places: everything is thought in window pixels, then turned into the world ---- */
@@ -46,13 +46,24 @@ function mark() { const m = on < 0 ? rest : on; things.forEach(o => o.li.classLi
 function choose(i) { if (fly || on === i) return; on = i; mark(); wake(); if (i >= 0 && things[i].open) fetchPage(things[i]); }
 const asked = new Set();
 function fetchPage(o) { if (asked.has(o.name) || navigator.connection?.saveData) return; asked.add(o.name); const l = document.createElement('link'); l.rel = 'prefetch'; l.href = o.a.href; document.head.append(l); }
-let touchTimer;
+let touchTimer, grab = null, dropped = -1e9;
 for (const o of things) {
   o.a.addEventListener('pointerenter', ev => { if (ev.pointerType === 'mouse') choose(o.i); });
   o.a.addEventListener('pointerleave', ev => { if (ev.pointerType === 'mouse') choose(things.findIndex(q => q.a === document.activeElement && q.a.matches(':focus-visible'))); });
   o.a.addEventListener('focus', () => { if (o.a.matches(':focus-visible')) choose(o.i); });
   o.a.addEventListener('blur', () => { if (on === o.i) choose(-1); });
+  // grab and turn: a pull turns the thing, a short click flies in
+  o.a.draggable = false; o.a.addEventListener('dragstart', ev => ev.preventDefault());
+  o.a.addEventListener('pointerdown', ev => { if (ev.button || fly || !o.mod || ev.target.closest('.label')) return; grab = { o, id: ev.pointerId, x: ev.clientX, y: ev.clientY, sum: 0, at: ev.timeStamp }; o.vx = o.vy = 0; });
+  o.a.addEventListener('pointermove', ev => {
+    if (!grab || grab.o !== o || ev.pointerId !== grab.id) return; const dx = ev.clientX - grab.x, dy = ev.clientY - grab.y; grab.sum += Math.hypot(dx, dy); grab.x = ev.clientX; grab.y = ev.clientY;
+    if (grab.sum < 6) return; if (!grab.on) { grab.on = true; try { o.a.setPointerCapture(ev.pointerId); } catch {} root.classList.add('grabbing'); choose(o.i); }
+    const s = 1 / Math.max(40, o.pr), dt = Math.max(.008, (ev.timeStamp - grab.at) / 1000); grab.at = ev.timeStamp; stage?.turn(o, dx * s, dy * s); o.vx = mix(o.vx, dx * s / dt, .35); o.vy = mix(o.vy, dy * s / dt, .35); wake();
+  });
+  const drop = ev => { if (!grab || grab.o !== o) return; if (grab.on) { dropped = performance.now(); root.classList.remove('grabbing'); if (ev.timeStamp - grab.at > 90 || calm.matches) o.vx = o.vy = 0; if (ev.pointerType !== 'mouse') choose(-1); } grab = null; };
+  o.a.addEventListener('pointerup', drop); o.a.addEventListener('pointercancel', drop);
   o.a.addEventListener('click', ev => {
+    if (performance.now() - dropped < 350) { ev.preventDefault(); ev.stopImmediatePropagation(); return; }
     if (!o.open) { ev.preventDefault(); choose(o.i); clearTimeout(touchTimer); if (!o.a.matches(':hover')) touchTimer = setTimeout(() => choose(-1), 1800); return; }
     if (ev.metaKey || ev.ctrlKey || ev.shiftKey || ev.altKey || ev.button) return;
     if (fly && !fly.back) return;                                      // second click: go at once
@@ -137,14 +148,16 @@ async function build() {
     vertexShader: 'attribute vec4 q;uniform float t,px;uniform vec3 s;varying float v;void main(){vec3 p=fract(q.xyz+vec3(.0016,.0009,.0004)*t*(q.w-.3))-.5;p*=s;p.z+=2.2;vec4 m=viewMatrix*vec4(p,1.);float d=-m.z;gl_Position=projectionMatrix*m;gl_PointSize=clamp((.5+q.w)*9./d,1.,9.)*px;v=(.25+q.w)*smoothstep(.2,1.6,d)*(.6+.4*sin(t*.4+q.w*40.));}', fragmentShader: 'varying float v;uniform float a;void main(){vec2 c=gl_PointCoord*2.-1.;gl_FragColor=vec4(vec3(1.,.82,.62)*.055*v*a*exp(-dot(c,c)*3.),1.);}' }));
   dust.renderOrder = 60; dust.frustumCulled = false; scene.add(dust);
   const veilGeo = new THREE.PlaneGeometry(2.9, 2.9), veil = () => new THREE.Mesh(veilGeo, new THREE.ShaderMaterial({ transparent: true, depthWrite: false, depthTest: false, uniforms: { a: { value: 0 } }, vertexShader: 'varying vec2 p;void main(){p=position.xy;gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.);}', fragmentShader: 'varying vec2 p;uniform float a;void main(){gl_FragColor=vec4(0.,0.,0.,a*(1.-smoothstep(.9,1.42,length(p))));}' }));
-  const light = new THREE.Vector3(-.55, .5, .67), stand = Q.has('standin') ? (await import('./standin.js')).create : null;
+  const light = new THREE.Vector3(-.55, .5, .67);
   await Promise.all(things.map(async o => {
-    try { const m = stand && (!Q.get('standin') || Q.get('standin').includes(o.file)) ? await stand(o.file, { renderer, quality, sky }) : await (await import(`./objects/${o.file}.js`)).create({ renderer, quality: o.file === 'weave' ? 0 : quality, sky, skyGain: GAIN }); o.holder = new THREE.Group(); o.holder.add(m.group); o.veil = veil(); o.veil.renderOrder = 40 + o.i; o.holder.add(o.veil); scene.add(o.holder); o.ready = m; }
+    try { const m = await (await import(`./objects/${o.file}.js`)).create({ renderer, quality: o.file === 'weave' ? 0 : quality, sky, skyGain: GAIN, plate: band, plateSize: [.62, .40] }); o.holder = new THREE.Group(); o.turn = new THREE.Group(); o.turn.add(m.group); o.holder.add(o.turn); o.veil = veil(); o.veil.renderOrder = 40 + o.i; o.holder.add(o.veil); scene.add(o.holder); o.ready = m; }
     catch (err) { console.error(o.file, err); }
   }));
   const loose = things.filter(o => o.ready); if (!loose.length) throw Error('no things');
   const steps = [1, .85, .7, .56, .45]; let level = Q.has('dpr') ? 0 : quality ? 0 : 1, avg = 0, n2 = 0, dead = false;
+  const home = new THREE.Quaternion(), qa = new THREE.Quaternion(), ax = new THREE.Vector3();
   const S = {
+    turn(o, a, b) { const l = Math.hypot(a, b); if (!l || !o.turn) return; o.free ||= o.turn.quaternion.clone(); o.free.premultiply(qa.setFromAxisAngle(ax.set(b / l, a / l, 0), l)).normalize(); },
     size() { const ratio = Q.has('dpr') ? +Q.get('dpr') : Math.min(devicePixelRatio || 1, quality === 2 ? 2 : 1.6) * steps[level]; renderer.setPixelRatio(ratio); renderer.setSize(W, H, false); const w = Math.round(W * ratio), h = Math.round(H * ratio); post.size(w, h, quality ? 4 : 2, quality < 2); camera.aspect = W / H; camera.updateProjectionMatrix(); stars.material.uniforms.px.value = dust.material.uniforms.px.value = h / 900; dust.material.uniforms.s.value.set(9 * Math.max(.6, W / H), 9, 11); },
     pace(gap) { if (dead || STILL || Q.has('force')) return; avg += gap; if (++n2 < 40) return; const f = avg / n2; avg = n2 = 0; if (fly) return; if (f > 1 / 42) { if (level < steps.length - 1) { level++; S.size(); } else if (f > 1 / 14) { dead = true; quit(); } } },
     draw(dt) {
@@ -153,6 +166,8 @@ async function build() {
       for (const o of loose) {
         o.holder.position.set(o.X, o.Y, o.Z); o.holder.scale.setScalar(o.R); o.holder.visible = o.px + o.pr * 1.6 > 0 && o.px - o.pr * 1.6 < W && o.py + o.pr * 1.6 > 0 && o.py - o.pr * 1.6 < H;
         o.veil.position.z = 1.05; o.veil.material.uniforms.a.value = .58 * o.dim; o.veil.visible = o.dim > .01;
+        if (grab?.o !== o && (o.vx || o.vy)) { S.turn(o, o.vx * dt, o.vy * dt); const k = Math.exp(-dt * 1.7); o.vx *= k; o.vy *= k; if (Math.hypot(o.vx, o.vy) < .01) o.vx = o.vy = 0; }
+        if (o.free) { if (fly?.i === o.i) { o.vx = o.vy = 0; o.turn.quaternion.copy(o.free).slerp(home, soft(Math.min(1, e * 1.15))); if (fly.back) { o.free = null; o.turn.quaternion.identity(); } } else o.turn.quaternion.copy(o.free); }
         if (o.holder.visible) o.ready.update(time, dt, { hover: o.hover, zoom: fly && fly.i === o.i ? e : 0, px: seen ? clamp((mouse[0] - o.px) / o.pr, -1, 1) : 0, py: seen ? clamp((o.py - mouse[1]) / o.pr, -1, 1) : 0, camera, light });
       }
       scene.updateMatrixWorld(); post.render(scene, camera, 1, (time * 60 % 97) | 0);

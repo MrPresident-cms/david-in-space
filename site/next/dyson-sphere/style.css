@@ -25,7 +25,7 @@ details{margin-top:26px!important;font-size:15px;color:var(--dim)}summary{cursor
 @media(max-aspect-ratio:1/1){#stage{background-image:url(img/t/hero.webp)}body{font-size:17px}
 #scrim{background:linear-gradient(0deg,#000 0,#000000d0 34%,#00000000 60%)}
 .txt{width:auto;padding:0 20px calc(var(--rail) + 22px);justify-content:flex-end}.txt p,.txt ul{margin-top:12px;max-width:34em}h1+p{font-size:19px}h2:not(.sr),h3{font-size:33px}.txt .year{font-size:60px;margin-bottom:2px}.year+h3{font-size:26px}.txt .num{font-size:28px;margin-top:8px}.num+p{margin-top:8px}.txt li{padding:8px 0;font-size:16px}
-#rail{padding:0 20px;gap:4px}#rail a{padding:12px 0;font-size:0;min-height:52px}#rail a+a{padding-left:0}#rail a[aria-current]{font-size:13px;white-space:nowrap;overflow:visible;flex:1}#rail a:nth-child(n+4)[aria-current]{direction:rtl}.src{max-height:30vh}}
+#rail{padding:0 20px;gap:4px}#rail a{padding:12px 0;font-size:0;min-height:52px}#rail a+a{padding-left:0}#rail a[aria-current]{font-size:13px;white-space:nowrap;overflow:visible;flex:1}#rail a:nth-child(n+4)[aria-current]{direction:rtl}.src{max-height:19vh}}
 @media(max-width:900px) and (min-aspect-ratio:1/1){#rail a{font-size:13px}}
 @media(max-height:600px) and (min-aspect-ratio:1/1){.txt{padding-top:60px;padding-bottom:56px;width:47vw}h1+p{font-size:17px}.txt .year{font-size:44px}h2:not(.sr),h3{font-size:27px}body{font-size:15px}.txt p,.txt ul{margin-top:8px}.txt li{padding:4px 0}.src{max-height:26vh}details{margin-top:4px!important}.go{min-height:44px}#rail a{white-space:nowrap;min-height:44px;padding-top:9px;padding-bottom:6px;font-size:11.5px}#rail a+a{padding-left:4px}}
 @media(prefers-reduced-motion:reduce){#stills img{transition:opacity .2s linear}header a svg{transition:none}}

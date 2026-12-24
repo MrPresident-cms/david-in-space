@@ -15,8 +15,8 @@ header p{margin-top:1.1em;font-size:clamp(16px,1.35vw,21px);color:var(--ink)}
 ol{list-style:none}
 li{--i:0;--rad:var(--r);position:absolute;left:calc(var(--x0) + (var(--i) - 2)*var(--sx));top:calc(var(--y0) - (var(--i) - 2)*var(--sy));width:calc(2*var(--rad));height:calc(2*var(--rad));margin:calc(-1*var(--rad)) 0 0 calc(-1*var(--rad))}
 li:nth-child(1){--rad:calc(var(--r)*1.04)}li:nth-child(2){--i:1;--rad:calc(var(--r)*1.2)}li:nth-child(3){--i:2;--rad:var(--R)}li:nth-child(4){--i:3}li:nth-child(5){--i:4;--rad:calc(var(--r)*.94)}
-a{position:absolute;inset:0;border-radius:50%;color:inherit;text-decoration:none;outline:0;-webkit-tap-highlight-color:transparent;cursor:pointer}
-a[aria-disabled]{cursor:default}
+a{position:absolute;inset:0;border-radius:50%;color:inherit;text-decoration:none;outline:0;-webkit-tap-highlight-color:transparent;cursor:grab;touch-action:none;user-select:none;-webkit-user-select:none}
+.label{cursor:pointer}a[aria-disabled] .label{cursor:default}.grabbing,.grabbing *{cursor:grabbing!important}
 img{position:absolute;left:-17%;top:-17%;width:134%;height:134%;max-width:none;pointer-events:none;will-change:transform}
 .has3d img{visibility:hidden}
 .label{position:absolute;left:56%;top:calc(100% + .1vw);width:max-content;padding:.42em .7em .5em;margin-left:-.7em;border-radius:3px;will-change:transform;transition:background-color .22s,color .22s}
@@ -40,3 +40,5 @@ header,.label{opacity:1}
 @media (max-width:600px) and (max-aspect-ratio:1/1) and (max-height:700px){.label b{font-size:20px}.label i{font-size:14px}}
 @media (max-height:480px) and (min-aspect-ratio:1/1){h1{font-size:15svh}header p{font-size:15px;margin-top:.5em}.label b,.main .label b{font-size:17px}.label i{font-size:13px}.label{padding:.2em .5em}}
 @media (prefers-reduced-motion:reduce){*,.js header,.js .label{transition-duration:.01s}#space{transition:none}}
+/* the long name of Arc One stands in two lines where the row is wide */
+@media (min-aspect-ratio:1/1){li:nth-child(2) .label b span{display:block}}

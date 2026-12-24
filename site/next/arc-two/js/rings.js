@@ -22,7 +22,7 @@ void main(){
 const FS = /* glsl */`
 #include <common>
 #include <logdepthbuf_pars_fragment>
-uniform float uGain, uFade, uSide, uTint, uLine, uTime, uPick; uniform vec3 uCam, uAxis; varying vec3 vW; varying float vS, vC, vLen, vPx, vA, vK, vClimb, vT, vF;
+uniform float uGain, uFade, uSide, uTint, uLine, uTime, uPick, uThin; uniform vec3 uCam, uAxis; varying vec3 vW; varying float vS, vC, vLen, vPx, vA, vK, vClimb, vT, vF;
 float h1(float n){ return fract(sin(n*12.9898 + 4.1)*43758.5453); }
 void main(){
   #ifdef SILK
@@ -30,7 +30,7 @@ void main(){
   #endif
   vec3 n = normalize(vW), v = normalize(uCam - vW); float r = length(vW), nv = dot(n, v); bool sunny = nv < 0.0; float f = abs(nv), th = 0.5 + 0.5*sin(vK*2.399);
   float cell = fract(vC) - 0.5, x = cell*vLen*2.0, q = length(vec2(x, vS)), aa = 2.4/max(vPx, 0.5), near = smoothstep(4.0, 9.0, vPx);
-  float disc = 1.0 - smoothstep(1.0 - aa, 1.0 + aa*0.4, q), line = uLine*(1.0 - smoothstep(0.035, 0.035 + aa*1.2, abs(vS))), alpha = mix(1.0, max(disc, line), near)*vA*uFade*smoothstep(0.0004, 0.003, length(uCam - vW));
+  float disc = 1.0 - smoothstep(1.0 - aa, 1.0 + aa*0.4, q), line = uLine*(1.0 - smoothstep(0.035, 0.035 + aa*1.2, abs(vS))), alpha = mix(1.0, max(disc, line), near)*vA*uFade*mix(uThin, 1.0, smoothstep(2.0, 6.0, vPx))*smoothstep(0.0004, 0.003, length(uCam - vW));
   // light: the Sun side carries dark cells and sees the Sun; the back is copper film that glows with the light that comes through
   float sun = 1.0/(r*r), rough = h1(floor(vC) + vK*7.0); vec3 key = normalize(vec3(-0.45, 0.75, 0.55)); float kl = 0.5 + 0.5*dot(n, key), sp = pow(max(0.0, dot(n, normalize(v + key))), 42.0);
   float spokes = 0.5 + 0.5*cos(atan(vS, x)*24.0), fine = smoothstep(13.0, 34.0, vPx), hub = 1.0 - smoothstep(0.03, 0.05, q), rim = smoothstep(0.90, 0.97, q)*(1.0 - smoothstep(1.0, 1.02, q));
@@ -39,7 +39,7 @@ void main(){
   vec3 back = cop*(0.30 + 0.80*kl) + vec3(1.0, 0.74, 0.52)*sp*0.55 + vec3(1.0, 0.42, 0.22)*pow(1.0 - f, 3.0)*0.34, c = sunny ? vio : back;
   float mu = max(0.0, dot(normalize(vW - uCam), normalize(-uCam))), one = h1(vK); // light of the Sun that comes through the film, strongest close to the Sun in the picture
   #ifdef SILK
-  c *= sunny ? 0.40 + 1.25*one*one + 0.9*smoothstep(0.985, 1.0, one) : 0.46 + 0.95*one*one + 1.6*smoothstep(0.985, 1.0, one);
+  c *= sunny ? 0.55 + 1.55*one*one : 0.50 + 1.15*one*one;
   if (!sunny) c += vec3(1.0, 0.42, 0.13)*(1.7*pow(mu, 900.0) + 0.55*pow(mu, 90.0))*(0.35 + one);
   #else
   if (!sunny && vT < 0.5) c += vec3(1.0, 0.42, 0.13)*0.55*pow(mu, 120.0)*step(vPx, 14.0);
@@ -61,7 +61,7 @@ export function createRings(max = 10000, S1 = 160, S2 = 96) {
   const group = new THREE.Group(), geo = band(S1), fine = band(S2);
   const N = new Float32Array(max * 3), X = new Float32Array(max * 3), V = new Float32Array(max * 3), iN = new THREE.InstancedBufferAttribute(N, 3), iX = new THREE.InstancedBufferAttribute(X, 3), iV = new THREE.InstancedBufferAttribute(V, 3);
   for (const a of [iN, iX, iV]) a.setUsage(THREE.DynamicDrawUsage); for (const g of [geo, fine]) { g.setAttribute('iN', iN); g.setAttribute('iX', iX); g.setAttribute('iV', iV); g.instanceCount = 0; }
-  const U = { uOval: { value: 1 }, uWid: { value: 0.05 }, uMin: { value: 1.5 }, uFoc: { value: 900 }, uCells: { value: 100 }, uGo: { value: 0 }, uOpen: { value: 1 }, uSpin: { value: 0 }, uLift: { value: 0.2 }, uGain: { value: 1 }, uFade: { value: 1 }, uTint: { value: 0 }, uLine: { value: 1 }, uTime: { value: 0 }, uPick: { value: -1 }, uCam: { value: new THREE.Vector3() }, uAxis: { value: new THREE.Vector3(0, 0, 1) } };
+  const U = { uOval: { value: 1 }, uWid: { value: 0.05 }, uMin: { value: 1.5 }, uFoc: { value: 900 }, uCells: { value: 100 }, uGo: { value: 0 }, uOpen: { value: 1 }, uSpin: { value: 0 }, uLift: { value: 0.2 }, uGain: { value: 1 }, uFade: { value: 1 }, uTint: { value: 0 }, uLine: { value: 1 }, uTime: { value: 0 }, uPick: { value: -1 }, uThin: { value: 1 }, uCam: { value: new THREE.Vector3() }, uAxis: { value: new THREE.Vector3(0, 0, 1) } };
   const mk = (o, side) => new THREE.ShaderMaterial({ vertexShader: VS, fragmentShader: FS, uniforms: { ...U, uSide: { value: side } }, side: THREE.DoubleSide, toneMapped: false, ...o });
   const solid = new THREE.Mesh(geo, mk({ alphaToCoverage: true }, 0)), far = new THREE.Mesh(fine, mk({ transparent: true, depthWrite: false, defines: { SILK: 1 } }, -1)), near = new THREE.Mesh(fine, mk({ transparent: true, depthWrite: false, defines: { SILK: 1 } }, 1));
   far.renderOrder = 5; near.renderOrder = 6; for (const m of [solid, far, near]) { m.frustumCulled = false; group.add(m); }

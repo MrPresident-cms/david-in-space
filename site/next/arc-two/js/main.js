@@ -7,7 +7,7 @@ import { createSky } from './sky.js';
 import { createPost } from './post.js';
 import { createSun } from './sun.js';
 import { createRings } from './rings.js';
-import { createMarks } from './marks.js';
+import { createMarks, createGlow } from './marks.js';
 import { P_AU } from './orbits.js';
 import { createScenes } from './scenes.js';
 import { num, metres, watts, seconds } from './format.js';
@@ -73,7 +73,7 @@ function stepCamera(rdt) {
   const o = V.sub(cam.look, cam.pos), l = V.len(o); camera.position.set(0, 0, 0); camera.up.set(...cam.up); camera.lookAt(o[0] / l, o[1] / l, o[2] / l); camera.updateMatrixWorld();
 }
 // From far away the Sun would be a point. There it is drawn six times too large, and the panel says so.
-const bigSun = d => 1 + 5 * sm(Math.log(d / 3e10) / Math.log(4)); world.bigSun = () => bigSun(V.len(cam.pos));
+const bigSun = d => cur?.show?.launch ? 1 : 1 + 5 * sm(Math.log(d / 3e10) / Math.log(4)); world.bigSun = () => bigSun(V.len(cam.pos));
 
 // ---------- size, speed ----------
 const phone = Math.min(innerWidth, innerHeight) < 600 || innerWidth < 760; let px = 1, focal = 1000;
@@ -93,7 +93,7 @@ function render(seed) { camera.updateProjectionMatrix(); renderer.info.reset(); 
 
 // ---------- the Earth and the rocket ----------
 const place = (o, p) => { const d = V.sub(p, cam.pos); o.position.set(...d); return V.len(d); }, sunLight = new THREE.DirectionalLight(0xfff6ea, 0), fill = new THREE.HemisphereLight(0x8fb3ff, 0x223044, 0); scene.add(sunLight, sunLight.target, fill);
-function planet() { const E = world.earth(); sunLight.position.set(...V.mul(V.norm(E), -1)); sunLight.intensity = Math.PI; fill.intensity = 0.2; fill.position.set(...V.norm(V.sub(E, cam.pos))); place(W.earth.object3D, E); W.earth.update(ctx, E); W.earth.showSite?.(true); W.launch.update(ctx, S.launchT, E); }
+function planet() { const E = world.earth(); sunLight.position.set(...V.mul(V.norm(E), -1)); sunLight.intensity = Math.PI; fill.intensity = 0.2; fill.position.set(...V.norm(V.sub(E, cam.pos))); place(W.earth.object3D, E); const c = { ...ctx, cam: cam.pos }; W.earth.update(c, E); W.earth.showSite?.(true); W.launch.update(c, S.launchT, E); }
 world.loadLaunch = async () => { const m = await import('./earth.js'), e = m.createEarth(THREE, { base: './img/', cloudSize: 2048 }), done = compiled(e.object3D); await e.ready; await done; e.prepare(renderer); W.earth = e; e.object3D.visible = false; scene.add(e.object3D); await breathe(); const l = await import('./launch.js'), beach = compiled(e.beachMesh()), x = await l.createLaunchAsync(THREE, { earth: e }); await compiled(x.object3D); await beach; x.object3D.visible = false; scene.add(x.object3D); W.launch = x; };
 // ---------- one picture ----------
 const ctx = { cam: cam.pos, camera, t: 0, dt: 0, now: 0, rdt: 0, width: 1, height: 1, quality, reduced };
@@ -103,18 +103,20 @@ function update(now, rdt) {
   W.sun.uniforms.uBig.value = B; W.sun.update(ctx, { mode: d > 45 * C.sun.R ? 'white' : S.band ?? S.mode, sunGain: cam.sunGain, coronaGain: cam.coronaGain, wind: S.wind, loops: S.loops, photons: 0 });
   swarm.position.set(...V.mul(cam.pos, -1)); const cp = V.mul(cam.pos, 1 / P); world.camP = cp; world.focal = focal; world.px = px; world.now = now; if (!reduced) S.go = (S.go + rdt * (cur.pace ?? 0.012)) % 1;
   const rg = W.rings; rg.object3D.visible = !!c.rings && S.fade > 0.003; if (rg.object3D.visible) { rg.U.uFade.value = S.fade; rg.U.uOpen.value = S.open; rg.update(cp, focal, S.go); }
+  const lt = W.light, lf = c.rings ? S.lights ?? 0 : 0; lt.object3D.visible = lf > .01; if (lt.object3D.visible) { lt.U.uFade.value = 1; lt.wheel(.0118 * lf); lt.U.uOpen.value = S.open; lt.update(cp, focal, S.go); }
+  const gk = (v(cur.glow, S) ?? 0) * sm((d / P - .12) * 4); W.glow.object3D.visible = gk > .01 && (!travel || travel.k > .3); W.glow.U.uK.value = gk;
   W.marks.object3D.visible = !!c.marks; W.marks.U.px.value = px; W.marks.U.t.value = reduced ? 0 : now % 1e4;
   for (const n of ['flower', 'shell', 'flights', 'lane', 'chain', 'launch', 'earth']) if (W[n]) W[n].object3D.visible = !!c[n === 'earth' ? 'launch' : n]; if (c.launch) planet(); cur.draw?.(world, rdt); hud(d); labels();
 }
 // ---------- readings in the top bar ----------
 let hudT = 0, hudAll = false; $('hud').onclick = () => { hudAll = !hudAll; hudT = 0; }; $('hud').title = 'More numbers';
-function hud(d) { if (ctx.now - hudT < 0.15) return; hudT = ctx.now; const own = cur.hud?.(world) || null; $('hud').innerHTML = (own ?? [['Height above the Sun', metres(Math.max(0, d - C.sun.R))], ['Sunlight here', watts(M.flux(d)) + '/m²'], ['Pull of the Sun', num(M.gSun(d)) + ' m/s²'], ['Light needs', seconds(d / C.c)]]).slice(0, hudAll ? 5 : 1).map(([a, b]) => `<span>${a} <b>${b}</b></span>`).join(''); ui.live(); }
+function hud(d) { if (ctx.now - hudT < 0.15) return; hudT = ctx.now; const own = cur.hud?.(world) || null; $('hud').innerHTML = (own ?? [['Distance to the Sun', d < 1e10 ? num(d / 1e9, 3) + ' million km' : Math.round(d / 1e9) + ' million km'], ['Sunlight here', watts(M.flux(d)) + '/m²'], ['Pull of the Sun', num(M.gSun(d)) + ' m/s²'], ['Light needs', seconds(d / C.c)]]).slice(0, hudAll ? 5 : 1).map(([a, b]) => `<span>${a} <b>${b}</b></span>`).join(''); ui.live(); }
 const pool = [], vv = new THREE.Vector3();
 function labels() {
   const list = travel ? [] : (cur.labels?.(world, cam) ?? []); let n = 0; const used = [];
-  for (const [text, p, act] of list) { const d = V.sub(V.mul(p, P), cam.pos), l = V.len(d); vv.set(d[0] / l, d[1] / l, d[2] / l).applyMatrix4(camera.matrixWorldInverse); if (vv.z > -0.01) continue; vv.applyMatrix4(camera.projectionMatrix); const x = (vv.x * 0.5 + 0.5) * innerWidth; let y = (0.5 - vv.y * 0.5) * innerHeight; if (x < 0 || x > innerWidth - 40 || y < 70 || y > innerHeight - 80) continue;
+  for (const [text, p, cls] of list) { const d = V.sub(V.mul(p, P), cam.pos), l = V.len(d); vv.set(d[0] / l, d[1] / l, d[2] / l).applyMatrix4(camera.matrixWorldInverse); if (vv.z > -0.01) continue; vv.applyMatrix4(camera.projectionMatrix); const x = (vv.x * 0.5 + 0.5) * innerWidth; let y = (0.5 - vv.y * 0.5) * innerHeight; if (x < 0 || x > innerWidth - 40 || y < 70 || y > innerHeight - 80) continue;
     const el = pool[n] ??= $('labels').appendChild(document.createElement('span')); if (el.textContent !== text || el.vw !== innerWidth) { el.textContent = text; el.vw = innerWidth; el.w = el.offsetWidth; el.h = el.offsetHeight; }
-    const X = Math.max(4, Math.min(x, innerWidth - el.w - 6)); if (y > off.top - 8 && X < off.right) continue; for (let i = 0; i < 6; i++) { const u = used.find(([a, b, w, h]) => X < a + w + 6 && X + el.w + 6 > a && y < b + h + 2 && y + el.h + 2 > b); if (!u) break; y = u[1] + u[3] + 3; } used.push([X, y, el.w, el.h]); el.style.opacity = 1; el.style.transform = `translate(${X.toFixed(1)}px,${(y - 9).toFixed(1)}px)`; n++; }
+    const X = Math.max(4, Math.min(x, innerWidth - el.w - 6)); if (y > off.top - 8 && X < off.right) continue; for (let i = 0; i < 6; i++) { const u = used.find(([a, b, w, h]) => X < a + w + 6 && X + el.w + 6 > a && y < b + h + 2 && y + el.h + 2 > b); if (!u) break; y = u[1] + u[3] + 3; } used.push([X, y, el.w, el.h]); if (el.cls !== cls) { el.className = el.cls = cls ?? ''; el.w = el.offsetWidth; el.h = el.offsetHeight; } el.style.opacity = 1; el.style.transform = `translate(${X.toFixed(1)}px,${(y - 9).toFixed(1)}px)`; n++; }
   for (; n < pool.length; n++) pool[n].style.opacity = 0;
 }
 
@@ -125,7 +127,7 @@ const ui = {
   show(sc) {
     if (!reduced) $('cardBody').animate?.([{ opacity: 0, transform: 'translateY(12px)' }, { opacity: 1, transform: 'none' }], { duration: 620, easing: 'cubic-bezier(.2,.7,.2,1)' });
     $('title').textContent = sc.title; $('text').textContent = v(sc.caption) ?? sc.text; $('real').textContent = sc.real ?? ''; $('note').textContent = v(sc.note) ?? ''; $('controls').replaceChildren(...(sc.controls ?? []).map(c => this.control(c)));
-    this.names = null; this.facts = sc.facts ?? [];
+    this.names = null; this.facts = sc.facts ?? []; $('facts').replaceChildren();
     $('more').replaceChildren(...(sc.more ?? []).map(([t, p]) => { const d = document.createElement('details'); d.append(make('summary', { textContent: t }), ...[p].flat().map(x => make('p', { textContent: x }))); return d; }));
     const i = scenes.indexOf(sc), n = scenes[i + 1], b = make('button', { type: 'button', textContent: n ? 'Next: ' + n.short : 'Again from the start' }); b.onclick = () => goId((n ?? scenes[0]).id); $('next').replaceChildren(b);
     [...$('rail').children].forEach((b, j) => b.setAttribute('aria-current', j === i)); $('rail').children[i]?.scrollIntoView({ block: 'nearest', inline: 'center' }); $('card').scrollTop = 0; this.live();
@@ -163,7 +165,7 @@ const breathe = () => new Promise(r => { if (document.hidden) return setTimeout(
 for (const n of ['wheel', 'pointerdown', 'keydown', 'touchmove']) addEventListener(n, () => { stirred = performance.now(); }, { passive: true, capture: true }); world.calm = async () => { while (travel || performance.now() - stirred < 500) await nap(120); await breathe(); };
 const compiled = o => MANUAL ? null : Promise.race([renderer.compileAsync(o, camera, scene), nap(15000)]).catch(console.warn);
 async function load() {
-  LD?.done('files'); LD?.at('page', 0.2); W.rings = createRings(10000, quality ? 160 : 112, level < 2 && !phone ? 96 : 72); W.marks = createMarks(); swarm.add(W.rings.object3D, W.marks.object3D); W.sun = createSun(THREE, renderer, { quality }); scene.add(W.sun.object3D);
+  LD?.done('files'); LD?.at('page', 0.2); W.rings = createRings(10000, quality ? 160 : 112, level < 2 && !phone ? 96 : 72); W.marks = createMarks(); W.light = createRings(160, 192, 8); W.glow = createGlow(); swarm.add(W.glow.object3D, W.rings.object3D, W.light.object3D, W.marks.object3D); W.sun = createSun(THREE, renderer, { quality }); scene.add(W.sun.object3D);
   world.compiled = compiled; world.add = (n, o) => { W[n] = o; swarm.add(o.object3D); o.object3D.visible = false; return compiled(o.object3D); };
   scenes = createScenes(world); resize(); $('rail').replaceChildren(...scenes.map((s, i) => { const b = make('button', { type: 'button', textContent: s.short }); b.onclick = () => go(i); return b; })); dragbar($('rail'), { cls: 'dbrail' });
   const i = Math.max(0, scenes.findIndex(s => '#' + s.id === location.hash)); W.machine = createMachine(world); if (scenes[i].prepare) await ready(scenes[i]); go(i, true); stepCamera(0.016); LD?.done('page');
@@ -181,6 +183,6 @@ const covered = () => document.hidden || (!$('plan').hidden && innerWidth < 1100
 function frame(ms) { const raw = Math.min(0.1, (ms - last) / 1000 || 0.016); last = ms; pace = mix(pace, raw, raw > 0.09 ? 1 : 0.22); owed = Math.min(0.1, owed + pace);
   if (!covered() && ms - due >= Math.max(rest, LEVEL[level][3]) - 5) { judge(ms); due = ms; const d = owed; owed = 0; frameSubject(d); update(ms / 1000, d); if (!W.machine?.full()) render(ms); W.machine?.tick(ms, d); } requestAnimationFrame(frame); }
 // Used by the render tests: draws one place at one time without the loop.
-window.__sim = { S, W, world, cam, go, goId, get scenes() { return scenes; }, get travel() { return travel; }, async shot(id, set = {}, n = 2, dt = 0.05) { const i = scenes.findIndex(s => s.id === id); await ready(scenes[i]); cur = null; for (const k in set) S[k] = set[k]; go(i, true); travel = null; cur.enter?.(world, true); for (const k in glide) { S[k] = glide[k].b; const f = glide[k].then; delete glide[k]; f?.(); } Object.assign(S, set); await cur.set?.(world, set); for (let k = 0; k < n; k++) { frameSubject(0); update(5 + k * dt, dt); cam.dist = aim.dist; drag.az = aim.az; drag.el = aim.el; } hudT = 0; frameSubject(0); update(6, 0.0001); if (!W.machine?.full()) render(1); else await W.machine.still(); renderer.getContext().finish(); return [cur.id, renderer.info.render.triangles]; }, film(sec, dt = 0.05) { this.k ??= 100; for (let t = 0; t < sec; t += dt) { this.k += dt; frameSubject(dt); update(this.k, dt); } render(1); renderer.getContext().finish(); } };
+window.__sim = { S, W, world, cam, go, goId, get scenes() { return scenes; }, get travel() { return travel; }, async shot(id, set = {}, n = 2, dt = 0.05) { const i = scenes.findIndex(s => s.id === id); await ready(scenes[i]); cur = null; world.pre = set; for (const k in set) S[k] = set[k]; go(i, true); travel = null; cur.enter?.(world, true); for (const k in glide) { S[k] = glide[k].b; const f = glide[k].then; delete glide[k]; f?.(); } Object.assign(S, set); await cur.set?.(world, set); for (let k = 0; k < n; k++) { frameSubject(0); update(5 + k * dt, dt); cam.dist = aim.dist; drag.az = aim.az; drag.el = aim.el; } hudT = 0; frameSubject(0); update(6, 0.0001); if (W.machine.wants) await W.machine.still(); else render(1); renderer.getContext().finish(); return [cur.id, renderer.info.render.triangles]; }, film(sec, dt = 0.05) { this.k ??= 100; for (let t = 0; t < sec; t += dt) { this.k += dt; frameSubject(dt); update(this.k, dt); } render(1); renderer.getContext().finish(); } };
 import('./extra.js').then(m => m.start(world)).catch(e => console.error(e));
 load().then(() => { window.__done = true; }).catch(e => { console.error(e); fail('The page could not start. Reload it to try again.'); LD?.finish(true); });

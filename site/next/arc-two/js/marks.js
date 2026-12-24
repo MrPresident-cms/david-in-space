@@ -1,5 +1,8 @@
 // Small glowing signs: points where rings cross, and a bright line between two points.
 import * as THREE from '../vendor/three.module.min.js';
+// The light round the Sun, as a camera sees it. Rings in front of it hide it.
+export function createGlow() { const U = { uK: { value: 1 } }, m = new THREE.Mesh(new THREE.PlaneGeometry(2, 2), new THREE.ShaderMaterial({ uniforms: U, transparent: true, depthWrite: false, blending: THREE.AdditiveBlending, toneMapped: false, vertexShader: '#include <common>\n#include <logdepthbuf_pars_vertex>\nvarying vec2 q; void main(){ q = position.xy; vec4 c = modelViewMatrix*vec4(0.0, 0.0, 0.0, 1.0); float s = length(modelMatrix[0].xyz); gl_Position = projectionMatrix*(c + vec4(position.xy*s*1.5, 0.0, 0.0));\n#include <logdepthbuf_vertex>\n}',
+  fragmentShader: '#include <common>\n#include <logdepthbuf_pars_fragment>\nvarying vec2 q; uniform float uK; void main(){\n#include <logdepthbuf_fragment>\nfloat r = length(q); if (r > 1.0) discard; float a = atan(q.y, q.x), ray = 1.0 + 0.10*sin(a*9.0 + 1.0)*sin(a*23.0)*smoothstep(0.05, 0.4, r), e = pow(1.0 - r, 2.2); vec3 c = vec3(1.0, 0.80, 0.52)*0.0075/(r*r + 0.0042) + vec3(1.0, 0.56, 0.22)*0.030/(r + 0.055) + vec3(0.55, 0.22, 0.06)*0.050; gl_FragColor = vec4(c*e*ray*uK, 1.0); }' })); m.frustumCulled = false; m.renderOrder = -50; return { object3D: m, U }; }
 export function createMarks(max = 512) {
   const group = new THREE.Group(), pos = new THREE.BufferAttribute(new Float32Array(max * 3), 3), col = new THREE.BufferAttribute(new Float32Array(max * 3), 3), g = new THREE.BufferGeometry(); g.setAttribute('position', pos); g.setAttribute('color', col); g.setDrawRange(0, 0);
   const U = { px: { value: 1 }, size: { value: 13 }, t: { value: 0 } };

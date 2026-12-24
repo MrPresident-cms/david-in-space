@@ -28,6 +28,10 @@ float ign(vec2 p){return fract(52.9829189*fract(dot(p,vec2(.06711056,.00583715))
   // Planck's law at 610, 550 and 465 nm, white at 6500 K, brightness 1 at 6500 K. T in kelvin
   planck: `vec3 planck(float T){vec3 x=vec3(23.587,26.160,30.942)*1000./max(T,300.);return vec3(36.67,54.96,115.7)/(exp(min(x,vec3(60.)))-1.);}`,
   equirect: `vec2 eqUv(vec3 d){return vec2(atan(d.z,d.x)*.15915494+.5,asin(clamp(d.y,-1.,1.))*.31830989+.5);}`,
+  // the sky behind a lens: whole map, plus (if given) a sharp flat picture straight ahead: d.xy/-d.z inside +-plateSize
+  behind: `uniform sampler2D sky,plate;uniform vec2 plateSize;uniform float skyGain;
+vec3 behind(vec3 d,float f){float l=log2(max(1e-6,f*float(textureSize(sky,0).x)*.15915494));vec3 c=textureLod(sky,eqUv(d),clamp(l-.4,0.,9.)).rgb;
+if(plateSize.x>0.&&d.z<-.05){vec2 q=d.xy/(-d.z*plateSize),a=1.-smoothstep(vec2(.84),vec2(1.),abs(q));if(a.x*a.y>0.){float lp=log2(max(1e-6,f*float(textureSize(plate,0).x)*.5/plateSize.x));c=mix(c,textureLod(plate,q*.5+.5,clamp(lp-.4,0.,9.)).rgb,a.x*a.y);}}return c*skyGain;}`,
   tri: `vec4 tri(sampler2D s,vec3 p,vec3 n,float k){vec3 a=pow(abs(n),vec3(6.));a/=a.x+a.y+a.z;return texture2D(s,p.yz*k)*a.x+texture2D(s,p.zx*k+.37)*a.y+texture2D(s,p.xy*k+.71)*a.z;}`,
 };
 /** Uniforms and vertex shader for objects that are drawn as rays through a ball (back faces, so the camera may come inside). */
@@ -53,6 +57,7 @@ export function starFallback() {
   for (let i = 0; i < 2600; i++) { const y = Math.acos(2 * r() - 1) / PI * H | 0, x = r() * W | 0, b = 40 + 215 * r() ** 5, w = r(), o = 4 * (y * W + x); d[o] = b * (.85 + .15 * w); d[o + 1] = b * .92; d[o + 2] = b * (1 - .2 * w); }
   fallback = new THREE.DataTexture(d, W, H); fallback.colorSpace = THREE.SRGBColorSpace; fallback.wrapS = THREE.RepeatWrapping; fallback.magFilter = THREE.LinearFilter; fallback.minFilter = THREE.LinearMipmapLinearFilter; fallback.generateMipmaps = true; fallback.needsUpdate = true; return fallback;
 }
+export function skyUniforms(sky, skyGain, plate, plateSize) { return { sky: { value: sky || starFallback() }, skyGain: { value: skyGain }, plate: { value: plate || sky || starFallback() }, plateSize: { value: plate ? new THREE.Vector2(...plateSize) : new THREE.Vector2(0, 0) } }; }
 /** World direction of the key light as a unit vector. */
 const L0 = new THREE.Vector3(-.62, .55, .56).normalize();
 export function keyLight(s, out) { return s && s.light && s.light.lengthSq() > 0 ? out.copy(s.light).normalize() : out.copy(L0); }
