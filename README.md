@@ -4,12 +4,14 @@
 
 **Thousands of orbits round one star, in almost every plane, and no two ever cross.**
 
-**[See it in 3D](https://davidinspace.com)** · **[Paper (draft)](paper/kepler-orbits-that-never-cross.pdf)** · **[Programs](weave/README.md)** · **[Simulator](https://davidinspace.com/sphere/)** · **[Tell us what is wrong](https://github.com/MrPresident-cms/david-in-space/issues)**
+**[See it in 3D](https://davidinspace.com)** · **[Paper 1: the orbits (draft)](paper/kepler-orbits-that-never-cross.pdf)** · **[Paper 2: a swarm on them (draft)](paper/a-swarm-on-orbits-that-never-cross.pdf)** · **[Programs](weave/README.md)** · **[Simulator](https://davidinspace.com/sphere/)** · **[Tell us what is wrong](https://github.com/MrPresident-cms/david-in-space/issues)**
 
 ## The rule
 Whoever climbs flies a little closer to the Sun. Whoever sinks flies a little farther out.
 
 In symbols: all orbits share one size p, and an orbit with normal **n** gets the eccentricity vector **e** = F (**z** × **n**). F may grow with the tilt, as it does in our pictures. Then two orbits with a tilt below 90° never meet, every two are linked like a chain, and through every point of a thick shell runs exactly one of them. The [paper](paper/kepler-orbits-that-never-cross.pdf) proves it, and shows that every such orbit is a straight line in disguise.
+
+**Run it again:** `cd weave && pip install numpy scipy sympy z3-solver && python3 run_all.py`. GitHub does the same after every change: [see the last runs](https://github.com/MrPresident-cms/david-in-space/actions/workflows/weave.yml).
 
 ## What we calculated with it
 | | |

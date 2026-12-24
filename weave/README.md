@@ -1,6 +1,10 @@
 # The Weave: programs, start values, results
 
-Everything behind the paper [Kepler orbits that never cross](../paper/kepler-orbits-that-never-cross.pdf). Calculated, not tested in space, not checked by an expert.
+Everything behind the papers [Kepler orbits that never cross](../paper/kepler-orbits-that-never-cross.pdf) and [A light-collecting swarm on orbits that never cross](../paper/a-swarm-on-orbits-that-never-cross.pdf).
+
+**All at once:** `python3 run_all.py` (or `python3 run_all.py quick`) runs the programs again and compares them with the papers.
+
+ Calculated, not tested in space, not checked by an expert.
 
 **The rule.** All rings share one size p. A ring with normal n gets the eccentricity vector e = F (z x n). Then 1/r = (1 + F climb)/p, and no two rings with a tilt below 90 degrees meet.
 

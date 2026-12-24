@@ -1,0 +1,21 @@
+name: The weave, calculated again
+on:
+  push:
+    branches: [main]
+    paths: ['weave/**', '.github/workflows/weave.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  programs:
+    name: All programs run again and give our numbers
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+        with: { persist-credentials: false }
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.13' }
+      - run: pip install numpy scipy sympy z3-solver
+      - run: python3 run_all.py
+        working-directory: weave
