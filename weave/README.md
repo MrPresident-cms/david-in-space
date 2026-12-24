@@ -23,6 +23,7 @@ Everything behind the papers [Kepler orbits that never cross](../paper/kepler-or
 | steering | Do the changed ovals still never meet? | `./hold S=400 shape=1`, then `gcc -O3 -ffast-math gap_changed_ovals.c -o gapo -lm && ./gapo 1 0` | 6 min |
 | steering | And with the push of the heat (130,000 km)? | `./hold S=400 shape=1 heat=1`, then `./gapo 1 0` again | 2 min |
 | three | Can one set of strips hold the place, turn the axis and cool the film? | see [three](three/) | 1 hour |
+| light | The ring arrangement (H) | compile the three files with H, then `./rings 84 40 5000` (writes rings.txt), `./light 5002 84 50000 .565 .18 60000 .8 1`, `./gap 5002 84 50000 1` | 1 min |
 | heat | How hot do the wheels get? | see [heat](heat/) | |
 | wheel | Does a net of cables keep facing the Sun in random shade? | `gcc -O3 -march=native net.c -o net -lm`, then the python files | minutes |
 | wheel | And in its real shade, every shadow from the true motion of all rings? | in steering: `./hold dumpring=9950 laps=6.1 sts=300` writes shadows.bin; copy it to wheel, `gcc -O3 -march=native -ffast-math net_real_shade.c -o netreal -lm`, `./netreal a=.5834 e=.1779 D=50000 sig=100 spin=2 phi=.9 uneven=.05 rings=16 laps=6 file=1 sts=300` | 2 min |
