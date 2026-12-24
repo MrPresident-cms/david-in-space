@@ -2,6 +2,8 @@
 Setting: K oriented lines l_j = {e_j + s n_j}, e_j perp n_j, |e_j| <= eps, mutual distances >= d (for equal p this is the gap p|1/r1-1/r2|).
 Constant C_K = largest d sqrt(K)/eps. Paper: 1.269 (arrangement B) and 2.633 (ceiling, K -> infinity).
 
+*Note after a referee: that a parallel bundle can be made skew at small cost is known (Ismailescu and Laskawiec, arXiv:1809.10721), and the weight of Theorem 1 is known from coverings (K. Bezdek and Litvak, arXiv:0903.4842). We did not find the upper bounds for lines through a ball. The paper has the corrected wording. Theorem numbers here are those of this note.*
+
 **Answer. As asked, the question is closed: C_K -> sqrt(2 pi/sqrt 3) = 1.9046.** Ceiling and arrangement meet. The bad news: the optimum is a
 bundle of almost parallel lines (orbits in almost one plane). With a real spread of tilts the constant is lower (section 3), and there questions stay open.
 

@@ -14,11 +14,11 @@ Every orbit has a tilt t, an oval-ness e(t), and its closest point on the climbi
 - (b) For e = F·sin t, 0 < F ≤ 1: every point with |p/r − 1| < F·cos(latitude) lies on exactly one orbit, no orbit leaves this shell, and every e is below F.
 - (c) At exactly 90° (F < 1): these orbits form the skin of the shell. They all pass the two points r = p on the axis and meet only there. At the poles the shell has thickness 0.
 
-**Theorem 2 (same lap time). P, M.** No two orbits meet **if and only if** e *and* h both grow strictly (e continuous).
+**Theorem 2 (same lap time). P, M.** No two orbits meet **if and only if** e *and* h both grow strictly (continuity of e is not needed, see the paper).
 - e = F·sin t with **one lap time for all** works for every tilt below 90° when F ≤ 1/√2 = 0.707. For bigger F the exact limit is sin t = 1/(√2·F).
 - **Jenkins' limit is now exact.** His family has e = d√(1−d²) and h = d. It works up to d = 1/√2, tilt = arctan √2 = 54.7356°. That is the √½ he guessed. It fails there because his e stops growing, *not* because of the equal lap time. Past the limit, d and √(1−d²) have equal e and touch on the node line.
 
-**Theorem 4 (linked). P.** Two orbits that do not meet are linked exactly once, in both families (e continuous).
+**Theorem 4 (linked). P.** Two orbits that do not meet are linked exactly once, in both families (continuity of e is not needed, see the paper).
 
 **Theorem 5 (room). P; N for the constants.** Same p, e = F·sin t, θ = angle between the two normals.
 - On the common line of the planes: p·|1/r₁ − 1/r₂| = F·(cos t₁ + cos t₂)·tan(θ/2). Exact.
