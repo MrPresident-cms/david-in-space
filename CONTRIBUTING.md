@@ -4,7 +4,7 @@ You do not have to be an expert. Most big ideas start with a simple question.
 
 | You have | Do this |
 |---|---|
-| 1 minute | [Post an idea](https://github.com/MrPresident-cms/david-in-space/issues/new?template=1-idea.yml) for one of the [problems](README.md#pick-a-problem) |
+| 1 minute | [Post an idea](https://github.com/MrPresident-cms/david-in-space/issues/new?template=1-idea.yml) for one of the [problems](ARC-ONE.md#pick-a-problem) |
 | 10 minutes | [Tell us about older work](https://github.com/MrPresident-cms/david-in-space/issues/new?template=4-older-work.yml): somebody may have solved it already |
 | 1 hour | Change the numbers in an `example.json` and let the robot judge check it |
 | 1 day | Run one of our programs and [tell us if you get the same](https://github.com/MrPresident-cms/david-in-space/issues/new?template=3-wrong.yml) |

@@ -3,5 +3,7 @@
   Referrer-Policy: strict-origin-when-cross-origin
 /vendor/*
   Cache-Control: public, max-age=2592000
-/img/*
+/arc-one/vendor/*
+  Cache-Control: public, max-age=2592000
+/arc-one/img/*
   Cache-Control: public, max-age=604800

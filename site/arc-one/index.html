@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Arc One: Dyson swarm simulator</title>
+<meta name="claude:search" content="Arc One, a 3D simulator of the Sun and the first collectors of a Dyson swarm. It follows one solar collector of 205 m from the launch pad to the balance point 1.5 million km from Earth, then shows the first steps of a swarm and the far goal, the Dyson sphere. With a guided presentation, short films, big questions with simple answers, drawings, sources and open problems. Dark space scenes and a white research file.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Arc One is an open study of the first steps of a Dyson swarm. It is a plan: nothing has been built. Follow one collector from the launch pad to its place 1.5 million km away, and see the costs, the sources and everything that does not work yet.">
+<link rel="canonical" href="https://davidinspace.com/arc-one/">
+<meta property="og:title" content="Arc One: the first piece of a Dyson swarm">
+<meta property="og:description" content="Light the Sun, launch the rocket, unfold a 205 m solar film. An open study, with everything that failed on the way.">
+<meta property="og:image" content="https://davidinspace.com/arc-one/img/arc-one-preview.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:image" content="https://davidinspace.com/arc-one/img/arc-one-preview.jpg">
+<meta property="og:url" content="https://davidinspace.com/arc-one/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="img/icon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600&family=Saira+Semi+Condensed:wght@500;600&display=swap">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/intro.css">
+<link rel="stylesheet" href="css/plan-phone.css">
+<link rel="modulepreload" href="js/main.js">
+<link rel="modulepreload" href="js/loops.js">
+<link rel="modulepreload" href="vendor/three.module.min.js">
+<link rel="modulepreload" href="vendor/three.core.min.js">
+<link rel="modulepreload" href="js/model.js">
+<link rel="modulepreload" href="js/camera.js">
+<link rel="modulepreload" href="js/sky.js">
+<link rel="modulepreload" href="js/stars.js">
+<link rel="modulepreload" href="js/post.js">
+<link rel="modulepreload" href="js/gravity.js">
+<link rel="modulepreload" href="js/swarm.js">
+<link rel="modulepreload" href="js/template.js">
+<link rel="modulepreload" href="js/beams.js">
+<link rel="modulepreload" href="js/scenes.js">
+<link rel="modulepreload" href="js/format.js">
+<link rel="modulepreload" href="js/plan.js">
+<link rel="modulepreload" href="js/dragbar.js">
+<link rel="modulepreload" href="js/plan-phone.js">
+<link rel="modulepreload" href="js/skim.js">
+<link rel="modulepreload" href="js/showcase.js">
+<link rel="modulepreload" href="js/ideas.js">
+<link rel="modulepreload" href="js/neartrip.js">
+<link rel="modulepreload" href="flight/trip.js">
+<link rel="modulepreload" href="flight/path.js">
+<link rel="modulepreload" href="flight/late.js">
+<link rel="modulepreload" href="js/sun.js">
+<link rel="modulepreload" href="js/sun-data.js">
+<link rel="modulepreload" href="js/sun-field.js">
+<link rel="modulepreload" href="js/sun-bake.js">
+<link rel="modulepreload" href="js/sun-shader.js">
+<link rel="modulepreload" href="js/sun-plasma.js">
+<link rel="modulepreload" href="js/earth.js">
+<link rel="modulepreload" href="js/ascent.js">
+<link rel="modulepreload" href="js/craft.js">
+<link rel="modulepreload" href="js/craft-leaf.js">
+<link rel="modulepreload" href="js/craft-util.js">
+<link rel="modulepreload" href="js/craft-film.js">
+<link rel="modulepreload" href="js/craft-adam.js">
+<link rel="modulepreload" href="js/craft-spots.js">
+<link rel="modulepreload" href="js/craft-steward.js">
+<link rel="modulepreload" href="js/craft-room.js">
+<link rel="modulepreload" href="js/craft-stations.js">
+<link rel="modulepreload" href="js/craft-near.js">
+<link rel="modulepreload" href="flight/craft.js">
+<link rel="modulepreload" href="js/launch.js">
+<link rel="modulepreload" href="js/story.js">
+<link rel="modulepreload" href="js/story-ask.js">
+<link rel="modulepreload" href="js/story-money.js">
+<link rel="modulepreload" href="flight/launch.js">
+<link rel="modulepreload" href="flight/physics.js">
+<link rel="modulepreload" href="flight/swarm.js">
+<link rel="modulepreload" href="flight/space.js">
+<link rel="modulepreload" href="flight/rise.js">
+<link rel="modulepreload" href="flight/parts.js">
+<link rel="modulepreload" href="flight/thermal.js">
+<link rel="modulepreload" href="flight/ui.js">
+</head>
+<body class="intro booting loading">
+<div id="boot" aria-hidden="true"><canvas id="bootSky"></canvas></div>
+<div id="loader" role="progressbar" aria-label="Loading Arc One" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><div>
+  <h1>Arc One</h1>
+  <p class="lnow"><b class="lnum">0%</b><span class="lwhat">Getting the files</span></p>
+  <div class="lbar" aria-hidden="true"></div>
+  <p class="lfact" aria-live="off"></p>
+  <p class="lfirst">The first visit can take up to a minute.</p>
+  <button type="button" class="lgo" hidden>Start now, load the rest meanwhile</button>
+</div></div>
+<script src="js/cold.js"></script>
+<script src="js/boot.js"></script>
+<script src="js/loader.js"></script>
+<canvas id="view" tabindex="0" aria-label="Three-dimensional view. Drag to orbit, scroll or pinch to change distance."></canvas>
+<div id="labels" aria-hidden="true"></div>
+<div id="flight" hidden></div>
+<header>
+  <button id="home" type="button" aria-label="Arc One, back to the story" title="Back to the story">Arc One</button>
+  <p id="hud" aria-live="off"></p>
+  <button id="openFind" type="button" aria-label="Search" title="Search (press /)"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" d="M10.5 4a6.500 6.500 0 1 0 0 13 6.500 6.500 0 0 0 0-13zM15.500 15.500 21 21"/></svg><span class="lg">Search</span></button>
+  <button id="openStory" type="button" aria-label="Simple version"><span class="lg">Simple version</span><span class="sm">Film</span></button>
+  <button id="openAsk" type="button" aria-label="Big questions"><span class="lg">Big questions</span><span class="sm">Questions</span></button>
+  <button id="openPlan" type="button" aria-label="Research file"><span class="lg">Research file</span><span class="sm">Research</span></button>
+</header>
+<section id="card" aria-live="polite">
+  <button id="fold" type="button" aria-expanded="true" aria-controls="cardBody">Hide panel</button>
+  <h2 id="title">Loading the Sun</h2>
+  <div id="cardBody"><p id="text">Computing convection, limb darkening and the coronal field.</p><div id="controls"></div><dl id="facts"></dl><p id="note"></p></div>
+</section>
+<nav id="rail" aria-label="Scenes"></nav>
+<div id="plan" hidden role="dialog" aria-modal="true" aria-labelledby="planTitle">
+  <div class="top"><h2 id="planTitle">Research file</h2><button id="closePlan" type="button">Close</button></div>
+  <div id="groups" role="group" aria-label="Topics"></div>
+  <div id="tabs" role="tablist" aria-label="Pages in this topic"></div>
+  <div id="sheet" tabindex="0"></div>
+</div>
+<main id="intro" tabindex="-1"><section class="cover"><div><h1>Arc One</h1><p>A plan for the first pieces of a Dyson swarm: solar collectors around the Sun. Nothing has been built yet.</p></div></section></main>
+<div id="stage" hidden aria-live="polite"><div><h2 id="pTitle"></h2><p id="pText"></p><button id="pRead" type="button" hidden>Read all</button></div><div class="nav"><span id="pCount"></span><button id="pFile" type="button" hidden>Open the research file</button><button id="pBack" type="button">Back</button><button id="pNext" type="button">Next</button><button id="pSay" type="button" aria-pressed="false">Voice</button><button id="pFull" type="button">Full screen</button><button id="pExit" type="button">Exit</button></div></div>
+<div id="story" hidden></div>
+<p id="fail" hidden></p>
+<script type="module" src="js/main.js"></script>
+<a href="../" style="position:fixed;left:50%;bottom:10px;transform:translateX(-50%);z-index:30;background:#33264f;color:#f3effa;font:600 15px/1.2 system-ui,sans-serif;text-decoration:none;border-radius:6px;padding:9px 14px" id="toweave">New: The Weave</a></body>
+</html>

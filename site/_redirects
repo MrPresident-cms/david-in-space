@@ -1,0 +1,8 @@
+/introduction /arc-one/introduction/video/ 301
+/introduction/* /arc-one/introduction/:splat 301
+/book/* /arc-one/book/:splat 301
+/files/near-or-far.pdf /arc-one/files/near-or-far.pdf 301
+/files/arc-one-findings.pdf /arc-one/files/arc-one-findings.pdf 301
+/files/relay-blueprints.pdf /arc-one/files/relay-blueprints.pdf 301
+/img/arc-one-preview.jpg /arc-one/img/arc-one-preview.jpg 301
+/img/film-preview.jpg /arc-one/img/film-preview.jpg 301

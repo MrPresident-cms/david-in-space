@@ -35,7 +35,7 @@ You need Python 3.12 or newer (we tested 3.13). You also need Node 20 or newer (
 | [near-or-far/cases.py](near-or-far/cases.py) | Special cases | under 1 s | numpy |
 | [near-or-far/check_independent.py](near-or-far/check_independent.py) | The same questions with other methods | 1 s | nothing else |
 | [near-or-far/figs.py](near-or-far/figs.py) | Draws the pictures | 4 s | matplotlib |
-| [original/chain.py](original/chain.py) | From sunlight to the socket | under 1 s | ../site/data/why.json |
+| [original/chain.py](original/chain.py) | From sunlight to the socket | under 1 s | ../site/arc-one/data/why.json |
 | [original/field.py](original/field.py) | The field on the ground | 1 s | scipy |
 | [original/lost_one.py](original/lost_one.py) | What one lost collector changes | 5 s | numpy |
 | [original/old3.py](original/old3.py) | Three older results, calculated again | 2 s | numpy, scipy |
@@ -45,7 +45,7 @@ You need Python 3.12 or newer (we tested 3.13). You also need Node 20 or newer (
 Times are from a small computer with 2 cores.
 
 ## The other files
-- `design.json`, `model.json`, `trip_check.json`: the collector of today (205 m), as the design book uses it. `model.json` is what `site/js/sizemodel.js` gives for it.
+- `design.json`, `model.json`, `trip_check.json`: the collector of today (205 m), as the design book uses it. `model.json` is what `site/arc-one/js/sizemodel.js` gives for it.
 - `calc.json`, `path.json`: the old collector of 245 m, and the path of the rocket.
 - `old_245m/`: helpers for the sums of the old collector. Do not use their numbers for the plan of today.
 - `heat_film.json`: a result of an earlier heat sum that `engineering_calc.py` reads.

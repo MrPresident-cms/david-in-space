@@ -2,7 +2,7 @@ name: Tests
 on:
   push:
     branches: [main]
-    paths: ['check.py', 'tests/**', 'solutions/**', 'code/**', 'site/data/why.json', 'requirements.txt', '.github/workflows/tests.yml']
+    paths: ['check.py', 'tests/**', 'solutions/**', 'code/**', 'site/arc-one/data/why.json', 'requirements.txt', '.github/workflows/tests.yml']
   pull_request:
     paths: ['check.py', 'tests/**', 'code/**', 'requirements.txt', '.github/workflows/tests.yml']
 permissions:

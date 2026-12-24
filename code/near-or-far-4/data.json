@@ -1,0 +1,628 @@
+{
+ "about": "DATA department, round 2, 24 Dec 2026. PROVISIONAL. DATA gets titles and links only, also in mode extended. A_seen holds numbers the lead saw in search text. A_from_memory, and every row whose \"read\" says memory, is unchecked and must not be printed in the paper.",
+ "credit": {
+  "source": "G. A. Landis 2023, chapter in NTRS 20230002489, Eq. 14.8: P = I*eta0 + k*c*I^(5/4)",
+  "read": "seen by the LEAD in search text, passed on by message; not seen by DATA",
+  "url": "https://ntrs.nasa.gov/citations/20230002489",
+  "match": "Paper Eq. 1 multiplied out: K = (1+g*T0)*C - g*T0*C^(5/4). Same form (checked by DATA from the formula the lead passed on). Eq. 14.9 there gives the light level of highest power."
+ },
+ "A_seen": [
+  {
+   "craft": "Dawn, design",
+   "cell": "triple junction",
+   "x1_au": 1,
+   "P1_W": 10300,
+   "x2_au": 3.0,
+   "P2_W": 1300,
+   "age": "new to aged",
+   "kind": "design",
+   "read": "seen by the LEAD in search text, passed on by message; not seen by DATA",
+   "url": "https://www.researchgate.net/publication/224618247",
+   "note": "36.4 m2; 1.3 kW is end of life. Also https://ntrs.nasa.gov/citations/20080013218"
+  },
+  {
+   "craft": "Dawn, early mission",
+   "cell": "triple junction",
+   "x1_au": 1,
+   "P1_W": 10500,
+   "x2_au": 3.0,
+   "P2_W": 1400,
+   "age": "far age not stated",
+   "kind": "estimate made early in the flight",
+   "read": "seen by the LEAD in search text, passed on by message; not seen by DATA",
+   "url": "https://www.researchgate.net/publication/224113610",
+   "note": "the far value is estimated, not measured"
+  },
+  {
+   "craft": "Rosetta, 3.4 au",
+   "cell": "silicon",
+   "x1_au": 1,
+   "P1_W": 7100,
+   "x2_au": 3.4,
+   "P2_W": 850,
+   "age": "new to far age not stated",
+   "kind": "design",
+   "read": "seen by the LEAD in search text, passed on by message; not seen by DATA",
+   "url": "https://www.lpi.usra.edu/opag/nov_2007_meeting/presentations/solar_power.pdf",
+   "note": "61.5 m2; 7.1 kW is start of life"
+  },
+  {
+   "craft": "Rosetta, 5.25 au",
+   "cell": "silicon",
+   "x1_au": 1,
+   "P1_W": 7100,
+   "x2_au": 5.25,
+   "P2_W": 400,
+   "age": "new to far age not stated",
+   "kind": "design",
+   "read": "seen by the LEAD in search text, passed on by message; not seen by DATA",
+   "url": "https://www.lpi.usra.edu/opag/nov_2007_meeting/presentations/solar_power.pdf",
+   "note": "same array and same 1 au value as the row above"
+  },
+  {
+   "craft": "Juno, phase B plan",
+   "cell": "triple junction",
+   "x1_au": 1,
+   "P1_W": 9600,
+   "x2_au": 5.5,
+   "P2_W": 414,
+   "age": "new to far age not stated",
+   "kind": "design",
+   "read": "seen by the LEAD in search text, passed on by message; not seen by DATA",
+   "url": "https://www.lpi.usra.edu/opag/nov_2007_meeting/presentations/solar_power.pdf",
+   "note": "45 m2; not the array that flew"
+  },
+  {
+   "craft": "Juno, as flown",
+   "cell": "triple junction",
+   "x1_au": 1,
+   "P1_W": 14000,
+   "x2_au": 5.44,
+   "P2_W": 486,
+   "age": "aged by flight",
+   "kind": "1 au value calculated, Jupiter value reported",
+   "read": "seen by the LEAD in search text, passed on by message; not seen by DATA",
+   "url": "https://en.wikipedia.org/wiki/Juno_(spacecraft)",
+   "note": "lead gives 435 to 486 W and no link; the link is the page DATA found by title",
+   "P2_low_W": 435
+  }
+ ],
+ "A_from_memory": [
+  {
+   "craft": "Lucy",
+   "cell": "triple junction",
+   "x1_au": 1,
+   "P1_W": 18000,
+   "x2_au": 5.7,
+   "P2_W": 504,
+   "kind1": "prediction",
+   "kind2": "prediction for end of life",
+   "tilt": "not known",
+   "confidence": "medium",
+   "read": "page not opened; number from memory; link found by title search 24 Dec 2026",
+   "url": "https://www.dlr.de/en/latest/news/2025/lucy-spacecraft-to-fly-by-asteroid-donaldjohanson-this-easter/500-watts-for-lucy",
+   "note": "\"500 watts\" is in the title; 504 W and 18 kW from memory. One wing is not fully latched.",
+   "use": false
+  },
+  {
+   "craft": "Psyche",
+   "cell": "triple junction",
+   "x1_au": 1,
+   "P1_W": 21000,
+   "x2_au": 3.3,
+   "P2_W": 2300,
+   "kind1": "prediction",
+   "kind2": "prediction",
+   "tilt": "not known",
+   "confidence": "medium",
+   "read": "page not opened; number from memory; link found by title search 24 Dec 2026",
+   "url": "https://www.jpl.nasa.gov/press-kits/psyche/mission/spacecraft/",
+   "note": "Low end of the range of distances.",
+   "use": false
+  },
+  {
+   "craft": "NEAR",
+   "cell": "GaAs on Ge",
+   "x1_au": 1,
+   "P1_W": 1800,
+   "x2_au": 2.2,
+   "P2_W": 400,
+   "kind1": "design",
+   "kind2": "design",
+   "tilt": "not known",
+   "confidence": "medium",
+   "read": "page not opened; number from memory; link found by title search 24 Dec 2026",
+   "url": "https://nssdc.gsfc.nasa.gov/planetary/near.html",
+   "note": "Flight paper exists: SAE 1999-01-2485 (found by title).",
+   "use": false
+  },
+  {
+   "craft": "MRO",
+   "cell": "triple junction",
+   "x1_au": 1,
+   "P1_W": 6000,
+   "x2_au": 1.666,
+   "P2_W": 2000,
+   "kind1": "design",
+   "kind2": "requirement at Mars",
+   "tilt": "not known",
+   "confidence": "medium",
+   "read": "page not opened; number from memory; link found by title search 24 Dec 2026",
+   "url": "https://webarchive.library.unt.edu/web/20090813145340/http://mars.jpl.nasa.gov/mro/mission/sc_electrical.html",
+   "note": "The Mars value may be a need, not what the array can give.",
+   "use": false
+  },
+  {
+   "craft": "MAVEN",
+   "cell": "triple junction",
+   "x1_au": 1.381,
+   "P1_W": 1700,
+   "x2_au": 1.666,
+   "P2_W": 1150,
+   "kind1": "published range",
+   "kind2": "published range",
+   "tilt": "not known",
+   "confidence": "low",
+   "read": "page not opened; number from memory; link found by title search 24 Dec 2026",
+   "url": "https://www.Wikipedia.org/wiki/MAVEN",
+   "note": "Ratio between nearest and farthest point of the Mars orbit.",
+   "use": false
+  },
+  {
+   "craft": "Venus Express",
+   "cell": "GaAs with mirror strips",
+   "x1_au": 1,
+   "P1_W": 800,
+   "x2_au": 0.7233,
+   "P2_W": 1100,
+   "kind1": "published value",
+   "kind2": "published value",
+   "tilt": "not known",
+   "confidence": "medium",
+   "read": "page not opened; number from memory; link found by title search 24 Dec 2026",
+   "url": "https://www.esa.int/Science_Exploration/Space_Science/Venus_Express/Venus_Express_factsheet2",
+   "note": "The only inner row with two power values. May be a need, not the limit of the array.",
+   "use": false
+  }
+ ],
+ "A_not_used": [
+  {
+   "craft": "JUICE",
+   "use": false,
+   "url": "https://www.esa.int/articles/juice-running-on-solar-power-in-the-dark",
+   "read": "page not opened; found by title search",
+   "why": "about 850 W at Jupiter from 85 m2 (memory); no 1 au value"
+  },
+  {
+   "craft": "Stardust",
+   "use": false,
+   "url": "https://solarsystem.nasa.gov/stardust/news/news89.html",
+   "read": "page not opened; found by title search",
+   "why": "170 to 800 W (memory), but the distances of the two ends are not known to me"
+  },
+  {
+   "craft": "Deep Space 1",
+   "use": false,
+   "url": "https://ntrs.nasa.gov/citations/20000057570",
+   "read": "page not opened; found by title search",
+   "why": "lenses in front of the cells: another machine. Flight data exist"
+  },
+  {
+   "craft": "MESSENGER",
+   "use": false,
+   "url": "https://ntrs.nasa.gov/citations/20230002489",
+   "read": "page not opened; found by title search",
+   "why": "390 and 640 W (memory) are what the craft used; the panels were tilted and 70% mirror. Flight data exist",
+   "seen_by_lead": "cells to mirrors 1:2, panels tilted to stay at 150 C, cells at least 28% (Dakermanji 2006, messenger.jhuapl.edu; no exact link passed on)"
+  },
+  {
+   "craft": "Magellan",
+   "use": false,
+   "url": "https://www.osti.gov/biblio/191170",
+   "read": "page not opened; found by title search",
+   "why": "flight performance paper found by title; no pair of powers known to me"
+  },
+  {
+   "craft": "Mariner 10",
+   "use": false,
+   "url": "https://ntrs.nasa.gov/api/citations/19760010079/downloads/19760010079.pdf",
+   "read": "page not opened; found by title search",
+   "why": "panels tilted near Mercury; no trusted pair of powers"
+  },
+  {
+   "craft": "Helios",
+   "use": false,
+   "url": "https://ntrs.nasa.gov/api/citations/19760019169/downloads/19760019169.pdf",
+   "read": "page not opened; found by title search",
+   "why": "spinning body with mirrors; no trusted pair of powers"
+  },
+  {
+   "craft": "Solar Orbiter",
+   "use": false,
+   "url": "https://link.springer.com/article/10.1007/s10509-025-04400-3",
+   "read": "page not opened; found by title search",
+   "why": "array tilted near the Sun; no trusted pair of powers"
+  },
+  {
+   "craft": "BepiColombo",
+   "use": false,
+   "url": "https://sci.esa.int/web/bepicolombo/-/61120-bepicolombo-flexes-solar-array",
+   "read": "page not opened; found by title search",
+   "why": "turned away to stay below about 200 C (memory); no trusted pair"
+  },
+  {
+   "craft": "Parker Solar Probe",
+   "use": false,
+   "url": "https://ttu-ir.tdl.org/items/f3feca10-f967-4f87-b670-f968d6074265",
+   "read": "page not opened; found by title search",
+   "why": "water cooled and almost edge-on: Eq. 1 does not describe it"
+  },
+  {
+   "craft": "Akatsuki",
+   "use": false,
+   "url": "https://www.e3s-conferences.org/articles/e3sconf/pdf/2017/04/e3sconf_espc2017_18004.pdf",
+   "read": "page not opened; found by title search",
+   "why": "paper on its power system in flight; numbers not seen"
+  }
+ ],
+ "A_temperature": [
+  {
+   "what": "Dawn, 3 au",
+   "x_au": 3.0,
+   "T_K": 185.15,
+   "read": "seen by the LEAD in search text, passed on by message; not seen by DATA",
+   "url": "https://ntrs.nasa.gov/citations/20080013218",
+   "note": "-88 C"
+  },
+  {
+   "what": "Dawn, 1 au",
+   "x_au": 1.0,
+   "T_K": 333.15,
+   "read": "seen by the LEAD in search text, passed on by message; not seen by DATA",
+   "url": "https://ntrs.nasa.gov/citations/20080013218",
+   "note": "+60 C"
+  },
+  {
+   "what": "Rosetta, 5.25 au",
+   "x_au": 5.25,
+   "T_K": 143.15,
+   "read": "seen by the LEAD in search text, passed on by message; not seen by DATA",
+   "url": "https://www.lpi.usra.edu/opag/nov_2007_meeting/presentations/solar_power.pdf",
+   "note": "-130 C"
+  },
+  {
+   "what": "Juno plan, 5.5 au",
+   "x_au": 5.5,
+   "T_K": 143.15,
+   "read": "seen by the LEAD in search text, passed on by message; not seen by DATA",
+   "url": "https://www.lpi.usra.edu/opag/nov_2007_meeting/presentations/solar_power.pdf",
+   "note": "-130 C"
+  }
+ ],
+ "B_parts_and_links": [
+  {
+   "part": "solar array",
+   "wave": "sunlight",
+   "what": "Dawn: 10.3 kW from 36.4 m2 at 1361 W/m2",
+   "efficiency": 0.208,
+   "kind": "calculated from design values",
+   "power_density": "1361 W/m2",
+   "read": "seen by the LEAD in search text, passed on by message; not seen by DATA",
+   "url": "https://ntrs.nasa.gov/citations/20080013218",
+   "confidence": "high",
+   "note": ""
+  },
+  {
+   "part": "DC to microwave",
+   "wave": "5.8 GHz",
+   "what": "Japan 2015, whole flat sender",
+   "efficiency": 0.351,
+   "kind": "measured",
+   "power_density": null,
+   "read": "read earlier by this project in the source (research/power.json); not reopened today",
+   "url": "https://alert5.com/wp-content/uploads/2021/04/09318744.pdf",
+   "confidence": "high",
+   "note": ""
+  },
+  {
+   "part": "DC to microwave",
+   "wave": "5.8 GHz",
+   "what": "the same, amplifiers alone",
+   "efficiency": 0.603,
+   "kind": "measured",
+   "power_density": null,
+   "read": "read earlier by this project in the source (research/power.json); not reopened today",
+   "url": "https://alert5.com/wp-content/uploads/2021/04/09318744.pdf",
+   "confidence": "high",
+   "note": ""
+  },
+  {
+   "part": "sunlight to microwave",
+   "wave": "2.45 GHz",
+   "what": "NRL PRAM in orbit",
+   "efficiency": 0.08,
+   "kind": "measured in orbit",
+   "power_density": null,
+   "read": "page not opened; number from memory; link found by title search 24 Dec 2026",
+   "url": "https://www.nrl.navy.mil/Media/News/Article/2651744/nrl-pram-mission-one-year-and-still-going",
+   "confidence": "low",
+   "note": ""
+  },
+  {
+   "part": "DC to laser",
+   "wave": "near 976 nm",
+   "what": "best diode bars",
+   "efficiency": 0.7,
+   "kind": "measured, laboratory",
+   "power_density": null,
+   "read": "page not opened; number from memory; link found by title search 24 Dec 2026",
+   "url": "https://optics.org/news/4/2/19",
+   "confidence": "low",
+   "note": "not one narrow beam"
+  },
+  {
+   "part": "laser to electricity",
+   "wave": "858 nm",
+   "what": "GaAs cell, Fraunhofer 2021",
+   "efficiency": 0.689,
+   "kind": "measured, small cell",
+   "power_density": "11.4 W/cm2 (memory)",
+   "read": "number stands in the title of the page; page not opened",
+   "url": "https://www.ise.fraunhofer.de/en/press-media/press-releases/2021/record-efficiency-68-9-percent-for-gaas-thin-film-photovoltaic-cell.html",
+   "confidence": "high",
+   "note": ""
+  },
+  {
+   "part": "rectenna",
+   "wave": "5.8 GHz",
+   "what": "best single element",
+   "efficiency": 0.82,
+   "kind": "measured",
+   "power_density": "about 50 mW per element (memory); far denser than a safe field",
+   "read": "read earlier by this project in the source (research/power.json); not reopened today",
+   "url": "https://alert5.com/wp-content/uploads/2021/04/09318744.pdf",
+   "confidence": "high",
+   "note": ""
+  },
+  {
+   "part": "rectenna",
+   "wave": "2.45 GHz",
+   "what": "best single element, Brown",
+   "efficiency": 0.9,
+   "kind": "measured",
+   "power_density": "watts per element (memory)",
+   "read": "page not opened; number from memory; link found by title search 24 Dec 2026",
+   "url": "https://ntrs.nasa.gov/api/citations/19770024669/downloads/19770024669.pdf",
+   "confidence": "medium",
+   "note": ""
+  },
+  {
+   "part": "rectenna, field size",
+   "wave": "2.388 GHz",
+   "what": "Goldstone 1975: share of the microwaves that hit the panel",
+   "efficiency": 0.825,
+   "kind": "measured",
+   "power_density": "up to about 170 mW/cm2 (memory), about 1700 W/m2",
+   "read": "page not opened; number from memory; link found by title search 24 Dec 2026",
+   "url": "https://ntrs.nasa.gov/citations/19760004119",
+   "confidence": "medium",
+   "note": "30 kW over 1.54 km (read earlier in review). NOT the share of the power sent"
+  },
+  {
+   "part": "whole link DC to DC",
+   "wave": "2.45 GHz",
+   "what": "Brown and Dickinson 1975, laboratory, 1.7 m",
+   "efficiency": 0.54,
+   "kind": "measured",
+   "power_density": null,
+   "read": "page not opened; number from memory; link found by title search 24 Dec 2026",
+   "url": "https://ntrs.nasa.gov/citations/19750018422",
+   "confidence": "medium",
+   "note": ""
+  },
+  {
+   "part": "whole link, sent wave to DC",
+   "wave": "5.8 GHz",
+   "what": "Japan 2015, 55 m: 340 W of 1.8 kW",
+   "efficiency": 0.19,
+   "kind": "calculated from two measured powers",
+   "power_density": null,
+   "read": "page not opened; number from memory; link found by title search 24 Dec 2026",
+   "url": "https://www.kenkai.jaxa.jp/eng/research/ssps/150301.html",
+   "confidence": "medium",
+   "note": ""
+  },
+  {
+   "part": "whole link, sent wave to DC",
+   "wave": "2.45 GHz",
+   "what": "Kansai and Kyoto 1994-95, 42 m: 0.75 kW of 5 kW",
+   "efficiency": 0.15,
+   "kind": "calculated from two measured powers",
+   "power_density": null,
+   "read": "page not opened; number from memory; link found by title search 24 Dec 2026 (no page found for this row)",
+   "url": null,
+   "confidence": "low",
+   "note": ""
+  },
+  {
+   "part": "whole link, power received",
+   "wave": "10 GHz",
+   "what": "NRL SCOPE-M: 1.6 kW over 1 km",
+   "efficiency": null,
+   "kind": "measured",
+   "power_density": null,
+   "read": "number stands in the title of the page; page not opened",
+   "url": "https://newatlas.com/energy/us-navy-beams-1-6-kw-power-kilometer-microwaves",
+   "confidence": "high",
+   "note": "efficiency not known to me"
+  },
+  {
+   "part": "whole link, in space",
+   "wave": "10 GHz",
+   "what": "Caltech MAPLE 2023",
+   "efficiency": null,
+   "kind": "measured",
+   "power_density": null,
+   "read": "page not opened",
+   "url": "https://www.arxiv.org/pdf/2401.15267",
+   "confidence": "low",
+   "note": "lit two small lamps (memory); efficiency not known to me"
+  },
+  {
+   "part": "whole link, light to DC",
+   "wave": "laser",
+   "what": "DARPA PRAD: about 20% at short range; 800 W over 8.6 km for 30 s",
+   "efficiency": 0.2,
+   "kind": "measured",
+   "power_density": null,
+   "read": "800 W and 8.6 km read earlier by this project; 20% from memory",
+   "url": "https://www.darpa.mil/news/2025/darpa-program-distance-record-power-beaming",
+   "confidence": "medium",
+   "note": "only sent light to electricity, without the laser loss"
+  },
+  {
+   "part": "whole link, light to DC",
+   "wave": "laser",
+   "what": "NRL 2019, 325 m: 400 W of 2 kW",
+   "efficiency": 0.2,
+   "kind": "calculated from two measured powers",
+   "power_density": null,
+   "read": "page not opened; number from memory; link found by title search 24 Dec 2026",
+   "url": "https://www.nrl.navy.mil/Media/News/Article/2504007/researchers-transmit-energy-with-laser-in-historic-power-beaming-demonstration/",
+   "confidence": "medium",
+   "note": ""
+  },
+  {
+   "part": "whole link DC to DC",
+   "wave": "laser",
+   "what": "SWELL on the space station, 1.45 m",
+   "efficiency": 0.11,
+   "kind": "measured in orbit",
+   "power_density": null,
+   "read": "page not opened; number from memory; link found by title search 24 Dec 2026",
+   "url": "https://www.nrl.navy.mil/Media/News/Article/3457014/first-in-space-laser-power-beaming-experiment-surpasses-100-days-of-successful/",
+   "confidence": "medium",
+   "note": ""
+  }
+ ],
+ "C_systems": [
+  {
+   "system": "DOE/NASA reference system 1978, silicon",
+   "grid_W": 5000000000.0,
+   "sunlit_area_m2": 54080000.0,
+   "cell_efficiency": 0.165,
+   "kind": "design study, nothing built",
+   "read": "page not opened; number from memory; link found by title search 24 Dec 2026",
+   "url": "https://nss.org/wp-content/uploads/2017/07/SSP-DOE-1978-space-solar-power-Reference-System-Report.pdf",
+   "confidence": "medium",
+   "note": "10.4 x 5.2 km"
+  },
+  {
+   "system": "NASA OTPS 2024, mirrors (design 1)",
+   "grid_W": 2000000000.0,
+   "sunlit_area_m2": 11500000.0,
+   "cell_efficiency": 0.35,
+   "kind": "design study, nothing built",
+   "read": "page not opened; number from memory; link found by title search 24 Dec 2026",
+   "url": "https://www.nasa.gov/wp-content/uploads/2024/01/otps-sbsp-report-final-tagged-approved-1-8-24-tagged-v2.pdf",
+   "confidence": "low",
+   "note": "2 GW on the ground; area and cell value from memory; not certain that the area is the whole sunlit area"
+  },
+  {
+   "system": "NASA OTPS 2024, flat (design 2)",
+   "grid_W": 2000000000.0,
+   "sunlit_area_m2": 19000000.0,
+   "cell_efficiency": 0.35,
+   "kind": "design study, nothing built",
+   "read": "page not opened; number from memory; link found by title search 24 Dec 2026",
+   "url": "https://www.nasa.gov/wp-content/uploads/2024/01/otps-sbsp-report-final-tagged-approved-1-8-24-tagged-v2.pdf",
+   "confidence": "low",
+   "note": "the same; 2 GW is the peak, it works about 60% of the time; not certain that the area is the whole sunlit area"
+  },
+  {
+   "system": "Japan, tethered panel, 1 GW",
+   "grid_W": 1000000000.0,
+   "sunlit_area_m2": 5940000.0,
+   "cell_efficiency": null,
+   "kind": "design study, nothing built",
+   "read": "page not opened; number from memory; link found by title search 24 Dec 2026",
+   "url": "https://spectrum.ieee.org/how-japan-plans-to-build-an-orbital-solar-farm",
+   "confidence": "low",
+   "note": "2.5 x 2.375 km; 1 GW is the peak"
+  }
+ ],
+ "C_not_used": [
+  {
+   "system": "ESA SOLARIS studies",
+   "url": "https://esa.int/Enabling_Support/Space_Engineering_Technology/SOLARIS/Cost_vs._benefits_studies",
+   "why": "found by title; area and chain not known to me"
+  },
+  {
+   "system": "Frazer-Nash / CASSIOPeiA, 2 GW",
+   "url": "https://www.fnc.co.uk/media/myuhgjfg/space-based-solar-power-executive-summary.pdf",
+   "why": "found by title; area not known to me"
+  }
+ ],
+ "pages_wanted": [
+  {
+   "why": "K inside 1 au, laboratory",
+   "url": "https://ntrs.nasa.gov/api/citations/19950014125/downloads/19950014125.pdf",
+   "look_for": "Landis, review of temperature coefficients of space cells: coefficient by cell type, light level and temperature"
+  },
+  {
+   "why": "K inside 1 au, laboratory",
+   "url": "https://www.researchgate.net/publication/224749064_Testing_activities_and_results_of_GaAs_space_solar_cells_and_PV_assemblies_for_high_temperature_and_insolation_applications",
+   "look_for": "GaAs cells: power at high light and heat"
+  },
+  {
+   "why": "K inside 1 au, laboratory",
+   "url": "https://www.e3s-conferences.org/articles/e3sconf/pdf/2017/04/e3sconf_espc2017_02007.pdf",
+   "look_for": "BepiColombo and Solar Orbiter light tests: suns, temperature, power"
+  },
+  {
+   "why": "K inside 1 au, laboratory",
+   "url": "https://www.researchgate.net/publication/261078513_Durability_evaluation_of_InGaPGaAsGe_triple-junction_solar_cells_in_HIHT_environments_for_Mercury_exploration_mission",
+   "look_for": "triple junction cells: power at high light and heat, and after ageing"
+  },
+  {
+   "why": "K inside 1 au, laboratory",
+   "url": "https://www.azurspace.com/media/uploads/file_links/file/bdb_00010891-01-00_tj3g30-advanced_4x8.pdf",
+   "look_for": "data sheet: change of power per degree, new and after radiation (one sun only)"
+  },
+  {
+   "why": "K inside 1 au, laboratory",
+   "url": "https://www.researchgate.net/publication/224445523_Solar_power_for_near-sun_high-temperature_missions",
+   "look_for": "Landis: power against distance near the Sun"
+  },
+  {
+   "why": "K inside 1 au, flight",
+   "url": "https://www.e3s-conferences.org/articles/e3sconf/pdf/2017/04/e3sconf_espc2017_18004.pdf",
+   "look_for": "Akatsuki: array power at Earth and at Venus"
+  },
+  {
+   "why": "K inside 1 au, flight",
+   "url": "https://www.osti.gov/biblio/191170",
+   "look_for": "Magellan: array power, temperature, tilt"
+  },
+  {
+   "why": "K inside 1 au, flight",
+   "url": "https://www.researchgate.net/publication/335927980_BepiColombo_-Solar_Electric_Propulsion_System_Operations_for_the_Transit_to_Mercury",
+   "look_for": "BepiColombo: array power, distance, tilt"
+  },
+  {
+   "why": "K inside 1 au, flight",
+   "url": "https://www.esa.int/Science_Exploration/Space_Science/Venus_Express/Venus_Express_factsheet2",
+   "look_for": "Venus Express: power near Earth and at Venus, need or limit"
+  },
+  {
+   "why": "K outside 1 au, flight",
+   "url": "https://pds-smallbodies.astro.umd.edu/holdings/ro-x-hk-3-solararray-v1.0/dataset.shtml",
+   "look_for": "Rosetta: measured array data"
+  },
+  {
+   "why": "credit",
+   "url": "https://ntrs.nasa.gov/api/citations/20230002489/downloads/20230002489%20Document%20Revised_Final.pdf",
+   "look_for": "Landis 2023, Eq. 14.8 and 14.9 and any example numbers"
+  }
+ ]
+}

@@ -30,7 +30,7 @@ JOBS = [
  ('near-or-far/cases.py', 0, 'numpy', 'Special cases', 'near-or-far/cases_out.json'),
  ('near-or-far/check_independent.py', 1, 'nothing else', 'The same questions with other methods', 'near-or-far/check_independent.json'),
  ('near-or-far/figs.py', 4, 'matplotlib', 'Draws the pictures', None),
- ('original/chain.py', 0, '../site/data/why.json', 'From sunlight to the socket', 'original/chain_out.json'),
+ ('original/chain.py', 0, '../site/arc-one/data/why.json', 'From sunlight to the socket', 'original/chain_out.json'),
  ('original/field.py', 1, 'scipy', 'The field on the ground', 'original/field_out.json'),
  ('original/lost_one.py', 5, 'numpy', 'What one lost collector changes', 'original/lost_one_out.json'),
  ('original/old3.py', 2, P, 'Three older results, calculated again', 'original/old3_out.json'),

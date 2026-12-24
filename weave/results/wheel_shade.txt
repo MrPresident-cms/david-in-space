@@ -1,0 +1,10 @@
+crowd     D=50000 spin=2 phi=0.6 e=0.2 laps=6 vs=3 streams=12 dark=0.5 | ok off 5.3/2.1 flat 0.094/0.0086 width 0.97 stress 263 dark 0.504 light 1.00 sat 0.04
+crowd     D=50000 spin=2 phi=0.6 e=0.2 laps=6 vs=3 streams=12 dark=0.7 | ok off 12.7/4.1 flat 0.208/0.0120 width 0.93 stress 520 dark 0.701 light 1.00 sat 0.12
+crowd     D=50000 spin=2 phi=0.6 e=0.2 laps=6 vs=3 streams=12 dark=0.8 | damaged off 27.1/10.5 flat 0.296/0.0240 width 0.81 stress 1010 dark 0.800 light 0.98 sat 0.31
+crowd     D=50000 spin=2 phi=0.6 e=0.2 laps=6 vs=3 streams=12 dark=0.85 | LOST SUN off 137.0/78.1 flat 0.307/0.0370 width 0.78 stress 797 dark 0.851 light 0.41 sat 0.58 t30 1.726
+crowd     D=100000 spin=2 phi=0.6 e=0.2 laps=6 vs=3 streams=12 dark=0.5 | ok off 5.2/1.8 flat 0.149/0.0064 width 0.96 stress 518 dark 0.503 light 1.00 sat 0.09
+crowd     D=100000 spin=2 phi=0.6 e=0.2 laps=6 vs=3 streams=12 dark=0.7 | LOST SUN off 130.4/56.5 flat 0.308/0.0450 width 0.72 stress 2130 dark 0.703 light 0.74 sat 0.57 t30 3.119
+crowd     D=150000 spin=2 phi=0.6 e=0.2 laps=6 vs=3 streams=12 dark=0.5 | ok off 8.2/2.2 flat 0.219/0.0095 width 0.91 stress 1480 dark 0.496 light 1.00 sat 0.20
+crowd     D=150000 spin=2 phi=0.6 e=0.2 laps=6 vs=3 streams=12 dark=0.7 | LOST SUN off 135.4/92.4 flat 0.286/0.0420 width 0.79 stress 1290 dark 0.700 light 0.18 sat 0.79 t30 0.130
+crowd     D=50000 spin=2 phi=0.9 e=0.2 laps=6 vs=3 streams=12 dark=0.5 | ok off 5.2/2.0 flat 0.061/0.0084 width 0.97 stress 204 dark 0.504 light 1.00 sat 0.02
+crowd     D=50000 spin=2 phi=0.9 e=0.2 laps=6 vs=3 streams=12 dark=0.7 | ok off 10.8/3.7 flat 0.104/0.0110 width 0.96 stress 283 dark 0.701 light 1.00 sat 0.07

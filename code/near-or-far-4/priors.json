@@ -1,0 +1,314 @@
+{
+ "_note": "DATA department: change the numbers here, then run python3 model.py. Nothing in the code has to change. dist: pert(min,mode,max) | normal(mean,sd) | lognormal(median,factor: 68% lies between median/factor and median*factor) | uniform(min,max) | loguniform(min,max). label: measured / calculated / guess. 'read' says what was really opened. With WebSearch only titles and links came back, so most numbers are from general knowledge and MUST be checked by DATA.",
+ "_version": "MODEL round 2, 24 Dec 2026",
+ "inputs": {
+  "conditioning": {
+   "group": "link",
+   "dist": "pert",
+   "p": [
+    0.8,
+    0.9,
+    0.97
+   ],
+   "label": "guess",
+   "reason": "converters and cables between film and laser; good power electronics keep about 90%",
+   "source": "",
+   "read": "nothing opened"
+  },
+  "laser": {
+   "group": "link",
+   "dist": "pert",
+   "p": [
+    0.3,
+    0.5,
+    0.7
+   ],
+   "label": "guess",
+   "reason": "light out per electricity in. Low end: ordinary fibre lasers. High end: best bare diodes on the bench. Paper uses 0.60 x 0.91",
+   "source": "https://en.wikipedia.org/wiki/Wall-plug_efficiency",
+   "read": "title only; numbers from general knowledge"
+  },
+  "optics": {
+   "group": "link",
+   "dist": "pert",
+   "p": [
+    0.75,
+    0.88,
+    0.97
+   ],
+   "label": "guess",
+   "reason": "mirrors, windows, aim. No flight data for a power beam",
+   "source": "",
+   "read": "nothing opened"
+  },
+  "catch": {
+   "group": "link",
+   "dist": "pert",
+   "p": [
+    0.4,
+    0.65,
+    0.95
+   ],
+   "label": "calculated (middle), guess (ends)",
+   "reason": "share of the beam that lands on the receiver. Middle: 0.645 on our 616 m relay plate. Size of the receiver is a choice; its cost sits in cost_ratio",
+   "source": "relay/chain.json 'lands', relay/power.json",
+   "read": "files of this project"
+  },
+  "receiver": {
+   "group": "link",
+   "dist": "pert",
+   "p": [
+    0.15,
+    0.4,
+    0.689
+   ],
+   "label": "measured (upper end), guess (rest)",
+   "reason": "low end: a thin cell that must serve Sun and laser at once and is aged, 0.213 in our relay. High end: laboratory record for one small cell under strong laser light, 68.9%. Middle: guess between them",
+   "source": "relay/chain.json; https://www.ise.fraunhofer.de/en/press-media/press-releases/2021/record-efficiency-68-9-percent-for-gaas-thin-film-photovoltaic-cell.html",
+   "read": "project files; title of the press release only"
+  },
+  "near_share": {
+   "group": "near",
+   "dist": "pert",
+   "p": [
+    0.9,
+    0.95,
+    0.99
+   ],
+   "label": "calculated (upper end), guess (rest)",
+   "reason": "near film that turns with the Sun. Upper end: only the shadow of the Earth is lost (own geometry, 0.99)",
+   "source": "https://www.nasa.gov/wp-content/uploads/2024/01/otps-sbsp-report-final-tagged-approved-1-8-24-tagged-v2.pdf",
+   "read": "as quoted in the paper"
+  },
+  "gamma": {
+   "group": "cell",
+   "dist": "pert",
+   "p": [
+    0.0018,
+    0.0022,
+    0.0045
+   ],
+   "label": "guess",
+   "reason": "loss per kelvin. Low end: space cells with three layers. High end: thin film and silicon",
+   "source": "https://www.rocketlabusa.com/assets/Uploads/RL-SolAero-Data-Sheet-ZTJ.pdf",
+   "read": "title only; numbers from general knowledge"
+  },
+  "beta": {
+   "group": "cell",
+   "dist": "pert",
+   "p": [
+    0.0,
+    0.03,
+    0.05
+   ],
+   "label": "calculated",
+   "reason": "gain of power per ln(light) from higher voltage. Own cell model: about 0.03 to 0.05; zero if resistance eats it",
+   "source": "model.py",
+   "read": "own calculation"
+  },
+  "T0": {
+   "group": "cell",
+   "dist": "pert",
+   "p": [
+    290,
+    320,
+    360
+   ],
+   "label": "guess",
+   "reason": "film temperature near the Earth, K. Own heat balance with emittance sum 1.2 to 1.8 and 20 to 30% cells gives this range",
+   "source": "model.py",
+   "read": "own calculation"
+  },
+  "Tmax": {
+   "group": "cell",
+   "dist": "pert",
+   "p": [
+    370,
+    423,
+    550
+   ],
+   "label": "flight practice (middle), guess (ends)",
+   "reason": "highest film temperature, K. Middle: MESSENGER tilted its panels to stay at 150 C (DATA, read by the lead). Ends: range of the paper",
+   "source": "paper/v4/data/data.md section 2",
+   "read": "DATA report"
+  },
+  "ageing": {
+   "group": "life",
+   "dist": "pert",
+   "p": [
+    0.8,
+    1.0,
+    1.1
+   ],
+   "label": "guess",
+   "reason": "mean power over life, far divided by near. Far has no radiation belt (helps) but more ultraviolet and solar protons close to the Sun (hurts). Dawn at 3 au is about 10% below the cell model, the same size",
+   "source": "",
+   "read": "nothing opened"
+  },
+  "far_outage": {
+   "group": "outage",
+   "dist": "pert",
+   "p": [
+    0.0,
+    0.02,
+    0.1
+   ],
+   "label": "calculated (Sun in the way), guess (turns)",
+   "reason": "time without beam: Sun behind the collector, turns to hold the orbit, repairs",
+   "source": "model.py outages()",
+   "read": "own calculation"
+  },
+  "form_error": {
+   "group": "cell",
+   "dist": "normal",
+   "p": [
+    0.0,
+    0.1
+   ],
+   "label": "guess, size taken from flight comparison",
+   "reason": "error of K per factor 2 in distance: K is multiplied by exp(e |ln x|/ln 2). Eq. 1 misses the spacecraft of DATA by about 20% RMS near 4 au (two factors of 2), so 10% each. At 1 au the error is zero by definition. Inside 1 au nothing was measured",
+   "source": "paper/v4/data/data.md section 1",
+   "read": "DATA report"
+  },
+  "cost_ratio": {
+   "group": "cost",
+   "dist": "lognormal",
+   "p": [
+    1.5,
+    3.0
+   ],
+   "label": "guess",
+   "reason": "cost of one m2 of far film with its sender, trip and share of the receiver, divided by the same for near. Nobody has data. The answer is therefore also given for every spread",
+   "source": "",
+   "read": "nothing opened"
+  }
+ },
+ "cells": {
+  "_note": "gaps in eV at 301 K, dEg in eV/K, ere = share of recombination that gives light (sets the voltage), qe = photon to electron share, rs in ohm m2, pack = share of film that is cell. ere, qe chosen to land near usual AM0 efficiency; gamma and beta are then results, not inputs.",
+  "space 3-layer": {
+   "gaps": [
+    1.88,
+    1.41,
+    0.67
+   ],
+   "dEg": [
+    -0.00045,
+    -0.00045,
+    -0.00037
+   ],
+   "ere": [
+    0.003,
+    0.01,
+    0.0001
+   ],
+   "qe": 0.93,
+   "rs": 3e-05,
+   "pack": 0.95,
+   "alpha": 0.92
+  },
+  "GaAs 1-layer": {
+   "gaps": [
+    1.42
+   ],
+   "dEg": [
+    -0.00045
+   ],
+   "ere": [
+    0.01
+   ],
+   "qe": 0.93,
+   "rs": 3e-05,
+   "pack": 0.95,
+   "alpha": 0.9
+  },
+  "silicon": {
+   "gaps": [
+    1.12
+   ],
+   "dEg": [
+    -0.00027
+   ],
+   "ere": [
+    0.003
+   ],
+   "qe": 0.9,
+   "rs": 5e-05,
+   "pack": 0.95,
+   "alpha": 0.88
+  },
+  "thin film": {
+   "gaps": [
+    1.15
+   ],
+   "dEg": [
+    -0.0002
+   ],
+   "ere": [
+    3e-05
+   ],
+   "qe": 0.85,
+   "rs": 0.0001,
+   "pack": 0.9,
+   "alpha": 0.9
+  }
+ },
+ "spacecraft": {
+  "_note": "published pairs of power, passed on by the lead and DATA (data/data.json, A_seen); not opened by MODEL. T in K where published. age: guess of what is left at the far place when the row is aged.",
+  "rows": [
+   {
+    "craft": "Dawn, design (far value aged)",
+    "cell": "space 3-layer",
+    "x": 3.0,
+    "P1": 10300,
+    "P2": 1300,
+    "T1": 333.15,
+    "T2": 185.15
+   },
+   {
+    "craft": "Rosetta, 3.4 au",
+    "cell": "silicon",
+    "x": 3.4,
+    "P1": 7100,
+    "P2": 850,
+    "T1": null,
+    "T2": null
+   },
+   {
+    "craft": "Rosetta, 5.25 au",
+    "cell": "silicon",
+    "x": 5.25,
+    "P1": 7100,
+    "P2": 400,
+    "T1": null,
+    "T2": 143.15
+   },
+   {
+    "craft": "Juno, early plan",
+    "cell": "space 3-layer",
+    "x": 5.5,
+    "P1": 9600,
+    "P2": 414,
+    "T1": null,
+    "T2": 143.15
+   },
+   {
+    "craft": "Juno, flown, 486 W",
+    "cell": "space 3-layer",
+    "x": 5.44,
+    "P1": 14000,
+    "P2": 486,
+    "T1": null,
+    "T2": null
+   },
+   {
+    "craft": "Juno, flown, 435 W",
+    "cell": "space 3-layer",
+    "x": 5.44,
+    "P1": 14000,
+    "P2": 435,
+    "T1": null,
+    "T2": null
+   }
+  ]
+ }
+}

@@ -1,123 +1,23 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<title>Arc One: Dyson swarm simulator</title>
-<meta name="claude:search" content="Arc One, a 3D simulator of the Sun and the first collectors of a Dyson swarm. It follows one solar collector of 205 m from the launch pad to the balance point 1.5 million km from Earth, then shows the first steps of a swarm and the far goal, the Dyson sphere. With a guided presentation, short films, big questions with simple answers, drawings, sources and open problems. Dark space scenes and a white research file.">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="description" content="Arc One is an open study of the first steps of a Dyson swarm. It is a plan: nothing has been built. Follow one collector from the launch pad to its place 1.5 million km away, and see the costs, the sources and everything that does not work yet.">
-<link rel="canonical" href="https://davidinspace.com/">
-<meta property="og:title" content="Arc One: the first piece of a Dyson swarm">
-<meta property="og:description" content="Light the Sun, launch the rocket, unfold a 205 m solar film. An open study, with everything that failed on the way.">
-<meta property="og:image" content="https://davidinspace.com/img/arc-one-preview.jpg">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta name="twitter:image" content="https://davidinspace.com/img/arc-one-preview.jpg">
-<meta property="og:url" content="https://davidinspace.com/">
-<meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="img/icon.svg" type="image/svg+xml">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600&family=Saira+Semi+Condensed:wght@500;600&display=swap">
-<link rel="stylesheet" href="css/style.css">
-<link rel="stylesheet" href="css/intro.css">
-<link rel="stylesheet" href="css/plan-phone.css">
-<link rel="modulepreload" href="js/main.js">
-<link rel="modulepreload" href="js/loops.js">
-<link rel="modulepreload" href="vendor/three.module.min.js">
-<link rel="modulepreload" href="vendor/three.core.min.js">
-<link rel="modulepreload" href="js/model.js">
-<link rel="modulepreload" href="js/camera.js">
-<link rel="modulepreload" href="js/sky.js">
-<link rel="modulepreload" href="js/stars.js">
-<link rel="modulepreload" href="js/post.js">
-<link rel="modulepreload" href="js/gravity.js">
-<link rel="modulepreload" href="js/swarm.js">
-<link rel="modulepreload" href="js/template.js">
-<link rel="modulepreload" href="js/beams.js">
-<link rel="modulepreload" href="js/scenes.js">
-<link rel="modulepreload" href="js/format.js">
-<link rel="modulepreload" href="js/plan.js">
-<link rel="modulepreload" href="js/dragbar.js">
-<link rel="modulepreload" href="js/plan-phone.js">
-<link rel="modulepreload" href="js/skim.js">
-<link rel="modulepreload" href="js/showcase.js">
-<link rel="modulepreload" href="js/ideas.js">
-<link rel="modulepreload" href="js/neartrip.js">
-<link rel="modulepreload" href="flight/trip.js">
-<link rel="modulepreload" href="flight/path.js">
-<link rel="modulepreload" href="flight/late.js">
-<link rel="modulepreload" href="js/sun.js">
-<link rel="modulepreload" href="js/sun-data.js">
-<link rel="modulepreload" href="js/sun-field.js">
-<link rel="modulepreload" href="js/sun-bake.js">
-<link rel="modulepreload" href="js/sun-shader.js">
-<link rel="modulepreload" href="js/sun-plasma.js">
-<link rel="modulepreload" href="js/earth.js">
-<link rel="modulepreload" href="js/ascent.js">
-<link rel="modulepreload" href="js/craft.js">
-<link rel="modulepreload" href="js/craft-leaf.js">
-<link rel="modulepreload" href="js/craft-util.js">
-<link rel="modulepreload" href="js/craft-film.js">
-<link rel="modulepreload" href="js/craft-adam.js">
-<link rel="modulepreload" href="js/craft-spots.js">
-<link rel="modulepreload" href="js/craft-steward.js">
-<link rel="modulepreload" href="js/craft-room.js">
-<link rel="modulepreload" href="js/craft-stations.js">
-<link rel="modulepreload" href="js/craft-near.js">
-<link rel="modulepreload" href="flight/craft.js">
-<link rel="modulepreload" href="js/launch.js">
-<link rel="modulepreload" href="js/story.js">
-<link rel="modulepreload" href="js/story-ask.js">
-<link rel="modulepreload" href="js/story-money.js">
-<link rel="modulepreload" href="flight/launch.js">
-<link rel="modulepreload" href="flight/physics.js">
-<link rel="modulepreload" href="flight/swarm.js">
-<link rel="modulepreload" href="flight/space.js">
-<link rel="modulepreload" href="flight/rise.js">
-<link rel="modulepreload" href="flight/parts.js">
-<link rel="modulepreload" href="flight/thermal.js">
-<link rel="modulepreload" href="flight/ui.js">
-</head>
-<body class="intro booting loading">
-<div id="boot" aria-hidden="true"><canvas id="bootSky"></canvas></div>
-<div id="loader" role="progressbar" aria-label="Loading Arc One" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><div>
-  <h1>Arc One</h1>
-  <p class="lnow"><b class="lnum">0%</b><span class="lwhat">Getting the files</span></p>
-  <div class="lbar" aria-hidden="true"></div>
-  <p class="lfact" aria-live="off"></p>
-  <p class="lfirst">The first visit can take up to a minute.</p>
-  <button type="button" class="lgo" hidden>Start now, load the rest meanwhile</button>
-</div></div>
-<script src="js/cold.js"></script>
-<script src="js/boot.js"></script>
-<script src="js/loader.js"></script>
-<canvas id="view" tabindex="0" aria-label="Three-dimensional view. Drag to orbit, scroll or pinch to change distance."></canvas>
-<div id="labels" aria-hidden="true"></div>
-<div id="flight" hidden></div>
-<header>
-  <button id="home" type="button" aria-label="Arc One, back to the story" title="Back to the story">Arc One</button>
-  <p id="hud" aria-live="off"></p>
-  <button id="openFind" type="button" aria-label="Search" title="Search (press /)"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" d="M10.5 4a6.500 6.500 0 1 0 0 13 6.500 6.500 0 0 0 0-13zM15.500 15.500 21 21"/></svg><span class="lg">Search</span></button>
-  <button id="openStory" type="button" aria-label="Simple version"><span class="lg">Simple version</span><span class="sm">Film</span></button>
-  <button id="openAsk" type="button" aria-label="Big questions"><span class="lg">Big questions</span><span class="sm">Questions</span></button>
-  <button id="openPlan" type="button" aria-label="Research file"><span class="lg">Research file</span><span class="sm">Research</span></button>
-</header>
-<section id="card" aria-live="polite">
-  <button id="fold" type="button" aria-expanded="true" aria-controls="cardBody">Hide panel</button>
-  <h2 id="title">Loading the Sun</h2>
-  <div id="cardBody"><p id="text">Computing convection, limb darkening and the coronal field.</p><div id="controls"></div><dl id="facts"></dl><p id="note"></p></div>
-</section>
-<nav id="rail" aria-label="Scenes"></nav>
-<div id="plan" hidden role="dialog" aria-modal="true" aria-labelledby="planTitle">
-  <div class="top"><h2 id="planTitle">Research file</h2><button id="closePlan" type="button">Close</button></div>
-  <div id="groups" role="group" aria-label="Topics"></div>
-  <div id="tabs" role="tablist" aria-label="Pages in this topic"></div>
-  <div id="sheet" tabindex="0"></div>
-</div>
-<main id="intro" tabindex="-1"><section class="cover"><div><h1>Arc One</h1><p>A plan for the first pieces of a Dyson swarm: solar collectors around the Sun. Nothing has been built yet.</p></div></section></main>
-<div id="stage" hidden aria-live="polite"><div><h2 id="pTitle"></h2><p id="pText"></p><button id="pRead" type="button" hidden>Read all</button></div><div class="nav"><span id="pCount"></span><button id="pFile" type="button" hidden>Open the research file</button><button id="pBack" type="button">Back</button><button id="pNext" type="button">Next</button><button id="pSay" type="button" aria-pressed="false">Voice</button><button id="pFull" type="button">Full screen</button><button id="pExit" type="button">Exit</button></div></div>
-<div id="story" hidden></div>
-<p id="fail" hidden></p>
-<script type="module" src="js/main.js"></script>
-</body>
-</html>
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>The Weave: 10,000 orbits, no two ever cross</title>
+<meta name="description" content="A pattern of orbits round the Sun that never cross. One simple rule, a short proof, open programs, and everything that is not solved yet.">
+<link rel="canonical" href="https://davidinspace.com/"><meta property="og:title" content="The Weave: 10,000 orbits, no two ever cross"><meta property="og:description" content="One rule, a short proof, open programs, and everything that is not solved yet."><meta property="og:url" content="https://davidinspace.com/"><meta property="og:image" content="https://davidinspace.com/img/weave-preview.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://davidinspace.com/img/weave-preview.jpg"><link rel="icon" href="img/icon.svg" type="image/svg+xml"><link rel="preload" href="fonts/bodoni-moda-500.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="style.css">
+<script>/* old addresses of Arc One */ (h => { if (h && !/^#(rule|hold|uses|open|papers|film|top)$/.test(h)) location.replace('arc-one/' + h); })(location.hash);</script></head><body id="top">
+<header><a class="mark" href="#top"><svg viewBox="0 0 44 28" aria-hidden="true"><path d="M3 14a12 9 0 0 1 24 0" fill="none" stroke="#a78be0" stroke-width="3.4"/><path d="M17 14a12 9 0 0 0 24 0a12 9 0 0 0-24 0" fill="none" stroke="#e39a6b" stroke-width="3.4"/><path d="M3 14a12 9 0 0 0 24 0" fill="none" stroke="#07050d" stroke-width="7"/><path d="M3 14a12 9 0 0 0 24 0" fill="none" stroke="#a78be0" stroke-width="3.4"/></svg>The Weave</a><nav><a href="#hold">Does it hold?</a><a href="#uses">Uses</a><a href="#open">Not solved</a><a href="#papers">Papers</a><a href="sphere/">Simulator</a></nav></header>
+<main>
+<div id="story"><div id="stage"><canvas id="sky" tabindex="0" aria-label="Bands of orbits woven round the Sun. Drag to turn them."></canvas></div>
+<section class="step" data-i="0"><div><h1>Thousands of orbits. No two ever cross.</h1><p>A pattern for flying round a star in every direction without crossing anybody's path.</p><p class="hint">Scroll to weave it. Drag to turn it.</p></div></section>
+<section class="step" data-i="1" id="rule"><div><h2>One rule</h2><p>Whoever climbs flies a little closer to the Sun. Whoever sinks flies a little farther out.</p><p>Here are two rings that follow it. Each one runs through the other, like two links of a chain. They never touch.</p></div></section>
+<section class="step" data-i="2"><div><h2>Every ring holds every other ring</h2><p>Twelve rings. Pick any two: they are linked, and there is always a gap between them.</p><details><summary>The short proof</summary><p>All rings share one size p. The height of a ring is 1/r = (1 + F &middot; climb) / p. Climb is the part of the flight direction that points north.</p><p>Put p/r &minus; 1 on one axis and the sine of the latitude on the other. Then all rings of one tilt lie on one ellipse. A steeper tilt gives a larger ellipse, so the ellipses lie inside each other like onion skins. They never touch, for any tilt below 90&deg;.</p><p><a href="files/the-woven-sphere.pdf">The full proof is in the paper.</a></p></details></div></section>
+<section class="step" data-i="3"><div><h2>Placed like the seeds of a sunflower</h2><p>300 rings. The next ring is always turned by 137.5&deg;, as in the flower. So they spread evenly, and nobody needs a plan of the whole.</p></div></section>
+<section class="step" data-i="4"><div><h2>Every orbit is a straight line in disguise</h2><p>Each ring can be changed into one straw. Two rings cross exactly when their straws cross.</p><p>So the weave is a twisted bundle of straws. That is why it works, and it has a proof.</p><p class="hint">The bundle is drawn 3.5 times as thick.</p></div></section>
+<section class="step" data-i="5"><div><h2>10,000 rings</h2><p>Even here the closest two keep 126,000 km between them. That is ten Earths side by side.</p><p>If each ring carried solar wheels as wide as Uranus, almost four fifths of all sunlight would hit one.</p><p class="row"><button id="look" aria-pressed="false">Look inside</button><a class="btn" href="sphere/">Open the simulator</a></p></div></section></div>
+<section id="hold" class="band"><div class="head"><h2>Can anything stay on such a path?</h2><p>A drawing is not a flight. Sunlight pushes, the planets pull, and the wheels shade each other. So we flew single wheels in the moving shade of all 10,000 rings.</p></div><canvas id="plot" role="img" aria-label="Distance of 48 wheels from their path during 300 days. Without steering they drift up to 2.4 million km. With steering by sunlight they stay within about 2,000 km."></canvas><div class="row"><button id="again">Fly again</button><span id="day" class="note"></span></div>
+<div class="three"><div><b>2.4 million km</b><span>off the path after 300 days, without steering</span></div><div><b>2,000 km</b><span>at most, in 300 flights, steered only by tilting mirror strips in the sunlight</span></div><div><b>126,000 km</b><span>of room to the nearest other ring</span></div></div>
+<details><summary>What the test includes, and what not</summary><ul><li>300 wheels for 4 laps, 100 more with neighbours that are off their own place. Mercury, Venus, Earth, Mars and Jupiter pull. The shade is calculated from the real places of all 10,000 rings.</li><li>Every ring flies a slightly changed oval that already includes its own shade. All rings are still linked.</li><li>If the steering stops for 5 days a wheel drifts up to 7,000 km. After 20 days it is up to 110,000 km. That is too much.</li><li>Not included: sensors with errors, broken strips, the heat glow of the neighbours, and 77 million wheels at the same time.</li></ul></details></section>
+<section id="film" class="band filmb"><div class="head"><h2>The weave in 40 seconds</h2></div><video controls preload="none" playsinline poster="img/film.jpg" src="files/the-weave.mp4"></video><p class="note">Drawn from the calculated orbits. Nothing of this has been built.</p></section>
+<section id="uses" class="band usesb"><div class="head"><h2>What is it good for?</h2><p>The pattern is about traffic. It works for anything that must fly round one centre in many directions.</p></div><div id="useslist"><div><h3>Satellites that work as one</h3><p>Dozens of small satellites fly close together and act as one big dish or computer. This is the use that could come within ten years. Engineers already know the basic trick. New is the limit: with four times as many satellites the room only halves, and no pattern of this kind can do better.</p></div><div><h3>One layer round the Earth</h3><p>At a tilt of 63.4&deg; the Earth's belly does not turn the ovals. In our computer the planes stayed apart for 180 days, so a dead satellite would not drift into the others. Moon, Sun and thin air are not in that test yet.</p></div><div><h3>Swarms round the Sun</h3><p>All rings can have the same lap time. Then the whole swarm repeats itself after every lap, like a clock. For telescopes, for watching solar storms from all sides, or for collecting sunlight.</p></div><div><h3>Where it fails</h3><p>A full weave close to the Earth. The belly of the Earth pulls the pattern apart, and the first neighbours touch after about three days.</p></div></div></section>
+<section id="open" class="band truth"><div><h2>What is not solved</h2><ul id="openlist"><li><b>Is it new?</b> Bob Jenkins had orbits that never meet, for the same purpose, before us. He guessed a limit for the tilt, and we can now prove it: 54.7&deg; for his family, none below 90&deg; for ours. We did not find an older proof. We may have missed it.</li><li><b>No expert has checked it.</b> Programs checked programs. That is not the same.</li><li><b>Heat.</b> The wheels warm each other. With plain black cells the hottest film reaches 297 &deg;C. A film that lets the unused red light through, with blinds that open a little, would keep it at 200 &deg;C. Nobody has made such a film at this size.</li><li><b>Earth.</b> A closed weave between Mercury and Venus would take our sunlight. Only about 1% of it could be used.</li><li><b>Nothing is built.</b> A wheel as wide as Uranus is a thought, not a machine.</li></ul></div><div><h2>Try to break it</h2><p>All programs, start values and results are open. One counterexample is enough.</p><ul><li>Find two rings that cross.</li><li>Find an older paper with the same family of orbits.</li><li>Find a push that the steering cannot cancel.</li></ul><p class="row"><a class="btn" href="https://github.com/MrPresident-cms/david-in-space/tree/main/weave">The programs</a><a class="btn" href="https://github.com/MrPresident-cms/david-in-space/issues">Tell us what is wrong</a></p></div></section>
+<section id="papers" class="band papersb"><div class="head"><h2>Papers</h2></div><div id="paperlist"><a href="files/the-woven-sphere.pdf"><b>The woven sphere</b><span>The rule, the proof, the sunflower order, and what a swarm on it would need. Draft, not peer reviewed.</span></a><a href="arc-one/files/near-or-far.pdf"><b>Near or far?</b><span>When does a beam from a far collector beat the same collector at home? Draft, not peer reviewed.</span></a></div></section>
+<section class="band earlier"><div><h2>Where it came from</h2><p>We started with Arc One, a plan for the first piece of a Dyson swarm. It showed us what does not work. The question "how do you keep them from crashing?" became The Weave. Everything from before is still there: the simulator, the launch, the relay station and all fails.</p><p class="row"><a class="btn" href="arc-one/">Open Arc One</a><a class="btn" href="arc-one/introduction/video/">The first film</a></p></div></section>
+</main><footer><p>Made by David Cismas, a student in Cluj-Napoca, with AI (Claude by Anthropic). Everything is calculated, nothing is built. December 2026.</p><p><a href="https://github.com/MrPresident-cms/david-in-space">GitHub</a></p></footer>
+<script type="module" src="js/stage.js"></script><script type="module" src="js/plot.js"></script></body></html>
