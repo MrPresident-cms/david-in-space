@@ -1,0 +1,12 @@
+K 1200 black           direct free 0.7638  glow at the Earth 0.1614  electric 0.0314 heat 0.1368 hottest lit 200 C
+K 1200 black noexport  direct free 0.7638  glow at the Earth 0.1986  electric 0.0000 heat 0.1683 hottest lit 223 C
+K 1200 clear           direct free 0.7638  glow at the Earth 0.0984  electric 0.0344 heat 0.0834 hottest lit 156 C
+K 1200 clear noexport  direct free 0.7638  glow at the Earth 0.1390  electric 0.0000 heat 0.1179 hottest lit 192 C
+K 5000 black           direct free 0.3084  glow at the Earth 0.4844  electric 0.0902 heat 0.4419 hottest lit 249 C
+K 5000 black noexport  direct free 0.3084  glow at the Earth 0.5839  electric 0.0000 heat 0.5321 hottest lit 270 C
+K 5000 clear           direct free 0.3084  glow at the Earth 0.3102  electric 0.0999 heat 0.2829 hottest lit 201 C
+K 5000 clear noexport  direct free 0.3084  glow at the Earth 0.4197  electric 0.0000 heat 0.3828 hottest lit 235 C
+K 10000 black           direct free 0.0871  glow at the Earth 0.6639  electric 0.1150 heat 0.6543 hottest lit 297 C
+K 10000 black noexport  direct free 0.0871  glow at the Earth 0.7811  electric 0.0000 heat 0.7692 hottest lit 317 C
+K 10000 clear           direct free 0.0871  glow at the Earth 0.4562  electric 0.1285 heat 0.4467 hottest lit 249 C
+K 10000 clear noexport  direct free 0.0871  glow at the Earth 0.5859  electric 0.0000 heat 0.5751 hottest lit 281 C

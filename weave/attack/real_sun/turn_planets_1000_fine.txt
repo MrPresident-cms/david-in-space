@@ -1,0 +1,11 @@
+t        0.0 y | gap of curves    196045 km (4965 4999) | room for wheels    188044 km (4965 4999) | pairs that have crossed 0 | turn of perihelion -0.00000 .. 0.00000 rad, e max 0.1800
+t      100.0 y | gap of curves    195712 km (4964 4998) | room for wheels    187681 km (4964 4998) | pairs that have crossed 0 | turn of perihelion -0.01368 .. 0.06684 rad, e max 0.1800
+t      200.0 y | gap of curves    194533 km (4959 4993) | room for wheels    186457 km (4959 4993) | pairs that have crossed 0 | turn of perihelion -0.02766 .. 0.13619 rad, e max 0.1800
+t      300.0 y | gap of curves    192994 km (4959 4993) | room for wheels    184890 km (4959 4993) | pairs that have crossed 0 | turn of perihelion -0.04189 .. 0.20878 rad, e max 0.1801
+t      400.0 y | gap of curves    191637 km (4959 4993) | room for wheels    183503 km (4959 4993) | pairs that have crossed 0 | turn of perihelion -0.05637 .. 0.28556 rad, e max 0.1802
+t      500.0 y | gap of curves    190572 km (4959 4993) | room for wheels    182407 km (4959 4993) | pairs that have crossed 0 | turn of perihelion -0.07105 .. 0.36780 rad, e max 0.1803
+t      600.0 y | gap of curves    189762 km (4959 4993) | room for wheels    181566 km (4959 4993) | pairs that have crossed 0 | turn of perihelion -0.08590 .. 0.45719 rad, e max 0.1803
+t      700.0 y | gap of curves    189066 km (4959 4993) | room for wheels    180839 km (4959 4993) | pairs that have crossed 0 | turn of perihelion -0.10091 .. 0.55602 rad, e max 0.1805
+t      800.0 y | gap of curves    188329 km (4959 4993) | room for wheels    180071 km (4959 4993) | pairs that have crossed 0 | turn of perihelion -0.11602 .. 0.66733 rad, e max 0.1806
+t      900.0 y | gap of curves    187491 km (4959 4993) | room for wheels    179202 km (4959 4993) | pairs that have crossed 0 | turn of perihelion -0.13120 .. 0.79511 rad, e max 0.1808
+t     1000.0 y | gap of curves    186667 km (4959 4993) | room for wheels    178347 km (4959 4993) | pairs that have crossed 0 | turn of perihelion -0.14642 .. 0.94431 rad, e max 0.1810

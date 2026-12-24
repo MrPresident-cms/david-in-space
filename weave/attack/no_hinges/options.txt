@@ -1,0 +1,17 @@
+needed moment: 50,000 km wheel, 2 turns a lap 0.0372; 1.5 turns 0.0279; 200 m wheel, one turn in 5 min 0.0034, one turn a minute 0.0169
+IKAROS type film (.5/.3 -> .1/.5): push changes by 0.27; all film switched: +-0.120 away from Sun, moment 0.0509; 10 % of the film at the rim: moment 0.0073
+ideal black <-> mirror (.1 <-> .9): push changes by 0.80; all film switched: +-0.360 away from Sun, moment 0.1528; 10 % of the film at the rim: moment 0.0218
+solar cells working <-> idle, electricity 30 %, glow front/back unequal by 0.00: push changes by 0.000, moment 0.0000
+solar cells working <-> idle, electricity 30 %, glow front/back unequal by 0.33: push changes by 0.066, moment 0.0126
+cells: share of heat that changes 0.30; the push changes only through unequal glow
+masses of 5 % of the wheel moved by 0.50 R from the hub: moment 0.0250 (push 1.0)
+masses of 10 % of the wheel moved by 0.50 R from the hub: moment 0.0500 (push 1.0)
+masses of 10 % of the wheel moved by 0.39 R from the hub: moment 0.0390 (push 1.0)
+lean of the whole wheel by 5 deg: side push 0.156 if all mirror, 0.009 if cells
+lean of the whole wheel by 10 deg: side push 0.303 if all mirror, 0.017 if cells
+lean of the whole wheel by 20 deg: side push 0.544 if all mirror, 0.030 if cells
+glued strips at 20 deg, ideal: side push up to 0.138, moment 0.110
+glued strips at 20 deg, IKAROS: side push up to 0.057, moment 0.033
+glued strips at 35 deg, ideal: side push up to 0.176, moment 0.043
+glued strips at 35 deg, IKAROS: side push up to 0.070, moment 0.004
+two-layer film 25 um, expansion differs by 15e-6, 50 K warmer: bends to a radius of 2.2 cm; keeping 50 K more costs 2247 W per m2 of the bending zone

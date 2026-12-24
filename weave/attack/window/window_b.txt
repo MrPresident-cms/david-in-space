@@ -1,0 +1,11 @@
+K 5000 ball 6471 tilt 0.0, 20 years: passages per year 309492, mean time in the way 5.09 h, mean wheels in the way 179.8, one wheel must open once in 125 years
+  share of a wheel's life 4.65e-06. years between two openings, ring 1, 5, 50, 500, middle, last: 0.0 0.0 0.0 0.0 163 182
+  hours in the way, histogram 1 h: 0.015 0.036 0.053 0.079 0.166 0.244 0.203 0.161 0.043 0.000 0.000 0.000 0.000 0.000 0.000 0.000 0.000 0.000 0.000 0.000 0.000 0.000 0.000 0.000 0.000 0.000 0.000 0.000 0.000 0.000
+
+real	0m9.186s
+user	0m2.795s
+sys	0m0.005s
+K 5000 ball 6471 tilt 0.0, 20 years: passages per year 10402, mean time in the way 6.32 h, mean wheels in the way 7.5, one wheel must open once in 7 years
+  share of a wheel's life 1.11e-04. years between two openings, ring 1, 5, 50, 500, middle, last: 2.9 8.8 0.0 0.0 0 0
+  hours in the way, histogram 1 h: 0.005 0.021 0.038 0.057 0.080 0.111 0.160 0.296 0.232 0.000 0.000 0.000 0.000 0.000 0.000 0.000 0.000 0.000 0.000 0.000 0.000 0.000 0.000 0.000 0.000 0.000 0.000 0.000 0.000 0.000
+lap 1/2 year = 182.63 d, a 0.6300 au, r 0.517 to 0.743: places that must stay empty 0.56% (by fifth of rings, flat to steep: 1.0 0.5 0.4 0.4 0.4%), rings that need more than 20%: 0 of 5000, worst 20%

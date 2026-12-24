@@ -1,0 +1,14 @@
+dead 3 days, frz=1, storm 3600 nPa 2 h, then 60 days of steering: contact 0 of 30 (first day 0.0) smallest gap 12557 | farthest radial 5898 along 1029 | rings beyond 94,000 km: 0, lost (1 M km): 0
+dead 3 days, rest=0, storm 3600 nPa 2 h, then 60 days of steering: contact 0 of 30 (first day 0.0) smallest gap 12571 | farthest radial 11361 along 5349 | rings beyond 94,000 km: 0, lost (1 M km): 0
+dead 5 days, frz=1, storm 3600 nPa 2 h, then 60 days of steering: contact 0 of 30 (first day 0.0) smallest gap 11344 | farthest radial 5595 along 3715 | rings beyond 94,000 km: 0, lost (1 M km): 0
+dead 5 days, rest=0, storm 3600 nPa 2 h, then 60 days of steering: contact 0 of 30 (first day 0.0) smallest gap 12004 | farthest radial 32288 along 21601 | rings beyond 94,000 km: 0, lost (1 M km): 0
+dead 7 days, frz=1, storm 3600 nPa 2 h, then 60 days of steering: contact 0 of 30 (first day 0.0) smallest gap 325 | farthest radial 19574 along 12523 | rings beyond 94,000 km: 0, lost (1 M km): 0
+dead 7 days, rest=0, storm 3600 nPa 2 h, then 60 days of steering: contact 0 of 30 (first day 0.0) smallest gap 10276 | farthest radial 63413 along 59616 | rings beyond 94,000 km: 0, lost (1 M km): 0
+dead 10 days, frz=1, storm 3600 nPa 2 h, then 60 days of steering: contact 3 of 30 (first day 32.0) smallest gap -20190 | farthest radial 38584 along 33278 | rings beyond 94,000 km: 0, lost (1 M km): 0
+dead 10 days, rest=0, storm 3600 nPa 2 h, then 60 days of steering: contact 0 of 30 (first day 0.0) smallest gap 4358 | farthest radial 128119 along 151233 | rings beyond 94,000 km: 7, lost (1 M km): 0
+dead 14 days, frz=1, storm 3600 nPa 2 h, then 60 days of steering: contact 8 of 30 (first day 16.8) smallest gap -27156 | farthest radial 79787 along 87084 | rings beyond 94,000 km: 0, lost (1 M km): 0
+dead 14 days, rest=0, storm 3600 nPa 2 h, then 60 days of steering: contact 8 of 30 (first day 40.1) smallest gap -26475 | farthest radial 259243 along 524325 | rings beyond 94,000 km: 15, lost (1 M km): 0
+dead 17 days, frz=1, storm 3600 nPa 2 h, then 60 days of steering: contact 8 of 30 (first day 18.1) smallest gap -46411 | farthest radial 116041 along 153979 | rings beyond 94,000 km: 1, lost (1 M km): 0
+dead 17 days, rest=0, storm 3600 nPa 2 h, then 60 days of steering: contact 11 of 30 (first day 40.6) smallest gap -24399 | farthest radial 479404 along 983002 | rings beyond 94,000 km: 19, lost (1 M km): 0
+dead 20 days, frz=1, storm 3600 nPa 2 h, then 60 days of steering: contact 8 of 30 (first day 23.5) smallest gap -49263 | farthest radial 155817 along 244836 | rings beyond 94,000 km: 3, lost (1 M km): 0
+dead 20 days, rest=0, storm 3600 nPa 2 h, then 60 days of steering: contact 14 of 30 (first day 43.4) smallest gap -34541 | farthest radial 666912 along 1446795 | rings beyond 94,000 km: 21, lost (1 M km): 0

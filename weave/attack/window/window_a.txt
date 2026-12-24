@@ -1,0 +1,45 @@
+K 5000 wheels 38657007 ball 6471 km tilt 0.0: wheels in the way 190.6 sd 9.2 (159 to 219) | all closed: light at the Earth's centre 0.3080 sd 0.0253 min 0.228, layers 1.093
+  tube radius at .479/.565/.689 au: 365559 306286 220821 km
+  open wheel still blocks 0.1%: light lost 0.109%, flicker sd 0.0062%
+  open wheel still blocks 0.5%: light lost 0.545%, flicker sd 0.0310%
+  open wheel still blocks 1.0%: light lost 1.088%, flicker sd 0.0618%
+  open wheel still blocks 3.0%: light lost 3.232%, flicker sd 0.1816%
+  0.1% of wheels stuck closed: light lost 0.110%, flicker sd 0.285%
+  1.0% of wheels stuck closed: light lost 1.111%, flicker sd 0.883%
+  10.0% of wheels stuck closed: light lost 10.309%, flicker sd 2.541%
+K 5000 wheels 38657007 ball 42164 km tilt 0.0: wheels in the way 214.9 sd 10.0 (185 to 240) | all closed: light at the Earth's centre 0.3083 sd 0.0266 min 0.230, layers 1.095
+  tube radius at .479/.565/.689 au: 382656 326452 245414 km
+  open wheel still blocks 0.1%: light lost 0.109%, flicker sd 0.0065%
+  open wheel still blocks 0.5%: light lost 0.546%, flicker sd 0.0326%
+  open wheel still blocks 1.0%: light lost 1.090%, flicker sd 0.0648%
+  open wheel still blocks 3.0%: light lost 3.238%, flicker sd 0.1905%
+  0.1% of wheels stuck closed: light lost 0.104%, flicker sd 0.266%
+  1.0% of wheels stuck closed: light lost 1.118%, flicker sd 0.888%
+  10.0% of wheels stuck closed: light lost 10.390%, flicker sd 2.561%
+K 5000 wheels 38657007 ball 386137 km tilt 0.0: wheels in the way 518.0 sd 15.2 (473 to 555) | all closed: light at the Earth's centre 0.3091 sd 0.0238 min 0.246, layers 1.092
+  tube radius at .479/.565/.689 au: 547419 520797 482411 km
+  open wheel still blocks 0.1%: light lost 0.109%, flicker sd 0.0060%
+  open wheel still blocks 0.5%: light lost 0.545%, flicker sd 0.0300%
+  open wheel still blocks 1.0%: light lost 1.087%, flicker sd 0.0597%
+  open wheel still blocks 3.0%: light lost 3.230%, flicker sd 0.1754%
+  0.1% of wheels stuck closed: light lost 0.123%, flicker sd 0.311%
+  1.0% of wheels stuck closed: light lost 1.098%, flicker sd 0.936%
+  10.0% of wheels stuck closed: light lost 10.278%, flicker sd 2.566%
+K 1200 wheels 9277684 ball 6471 km tilt 0.0: wheels in the way 46.0 sd 8.4 (20 to 69) | all closed: light at the Earth's centre 0.7621 sd 0.0464 min 0.644, layers 0.263
+  tube radius at .479/.565/.689 au: 365559 306286 220821 km
+  open wheel still blocks 0.1%: light lost 0.026%, flicker sd 0.0058%
+  open wheel still blocks 0.5%: light lost 0.132%, flicker sd 0.0291%
+  open wheel still blocks 1.0%: light lost 0.263%, flicker sd 0.0581%
+  open wheel still blocks 3.0%: light lost 0.788%, flicker sd 0.1734%
+  0.1% of wheels stuck closed: light lost 0.027%, flicker sd 0.139%
+  1.0% of wheels stuck closed: light lost 0.253%, flicker sd 0.424%
+  10.0% of wheels stuck closed: light lost 2.555%, flicker sd 1.390%
+K 5000 wheels 38657007 ball 6471 km tilt 7.0: wheels in the way 190.6 sd 28.3 (98 to 298) | all closed: light at the Earth's centre 0.3309 sd 0.0633 min 0.156, layers 1.092
+  tube radius at .479/.565/.689 au: 365559 306286 220821 km
+  open wheel still blocks 0.1%: light lost 0.109%, flicker sd 0.0179%
+  open wheel still blocks 0.5%: light lost 0.545%, flicker sd 0.0890%
+  open wheel still blocks 1.0%: light lost 1.087%, flicker sd 0.1770%
+  open wheel still blocks 3.0%: light lost 3.225%, flicker sd 0.5196%
+  0.1% of wheels stuck closed: light lost 0.114%, flicker sd 0.281%
+  1.0% of wheels stuck closed: light lost 1.126%, flicker sd 0.901%
+  10.0% of wheels stuck closed: light lost 10.247%, flicker sd 2.880%

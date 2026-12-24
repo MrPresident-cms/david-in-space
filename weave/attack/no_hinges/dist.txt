@@ -1,0 +1,27 @@
+steer 1 S 60 laps 2.0 tau 2d c 0.50-1.60 side 0.30 | mean light 0.64 sat 0.000 | radial median 519 95% 932 max 995 km | along 150 294 336 | across 4 10 14 | longest dark (<10% lit) 0.1 0.2 0.2 d | darkest 20 days: median 0.39, 5% 0.33, min 0.33 | gone 0
+steps 857384
+                                                  5     25     50     75     95     99   99.9    100
+away from Sun / local light push              0.347  0.509  0.644  0.771  0.906  1.038  1.186  1.390
+side / local light push                       0.015  0.072  0.134  0.185  0.234  0.261  0.294  0.358
+side / push actually given                    0.025  0.119  0.217  0.287  0.337  0.364  0.385  0.390
+side of the plan alone                        0.016  0.076  0.137  0.185  0.222  0.241  0.256  0.257
+side / push of FULL sunlight                  0.005  0.030  0.077  0.142  0.214  0.245  0.274  0.356
+lean a wheel of pure mirror (0.9) would need, deg  0.492  2.291  4.263  5.890  7.467  8.346  9.407 11.481
+a .15
+changed oval differs by up to 48033 km, side push used by plan 0.09, light left for power 0.41 of full
+steer 1 S 20 laps 2.0 tau 2d c 0.50-1.60 side 0.30 | mean light 0.64 sat 0.001 | radial median 599 95% 1190 max 1190 km | along 108 184 184 | across 6 22 22 | longest dark (<10% lit) 0.1 0.2 0.2 d | darkest 20 days: median 0.38, 5% 0.34, min 0.33 | gone 0
+side / local light push                       0.003  0.014  0.032  0.057  0.084  0.097  0.115  0.125
+side / push actually given                    0.004  0.020  0.050  0.087  0.131  0.142  0.147  0.149
+side of the plan alone                        0.002  0.013  0.033  0.057  0.085  0.091  0.092  0.092
+a .3
+changed oval differs by up to 55180 km, side push used by plan 0.08, light left for power 0.40 of full
+steer 1 S 20 laps 2.0 tau 2d c 0.50-1.60 side 0.30 | mean light 0.64 sat 0.002 | radial median 668 95% 1905 max 1905 km | along 89 440 440 | across 6 22 22 | longest dark (<10% lit) 0.1 0.2 0.2 d | darkest 20 days: median 0.38, 5% 0.33, min 0.33 | gone 0
+side / local light push                       0.001  0.007  0.016  0.033  0.059  0.080  0.108  0.126
+side / push actually given                    0.002  0.010  0.024  0.050  0.090  0.115  0.137  0.140
+side of the plan alone                        0.000  0.006  0.015  0.033  0.057  0.073  0.076  0.076
+a .45
+changed oval differs by up to 62325 km, side push used by plan 0.13, light left for power 0.38 of full
+steer 1 S 20 laps 2.0 tau 2d c 0.50-1.60 side 0.30 | mean light 0.64 sat 0.011 | radial median 735 95% 9678 max 9678 km | along 112 6114 6114 | across 6 22 22 | longest dark (<10% lit) 0.1 0.4 0.4 d | darkest 20 days: median 0.38, 5% 0.33, min 0.33 | gone 0
+side / local light push                       0.001  0.006  0.020  0.043  0.105  0.135  0.181  0.214
+side / push actually given                    0.002  0.009  0.030  0.067  0.168  0.204  0.218  0.220
+side of the plan alone                        0.001  0.004  0.018  0.040  0.101  0.121  0.127  0.127

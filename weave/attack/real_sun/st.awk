@@ -1,0 +1,2 @@
+{x=$3+0;if(x!=int(x))next;n[x]++;s[x]+=$5*$5;if($5>m[x])m[x]=$5;if($8>r[x])r[x]=$8;if($9>a[x])a[x]=$9;if(n[x]==1||$6<g[x])g[x]=$6;if($6<=0)c[x]++}
+END{for(x=1;x<=60;x++)if(n[x]&&(x<=5||x==7||x==10||x==14||x==20||x==25||x==29))printf "   day %d: change of neighbour distance rms %.0f, worst ring %.0f | smallest gap now %.0f, rings with contact now %d of %d | off plan so far radial %.0f along %.0f\n",x,sqrt(s[x]/n[x]),m[x],g[x],c[x],n[x],r[x],a[x]}

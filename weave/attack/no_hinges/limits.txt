@@ -1,0 +1,16 @@
+cb=1.1 alpha=.1 clo=1.04 chi=1.16 smax=.15 | sat 0.938 | radial median 899704 95% 2606878 max 2606878 km | along 6013052 12578435 12578435 | across 575 1487 1487 | gone 0
+cb=1.1 alpha=.1 clo=1.0 chi=1.2 smax=.15 | sat 0.928 | radial median 896298 95% 2422911 max 2422911 km | along 5506370 12162814 12162814 | across 512 1480 1480 | gone 0
+cb=1.1 alpha=.1 clo=0.95 chi=1.25 smax=.15 | sat 0.867 | radial median 276195 95% 2312538 max 2312538 km | along 931808 11653904 11653904 | across 304 1459 1459 | gone 0
+cb=1.1 alpha=.1 clo=0.9 chi=1.3 smax=.15 | sat 0.763 | radial median 227816 95% 2235508 max 2235508 km | along 643095 11120691 11120691 | across 251 1443 1443 | gone 0
+cb=1.1 alpha=.1 clo=0.8 chi=1.4 smax=.15 | sat 0.555 | radial median 18247 95% 957224 max 957224 km | along 19756 2107544 2107544 | across 37 691 691 | gone 0
+cb=1.1 alpha=.1 clo=.8 chi=1.4 smax=.02 | sat 0.918 | radial median 712318 95% 1972195 max 1972195 km | along 1951275 4637412 4637412 | across 894 1912 1912 | gone 0
+cb=1.1 alpha=.1 clo=.8 chi=1.4 smax=.04 | sat 0.871 | radial median 497240 95% 1802988 max 1802988 km | along 1335545 4222578 4222578 | across 628 1706 1706 | gone 0
+cb=1.1 alpha=.1 clo=.8 chi=1.4 smax=.06 | sat 0.847 | radial median 197432 95% 1619456 max 1619456 km | along 481022 3935195 3935195 | across 470 1600 1600 | gone 0
+cb=1.1 alpha=.1 clo=.8 chi=1.4 smax=.1 | sat 0.717 | radial median 136325 95% 1200305 max 1200305 km | along 218685 3120924 3120924 | across 261 1037 1037 | gone 0
+cb=1.1 alpha=.1 clo=.8 chi=1.4 smax=.15 lag=1 | sat 0.571 | radial median 18360 95% 933903 max 933903 km | along 19847 2168099 2168099 | across 40 665 665 | gone 0
+cb=1.1 alpha=.1 clo=.8 chi=1.4 smax=.15 lag=3 | sat 0.656 | radial median 20190 95% 867841 max 867841 km | along 19551 2354777 2354777 | across 56 687 687 | gone 0
+cb=1.1 alpha=.1 clo=.8 chi=1.4 smax=.15 lag=6 | sat 0.795 | radial median 35991 95% 936110 max 936110 km | along 55306 2414364 2414364 | across 225 2051 2051 | gone 0
+cb=1.1 alpha=.1 clo=.8 chi=1.4 smax=.15 lag=6 tau=6 | sat 0.608 | radial median 29361 95% 937664 max 937664 km | along 22797 2459558 2459558 | across 158 682 682 | gone 0
+cb=1.1 alpha=.1 clo=.8 chi=1.4 smax=.15 lag=6 tau=12 | sat 0.558 | radial median 22387 95% 1460083 max 1460083 km | along 24036 6956726 6956726 | across 174 1097 1097 | gone 0
+cb=1.1 alpha=.1 clo=1.1 chi=1.1 smax=.15 | sat 0.941 | radial median 960250 95% 2725655 max 2725655 km | along 8284174 13151051 13151051 | across 597 1507 1507 | gone 0
+cb=1.1 alpha=.1 clo=.8 chi=1.4 smax=0 | sat 0.941 | radial median 838981 95% 2127114 max 2127114 km | along 2122374 5048949 5048949 | across 1592 2462 2462 | gone 0

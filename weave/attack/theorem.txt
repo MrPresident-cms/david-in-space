@@ -1,0 +1,5 @@
+Theorem 1: 60000 random pairs, all eccentricities to 0.99: largest error of "gap = cos w x old gap" 9.0e-16; pairs with |w|<90 deg that cross or are not linked: 0
+Theorem 2: 184 random rules that keep the condition: failures 0; 326 rules that break it: no crossing found in 0
+Corollary, e~sin(i/2), 84 deg: formula 47.0 deg, found by search 47.0 deg
+Corollary, e~i, 60 deg: formula 75.7 deg, found by search 75.7 deg
+Corollary, e~tan(i/2), 70 deg: formula 60.6 deg, found by search 60.6 deg

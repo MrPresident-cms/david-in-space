@@ -1,0 +1,4 @@
+cable 0.5 mm, c=.3: 54.4 cuts per km in 25 years
+cable 1.0 mm, c=.3: 11 cuts per km in 25 years
+cable 3.0 mm, c=.3: 0.586 cuts per km in 25 years
+hole = 4 x grain, lost in 25 years 0.0177 %

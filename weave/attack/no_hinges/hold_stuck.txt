@@ -1,0 +1,27 @@
+# second program (place only), stuck share, push of the stuck film cst
+alpha=.2 stuck=.3 cst=.66 | sat 0.011 | radial median 653 95% 8470 max 8470 km | along 95 5380 5380 | across 6 23 23 | gone 0
+alpha=.2 stuck=.5 cst=.66 | sat 0.066 | radial median 934 95% 28079 max 28079 km | along 132 31901 31901 | across 9 73 73 | gone 0
+alpha=.2 stuck=.6 cst=.66 | sat 0.161 | radial median 2399 95% 474740 max 474740 km | along 579 884471 884471 | across 15 178 178 | gone 0
+alpha=.2 stuck=.7 cst=.66 | sat 0.398 | radial median 5570 95% 1203149 max 1203149 km | along 3094 6519340 6519340 | across 35 720 720 | gone 0
+alpha=.2 stuck=.8 cst=.66 | sat 0.883 | radial median 756456 95% 1384210 max 1384210 km | along 4881031 10510609 10510609 | across 631 1248 1248 | gone 0
+alpha=.2 stuck=.3 cst=0 | sat 0.081 | radial median 1194 95% 33579 max 33579 km | along 224 41860 41860 | across 9 85 85 | gone 0
+alpha=.2 stuck=.5 cst=0 | sat 0.711 | radial median 190551 95% 477762 max 477762 km | along 412331 3247654 3247654 | across 324 1622 1622 | gone 0
+alpha=.2 stuck=.6 cst=0 | sat 0.912 | radial median 628020 95% 1393848 max 1393848 km | along 3180089 4427991 4427991 | across 1015 2107 2107 | gone 0
+alpha=.2 stuck=.7 cst=0 | sat 0.942 | radial median 816793 95% 2884573 max 2884573 km | along 4721007 10626038 10626038 | across 1389 2407 2407 | gone 0
+alpha=.2 stuck=.8 cst=0 | sat 0.943 | radial median 932898 95% 3120585 max 3120585 km | along 5373300 12100021 12100021 | across 1450 2484 2484 | gone 0
+alpha=.2 stuck=.3 cst=1.13 | sat 0.008 | radial median 645 95% 1782 max 1782 km | along 95 376 376 | across 6 22 22 | gone 0
+alpha=.2 stuck=.5 cst=1.13 | sat 0.790 | radial median 1557006 95% 3507906 max 3507906 km | along 13651738 31958010 31958010 | across 565 1660 1660 | gone 0
+alpha=.2 stuck=.6 cst=1.13 | sat 0.896 | radial median 1522351 95% 3474332 max 3474332 km | along 14313687 24080675 24080675 | across 648 1714 1714 | gone 0
+alpha=.2 stuck=.7 cst=1.13 | sat 0.919 | radial median 1158722 95% 2849665 max 2849665 km | along 14532502 17984008 17984008 | across 691 1776 1776 | gone 0
+alpha=.2 stuck=.8 cst=1.13 | sat 0.931 | radial median 857061 95% 1675159 max 1675159 km | along 12225857 14046279 14046279 | across 871 1754 1754 | gone 0
+# everything stops on day 60, film rests at push rest
+alpha=.2 foff=60 flen=5 rest=.57 | sat 0.007 | radial median 1106 95% 5979 max 5979 km | along 497 2014 2014 | across 8 41 41 | gone 0
+alpha=.2 foff=60 flen=10 rest=.57 | sat 0.025 | radial median 4597 95% 18722 max 18722 km | along 2142 15554 15554 | across 18 70 70 | gone 0
+alpha=.2 foff=60 flen=5 rest=1.13 | sat 0.024 | radial median 7529 95% 22986 max 22986 km | along 3841 19556 19556 | across 13 34 34 | gone 0
+alpha=.2 foff=60 flen=10 rest=1.13 | sat 0.085 | radial median 32410 95% 232696 max 232696 km | along 35139 454487 454487 | across 42 413 413 | gone 0
+alpha=.2 foff=60 flen=5 | sat 0.005 | radial median 946 95% 3680 max 3680 km | along 372 1114 1114 | across 7 22 22 | gone 0
+alpha=.2 foff=60 flen=10 | sat 0.019 | radial median 2554 95% 9388 max 9388 km | along 1678 4957 4957 | across 18 59 59 | gone 0
+# push wrong by un for the whole flight, unknown, and random jn each half hour
+alpha=.2 un=.05 jn=.1 | sat 0.001 | radial median 612 95% 1688 max 1688 km | along 92 356 356 | across 4 32 32 | gone 0
+alpha=.2 un=.1 jn=.2 | sat 0.002 | radial median 612 95% 2075 max 2075 km | along 124 490 490 | across 3 18 18 | gone 0
+alpha=.2 stuck=.4 un=.05 jn=.1 | sat 0.023 | radial median 689 95% 11899 max 11899 km | along 110 8956 8956 | across 6 17 17 | gone 0

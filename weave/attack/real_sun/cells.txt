@@ -1,0 +1,10 @@
+index 1.4: proton dose x2.22, loss 1.91 % a year, left after 25 years 62 %
+index 2.7: proton dose x4.67, loss 3.12 % a year, left after 25 years 46 %
+thin coat, C 0.12, dose ratio 40, index 1.4: loss 16 % in year 1, 33 % in 25 years (thick-cell formula, protons only)
+thin coat, C 0.12, dose ratio 40, index 2.7: loss 20 % in year 1, 37 % in 25 years (thick-cell formula, protons only)
+thin coat, C 0.12, dose ratio 126, index 1.4: loss 22 % in year 1, 39 % in 25 years (thick-cell formula, protons only)
+thin coat, C 0.12, dose ratio 126, index 2.7: loss 26 % in year 1, 43 % in 25 years (thick-cell formula, protons only)
+thin coat, C 0.15, dose ratio 40, index 1.4: loss 18 % in year 1, 38 % in 25 years (thick-cell formula, protons only)
+thin coat, C 0.15, dose ratio 40, index 2.7: loss 22 % in year 1, 43 % in 25 years (thick-cell formula, protons only)
+thin coat, C 0.15, dose ratio 126, index 1.4: loss 25 % in year 1, 46 % in 25 years (thick-cell formula, protons only)
+thin coat, C 0.15, dose ratio 126, index 2.7: loss 30 % in year 1, 50 % in 25 years (thick-cell formula, protons only)

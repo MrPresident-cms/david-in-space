@@ -15,13 +15,15 @@ Everything behind the papers [Kepler orbits that never cross](../paper/kepler-or
 | light | How much sunlight hits a wheel, ring by ring? | `gcc -O3 -march=native -ffast-math light_per_ring.c -o light -lm && ./light 10000 84 50000 .565 .18 60000 .8` | 10 s |
 | light | How close do the closest two rings come? | `gcc -O3 -march=native closest_rings.c -o gap -lm && ./gap 10000 84 50000` | 1 to 2 min |
 | steering | Can a wheel stay on its path, steered only by sunlight, in the real moving shade of all rings, with five planets pulling? | `gcc -O3 -march=native -ffast-math hold.c -o hold -lm && ./hold S=300 laps=4` | 5 min |
+| steering | The same with the repaired shade. Use this one | `gcc -O3 -march=native -ffast-math hold_fixed.c -o hold -lm && ./hold S=300 laps=4` | 10 min |
 | steering | The same without steering | add `steer=0` | |
 | steering | Steering dead for 10 days from day 60 | add `foff=60 flen=10` | |
 | steering | The push of the heat glow: in the plan, 5% stronger than planned, forgotten | add `heat=1`, `heat=1 herr=.05`, `heat=2` | |
 | steering | The first flight plan, with honest darkness: loses 24 of 300 wheels | `./hold S=300 laps=4 rule=0 cb=1 alpha=.2` | |
 | steering | The other wheels are off their place by up to 2,900 km in each direction | add `jit=2900` | |
 | steering | Do the changed ovals still never meet? | `./hold S=400 shape=1`, then `gcc -O3 -ffast-math gap_changed_ovals.c -o gapo -lm && ./gapo 1 0` | 6 min |
-| steering | And with the push of the heat (130,000 km)? | `./hold S=400 shape=1 heat=1`, then `./gapo 1 0` again | 2 min |
+| steering | And with the push of the heat? | `./hold S=400 shape=1 heat=1`, then `./gapo 1 0` again | 2 min |
+| attack | The points of a critic, calculated again, and the verdict of a referee | see [attack](attack/) | |
 | three | Can one set of strips hold the place, turn the axis and cool the film? | see [three](three/) | 1 hour |
 | light | The ring arrangement (H) | compile the three files with H, then `./rings 84 40 5000` (writes rings.txt), `./light 5002 84 50000 .565 .18 60000 .8 1`, `./gap 5002 84 50000 1` | 1 min |
 | heat | How hot do the wheels get? | see [heat](heat/) | |

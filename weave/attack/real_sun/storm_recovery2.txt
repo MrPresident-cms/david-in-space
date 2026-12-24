@@ -1,0 +1,6 @@
+dead 5 days, frz=1, S 80 W 12: contact 0 of 80 (first day 0.0) smallest gap 4716 | farthest radial 18591 along 17909 | rings beyond 94,000 km: 0, lost (1 M km): 0
+dead 6 days, frz=1, S 60 W 12: contact 1 of 60 (first day 28.1) smallest gap -14822 | farthest radial 33771 along 29037 | rings beyond 94,000 km: 0, lost (1 M km): 0
+dead 7 days, frz=0, S 30 W 6: contact 0 of 30 (first day 0.0) smallest gap 12518 | farthest radial 4967 along 9013 | rings beyond 94,000 km: 0, lost (1 M km): 0
+dead 10 days, frz=0, S 30 W 6: contact 0 of 30 (first day 0.0) smallest gap 11688 | farthest radial 11660 along 16839 | rings beyond 94,000 km: 0, lost (1 M km): 0
+dead 14 days, frz=0, S 30 W 6: contact 0 of 30 (first day 0.0) smallest gap 7216 | farthest radial 24590 along 27672 | rings beyond 94,000 km: 0, lost (1 M km): 0
+dead 20 days, frz=0, S 30 W 6: contact 2 of 30 (first day 41.6) smallest gap -3543 | farthest radial 78278 along 59921 | rings beyond 94,000 km: 0, lost (1 M km): 0

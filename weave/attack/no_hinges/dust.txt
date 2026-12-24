@@ -1,0 +1,40 @@
+step 1 AU -> 0.565 AU: density x2.10, speed x1.33, flux x2.79
+film of the 200 m wheel 28274 m2
+Webb: 0.71 per m2 per year -> 55 a day at 1 AU, 153 a day at 0.565 AU
+Gruen gives that rate for grains above 119 micrometres (2.2e-06 g)
+
+grain >   per m2 per year 1 AU   at ring (both faces)   on 200 m wheel per day / per year
+      1 um         988    5.52e+03    4.28e+05   1.56e+08
+      5 um         171         957    7.41e+04   2.71e+07
+     10 um        86.6         484    3.75e+04   1.37e+07
+     20 um        36.5         204    1.58e+04   5.77e+06
+     50 um        6.69        37.4     2.9e+03   1.06e+06
+    100 um        1.16        6.48         502   1.83e+05
+    200 um       0.139       0.778        60.3    2.2e+04
+    500 um      0.0057      0.0318        2.47        900
+   1000 um    0.000424     0.00237       0.183         67
+   2000 um    2.89e-05    0.000162      0.0125       4.57
+   5000 um    7.77e-07    4.34e-06    0.000336      0.123
+hole = 2 x grain: area lost in 25 years 0.0045 % (x0.59..x1.68); share from grains < 20 um 0.18
+hole = 4 x grain: area lost in 25 years 0.0180 % (x0.59..x1.68); share from grains < 20 um 0.18
+hole = 10 x grain: area lost in 25 years 0.1124 % (x0.59..x1.68); share from grains < 20 um 0.18
+grains above 20 um kill a whole 1 cm2 cell each: 51.0 % of the cells in 25 years; above 50 um: 9.34 %
+
+cable   cuts per km in 25 years: c=0.2, 0.3, 0.5
+  0.1 mm    1.11e+03       629       265
+  0.3 mm         380       148      39.4
+  0.5 mm         165      54.7      12.3
+  1.0 mm        39.2        11       2.1
+  2.0 mm        7.16       1.8     0.311
+  3.0 mm        2.44     0.586    0.0978
+  5.0 mm        0.59     0.137    0.0221
+tape 10 mm wide: cuts per km in 25 years, c=0.2, 0.3, 0.5:  0.0805 0.0181 0.00284
+100 m spoke, 25 years, c=0.3 (c=0.2): chance that it is lost
+   1 lines of 1.0 mm, tied every 100.0 m: 0.67 (0.98)
+   4 lines of 1.0 mm, tied every   5.0 m: 0.012 (0.33)
+   6 lines of 1.0 mm, tied every   5.0 m: 0.0022 (0.2)
+   6 lines of 1.0 mm, tied every   1.0 m: 2.1e-05 (0.0031)
+   6 lines of 0.5 mm, tied every   1.0 m: 0.011 (0.46)
+  10 lines of 0.5 mm, tied every   1.0 m: 0.0004 (0.14)
+  10 lines of 0.3 mm, tied every   1.0 m: 0.083 (1)
+  20 lines of 0.3 mm, tied every   0.5 m: 4.5e-06 (0.029)

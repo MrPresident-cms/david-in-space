@@ -1,0 +1,2 @@
+/^ring/{for(i=1;i<=NF;i++){if($i=="after")t=$(i+1);if($i=="gap"&&$(i-1)=="smallest")g=$(i+1);if($i=="radial")r=$(i+1);if($i=="along")a=$(i+1)}n++;if(t>=0){k++;if(!q||t<q)q=t}if(n==1||g<G)G=g;if(r>R)R=r;if(a>A)A=a;if(r>94000)h++;if(r>1e6)l++}
+END{printf "contact %d of %d (first day %.1f) smallest gap %.0f | farthest radial %.0f along %.0f | rings beyond 94,000 km: %d, lost (1 M km): %d\n",k,n,q,G,R,A,h,l}

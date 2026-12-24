@@ -21,22 +21,27 @@ In symbols: all orbits share one size p, and an orbit with normal **n** gets the
 | | |
 |---|---|
 | 10,000 rings, placed like the seeds of a sunflower | the closest two keep 134,000 km between them |
-| The same, pushed out of shape by light and heat | still 130,000 km (400 rings calculated, the others filled in between) |
+| The same, pushed out of shape by light and heat | still 133,800 km (400 rings calculated, the others filled in between) |
 | Two wheels that follow each other on one ring | as near as 12,500 km: the tightest place |
 | Solar wheels 50,000 km wide on them, between Mercury and Venus | 78% of all sunlight hits a wheel |
-| 300 wheels flown for 4 laps in the moving shade of all rings, with five planets pulling, steered only by sunlight | at most 2,879 km toward or away from the Sun, 1,372 km along the path, none lost |
+| 300 wheels flown for 4 laps in the moving shade of all rings, with five planets pulling, steered only by sunlight | at most 516 km toward or away from the Sun, 176 km along the path, none lost (repaired program `hold_fixed.c`) |
+| One whole ring, 7,708 wheels at once, some of them broken | fetched within 30 days, ten broken wheels break about one more. After 60 days each one breaks more than one, and it never stops |
 | The same strips hold the place, turn the wheel to the Sun and cool it, with sensor errors | 5,000 rings: works, at most 611 km off (40 wheels, 2 laps). 10,000 rings: only just, 1 of 40 lost |
 | The same without steering | up to 2.2 million km off after 300 days |
 
 ## An error we found in our own work
 On 24 December 2026 we found that our steering program gave a wheel its full push even in total darkness. With honest darkness the first flight plan **lost 24 of 300 wheels**. The numbers we showed before (1,740 km) were wrong. The new plan sets the strips to a share of the light that is really there and keeps a reserve: it plans with 65% of the push, 150% is possible. With it no wheel was lost. Old program and old plan are kept: `./hold rule=0 cb=1 alpha=.2`.
 
+The same day we found a second error: the program stepped over narrow shadows, so the flight plan was partly wrong. It said 2,879 km where it should say 516 km. `hold.c` is the old program, `hold_fixed.c` the repaired one.
+
+**We asked a critic to break it.** Another AI attacked the Weave. Every point was calculated again, then a separate referee checked the answers. The verdicts are in [weave/attack](weave/attack/).
+
 ## What is not solved
 - Steering dead for 20 days: some wheels are lost. The push of the heat must be known to about 5%.
 - No human expert has checked it. AI programs made it, other AI programs attacked it.
 - Bob Jenkins showed nested orbits that never meet, for a Dyson swarm, [before us](https://burtleburtle.net/bob/scifi/dyson.html). Our proof for all tilts, the exact limit of his family, the lines and the law for the room: we did not find them in older work, but our search was short.
 - Broken parts, all wheels at the same time, and the net of cables together with everything else.
-- Nothing has been built. The rings are the result. The sphere is only one use of them.
+- The rings are the result. The sphere is only one use of them.
 
 ## How you can help
 1. Find two rings that cross.

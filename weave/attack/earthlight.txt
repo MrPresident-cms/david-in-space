@@ -1,0 +1,4 @@
+latitude  0.0 deg: chance count 0.223   real wheels, whole Sun disc 0.309
+latitude  0.2 deg: chance count 0.336   real wheels, whole Sun disc 0.325
+latitude  1.0 deg: chance count 0.323   real wheels, whole Sun disc 0.331
+latitude  3.0 deg: chance count 0.343   real wheels, whole Sun disc 0.340

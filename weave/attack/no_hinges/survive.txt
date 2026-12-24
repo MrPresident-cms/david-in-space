@@ -1,0 +1,13 @@
+blinds, hinge fails 0.3 % a year: alive after 5/10/15/25 years: 0.95 0.90 0.86 0.78
+blinds, 1 % a year: alive after 5/10/15/25 years: 0.95 0.90 0.86 0.77
+blinds, 3 % a year: alive after 5/10/15/25 years: 0.95 0.83 0.36 0.00
+blinds, unknown rate (1 %, x4 either way), common faults 1 % (x2): alive after 5/10/15/25 years: 0.88 0.75 0.64 0.48
+limit 0.2: for 25 years one strip may fail at most 0.9 % a year
+limit 0.3: for 25 years one strip may fail at most 1.4 % a year
+limit 0.35: for 25 years one strip may fail at most 1.7 % a year
+limit 0.5: for 25 years one strip may fail at most 2.8 % a year
+good: strips 0.3 % a year, common 0.5 %: strip limit reached after 144 years; alive at 25 years 0.88
+middle: strips 1.0 % a year, common 1.0 %: strip limit reached after 43 years; alive at 25 years 0.78
+bad: strips 5.0 % a year, common 3.0 %: strip limit reached after 9 years; alive at 25 years 0.00
+check, 30000 single strips, 1 %: limit 0.35 reached at 43.10 +- 0.43 years, formula 43.08
+check, 30000 single strips, 3 %: limit 0.35 reached at 14.35 +- 0.14 years, formula 14.36

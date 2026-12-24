@@ -1,0 +1,22 @@
+# 5,000 rings
+K=5000 cb=.65 clo=.3 chi=1.0 | mean light 0.64 sat 0.133 | radial median 2358 95% 114087 max 114087 km | along 503 231651 231651 | across 9 136 136 | gone 0
+K=5000 cb=.75 clo=.3 chi=1.2 | mean light 0.64 sat 0.086 | radial median 1731 95% 42366 max 42366 km | along 361 49278 49278 | across 8 28 28 | gone 0
+K=5000 cb=.65 clo=.2 chi=1.2 | mean light 0.64 sat 0.017 | radial median 675 95% 13963 max 13963 km | along 96 9183 9183 | across 6 22 22 | gone 0
+K=5000 cb=.8 clo=.4 chi=1.4 | mean light 0.64 sat 0.039 | radial median 852 95% 24821 max 24821 km | along 139 20667 20667 | across 6 21 21 | gone 0
+K=5000 cb=.9 clo=.5 chi=1.6 | mean light 0.64 sat 0.041 | radial median 986 95% 23215 max 23215 km | along 149 18668 18668 | across 6 21 21 | gone 0
+K=5000 cb=1.1 clo=.7 chi=1.7 | mean light 0.64 sat 0.220 | radial median 3809 95% 181052 max 181052 km | along 1430 395561 395561 | across 11 198 198 | gone 0
+K=5000 cb=.8 clo=.5 chi=1.2 | mean light 0.64 sat 0.187 | radial median 4256 95% 440835 max 440835 km | along 1463 1266924 1266924 | across 9 71 71 | gone 0
+# 1,200 rings
+K=1200 light=.85 cb=1.1 clo=1.0 chi=1.2 | mean light 0.89 sat 0.969 | radial median 2242721 95% 3255985 max 3255985 km | along 13660261 17033684 17033684 | across 893 1675 1675 | gone 0
+K=1200 light=.85 cb=1.1 clo=.95 chi=1.25 | mean light 0.89 sat 0.945 | radial median 1974890 95% 2906144 max 2906144 km | along 12087875 15546048 15546048 | across 670 1647 1647 | gone 0
+K=1200 light=.85 cb=1.1 clo=.8 chi=1.4 | mean light 0.89 sat 0.361 | radial median 5150 95% 1541413 max 1541413 km | along 1560 4560363 4560363 | across 9 345 345 | gone 0
+K=1200 light=.85 cb=.8 clo=.4 chi=1.2 | mean light 0.89 sat 0.013 | radial median 435 95% 2397 max 2397 km | along 73 365 365 | across 4 29 29 | gone 0
+K=1200 light=.85 cb=1.1 clo=.6 chi=1.6 | mean light 0.89 sat 0.027 | radial median 614 95% 7279 max 7279 km | along 100 2403 2403 | across 4 29 29 | gone 0
+# 300 rings
+K=300 light=.95 cb=1.1 clo=1.04 chi=1.16 | mean light 0.97 sat 0.991 | radial median 2855020 95% 4473891 max 4473891 km | along 16414148 21615272 21615272 | across 802 1721 1721 | gone 0
+K=300 light=.95 cb=1.1 clo=1.0 chi=1.2 | mean light 0.97 sat 0.977 | radial median 2639577 95% 3786471 max 3786471 km | along 15461796 20101266 20101266 | across 780 1603 1603 | gone 0
+K=300 light=.95 cb=1.1 clo=.8 chi=1.4 | mean light 0.97 sat 0.055 | radial median 446 95% 1715 max 1715 km | along 59 198 198 | across 4 27 27 | gone 0
+# one wheel alone
+K=1 light=1 T=10 cb=1.1 clo=1.08 chi=1.12 | mean light 1.00 sat 1.000 | radial median 3726297 95% 4684625 max 4684625 km | along 17322370 22982460 22982460 | across 349 2468 2468 | gone 0
+K=1 light=1 T=10 cb=1.1 clo=1.04 chi=1.16 | mean light 1.00 sat 0.994 | radial median 3466582 95% 3969614 max 3969614 km | along 16379876 21291951 21291951 | across 318 3601 3601 | gone 0
+K=1 light=1 T=10 cb=1.1 clo=1.0 chi=1.2 | mean light 1.00 sat 0.981 | radial median 3108175 95% 3323022 max 3323022 km | along 14928546 18299083 18299083 | across 284 3710 3710 | gone 0

@@ -1,0 +1,5 @@
+gr one lap: off ring 17.8 along 101 km | 10 years: off ring 107.7 along 2222 km
+pr one lap: off ring 1017 along 5379 km | 10 years: off ring 3.523e+04 along 2.781e+06 km
+film1 one lap: off ring 1.815e+04 along 1.038e+05 km | 10 years: off ring 1.815e+04 along 2.369e+06 km
+1859 one lap: off ring 2975 along 1.162e+04 km | 10 years: off ring 2976 along 1.207e+04 km
+hand: relativity, turn x e x a after 10 y: 101 km; light brake along 3/2 a t^2 after one lap: 5451 km ; 1859 kick 0.96 m/s -> radial 2132 km

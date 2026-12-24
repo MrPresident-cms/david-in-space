@@ -1,0 +1,10 @@
+steer 1 S 60 laps 2.0 tau 2d c 0.50-1.60 side 0.30 | mean light 0.64 sat 0.002 | radial median 507 95% 1028 max 8714 km | along 88 192 5146 | across 4 13 16 | longest dark (<10% lit) 0.1 0.3 0.3 d | darkest 20 days: median 0.38, 5% 0.33, min 0.33 | gone 0
+steps 857534
+                                                  5     25     50     75     95     99   99.9    100
+away from Sun / local light push              0.457  0.543  0.624  0.747  0.985  1.196  1.496  1.500
+side / local light push                       0.003  0.013  0.029  0.051  0.081  0.096  0.115  0.137
+side / push actually given                    0.004  0.020  0.046  0.078  0.120  0.141  0.170  0.177
+side of the plan alone                        0.003  0.013  0.029  0.051  0.077  0.091  0.110  0.111
+side / push of FULL sunlight                  0.001  0.006  0.016  0.036  0.072  0.089  0.108  0.136
+lean a wheel of pure mirror (0.9) would need, deg  0.085  0.409  0.912  1.623  2.564  3.071  3.675  4.361
+moment needed .0386 of full light, as share of the most that blinds can give in the light that is there (0.363): {5: 0.106, 25: 0.106, 50: 0.144, 75: 0.253, 95: 1.01} time with light below 11 %: 0.06

@@ -1,0 +1,11 @@
+S=22 plan=.6 stuck=.4 st=0 | SUM S 22 gone 0 | rad 817 15115 17235 | along 182 8892 10958 | across 12 81 91 km | axis max 0.8 4.3 4.4 rms 0.4 deg | not met push 0.28 moment 0.56 any 0.57 longest 4.6 / 26.6 d | light 0.638 power 0.196 mirror 0.18 open 0.27 
+S=12 plan=.6 stuck=.4 st=1 | SUM S 12 gone 1 | rad 2300 116263 116263 | along 612 128504 128504 | across 37 2306 2306 km | axis max 2.2 90.0 90.0 rms 2.9 deg | not met push 0.40 moment 0.62 any 0.63 longest 15.2 / 113.6 d | light 0.627 power 0.165 mirror 0.25 open 0.09 
+S=12 plan=.85 stuck=.5 st=2 | SUM S 12 gone 1 | rad 4435 165305 165305 | along 2523 147829 147829 | across 126 7859 7859 km | axis max 2.3 90.0 90.0 rms 4.2 deg | not met push 0.61 moment 0.74 any 0.75 longest 26.9 / 75.2 d | light 0.623 power 0.038 mirror 0.26 open 0.24 
+S=12 plan=.6 stuck=.4 st=2 | SUM S 12 gone 3 | rad 24293 75407 75407 | along 26741 142461 142461 | across 3162 6863 6863 km | axis max 59.5 90.1 90.1 rms 25.0 deg | not met push 0.84 moment 0.92 any 0.92 longest 56.4 / 160.2 d | light 0.566 power 0.012 mirror 0.23 open 0.43 
+S=12 plan=.6 stuck=.5 st=3 | SUM S 12 gone 0 | rad 1276 4376 4376 | along 323 1115 1115 | across 124 602 602 km | axis max 1.5 2.7 2.7 rms 0.4 deg | not met push 0.31 moment 0.58 any 0.58 longest 4.2 / 20.7 d | light 0.637 power 0.216 mirror 0.20 open 0.23 
+# place only
+stuck=.2 cst=.66 | sat 0.005 | radial median 609 95% 1382 max 1934 km | along 100 235 422 | across 4 24 26 | gone 0
+stuck=.4 cst=.66 | sat 0.026 | radial median 609 95% 3849 max 7468 km | along 101 1459 4461 | across 5 45 81 | gone 0
+stuck=.2 cst=0 | sat 0.019 | radial median 609 95% 3045 max 4631 km | along 100 911 2077 | across 4 33 40 | gone 0
+stuck=.4 cst=1.13 | sat 0.081 | radial median 837 95% 3955 max 10088 km | along 131 1298 7754 | across 4 26 32 | gone 0
+stuck=0 | sat 0.001 | radial median 597 95% 1302 max 1377 km | along 100 228 231 | across 4 19 26 | gone 0

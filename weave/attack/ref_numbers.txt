@@ -1,0 +1,31 @@
+  1 | relativity, turn per lap (rad), equation integrated        | mine 3.293e-07, formula 3.293e-07       | theirs 3.293e-7                     | ok
+      after 0.0 million years: 0 pairs of the 5,000 rings have crossed, smallest signed gap p|1/r1-1/r2| in km 219,619
+      after 1.0 million years: 0 pairs of the 5,000 rings have crossed, smallest signed gap p|1/r1-1/r2| in km 57,510
+      after 1.2 million years: 0 pairs of the 5,000 rings have crossed, smallest signed gap p|1/r1-1/r2| in km 17,526
+      after 1.3 million years: 4 pairs of the 5,000 rings have crossed, smallest signed gap p|1/r1-1/r2| in km -2,861
+      after 1.5 million years: 396 pairs of the 5,000 rings have crossed, smallest signed gap p|1/r1-1/r2| in km -76,365
+      after 2.0 million years: 1311933 pairs of the 5,000 rings have crossed, smallest signed gap p|1/r1-1/r2| in km -1,220,122
+  4 | smallest gap of two of 5,000 ellipses, km                  | mine along the sunline 196,045, in space 193,577 | theirs 188,000                      | ok
+  4 | bridge g/2: allowed error, km                              | mine centres 96,788, wheels 71,788      | theirs 94,000                       | CENTRES ONLY, wheels need less
+  5 | light that passes toward the Earth, 5,000 rings            | mine 30.9% (earthlight.py), sphere mean 44.9% | theirs 31 to 33% (45%)              | ok
+  6 | light bundle at 0.565 au: radius km; wheels touching it    | mine 306,229; 193                       | theirs 306,000; 190                 | ok
+      crossing time, middle: relative to the line 8.1 h for a flat ring
+  7 | glow at the Earth, black film, power sent away, 5,000      | mine 0.499 of full sunlight             | theirs 0.490                        | ok, 0.04 is the roughness of my shell
+  7 | same, clear film (63% of the light is absorbed, G)         | mine 0.342                              | theirs 0.313                        | ok, about
+  7 | same, black, 60 rings                                      | mine 0.0107                             | theirs 0.009                        | ok
+      energy test: caught 0.55 x 0.95 x (1-0.167) = 0.44 leaves as heat; toward the middle plane more, and a ball sees light from the side too
+  8 | 1% less sunlight alone, degrees                            | mine -2.05 (-1.3 to -4.7)               | theirs -2 (site had -1)             | ok
+      sunlight on the film 120.5 MW, 28274 m2, 4263 W/m2
+  9 | electricity of one 200 m wheel, MW                         | mine 20.5; hot cells at 167 C 15.2      | theirs 20.5; 15                     | ok
+  9 | ring to cable, mean of the year, MW                        | mine 0.10 (0.50% of the electricity)    | theirs 0.10                         | ok
+  9 | near the Earth, same film, MW                              | mine 6.54                               | theirs 6.5; site step 1 says 7.7    | SITE: 7.7 uses 20%, change
+      energy pay back at 6.5 MW: 105 MWh / 6.5 MW = 16 h (site 14 h)
+ 10 | centres of neighbours on one ring, km                      | mine slow 62,500, fast end 76,748 (ring 2,500), 89,934 (steepest) | theirs 62,500 to 91,400             | ok
+      push of full light 1.42e-07 km/s2; lane change speed for a push that is wrong by 0.35 x 0.64: after 30 days up to 78 m/s -> touches at tens of m/s are right
+ 10 | earliest contact of neighbours, days                       | mine 4.5                                | theirs 4.2 (bound, flat ring)       | ok
+ 11 | dead wheels per ring and year; per day in all              | mine 308; 4,233 (wheels 38.7 million)   | theirs 308; 4,300                   | ok
+ 12 | dust hits a day a good mirror would feel, at the ring      | mine 153 (at the Earth 55)              | theirs 150 (55)                     | ok
+ 12 | cuts per km of a 1 mm cable in 25 years                    | mine 11.0 (2.1 to 39)                   | theirs 11 (2 to 39)                 | ok
+ 12 | single 100 m spoke lost                                    | mine 67%                                | theirs 67%                          | ok
+ 13 | sunlight on the ring against the Earth                     | mine 3.13 x                             | theirs 3.1                          | ok
+      R: later losses per dead wheel = touches on its own ring + touches on others, each until the day of collection. In rest_one.txt (own program) 0.10 to 0.17 of stuck wheels touch a neighbour by day 30, 0.24 to 0.33 by day 60.

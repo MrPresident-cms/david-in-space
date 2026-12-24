@@ -1,0 +1,22 @@
+scan1_2500|days=230 dyn=1 kill=0 start=5 nf=540 scan=1 ring=2500 dt=2400
+curve_2500|days=325 start=5 dyn=1 gen0=1 curve=320 scan=6 nf=400 ring=2500 dt=3000 seed=12
+curve_4500|days=325 start=5 dyn=1 gen0=1 curve=320 scan=6 nf=400 ring=4500 dt=3000 seed=13
+curve_300|days=325 start=5 dyn=1 gen0=1 curve=320 scan=6 nf=400 ring=300 dt=3000 seed=11
+today_r1_inf|days=300 dyn=1 start=5 rate=.04 mode=9 ring=2500 dt=3600 report=30
+today_r10_t30|days=300 dyn=1 start=5 rate=.4 mode=9 trem=30 ring=2500 dt=3600 report=30
+north_r10_t30|days=300 dyn=1 start=5 rate=.4 mode=10 wm=.45 wb=.35 phm=45 phb=15 trem=30 ring=2500 dt=3600 report=60
+today_cl100|days=200 dyn=1 start=5 cluster=100 mode=1 ring=2500 dt=3600 report=20
+react3_2500|days=165 start=5 dyn=1 gen0=1 curve=160 scan=7 nf=300 ring=2500 dt=3000 seed=12 react=3
+react0_2500|days=165 start=5 dyn=1 gen0=1 curve=160 scan=7 nf=300 ring=2500 dt=3000 seed=12 react=0
+fill40_2500|days=165 start=5 dyn=1 gen0=1 curve=160 scan=6 nf=250 ring=2500 dt=3000 seed=12 fill=.4 pf=1
+north_r1_t100|days=300 dyn=1 start=5 rate=.04 mode=10 wm=.45 wb=.35 phm=45 phb=15 trem=100 ring=2500 dt=3600 report=60
+curve_3600|days=325 start=5 dyn=1 gen0=1 curve=320 scan=6 nf=400 ring=3600 dt=3000 seed=15
+full3_r10_t30|days=100 dyn=3 start=5 rate=.4 mode=9 trem=30 ring=2500 dt=3600 report=30
+north_cl100|days=160 dyn=1 start=5 cluster=100 mode=10 wm=.45 wb=.35 phm=45 phb=15 ring=2500 dt=3600 report=40
+sens_H5000|days=125 start=5 dyn=1 gen0=1 curve=120 scan=6 nf=250 ring=2500 dt=3000 seed=12 H=5000
+sens_H100|days=125 start=5 dyn=1 gen0=1 curve=120 scan=6 nf=250 ring=2500 dt=3000 seed=12 H=100
+sens_dt1500|days=125 start=5 dyn=1 gen0=1 curve=120 scan=6 nf=250 ring=2500 dt=1500 seed=12
+sens_base|days=125 start=5 dyn=1 gen0=1 curve=120 scan=6 nf=250 ring=2500 dt=3000 seed=12
+k10000|days=125 start=5 dyn=1 gen0=1 curve=120 scan=6 nf=250 ring=5000 K=10000 dt=3000 seed=12
+curve_1200|days=325 start=5 dyn=1 gen0=1 curve=320 scan=6 nf=400 ring=1200 dt=3000 seed=14
+speeds|days=65 dyn=1 start=5 nf=300 mode=9 gen0=1 ring=2500 dt=2400 verb=1

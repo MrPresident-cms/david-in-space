@@ -1,0 +1,29 @@
+# with inner friction of the net (nutation dies out in tn days)
+tn=100 cone=30: off Sun max: median 41.4 worst 43.2 deg | rms median 23.6 worst 24.5 | spin change +0.544 | turned away 0 of 8
+tn=100 cone=30 twist=5: off Sun max: median 90.1 worst 90.2 deg | rms median 36.3 worst 37.3 | spin change +0.153 | turned away 8 of 8
+tn=100 cone=30 twist=10: off Sun max: median 90.1 worst 90.2 deg | rms median 35.6 worst 38.6 | spin change +0.107 | turned away 8 of 8
+tn=100 cone=30 twist=-10: off Sun max: median 77.0 worst 83.1 deg | rms median 39.5 worst 40.1 | spin change +1.814 | turned away 0 of 8
+tn=100 cone=30 twist=5 d0=60: off Sun max: median 90.1 worst 90.2 deg | rms median 49.9 worst 60.5 | spin change +0.116 | turned away 8 of 8
+tn=30 cone=30: off Sun max: median 61.0 worst 66.7 deg | rms median 34.3 worst 36.1 | spin change +1.212 | turned away 0 of 8
+tn=30 cone=30 twist=5: off Sun max: median 90.1 worst 90.1 deg | rms median 42.1 worst 48.2 | spin change +0.442 | turned away 8 of 8
+tn=30 cone=30 twist=10: off Sun max: median 90.1 worst 90.2 deg | rms median 36.7 worst 40.3 | spin change +0.291 | turned away 8 of 8
+tn=30 cone=30 twist=-10: off Sun max: median 28.9 worst 29.5 deg | rms median 22.4 worst 22.4 | spin change +1.164 | turned away 0 of 8
+tn=30 cone=30 twist=5 d0=60: off Sun max: median 90.1 worst 90.1 deg | rms median 48.9 worst 62.5 | spin change +0.265 | turned away 8 of 8
+tn=10 cone=30: off Sun max: median 90.0 worst 90.0 deg | rms median 53.2 worst 56.7 | spin change +1.649 | turned away 5 of 8
+tn=10 cone=30 twist=5: off Sun max: median 90.0 worst 90.1 deg | rms median 38.8 worst 40.9 | spin change +0.582 | turned away 8 of 8
+tn=10 cone=30 twist=10: off Sun max: median 90.0 worst 90.2 deg | rms median 39.8 worst 43.2 | spin change +0.608 | turned away 8 of 8
+tn=10 cone=30 twist=-10: off Sun max: median 46.1 worst 47.3 deg | rms median 32.4 worst 32.7 | spin change +2.106 | turned away 0 of 8
+tn=10 cone=30 twist=5 d0=60: off Sun max: median 90.0 worst 90.2 deg | rms median 50.1 worst 66.7 | spin change +0.471 | turned away 8 of 8
+# half of the wheel dark from day 300
+half 0 d cone=30 twist=5 tn=30: off Sun max: median 90.1 worst 90.1 deg | rms median 42.1 worst 48.2 | spin change +0.442 | turned away 8 of 8
+half 0 d cone=30 tn=30: off Sun max: median 61.0 worst 66.7 deg | rms median 34.3 worst 36.1 | spin change +1.212 | turned away 0 of 8
+half 0 d cone=30 twist=5 s=.3 tn=30: off Sun max: median 90.1 worst 90.1 deg | rms median 34.3 worst 35.6 | spin change +0.442 | turned away 8 of 8
+half 1 d cone=30 twist=5 tn=30: off Sun max: median 90.1 worst 90.1 deg | rms median 42.1 worst 48.2 | spin change +0.442 | turned away 8 of 8
+half 1 d cone=30 tn=30: off Sun max: median 66.8 worst 75.7 deg | rms median 36.6 worst 37.4 | spin change +1.213 | turned away 0 of 8
+half 1 d cone=30 twist=5 s=.3 tn=30: off Sun max: median 90.1 worst 90.1 deg | rms median 34.3 worst 35.6 | spin change +0.442 | turned away 8 of 8
+half 2 d cone=30 twist=5 tn=30: off Sun max: median 90.1 worst 90.1 deg | rms median 42.1 worst 48.2 | spin change +0.442 | turned away 8 of 8
+half 2 d cone=30 tn=30: off Sun max: median 73.3 worst 76.3 deg | rms median 38.7 worst 42.7 | spin change +1.203 | turned away 0 of 8
+half 2 d cone=30 twist=5 s=.3 tn=30: off Sun max: median 90.1 worst 90.1 deg | rms median 34.3 worst 35.6 | spin change +0.442 | turned away 8 of 8
+half 5 d cone=30 twist=5 tn=30: off Sun max: median 90.1 worst 90.1 deg | rms median 42.1 worst 48.2 | spin change +0.442 | turned away 8 of 8
+half 5 d cone=30 tn=30: off Sun max: median 90.0 worst 90.0 deg | rms median 42.8 worst 46.5 | spin change +1.142 | turned away 7 of 8
+half 5 d cone=30 twist=5 s=.3 tn=30: off Sun max: median 90.1 worst 90.1 deg | rms median 34.3 worst 35.6 | spin change +0.442 | turned away 8 of 8

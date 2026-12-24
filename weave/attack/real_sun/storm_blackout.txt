@@ -1,0 +1,78 @@
+== dead=30 var=.02 frz=1
+   rings with a contact: 3 of 60, first after 17.3 days
+   day 1: change of neighbour distance rms 17, worst ring 71 | smallest gap now 12696, rings with contact now 0 of 60 | off plan so far radial 836 along 225
+   day 2: change of neighbour distance rms 71, worst ring 319 | smallest gap now 12672, rings with contact now 0 of 60 | off plan so far radial 1972 along 414
+   day 3: change of neighbour distance rms 166, worst ring 767 | smallest gap now 12653, rings with contact now 0 of 60 | off plan so far radial 3821 along 898
+   day 4: change of neighbour distance rms 309, worst ring 1436 | smallest gap now 12555, rings with contact now 0 of 60 | off plan so far radial 6359 along 1718
+   day 5: change of neighbour distance rms 509, worst ring 2350 | smallest gap now 12184, rings with contact now 0 of 60 | off plan so far radial 9566 along 2898
+   day 7: change of neighbour distance rms 1108, worst ring 5010 | smallest gap now 11035, rings with contact now 0 of 60 | off plan so far radial 17946 along 6579
+   day 10: change of neighbour distance rms 2632, worst ring 11322 | smallest gap now 7181, rings with contact now 0 of 60 | off plan so far radial 35391 along 16202
+   day 14: change of neighbour distance rms 6044, worst ring 23750 | smallest gap now 3507, rings with contact now 0 of 60 | off plan so far radial 67748 along 38786
+   day 20: change of neighbour distance rms 14620, worst ring 56181 | smallest gap now -454, rings with contact now 1 of 60 | off plan so far radial 132536 along 99074
+   day 25: change of neighbour distance rms 25591, worst ring 98541 | smallest gap now -1726, rings with contact now 1 of 60 | off plan so far radial 198049 along 178147
+   day 29: change of neighbour distance rms 36899, worst ring 139181 | smallest gap now 1959, rings with contact now 0 of 60 | off plan so far radial 256505 along 262198
+== dead=30 var=.02 frz=1 P=3600 hours=2
+   rings with a contact: 3 of 60, first after 17.3 days
+   day 1: change of neighbour distance rms 17, worst ring 71 | smallest gap now 12696, rings with contact now 0 of 60 | off plan so far radial 745 along 225
+   day 2: change of neighbour distance rms 71, worst ring 319 | smallest gap now 12672, rings with contact now 0 of 60 | off plan so far radial 1787 along 402
+   day 3: change of neighbour distance rms 166, worst ring 767 | smallest gap now 12653, rings with contact now 0 of 60 | off plan so far radial 3544 along 866
+   day 4: change of neighbour distance rms 309, worst ring 1436 | smallest gap now 12556, rings with contact now 0 of 60 | off plan so far radial 5989 along 1659
+   day 5: change of neighbour distance rms 509, worst ring 2350 | smallest gap now 12185, rings with contact now 0 of 60 | off plan so far radial 9104 along 2806
+   day 7: change of neighbour distance rms 1108, worst ring 5010 | smallest gap now 11034, rings with contact now 0 of 60 | off plan so far radial 17305 along 6397
+   day 10: change of neighbour distance rms 2632, worst ring 11320 | smallest gap now 7180, rings with contact now 0 of 60 | off plan so far radial 34491 along 15827
+   day 14: change of neighbour distance rms 6044, worst ring 23746 | smallest gap now 3510, rings with contact now 0 of 60 | off plan so far radial 66533 along 38053
+   day 20: change of neighbour distance rms 14619, worst ring 56176 | smallest gap now -442, rings with contact now 1 of 60 | off plan so far radial 130934 along 97604
+   day 25: change of neighbour distance rms 25589, worst ring 98526 | smallest gap now -1726, rings with contact now 1 of 60 | off plan so far radial 196218 along 175920
+   day 29: change of neighbour distance rms 36895, worst ring 139154 | smallest gap now 2017, rings with contact now 0 of 60 | off plan so far radial 254497 along 259304
+== dead=30 var=.02 frz=1 P=12000 hours=2
+   rings with a contact: 3 of 60, first after 17.3 days
+   day 1: change of neighbour distance rms 17, worst ring 71 | smallest gap now 12696, rings with contact now 0 of 60 | off plan so far radial 633 along 224
+   day 2: change of neighbour distance rms 71, worst ring 319 | smallest gap now 12672, rings with contact now 0 of 60 | off plan so far radial 1357 along 374
+   day 3: change of neighbour distance rms 166, worst ring 767 | smallest gap now 12653, rings with contact now 0 of 60 | off plan so far radial 2896 along 814
+   day 4: change of neighbour distance rms 309, worst ring 1436 | smallest gap now 12556, rings with contact now 0 of 60 | off plan so far radial 5126 along 1521
+   day 5: change of neighbour distance rms 509, worst ring 2349 | smallest gap now 12186, rings with contact now 0 of 60 | off plan so far radial 8027 along 2590
+   day 7: change of neighbour distance rms 1108, worst ring 5008 | smallest gap now 11037, rings with contact now 0 of 60 | off plan so far radial 15809 along 5970
+   day 10: change of neighbour distance rms 2632, worst ring 11317 | smallest gap now 7184, rings with contact now 0 of 60 | off plan so far radial 32392 along 14953
+   day 14: change of neighbour distance rms 6044, worst ring 23740 | smallest gap now 3512, rings with contact now 0 of 60 | off plan so far radial 63699 along 36341
+   day 20: change of neighbour distance rms 14617, worst ring 56155 | smallest gap now -416, rings with contact now 1 of 60 | off plan so far radial 127194 along 94174
+   day 25: change of neighbour distance rms 25583, worst ring 98472 | smallest gap now -1733, rings with contact now 1 of 60 | off plan so far radial 191946 along 170721
+   day 29: change of neighbour distance rms 36885, worst ring 139053 | smallest gap now 2201, rings with contact now 0 of 60 | off plan so far radial 249960 along 252553
+== dead=30 var=.02 rest=0
+   rings with a contact: 0 of 60, first after 0.0 days
+   day 1: change of neighbour distance rms 2, worst ring 5 | smallest gap now 12696, rings with contact now 0 of 60 | off plan so far radial 1035 along 317
+   day 2: change of neighbour distance rms 4, worst ring 9 | smallest gap now 12672, rings with contact now 0 of 60 | off plan so far radial 2481 along 613
+   day 3: change of neighbour distance rms 6, worst ring 14 | smallest gap now 12652, rings with contact now 0 of 60 | off plan so far radial 5499 along 1394
+   day 4: change of neighbour distance rms 9, worst ring 21 | smallest gap now 12636, rings with contact now 0 of 60 | off plan so far radial 9715 along 2659
+   day 5: change of neighbour distance rms 13, worst ring 30 | smallest gap now 12623, rings with contact now 0 of 60 | off plan so far radial 15105 along 4509
+   day 7: change of neighbour distance rms 23, worst ring 52 | smallest gap now 12608, rings with contact now 0 of 60 | off plan so far radial 29320 along 10235
+   day 10: change of neighbour distance rms 42, worst ring 96 | smallest gap now 12612, rings with contact now 0 of 60 | off plan so far radial 58779 along 25201
+   day 14: change of neighbour distance rms 78, worst ring 173 | smallest gap now 12564, rings with contact now 0 of 60 | off plan so far radial 111640 along 60428
+   day 20: change of neighbour distance rms 148, worst ring 330 | smallest gap now 12425, rings with contact now 0 of 60 | off plan so far radial 214182 along 157218
+   day 25: change of neighbour distance rms 220, worst ring 494 | smallest gap now 12351, rings with contact now 0 of 60 | off plan so far radial 314517 along 283450
+   day 29: change of neighbour distance rms 283, worst ring 635 | smallest gap now 12320, rings with contact now 0 of 60 | off plan so far radial 400983 along 413804
+== dead=30 var=.05 frz=1 P=3600 hours=2 grow=0
+   rings with a contact: 10 of 60, first after 16.8 days
+   day 1: change of neighbour distance rms 16, worst ring 65 | smallest gap now 12701, rings with contact now 0 of 60 | off plan so far radial 743 along 233
+   day 2: change of neighbour distance rms 68, worst ring 289 | smallest gap now 12676, rings with contact now 0 of 60 | off plan so far radial 1481 along 403
+   day 3: change of neighbour distance rms 161, worst ring 694 | smallest gap now 12657, rings with contact now 0 of 60 | off plan so far radial 3183 along 723
+   day 4: change of neighbour distance rms 302, worst ring 1297 | smallest gap now 12566, rings with contact now 0 of 60 | off plan so far radial 5508 along 1440
+   day 5: change of neighbour distance rms 499, worst ring 2122 | smallest gap now 12202, rings with contact now 0 of 60 | off plan so far radial 8422 along 2472
+   day 7: change of neighbour distance rms 1095, worst ring 4528 | smallest gap now 10776, rings with contact now 0 of 60 | off plan so far radial 15958 along 5727
+   day 10: change of neighbour distance rms 2616, worst ring 10280 | smallest gap now 6850, rings with contact now 0 of 60 | off plan so far radial 31365 along 14591
+   day 14: change of neighbour distance rms 6012, worst ring 21770 | smallest gap now 3322, rings with contact now 0 of 60 | off plan so far radial 60068 along 35653
+   day 20: change of neighbour distance rms 14366, worst ring 50954 | smallest gap now -3501, rings with contact now 2 of 60 | off plan so far radial 122916 along 91639
+   day 25: change of neighbour distance rms 24926, worst ring 89525 | smallest gap now -3133, rings with contact now 2 of 60 | off plan so far radial 186112 along 164865
+   day 29: change of neighbour distance rms 35855, worst ring 126777 | smallest gap now -7869, rings with contact now 6 of 60 | off plan so far radial 242262 along 243041
+== dead=30 var=.02 frz=1 one=1
+   rings with a contact: 6 of 60, first after 20.4 days
+   day 1: change of neighbour distance rms 9, worst ring 50 | smallest gap now 12829, rings with contact now 0 of 34 | off plan so far radial 952 along 120
+   day 2: change of neighbour distance rms 38, worst ring 221 | smallest gap now 12795, rings with contact now 0 of 34 | off plan so far radial 1961 along 436
+   day 3: change of neighbour distance rms 90, worst ring 522 | smallest gap now 12766, rings with contact now 0 of 34 | off plan so far radial 4135 along 1097
+   day 4: change of neighbour distance rms 168, worst ring 969 | smallest gap now 12743, rings with contact now 0 of 34 | off plan so far radial 6498 along 1979
+   day 5: change of neighbour distance rms 275, worst ring 1584 | smallest gap now 12727, rings with contact now 0 of 34 | off plan so far radial 8291 along 2824
+   day 7: change of neighbour distance rms 593, worst ring 3402 | smallest gap now 12713, rings with contact now 0 of 34 | off plan so far radial 10395 along 5727
+   day 10: change of neighbour distance rms 1356, worst ring 7787 | smallest gap now 12390, rings with contact now 0 of 35 | off plan so far radial 21246 along 13658
+   day 14: change of neighbour distance rms 2939, worst ring 16716 | smallest gap now 3758, rings with contact now 0 of 35 | off plan so far radial 41488 along 32175
+   day 20: change of neighbour distance rms 6483, worst ring 36228 | smallest gap now 9909, rings with contact now 0 of 35 | off plan so far radial 83813 along 83518
+   day 25: change of neighbour distance rms 12018, worst ring 65610 | smallest gap now 2512, rings with contact now 0 of 35 | off plan so far radial 126175 along 153926
+   day 29: change of neighbour distance rms 19232, worst ring 100420 | smallest gap now -6616, rings with contact now 2 of 35 | off plan so far radial 161465 along 231150

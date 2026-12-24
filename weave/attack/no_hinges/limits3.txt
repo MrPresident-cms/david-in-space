@@ -1,0 +1,25 @@
+# plan with constant push (alpha 0)
+K=1 light=1 T=10 alpha=0 cb=1.1 clo=1.09 chi=1.11 smax=.01 | mean light 1.00 sat 0.000 | radial median 8 95% 23 max 23 km | along 4 19 19 | across 1 13 13 | gone 0
+K=1 light=1 T=10 alpha=0 cb=1.1 clo=1.08 chi=1.12 smax=.02 | mean light 1.00 sat 0.000 | radial median 8 95% 23 max 23 km | along 4 19 19 | across 1 13 13 | gone 0
+K=1 light=1 T=10 alpha=0 cb=1.1 clo=1.04 chi=1.16 smax=.04 | mean light 1.00 sat 0.000 | radial median 8 95% 23 max 23 km | along 4 19 19 | across 1 13 13 | gone 0
+K=1 light=1 T=10 alpha=0 cb=1.1 clo=1.04 chi=1.16 smax=0 | mean light 1.00 sat 1.000 | radial median 252 95% 3666 max 3666 km | along 1623 6720 6720 | across 505 2970 2970 | gone 0
+K=300 light=.95 alpha=0 cb=1.1 clo=1.04 chi=1.16 smax=.04 | mean light 0.97 sat 0.380 | radial median 2202 95% 685095 max 685095 km | along 338 3165805 3165805 | across 4 270 270 | gone 0
+K=300 light=.95 alpha=0 cb=1.1 clo=1.0 chi=1.2 smax=.04 | mean light 0.97 sat 0.096 | radial median 320 95% 35642 max 35642 km | along 37 43961 43961 | across 4 27 27 | gone 0
+K=300 light=.95 alpha=0 cb=1.1 clo=.95 chi=1.25 smax=.05 | mean light 0.97 sat 0.018 | radial median 270 95% 4154 max 4154 km | along 33 826 826 | across 4 27 27 | gone 0
+K=300 light=.95 alpha=0 cb=1.1 clo=.8 chi=1.4 smax=.05 | mean light 0.97 sat 0.002 | radial median 268 95% 556 max 556 km | along 33 63 63 | across 4 27 27 | gone 0
+K=1200 light=.85 alpha=0 cb=1.1 clo=.95 chi=1.25 smax=.1 | mean light 0.89 sat 0.230 | radial median 2459 95% 39617 max 39617 km | along 399 36830 36830 | across 6 29 29 | gone 0
+K=1200 light=.85 alpha=.1 cb=1.1 clo=.95 chi=1.25 smax=.1 | mean light 0.89 sat 0.643 | radial median 90385 95% 2377123 max 2377123 km | along 188509 10059271 10059271 | across 20 1364 1364 | gone 0
+K=1200 light=.85 alpha=0 cb=1.1 clo=.8 chi=1.4 smax=.1 | mean light 0.89 sat 0.008 | radial median 575 95% 1234 max 1234 km | along 89 142 142 | across 3 29 29 | gone 0
+K=1200 light=.85 alpha=.1 cb=1.1 clo=.8 chi=1.4 smax=.1 | mean light 0.89 sat 0.065 | radial median 769 95% 26969 max 26969 km | along 88 19904 19904 | across 4 29 29 | gone 0
+K=1200 light=.85 alpha=0 cb=1.05 clo=.6 chi=1.5 smax=.1 | mean light 0.89 sat 0.000 | radial median 495 95% 846 max 846 km | along 82 113 113 | across 3 29 29 | gone 0
+K=1200 light=.85 alpha=.1 cb=1.05 clo=.6 chi=1.5 smax=.1 | mean light 0.89 sat 0.003 | radial median 539 95% 1033 max 1033 km | along 77 120 120 | across 3 29 29 | gone 0
+# 5,000 rings, how little side push
+K=5000 alpha=.2 cb=.65 clo=.05 chi=1.5 smax=0 | mean light 0.64 sat 0.941 | radial median 29542 95% 54496 max 54496 km | along 28398 56228 56228 | across 1595 2539 2539 | gone 0
+K=5000 alpha=.2 cb=.65 clo=.05 chi=1.5 smax=.02 | mean light 0.64 sat 0.789 | radial median 15313 95% 43456 max 43456 km | along 16557 35329 35329 | across 341 910 910 | gone 0
+K=5000 alpha=.2 cb=.65 clo=.05 chi=1.5 smax=.04 | mean light 0.64 sat 0.482 | radial median 1086 95% 25516 max 25516 km | along 1735 19187 19187 | across 47 301 301 | gone 0
+K=5000 alpha=.2 cb=.65 clo=.05 chi=1.5 smax=.06 | mean light 0.64 sat 0.199 | radial median 798 95% 5321 max 5321 km | along 162 6677 6677 | across 7 100 100 | gone 0
+K=5000 alpha=.2 cb=.65 clo=.05 chi=1.5 smax=.08 | mean light 0.64 sat 0.020 | radial median 645 95% 1373 max 1373 km | along 108 395 395 | across 6 22 22 | gone 0
+K=5000 alpha=.2 cb=.65 clo=.05 chi=1.5 smax=.1 | mean light 0.64 sat 0.001 | radial median 645 95% 1373 max 1373 km | along 95 235 235 | across 6 22 22 | gone 0
+K=5000 alpha=.2 cb=.65 clo=.05 chi=1.5 smax=.1 lag=2 | mean light 0.64 sat 0.016 | radial median 645 95% 1367 max 1367 km | along 130 823 823 | across 7 37 37 | gone 0
+K=5000 alpha=.2 cb=.65 clo=.05 chi=1.5 smax=.1 lag=5 | mean light 0.64 sat 0.723 | radial median 1701 95% 6019 max 6019 km | along 4010 8400 8400 | across 978 4205 4205 | gone 0
+K=5000 alpha=.2 cb=.65 clo=.05 chi=1.5 smax=.1 lag=5 tau=5 | mean light 0.64 sat 0.051 | radial median 2027 95% 5431 max 5431 km | along 1106 3032 3032 | across 41 173 173 | gone 0

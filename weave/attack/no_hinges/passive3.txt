@@ -1,0 +1,10 @@
+K=300 cone=30 twist=5 tn=30: off Sun max: median 90.1 worst 90.1 deg | rms median 41.6 worst 56.9 | spin change +0.448 | turned away 20 of 20
+K=300 cone=30: off Sun max: median 31.6 worst 36.2 deg | rms median 18.6 worst 20.6 | spin change +0.000 | turned away 0 of 20
+K=300 cone=30 s=.5: off Sun max: median 19.5 worst 24.3 deg | rms median 10.8 worst 12.1 | spin change +0.000 | turned away 0 of 20
+K=300 cone=40 s=.5 twist=5 tn=30: off Sun max: median 90.1 worst 90.1 deg | rms median 33.8 worst 37.4 | spin change +0.636 | turned away 20 of 20
+K=300 cone=0: off Sun max: median 90.1 worst 90.2 deg | rms median 47.9 worst 63.9 | spin change +0.000 | turned away 20 of 20
+K=5000 cone=30 twist=5 tn=30: off Sun max: median 90.0 worst 90.1 deg | rms median 49.1 worst 62.1 | spin change +0.476 | turned away 19 of 20
+K=5000 cone=30: off Sun max: median 90.0 worst 90.1 deg | rms median 44.5 worst 58.5 | spin change -0.000 | turned away 18 of 20
+K=5000 cone=30 s=.5: off Sun max: median 54.1 worst 74.3 deg | rms median 24.3 worst 32.6 | spin change +0.000 | turned away 0 of 20
+K=5000 cone=40 s=.5 twist=5 tn=30: off Sun max: median 90.1 worst 90.1 deg | rms median 37.9 worst 47.7 | spin change +0.782 | turned away 20 of 20
+K=5000 cone=0: off Sun max: median 90.1 worst 90.2 deg | rms median 44.9 worst 62.7 | spin change -0.000 | turned away 20 of 20

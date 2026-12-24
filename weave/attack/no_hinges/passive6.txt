@@ -1,0 +1,14 @@
+# headline runs, half-hour steps
+flat wheel, 3 laps: off Sun max: median 90.1 worst 90.1 deg | rms median 45.2 worst 65.8 | spin change -0.000 | turned away 20 of 20
+K=300 umbrella, 3 laps: off Sun max: median 12.4 worst 15.4 deg | rms median 7.2 worst 8.4 | spin change +0.000 | turned away 0 of 40
+K=1200 umbrella, 3 laps: off Sun max: median 17.8 worst 26.3 deg | rms median 8.9 worst 12.2 | spin change +0.000 | turned away 0 of 40
+K=5000 umbrella, 3 laps: off Sun max: median 36.4 worst 74.9 deg | rms median 16.2 worst 27.2 | spin change -0.000 | turned away 0 of 40
+K=5000 10 laps: off Sun max: median 68.3 worst 90.1 deg | rms median 25.2 worst 34.9 | spin change -0.000 | turned away 6 of 20
+K=300 10 laps: off Sun max: median 14.9 worst 20.8 deg | rms median 7.6 worst 10.0 | spin change +0.000 | turned away 0 of 20
+K=5000 3 laps tmax=.005: off Sun max: median 22.5 worst 25.8 deg | rms median 11.5 worst 12.0 | spin change -0.000 | turned away 0 of 20
+K=5000 3 laps tmax=.005 half=1 hd=5: off Sun max: median 47.2 worst 90.1 deg | rms median 19.3 worst 33.7 | spin change +0.000 | turned away 2 of 20
+K=5000 3 laps tmax=.01 half=1 hd=5: off Sun max: median 44.8 worst 90.0 deg | rms median 14.2 worst 30.4 | spin change +0.000 | turned away 1 of 20
+K=5000 3 laps half=1 hd=2: off Sun max: median 38.4 worst 90.0 deg | rms median 18.3 worst 35.7 | spin change +0.000 | turned away 1 of 20
+K=5000 3 laps half=1 hd=5: off Sun max: median 68.7 worst 90.1 deg | rms median 30.4 worst 42.7 | spin change +0.000 | turned away 8 of 20
+K=5000 10 laps tmax=.005: off Sun max: median 24.5 worst 32.5 deg | rms median 11.8 worst 12.4 | spin change -0.000 | turned away 0 of 12
+K=0 half=1 hd=5: off Sun max: median 56.2 worst 69.3 deg | rms median 31.6 worst 38.7 | spin change -0.000 | turned away 0 of 20

@@ -1,0 +1,1 @@
+run(){ echo "== $*"; nice -n 15 ./storm K=5000 S=60 W=10 Q=100 toff=20 dt=900 $* > o.txt; awk '/^ring/{for(i=1;i<=NF;i++)if($i=="after")t=$(i+1);if(t>=0){k++;if(!q||t<q)q=t}n++}END{printf "   rings with a contact: %d of %d, first after %.1f days\n",k,n,q}' o.txt; awk -f st.awk storm_out.txt; }

@@ -1,0 +1,30 @@
+== gr=1 j2=0 pl=0 T=2000000 out=10 sub=40 disc=0
+t        0.0 y | gap of curves    196045 km (4965 4999) | room for wheels        -1 km (0 0) | pairs that have crossed 0 | turn of perihelion -0.00000 .. 0.00000 rad, e max 0.1800
+t   200000.0 y | gap of curves    182028 km (4965 4999) | room for wheels        -1 km (0 0) | pairs that have crossed 0 | turn of perihelion 0.14761 .. 0.15508 rad, e max 0.1800
+t   400000.0 y | gap of curves    162578 km (4965 4999) | room for wheels        -1 km (0 0) | pairs that have crossed 0 | turn of perihelion 0.29521 .. 0.31015 rad, e max 0.1800
+t   600000.0 y | gap of curves    126794 km (4965 4999) | room for wheels        -1 km (0 0) | pairs that have crossed 0 | turn of perihelion 0.44282 .. 0.46523 rad, e max 0.1800
+t   800000.0 y | gap of curves     87679 km (4965 4999) | room for wheels        -1 km (0 0) | pairs that have crossed 0 | turn of perihelion 0.59042 .. 0.62031 rad, e max 0.1800
+t  1000000.0 y | gap of curves     50196 km (4965 4999) | room for wheels        -1 km (0 0) | pairs that have crossed 0 | turn of perihelion 0.73803 .. 0.77538 rad, e max 0.1800
+t  1200000.0 y | gap of curves     14650 km (4965 4999) | room for wheels        -1 km (0 0) | pairs that have crossed 0 | turn of perihelion 0.88563 .. 0.93046 rad, e max 0.1800
+t  1400000.0 y | gap of curves       112 km (4838 4995) | room for wheels        -1 km (0 0) | pairs that have crossed 44 | turn of perihelion 1.03324 .. 1.08553 rad, e max 0.1800
+t  1600000.0 y | gap of curves        10 km (4594 4976) | room for wheels        -1 km (0 0) | pairs that have crossed 2115 | turn of perihelion 1.18084 .. 1.24061 rad, e max 0.1800
+t  1800000.0 y | gap of curves         2 km (3219 4923) | room for wheels        -1 km (0 0) | pairs that have crossed 45167 | turn of perihelion 1.32845 .. 1.39569 rad, e max 0.1800
+t  2000000.0 y | gap of curves         0 km (1566 2024) | room for wheels        -1 km (0 0) | pairs that have crossed 1311933 | turn of perihelion 1.47605 .. 1.55076 rad, e max 0.1800
+== gr=1 j2=0 pl=0 T=2000000 out=10 sub=40 disc=0 rule=1
+t        0.0 y | gap of curves    227843 km (4965 4999) | room for wheels        -1 km (0 0) | pairs that have crossed 0 | turn of perihelion -0.00000 .. 0.00000 rad, e max 0.1799
+t   200000.0 y | gap of curves    221703 km (4895 4950) | room for wheels        -1 km (0 0) | pairs that have crossed 0 | turn of perihelion 0.14761 .. 0.15508 rad, e max 0.1799
+t   400000.0 y | gap of curves    209325 km (4889 4944) | room for wheels        -1 km (0 0) | pairs that have crossed 0 | turn of perihelion 0.29521 .. 0.31015 rad, e max 0.1799
+t   600000.0 y | gap of curves    194471 km (4883 4938) | room for wheels        -1 km (0 0) | pairs that have crossed 0 | turn of perihelion 0.44282 .. 0.46523 rad, e max 0.1799
+t   800000.0 y | gap of curves    177315 km (4874 4929) | room for wheels        -1 km (0 0) | pairs that have crossed 0 | turn of perihelion 0.59042 .. 0.62030 rad, e max 0.1799
+t  1000000.0 y | gap of curves    157975 km (4864 4919) | room for wheels        -1 km (0 0) | pairs that have crossed 0 | turn of perihelion 0.73803 .. 0.77538 rad, e max 0.1799
+t  1200000.0 y | gap of curves    136505 km (4851 4906) | room for wheels        -1 km (0 0) | pairs that have crossed 0 | turn of perihelion 0.88564 .. 0.93046 rad, e max 0.1799
+t  1400000.0 y | gap of curves    112895 km (4832 4887) | room for wheels        -1 km (0 0) | pairs that have crossed 0 | turn of perihelion 1.03324 .. 1.08553 rad, e max 0.1799
+t  1600000.0 y | gap of curves     87022 km (4801 4856) | room for wheels        -1 km (0 0) | pairs that have crossed 0 | turn of perihelion 1.18085 .. 1.24061 rad, e max 0.1799
+t  1800000.0 y | gap of curves     47395 km (0 3) | room for wheels        -1 km (0 0) | pairs that have crossed 0 | turn of perihelion 1.32845 .. 1.39569 rad, e max 0.1799
+t  2000000.0 y | gap of curves      5461 km (0 3) | room for wheels        -1 km (0 0) | pairs that have crossed 0 | turn of perihelion 1.47606 .. 1.55076 rad, e max 0.1799
+== gr=0 j2=1 pl=0 T=1000000 out=4 sub=5 np=24
+t        0.0 y | gap of curves    196045 km (4965 4999) | room for wheels    188044 km (4965 4999) | pairs that have crossed 0 | turn of perihelion -0.00000 .. 0.00000 rad, e max 0.1800
+t   250000.0 y | gap of curves    196071 km (4965 4999) | room for wheels    188071 km (4965 4999) | pairs that have crossed 0 | turn of perihelion -0.00011 .. 0.00071 rad, e max 0.1800
+t   500000.0 y | gap of curves    196098 km (4965 4999) | room for wheels    188098 km (4965 4999) | pairs that have crossed 0 | turn of perihelion -0.00022 .. 0.00142 rad, e max 0.1800
+t   750000.0 y | gap of curves    196125 km (4965 4999) | room for wheels    188125 km (4965 4999) | pairs that have crossed 0 | turn of perihelion -0.00033 .. 0.00213 rad, e max 0.1800
+t  1000000.0 y | gap of curves    196152 km (4965 4999) | room for wheels    188152 km (4965 4999) | pairs that have crossed 0 | turn of perihelion -0.00044 .. 0.00284 rad, e max 0.1800

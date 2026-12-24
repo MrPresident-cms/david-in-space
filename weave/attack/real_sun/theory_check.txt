@@ -1,0 +1,19 @@
+1. identity gap(w)=cos(w) gap(0), largest error 2.220446049250313e-16
+   symbolic remainder 0
+2. arrangement A: common turn allowed 47.02334726602154 deg at tilt 84.0
+   turn 0.98 of the limit: largest signed gap/angle of near neighbours -7.20e-04 (must stay below 0)
+   turn 1.02 of the limit: largest signed gap/angle of near neighbours 7.08e-04 (must stay below 0)
+3. turn per lap 3.2930e-07 rad = 0.06792 arcsec; rates 7.7538e-07 (flat) 7.3801e-07 (steep) rad/y
+   laps to 90 deg 4.7700e+06
+   continuous family, time without crossing: A 1.2100e+06 y, e~sin i 2.0258e+06 y
+4. J2 rates: node -3.308e-10 cos i, perihelion 1.654e-10 (5cos^2 i -1) rad/y
+5. true displacement / bound, largest of 100,000: 0.7545972096118748
+   displacement <= 3.319e+08 km x epsilon; half of 188,000 km at epsilon = 2.83e-04 = 0.97 arcmin
+6. full light, worst: opposite sideways push and 1.5 against 0: first contact not before 4.2 days (oval 0.00, place 180 deg, gap 12505 km)
+6. full light, one sideways, one closed: first contact not before 5.9 days (oval 0.00, place 180 deg, gap 12505 km)
+6. full light, no sideways push, 1.5 against 0: first contact not before 8.4 days (oval 0.00, place 180 deg, gap 12505 km)
+6. full light, plan push against closed: first contact not before 11.0 days (oval 0.00, place 180 deg, gap 12505 km)
+6. mean light 0.64, worst: opposite sideways push and 1.5 against 0: first contact not before 5.2 days (oval 0.00, place 180 deg, gap 12505 km)
+6. mean light 0.64, one sideways, one closed: first contact not before 7.2 days (oval 0.00, place 180 deg, gap 12505 km)
+6. mean light 0.64, no sideways push, 1.5 against 0: first contact not before 9.7 days (oval 0.00, place 180 deg, gap 12505 km)
+6. mean light 0.64, plan push against closed: first contact not before 12.8 days (oval 0.00, place 180 deg, gap 12505 km)

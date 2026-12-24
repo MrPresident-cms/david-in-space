@@ -1,0 +1,19 @@
+layers toward the Earth by formula 1.0824538304156102 (window.c 1.093)
+Earth: tube radius at .565 au 306,286 km, wheels in the way about 190
+Earth and satellites to 42,164 km: tube radius at .565 au 326,452 km, wheels in the way about 214
+Earth and whole Moon orbit: tube radius at .565 au 520,797 km, wheels in the way about 516
+Venus: tube radius at .565 au 157,103 km, wheels in the way about 57
+Mars: tube radius at .565 au 439,027 km, wheels in the way about 373
+glow at the Earth / heat given off, thin swarm: formula 1.2136976183625146  glow.c with 60 rings 1.2133333333333334
+places empty for ever, 3/7 year, 24 rings: 1.39 % ; by thirds flat to steep [np.float64(1.88), np.float64(1.19), np.float64(1.1)]
+push missing for 5.1 h: 23.970346683373798 km
+strip edge-on to the Sun centre and not to the Earth: up to 0.47159672002990394 deg
+film uneven by 0.05 deg (rms): blocks 0.07% when open
+film uneven by 0.1 deg (rms): blocks 0.14% when open
+film uneven by 0.3 deg (rms): blocks 0.42% when open
+film uneven by 1 deg (rms): blocks 1.39% when open
+film 70 micron, strip 2.5 m: 0.0027999999999999995 %
+sky glow W/m2/sr 245.80121529977697  a 288 K plate gives 124.16612770133304
+sky glow W/m2/sr 384.8006245907051  a 288 K plate gives 124.16612770133304
+one filter near L1 (1.5 million km): full cover needs radius 13264.29 km
+hidden backs, thin swarm: glow / heat by formula 0.10573860230067858  glow.c 60 rings: 0.0005/0.0044 = 0.11
