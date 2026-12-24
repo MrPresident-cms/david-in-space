@@ -1,15 +1,15 @@
 /* David in Space, the hub. The places of the five things are set here and only here; hub.js reads them from the page. */
-@font-face{font-family:Bodoni;src:url(fonts/bodoni-moda-500.woff2) format("woff2");font-weight:500;font-display:swap}
-@font-face{font-family:Figtree;src:url(fonts/figtree-400.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:Goldman;src:url(fonts/goldman-700.woff2) format("woff2");font-weight:700;font-display:swap}
+@font-face{font-family:Figtree;src:url(fonts/figtree-500.woff2) format("woff2");font-weight:500;font-display:swap}
 :root{--ink:#f3effa;--soft:#b9b2c0;--copper:#f0b06a;--fire:#ff5a36;
   --sx:min(19vw,31svh);--sy:calc(var(--sx)*.405);--x0:49.6vw;--y0:51.5svh;--r:calc(var(--sx)*.38);--R:calc(var(--sx)*.55);--edge:clamp(20px,4.4vw,96px)}
 *{box-sizing:border-box;margin:0;padding:0}
-html{background:#000;color:var(--ink);font:400 16px/1.45 Figtree,system-ui,sans-serif;-webkit-text-size-adjust:100%;color-scheme:dark}
+html{background:#000;color:var(--ink);font:500 16px/1.45 Figtree,system-ui,sans-serif;-webkit-text-size-adjust:100%;color-scheme:dark}
 body{position:relative;min-height:100svh;overflow:hidden;background:#000 url(img/band-s.jpg) center/auto 160.4svh no-repeat}
 #space{position:fixed;inset:0;width:100%;height:100%;display:block;opacity:0;transition:opacity .9s ease}
 .live #space{opacity:1}
 header{position:absolute;left:var(--edge);top:clamp(18px,5.4svh,64px);z-index:2;pointer-events:none}
-h1{font:500 min(7.6vw,14svh)/.9 Bodoni,"Bodoni MT",Didot,serif;letter-spacing:-.022em;margin-left:-.035em}
+h1{font:700 min(7.4vw,13.4svh)/1 Goldman,"Arial Black",system-ui,sans-serif;letter-spacing:0;margin-left:-.06em}
 h1 span{display:block}
 header p{margin-top:1.1em;font-size:clamp(16px,1.35vw,21px);color:var(--ink)}
 ol{list-style:none}
@@ -20,10 +20,10 @@ a{position:absolute;inset:0;border-radius:50%;color:inherit;text-decoration:none
 img{position:absolute;left:-17%;top:-17%;width:134%;height:134%;max-width:none;pointer-events:none;will-change:transform}
 .has3d img{visibility:hidden}
 .label{position:absolute;left:56%;top:calc(100% + .1vw);width:max-content;padding:.42em .7em .5em;margin-left:-.7em;border-radius:3px;will-change:transform;transition:background-color .22s,color .22s}
-.label b{display:block;font:500 clamp(19px,1.75vw,30px)/1.12 Bodoni,"Bodoni MT",Didot,serif;letter-spacing:-.004em}
+.label b{display:block;font:700 clamp(17px,1.6vw,28px)/1.1 Goldman,"Arial Black",system-ui,sans-serif;letter-spacing:.005em;margin-bottom:.12em}
 .label i{display:block;font-style:normal;font-size:clamp(14px,1.05vw,17px);line-height:1.35;color:var(--soft);transition:color .22s}
 .main .label{left:62%}li:nth-child(2) .label{top:92%}
-.main .label b{font-size:clamp(23px,2.25vw,38px)}
+.main .label b{font-size:clamp(20px,2vw,34px)}
 .on .label{background:var(--ink);color:#08060b}
 .on .label i{color:#4b4453}
 a:focus-visible .label{outline:3px solid var(--copper);outline-offset:3px}
@@ -32,13 +32,15 @@ header,.label{opacity:1}
 .flying header,.flying .label,[data-near] header,[data-near] .label{opacity:0}
 .flying a{cursor:pointer}
 /* tall windows: the same path, steeper */
-@media (max-aspect-ratio:1/1){:root{--sx:min(15vw,13svh);--sy:min(15.4svh,24vw);--y0:54.6svh;--r:min(10.4vw,7svh);--R:min(15.5vw,10.4svh)}h1{font-size:min(12vw,9svh)}.label b{font-size:24px}.main .label b{font-size:30px}.label i{font-size:16px}}
+@media (max-aspect-ratio:1/1){:root{--sx:min(15vw,13svh);--sy:min(15.4svh,24vw);--y0:54.6svh;--r:min(10.4vw,7svh);--R:min(15.5vw,10.4svh)}h1{font-size:min(10.8vw,8svh)}.label b{font-size:22px}.main .label b{font-size:27px}.label i{font-size:16px}}
 /* phone: from the bottom to the top, names beside the things */
 @media (max-width:600px) and (max-aspect-ratio:1/1){:root{--sx:8vw;--x0:35.5vw;--sy:15.1svh;--y0:59.5svh;--r:min(13vw,6.1svh);--R:min(20vw,9.2svh)}
-  h1{font-size:min(12.6vw,7svh);line-height:1}h1 span{display:inline}header p{margin-top:.35em}
-  .label,.main .label,li:nth-child(2) .label{left:100%;top:50%;margin:-1.75em 0 0 .3em;width:max-content;max-width:58vw}.label b{font-size:22px}.main .label b{font-size:min(6.4vw,25px)}.label i{font-size:15px;text-wrap:balance}.main .label{margin-top:-2.9em;padding-right:.4em;max-width:41vw}}
-@media (max-width:600px) and (max-aspect-ratio:1/1) and (max-height:700px){.label b{font-size:20px}.label i{font-size:14px}}
-@media (max-height:480px) and (min-aspect-ratio:1/1){h1{font-size:15svh}header p{font-size:15px;margin-top:.5em}.label b,.main .label b{font-size:17px}.label i{font-size:13px}.label{padding:.2em .5em}}
+  h1{font-size:min(11vw,6.6svh);line-height:1.05}h1 span{display:inline}header p{margin-top:.35em}
+  .label,.main .label,li:nth-child(2) .label{left:100%;top:50%;margin:-1.75em 0 0 .3em;width:max-content;max-width:58vw}.label b{font-size:min(5vw,20px)}.main .label b{font-size:min(5.7vw,23px)}.label i{font-size:15px;text-wrap:balance}.main .label{margin-top:-2.9em;padding-right:.4em;max-width:41vw}}
+@media (max-width:600px) and (max-aspect-ratio:1/1) and (max-height:700px){.label b{font-size:min(4.8vw,18px)}.label i{font-size:14px}}
+@media (max-height:480px) and (min-aspect-ratio:1/1){h1{font-size:14.4svh}header p{font-size:15px;margin-top:.5em}.label b,.main .label b{font-size:15px}li:first-child .label{left:38%}.label i{font-size:13px}.label{padding:.2em .5em}}
 @media (prefers-reduced-motion:reduce){*,.js header,.js .label{transition-duration:.01s}#space{transition:none}}
-/* the long name of Arc One stands in two lines where the row is wide */
-@media (min-aspect-ratio:1/1){li:nth-child(2) .label b span{display:block}}
+/* the long name of Arc One stands in two lines where the row is wide, and on phones */
+@media (min-aspect-ratio:1/1),(max-width:600px){li:nth-child(2) .label b span{display:block}}
+h1{text-transform:uppercase}
+@media (min-aspect-ratio:1/1){h1{font-size:min(5.5vw,11.5svh)}}

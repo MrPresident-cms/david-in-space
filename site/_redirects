@@ -6,3 +6,9 @@
 /files/relay-blueprints.pdf /arc-one/files/relay-blueprints.pdf 301
 /img/arc-one-preview.jpg /arc-one/img/arc-one-preview.jpg 301
 /img/film-preview.jpg /arc-one/img/film-preview.jpg 301
+/next / 302
+/next/* /:splat 302
+/files/* /arc-two/science/files/:splat 301
+/img/weave-preview.jpg /arc-two/science/img/weave-preview.jpg 301
+/science /arc-two/science/ 301
+/film /arc-two/film/ 301
