@@ -1,0 +1,677 @@
+{
+ "question": "Would we notice a full ring of equal collectors by its steady flicker, and has anybody looked?",
+ "beat": "Real for the Weave ring as designed (7,708 wheels 50,000 km wide, 69,000 km from middle to middle, 40 km/s: 29.0 min). Formula and a separate brute-force program agree. Not real for wheels of 200 m.",
+ "assumptions": [
+  "blocks at least about 6,000 to 10,000 km wide",
+  "equal spacing, within about 5 to 10% of the gap",
+  "edge on: 0.82% chance for one ring at 0.565 au",
+  "star with a sharp edge"
+ ],
+ "simple rule": "flicker is typically 7% of the shade of ONE block (at most about 16% for wheels like ours), however many blocks there are",
+ "weave ring": {
+  "flicker ppm, middle of all edge-on paths": 66,
+  "range 10 to 90%": [
+   8,
+   182
+  ],
+  "share of paths over 10 ppm": 0.89,
+  "constant dimming %": [
+   0.7,
+   2.4
+  ],
+  "extra light at 22 micron %": 19,
+  "at 12 micron %": 9,
+  "kept by exposure": {
+   "TESS 20 s": 1.0,
+   "TESS 2 min": 0.992,
+   "TESS 200 s": 0.978,
+   "30 min": 0.03
+  }
+ },
+ "map": {
+  "0.1 au": {
+   "TESS 120 s, 1 sector, Tmag 6": {
+    "share of the possible map (log N, log size 0.1 km to 100,000 km), %": 13.4,
+    "smallest block radius km": 3162,
+    "largest N": 3162
+   },
+   "TESS 120 s, 1 sector, Tmag 8": {
+    "share of the possible map (log N, log size 0.1 km to 100,000 km), %": 12.1,
+    "smallest block radius km": 4217,
+    "largest N": 2371
+   },
+   "TESS 20 s, 1 sector, Tmag 6": {
+    "share of the possible map (log N, log size 0.1 km to 100,000 km), %": 14.0,
+    "smallest block radius km": 3162,
+    "largest N": 3162
+   },
+   "TESS 120 s, 26 sectors, Tmag 6": {
+    "share of the possible map (log N, log size 0.1 km to 100,000 km), %": 17.2,
+    "smallest block radius km": 1334,
+    "largest N": 3162
+   },
+   "TESS 200 s images, 1 sector, Tmag 8": {
+    "share of the possible map (log N, log size 0.1 km to 100,000 km), %": 12.0,
+    "smallest block radius km": 4217,
+    "largest N": 2371
+   },
+   "TESS 30 min images, 1 sector, Tmag 8": {
+    "share of the possible map (log N, log size 0.1 km to 100,000 km), %": 8.3,
+    "smallest block radius km": 4217,
+    "largest N": 237
+   },
+   "Kepler 1 min, 30 days, Kp 9.5": {
+    "share of the possible map (log N, log size 0.1 km to 100,000 km), %": 12.7,
+    "smallest block radius km": 4217,
+    "largest N": 3162
+   },
+   "Kepler 1 min, 4 years, Kp 9.5 (few stars)": {
+    "share of the possible map (log N, log size 0.1 km to 100,000 km), %": 17.8,
+    "smallest block radius km": 1334,
+    "largest N": 5623
+   },
+   "Kepler 30 min, 4 years, Kp 9.5": {
+    "share of the possible map (log N, log size 0.1 km to 100,000 km), %": 11.0,
+    "smallest block radius km": 1334,
+    "largest N": 237
+   },
+   "of the cells that one TESS sector sees (Tmag 6), %": {
+    "separate dips, the normal planet search looks there": 17,
+    "peak high enough for the 2023 TESS period catalogue (0.01 to 13 d, power>0.005)": 69,
+    "left over: too faint or faster than 14.4 min": 14,
+    "also >20% too bright at 22 micron (all heat, black)": 7,
+    "left over AND not bright at 22 micron": 13
+   },
+   "chance to be seen edge on, %": 4.65,
+   "block temperature K, black": 1048
+  },
+  "0.565 au": {
+   "TESS 120 s, 1 sector, Tmag 6": {
+    "share of the possible map (log N, log size 0.1 km to 100,000 km), %": 16.1,
+    "smallest block radius km": 3162,
+    "largest N": 17783
+   },
+   "TESS 120 s, 1 sector, Tmag 8": {
+    "share of the possible map (log N, log size 0.1 km to 100,000 km), %": 14.7,
+    "smallest block radius km": 4217,
+    "largest N": 13335
+   },
+   "TESS 20 s, 1 sector, Tmag 6": {
+    "share of the possible map (log N, log size 0.1 km to 100,000 km), %": 16.6,
+    "smallest block radius km": 3162,
+    "largest N": 17783
+   },
+   "TESS 120 s, 26 sectors, Tmag 6": {
+    "share of the possible map (log N, log size 0.1 km to 100,000 km), %": 21.0,
+    "smallest block radius km": 1334,
+    "largest N": 31623
+   },
+   "TESS 200 s images, 1 sector, Tmag 8": {
+    "share of the possible map (log N, log size 0.1 km to 100,000 km), %": 14.7,
+    "smallest block radius km": 4217,
+    "largest N": 13335
+   },
+   "TESS 30 min images, 1 sector, Tmag 8": {
+    "share of the possible map (log N, log size 0.1 km to 100,000 km), %": 12.8,
+    "smallest block radius km": 4217,
+    "largest N": 3162
+   },
+   "Kepler 1 min, 30 days, Kp 9.5": {
+    "share of the possible map (log N, log size 0.1 km to 100,000 km), %": 15.1,
+    "smallest block radius km": 4217,
+    "largest N": 13335
+   },
+   "Kepler 1 min, 4 years, Kp 9.5 (few stars)": {
+    "share of the possible map (log N, log size 0.1 km to 100,000 km), %": 21.1,
+    "smallest block radius km": 1334,
+    "largest N": 31623
+   },
+   "Kepler 30 min, 4 years, Kp 9.5": {
+    "share of the possible map (log N, log size 0.1 km to 100,000 km), %": 17.2,
+    "smallest block radius km": 1334,
+    "largest N": 3162
+   },
+   "of the cells that one TESS sector sees (Tmag 6), %": {
+    "separate dips, the normal planet search looks there": 47,
+    "peak high enough for the 2023 TESS period catalogue (0.01 to 13 d, power>0.005)": 45,
+    "left over: too faint or faster than 14.4 min": 8,
+    "also >20% too bright at 22 micron (all heat, black)": 7,
+    "left over AND not bright at 22 micron": 8
+   },
+   "chance to be seen edge on, %": 0.82,
+   "block temperature K, black": 441
+  },
+  "1.0 au": {
+   "TESS 120 s, 1 sector, Tmag 6": {
+    "share of the possible map (log N, log size 0.1 km to 100,000 km), %": 16.9,
+    "smallest block radius km": 3162,
+    "largest N": 31623
+   },
+   "TESS 120 s, 1 sector, Tmag 8": {
+    "share of the possible map (log N, log size 0.1 km to 100,000 km), %": 15.3,
+    "smallest block radius km": 4217,
+    "largest N": 23714
+   },
+   "TESS 20 s, 1 sector, Tmag 6": {
+    "share of the possible map (log N, log size 0.1 km to 100,000 km), %": 17.5,
+    "smallest block radius km": 3162,
+    "largest N": 31623
+   },
+   "TESS 120 s, 26 sectors, Tmag 6": {
+    "share of the possible map (log N, log size 0.1 km to 100,000 km), %": 22.0,
+    "smallest block radius km": 1334,
+    "largest N": 56234
+   },
+   "TESS 200 s images, 1 sector, Tmag 8": {
+    "share of the possible map (log N, log size 0.1 km to 100,000 km), %": 15.3,
+    "smallest block radius km": 4217,
+    "largest N": 23714
+   },
+   "TESS 30 min images, 1 sector, Tmag 8": {
+    "share of the possible map (log N, log size 0.1 km to 100,000 km), %": 14.1,
+    "smallest block radius km": 4217,
+    "largest N": 7499
+   },
+   "Kepler 1 min, 30 days, Kp 9.5": {
+    "share of the possible map (log N, log size 0.1 km to 100,000 km), %": 15.9,
+    "smallest block radius km": 4217,
+    "largest N": 31623
+   },
+   "Kepler 1 min, 4 years, Kp 9.5 (few stars)": {
+    "share of the possible map (log N, log size 0.1 km to 100,000 km), %": 22.1,
+    "smallest block radius km": 1334,
+    "largest N": 56234
+   },
+   "Kepler 30 min, 4 years, Kp 9.5": {
+    "share of the possible map (log N, log size 0.1 km to 100,000 km), %": 19.0,
+    "smallest block radius km": 1334,
+    "largest N": 7499
+   },
+   "of the cells that one TESS sector sees (Tmag 6), %": {
+    "separate dips, the normal planet search looks there": 44,
+    "peak high enough for the 2023 TESS period catalogue (0.01 to 13 d, power>0.005)": 39,
+    "left over: too faint or faster than 14.4 min": 17,
+    "also >20% too bright at 22 micron (all heat, black)": 7,
+    "left over AND not bright at 22 micron": 17
+   },
+   "chance to be seen edge on, %": 0.47,
+   "block temperature K, black": 331
+  }
+ },
+ "map_extra": {
+  "0.1": {
+   "above power 0.1 (sure part of the catalogue), no planet search, %": 53,
+   "searchable, but neither, %": 30
+  },
+  "0.565": {
+   "above power 0.1 (sure part of the catalogue), no planet search, %": 30,
+   "searchable, but neither, %": 23
+  },
+  "1.0": {
+   "above power 0.1 (sure part of the catalogue), no planet search, %": 26,
+   "searchable, but neither, %": 30
+  }
+ },
+ "false_alarms": {
+  "1 sectors": {
+   "stars": 900,
+   "score_quantiles": {
+    "0.5": 10.36,
+    "0.9": 12.55,
+    "0.99": 15.53,
+    "0.999": 16.13,
+    "1.0": 16.63
+   },
+   "tail_slope": 1.215,
+   "score_for_1_false_alarm_in_100_surveys_of_1000": 23.71,
+   "over_17": 0,
+   "over_17_not_explained": 0,
+   "top": [
+    [
+     16.6,
+     14.12,
+     []
+    ],
+    [
+     16.1,
+     4.98,
+     [
+      "where the star itself rings "
+     ]
+    ],
+    [
+     16.0,
+     34.65,
+     []
+    ],
+    [
+     16.0,
+     25.81,
+     []
+    ],
+    [
+     15.9,
+     13.13,
+     []
+    ],
+    [
+     15.8,
+     6.22,
+     [
+      "where the star itself rings "
+     ]
+    ]
+   ]
+  },
+  "3 sectors": {
+   "stars": 900,
+   "score_quantiles": {
+    "0.5": 10.73,
+    "0.9": 13.01,
+    "0.99": 15.93,
+    "0.999": 22.67,
+    "1.0": 23.95
+   },
+   "tail_slope": 1.441,
+   "score_for_1_false_alarm_in_100_surveys_of_1000": 26.32,
+   "over_17": 8,
+   "over_17_not_explained": 2,
+   "top": [
+    [
+     23.9,
+     9.45,
+     [
+      "where the star itself rings "
+     ]
+    ],
+    [
+     22.5,
+     10.2,
+     [
+      "where the star itself rings "
+     ]
+    ],
+    [
+     21.8,
+     4.18,
+     [
+      "where the star itself rings "
+     ]
+    ],
+    [
+     19.8,
+     5.04,
+     [
+      "where the star itself rings "
+     ]
+    ],
+    [
+     19.7,
+     5.16,
+     [
+      "where the star itself rings "
+     ]
+    ],
+    [
+     17.8,
+     40.14,
+     []
+    ]
+   ]
+  },
+  "seconds": 788
+ },
+ "found_again": {
+  "flicker 0 to 0.5 x the limit": {
+   "n": 37,
+   "found": 0,
+   "pass_all_tests": 0,
+   "wrong_peak": 0
+  },
+  "flicker 0.5 to 1 x the limit": {
+   "n": 15,
+   "found": 6,
+   "pass_all_tests": 4,
+   "wrong_peak": 0
+  },
+  "flicker 1 to 2 x the limit": {
+   "n": 20,
+   "found": 20,
+   "pass_all_tests": 15,
+   "wrong_peak": 0
+  },
+  "flicker 2 to 1000000000.0 x the limit": {
+   "n": 78,
+   "found": 78,
+   "pass_all_tests": 74,
+   "wrong_peak": 0
+  },
+  "reasons for good rings thrown out": [
+   [
+    "where the star itself rings (sound waves)"
+   ],
+   [
+    "where the star itself rings (sound waves)"
+   ],
+   [
+    "where the star itself rings (sound waves)"
+   ],
+   [
+    "where the star itself rings (sound waves)"
+   ],
+   [
+    "where the star itself rings (sound waves)"
+   ],
+   [
+    "second harmonic stronger than the first: looks like a double star (a few rings do this too)"
+   ],
+   [
+    "where the star itself rings (sound waves)"
+   ],
+   [
+    "where the star itself rings (sound waves)"
+   ],
+   [
+    "where the star itself rings (sound waves)"
+   ],
+   [
+    "second harmonic stronger than the first: looks like a double star (a few rings do this too)"
+   ],
+   [
+    "where the star itself rings (sound waves)"
+   ]
+  ]
+ },
+ "second_program": {
+  "none": {
+   "n": 100,
+   "hunt_hit": 0,
+   "lomb_hit": 0,
+   "false_ringhunt": 0,
+   "false_lomb": 0
+  },
+  "0.6 x limit": {
+   "n": 100,
+   "hunt_hit": 7,
+   "lomb_hit": 6,
+   "false_ringhunt": 0,
+   "false_lomb": 0
+  },
+  "at the limit": {
+   "n": 100,
+   "hunt_hit": 94,
+   "lomb_hit": 96,
+   "false_ringhunt": 1,
+   "false_lomb": 0
+  }
+ },
+ "lookalikes": {
+  "ring, 50,000 km blocks, 0.565 au": {
+   "found": 11,
+   "still_open": 10,
+   "reasons": {
+    "second harmonic stronger than the first: looks like a double star (a few rings do this too)": 1
+   }
+  },
+  "pulsing star, one steady sine, 40 min, 200 ppm": {
+   "found": 12,
+   "still_open": 12,
+   "reasons": {}
+  },
+  "pulsing star with sawtooth shape, 60 min, 2000 ppm": {
+   "found": 12,
+   "still_open": 0,
+   "reasons": {
+    "on a line of the camera clock: one hour": 12,
+    "rise and fall differ: a ring must look the same backwards in time": 12
+   }
+  },
+  "sound waves of a star, 25 min, life 1 day": {
+   "found": 12,
+   "still_open": 0,
+   "reasons": {
+    "height changes from sector to sector": 12,
+    "not steady within a sector (height or beat drifts)": 12
+   }
+  },
+  "double star, 5 h, dips 1000 and 700 ppm": {
+   "found": 12,
+   "still_open": 0,
+   "reasons": {
+    "second harmonic stronger than the first: looks like a double star (a few rings do this too)": 12,
+    "strong peak at twice the period too: looks like a double star": 8
+   }
+  },
+  "camera line, steady in spacecraft time, 11 min": {
+   "found": 12,
+   "still_open": 5,
+   "reasons": {
+    "follows the clock of the spacecraft, not of the star": 7,
+    "not steady within a sector (height or beat drifts)": 5
+   }
+  },
+  "camera line, steady in spacecraft time, 29 min": {
+   "found": 12,
+   "still_open": 7,
+   "reasons": {
+    "follows the clock of the spacecraft, not of the star": 5,
+    "not steady within a sector (height or beat drifts)": 1
+   }
+  },
+  "camera line, height differs between sectors": {
+   "found": 12,
+   "still_open": 0,
+   "reasons": {
+    "height changes from sector to sector": 12
+   }
+  },
+  "drifting beat (0.3% in a month)": {
+   "found": 12,
+   "still_open": 0,
+   "reasons": {
+    "height changes from sector to sector": 12,
+    "not steady within a sector (height or beat drifts)": 12,
+    "follows the clock of the spacecraft, not of the star": 3
+   }
+  },
+  "touching double star, 3 h beat, 2%": {
+   "found": 12,
+   "still_open": 12,
+   "reasons": {}
+  }
+ },
+ "limits_expected": {
+  "200": [
+   [
+    0.1,
+    10000,
+    4.3,
+    0,
+    "no limit (needs "
+   ],
+   [
+    0.1,
+    25000,
+    10.6,
+    7.116,
+    "42% (95% certain"
+   ],
+   [
+    0.1,
+    50000,
+    21.3,
+    7.952,
+    "38% (95% certain"
+   ],
+   [
+    0.3,
+    10000,
+    7.4,
+    0.838,
+    "no limit (needs "
+   ],
+   [
+    0.3,
+    25000,
+    18.4,
+    2.395,
+    "no limit (needs "
+   ],
+   [
+    0.3,
+    50000,
+    36.9,
+    2.651,
+    "no limit (needs "
+   ],
+   [
+    0.565,
+    10000,
+    10.1,
+    0.47,
+    "no limit (needs "
+   ],
+   [
+    0.565,
+    25000,
+    25.3,
+    1.26,
+    "no limit (needs "
+   ],
+   [
+    0.565,
+    50000,
+    50.6,
+    1.408,
+    "no limit (needs "
+   ],
+   [
+    1.0,
+    10000,
+    13.5,
+    0.265,
+    "no limit (needs "
+   ],
+   [
+    1.0,
+    25000,
+    33.6,
+    0.712,
+    "no limit (needs "
+   ],
+   [
+    1.0,
+    50000,
+    67.3,
+    0.795,
+    "no limit (needs "
+   ]
+  ],
+  "1000": [
+   [
+    0.1,
+    10000,
+    4.3,
+    0,
+    "no limit (needs "
+   ],
+   [
+    0.1,
+    25000,
+    10.6,
+    35.577,
+    "8% (95% certain,"
+   ],
+   [
+    0.1,
+    50000,
+    21.3,
+    39.761,
+    "8% (95% certain,"
+   ],
+   [
+    0.3,
+    10000,
+    7.4,
+    4.186,
+    "72% (95% certain"
+   ],
+   [
+    0.3,
+    25000,
+    18.4,
+    11.975,
+    "25% (95% certain"
+   ],
+   [
+    0.3,
+    50000,
+    36.9,
+    13.254,
+    "23% (95% certain"
+   ],
+   [
+    0.565,
+    10000,
+    10.1,
+    2.346,
+    "no limit (needs "
+   ],
+   [
+    0.565,
+    25000,
+    25.3,
+    6.297,
+    "48% (95% certain"
+   ],
+   [
+    0.565,
+    50000,
+    50.6,
+    7.038,
+    "43% (95% certain"
+   ],
+   [
+    1.0,
+    10000,
+    13.5,
+    1.326,
+    "no limit (needs "
+   ],
+   [
+    1.0,
+    25000,
+    33.6,
+    3.558,
+    "84% (95% certain"
+   ],
+   [
+    1.0,
+    50000,
+    67.3,
+    3.976,
+    "75% (95% certain"
+   ]
+  ]
+ },
+ "kepler_warning": "Kepler's camera has its own comb at 48.94 per day = 29.4 min and multiples (arXiv 1306.5472). The Weave beat is 49.7 per day, very close.",
+ "not_checked": [
+  "no real light curve was read",
+  "addresses and field names of the archive are from memory, tested only against a fake archive",
+  "noise levels of TESS and Kepler, granulation formula: from memory",
+  "all papers were read through a summary tool, not word by word"
+ ],
+ "sources": {
+  "Arnold 2005 (not opened, only through Wright 2016)": "https://arxiv.org/abs/astro-ph/0503580",
+  "Wright 2016": "https://arxiv.org/abs/1510.04606",
+  "Korpela, Sallmen, Leystra Greene 2015": "https://arxiv.org/abs/1505.07399",
+  "Socas-Navarro 2018 (title and review only)": "https://arxiv.org/abs/1802.07723",
+  "Lacki 2025": "https://arxiv.org/abs/2504.21157",
+  "co-orbital planets 2023": "https://arxiv.org/abs/2304.09209",
+  "review 2026 (parts)": "https://arxiv.org/abs/2605.21093",
+  "TESS period catalogue 2023": "https://arxiv.org/abs/2208.11721",
+  "Kepler camera lines": "https://arxiv.org/abs/1306.5472",
+  "TESS 20 s": "https://arxiv.org/abs/2108.09109"
+ },
+ "mark": "slightly wow as a small honest search; the flicker itself is known physics; not groundbreaking"
+}

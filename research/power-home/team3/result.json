@@ -1,0 +1,330 @@
+{
+ "heat_per_useful_W": {
+  "space_plan": [
+   1.48,
+   1.31,
+   1.68
+  ],
+  "nuclear": [
+   2.94,
+   2.79,
+   3.11
+  ],
+  "coal": [
+   2.5,
+   2.25,
+   2.82
+  ],
+  "gas": [
+   1.91,
+   1.69,
+   2.19
+  ],
+  "geothermal": [
+   7.69,
+   5.72,
+   11.8
+  ],
+  "wind": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "panels_bright_sand": [
+   1.33,
+   1.01,
+   1.72
+  ],
+  "panels_desert": [
+   0.906,
+   0.558,
+   1.31
+  ],
+  "panels_grass": [
+   0.421,
+   0.186,
+   0.686
+  ],
+  "panels_dark": [
+   0.0429,
+   -0.193,
+   0.281
+  ]
+ },
+ "space_heat_exact": {
+  "nasa": 1.53,
+  "tested_parts_only": 4.76,
+  "high": 1.26
+ },
+ "desert_panel_beats_space_share": {
+  "panels_bright_sand": 0.73,
+  "panels_desert": 0.98,
+  "panels_grass": 1.0
+ },
+ "panels_from_measured_parks": [
+  0.15,
+  0.43
+ ],
+ "TW_for_warming": {
+  "space_plan": {
+   "0.1": [
+    43.0,
+    34.8,
+    52.6
+   ],
+   "0.5": [
+    215.0,
+    174.0,
+    263.0
+   ],
+   "1": [
+    430.0,
+    348.0,
+    526.0
+   ]
+  },
+  "nuclear": {
+   "0.1": [
+    21.7,
+    18.1,
+    25.5
+   ],
+   "0.5": [
+    108.0,
+    90.7,
+    128.0
+   ],
+   "1": [
+    217.0,
+    181.0,
+    255.0
+   ]
+  },
+  "geothermal": {
+   "0.1": [
+    8.23,
+    5.25,
+    11.7
+   ],
+   "0.5": [
+    41.2,
+    26.3,
+    58.5
+   ],
+   "1": [
+    82.3,
+    52.5,
+    117.0
+   ]
+  },
+  "panels_bright_sand": {
+   "0.1": [
+    47.9,
+    35.2,
+    65.7
+   ],
+   "0.5": [
+    240.0,
+    176.0,
+    328.0
+   ],
+   "1": [
+    479.0,
+    352.0,
+    657.0
+   ]
+  },
+  "panels_desert": {
+   "0.1": [
+    70.4,
+    46.7,
+    117.0
+   ],
+   "0.5": [
+    352.0,
+    234.0,
+    583.0
+   ],
+   "1": [
+    704.0,
+    467.0,
+    1170.0
+   ]
+  },
+  "panels_grass": {
+   "0.1": [
+    152.0,
+    90.1,
+    348.0
+   ],
+   "0.5": [
+    758.0,
+    450.0,
+    1740.0
+   ],
+   "1": [
+    1520.0,
+    901.0,
+    3480.0
+   ]
+  }
+ },
+ "heat_TW_for_warming": {
+  "0.1": [
+   63.9,
+   53.8,
+   74.4
+  ],
+  "0.5": [
+   320.0,
+   269.0,
+   372.0
+  ],
+  "1": [
+   639.0,
+   538.0,
+   744.0
+  ]
+ },
+ "space_1TW_forever_K": [
+  0.00233,
+  0.0019,
+  0.00287
+ ],
+ "coal_1TW_one_year_K": [
+  0.00358,
+  0.00257,
+  0.00464
+ ],
+ "coal_months_equal_to_space_forever": [
+  7.85,
+  5.61,
+  11.5
+ ],
+ "coal_years_at_1TW_for": {
+  "0.1": [
+   27.9,
+   21.6,
+   38.9
+  ],
+  "0.5": [
+   140.0,
+   108.0,
+   194.0
+  ],
+  "1": [
+   279.0,
+   216.0,
+   389.0
+  ]
+ },
+ "gas_1TW_one_year_K": [
+  0.00157,
+  0.00112,
+  0.00206
+ ],
+ "gas_months_equal_to_space_forever": [
+  17.9,
+  12.7,
+  26.3
+ ],
+ "gas_years_at_1TW_for": {
+  "0.1": [
+   63.7,
+   48.5,
+   89.1
+  ],
+  "0.5": [
+   318.0,
+   243.0,
+   446.0
+  ],
+  "1": [
+   637.0,
+   485.0,
+   891.0
+  ]
+ },
+ "all_human_energy_20TW_from_space_K": [
+  0.0465,
+  0.0381,
+  0.0574
+ ],
+ "white_roof_m2_per_useful_W": [
+  0.019,
+  0.0142,
+  0.0257
+ ],
+ "own_field_net_colour_W_per_W": {
+  "dark net on grass": 2.3,
+  "white net on forest": -11.0
+ },
+ "limits": {
+  "landsberg": 0.9307,
+  "carnot": 0.948,
+  "stack_full_light": 0.864,
+  "stack_plain_sun": 0.672
+ },
+ "gain_if_step_perfect": {
+  "near": {
+   "cells": 2.47,
+   "inside": 1.11,
+   "to_radio": 1.59,
+   "air": 1.02,
+   "field": 1.05,
+   "back": 1.28,
+   "grid": 1.11
+  },
+  "wheel": {
+   "cells": 5.08,
+   "to_beam": 2.47,
+   "reaches_station": 2.5,
+   "station": 4.72,
+   "radio_and_field": 2.62,
+   "back": 1.96,
+   "grid": 1.33
+  }
+ },
+ "gain_cells_plain_sun": {
+  "near": 1.92,
+  "wheel": 3.95
+ },
+ "share_now": {
+  "near": 12.97,
+  "wheel": 0.0853
+ },
+ "goods_kWh_per_kg": {
+  "aluminium": 14.1,
+  "solar_silicon": 57,
+  "chip_silicon": 108,
+  "hydrogen": 52,
+  "finished_wafer": 7800
+ },
+ "station_kWh_per_launched_kg": {
+  "10": 29626,
+  "30": 88878
+ },
+ "station_vs_goods_10y": {
+  "aluminium": 2101,
+  "solar_silicon": 520,
+  "chip_silicon": 274,
+  "hydrogen": 570,
+  "finished_wafer": 4
+ },
+ "kg_per_day_equal_to_one_wheel_by_wave": {
+  "aluminium": 175.3,
+  "solar_silicon": 43.4,
+  "chip_silicon": 22.9,
+  "hydrogen": 47.5,
+  "finished_wafer": 0.3
+ },
+ "wheel_20.5MW_making_goods_MW_saved": {
+  "same_effort": 20.5,
+  "over_wave": 199
+ },
+ "world": {
+  "aluminium_TWh": 1015,
+  "polysilicon_TWh": 114,
+  "share_of_electricity": 0.036
+ }
+}

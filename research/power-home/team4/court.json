@@ -1,0 +1,218 @@
+{
+ "verdict": "Nobody should build it now, and it will not power your home. The point is the question: can a star be wrapped without a crash, and would we notice if somebody had done it? Both can be worked on today with a laptop.",
+ "objections": [
+  {
+   "n": 1,
+   "title": "It costs far too much",
+   "strongest": "Space hardware is dear, slow to improve and cannot be repaired, while panels on the ground get cheaper every year. No clever orbit changes that.",
+   "verdict": "right",
+   "answer": "NASA's 2024 study puts power from orbit at 12 to 80 times the price of power made on the ground. Casey Handmer says at least 1,000 times. NASA counts 0.61 dollars for a kilowatt-hour; it must fall about 15 times.",
+   "sources": [
+    "https://physicsworld.com/a/why-nasa-thinks-you-should-forget-about-space-based-solar-power/",
+    "https://caseyhandmer.wordpress.com/2019/08/20/space-based-solar-power-is-not-a-thing/ (read through https://www.isegoria.net/?p=49446)"
+   ]
+  },
+  {
+   "n": 2,
+   "title": "Most of the power is lost on the way",
+   "strongest": "Every change of form costs energy, and distance costs more. You build a giant thing to throw nearly everything away.",
+   "verdict": "right",
+   "answer": "Handmer doubts that a link from orbit keeps more than 40 of 100. From our wheel it is far worse: 0.10 of 20.5 MW arrive, half of one percent. Panels as big as the wheel, on the ground in Kourou, give 0.90 MW.",
+   "sources": [
+    "https://caseyhandmer.wordpress.com/2019/08/20/space-based-solar-power-is-not-a-thing/ (read through https://www.isegoria.net/?p=49446)",
+    "power_home/result.json"
+   ]
+  },
+  {
+   "n": 3,
+   "title": "The pieces will crash and grind each other to dust",
+   "strongest": "Millions of things on crossing paths hit each other within months, and the pieces hit more. One mistake ends it.",
+   "verdict": "partly right",
+   "answer": "Brian Lacki's paper: a random swarm that covers its star at the Earth's distance has its first crashes after about two months. Our rings never cross; a computer has checked that proof. But the proof is for perfect ovals. The wheels need steering all the time, about 4,300 would break each day, and each must be fetched within a month. At about 59 days the chain of crashes no longer stops.",
+   "sources": [
+    "https://arxiv.org/abs/2504.21151",
+    "weave/attack/README.md"
+   ]
+  },
+  {
+   "n": 4,
+   "title": "You would have to take a planet apart",
+   "strongest": "The material is a planet's worth, and the energy to dig it up may never come back.",
+   "verdict": "partly right",
+   "answer": "Alex Knapp and Phil Plait estimated 174 years to win back the energy for taking all of Mercury apart. Our 5,000 rings need 2.3% of it, still a layer 35 km deep. Energy is not the wall: the rocket fuel for a first 200 m wheel is won back in 1 to 6 weeks near the Earth. The wall is factories that copy themselves about 51 times over. Nobody has one.",
+   "sources": [
+    "https://www.popsci.com/science/article/2012-04/why-death-star-attack-mercury-harvest-solar-energy-not-worth-it/",
+    "calc.py"
+   ]
+  },
+  {
+   "n": 5,
+   "title": "Nobody needs that much energy",
+   "strongest": "Even a rich world of ten billion people fits easily under the sunlight that already falls on the Earth.",
+   "verdict": "right",
+   "answer": "Ten billion people who each use as much as an American today need about 88 terawatts. That is 0.07% of the sunlight the Earth takes in. We use 19 now.",
+   "sources": [
+    "https://dieselnet.com/news/2026/07energyreview.php",
+    "calc.py"
+   ]
+  },
+  {
+   "n": 6,
+   "title": "Growth cannot go on, in space either",
+   "strongest": "Growing a little each year fills every limit, even the Sun. A swarm only buys time, so it is no answer.",
+   "verdict": "right",
+   "answer": "At the 1.7% of 2025 our heat reaches 1% of the sunlight, about 2 degrees of warming, in about 250 years, and all the light of the Sun in about 1,800. Tom Murphy gets about 1,350 years with 2.3%. Power sent down from space warms the Earth in the same way. Growth is only a reason to use power out there, not to bring it home.",
+   "sources": [
+    "https://dothemath.ucsd.edu/2011/07/galactic-scale-energy/",
+    "https://dieselnet.com/news/2026/07energyreview.php",
+    "calc.py"
+   ]
+  },
+  {
+   "n": 7,
+   "title": "It would steal our own sunlight",
+   "strongest": "A net round the Sun stands between the Sun and us. You would freeze the people you want to help.",
+   "verdict": "right",
+   "answer": "5,000 rings would take 69% of the Earth's sunlight, and their own heat makes up only part of it. That is colder than an ice age. Our simple model allows 20 to 60 rings for less than 1 degree. No real climate model has checked it.",
+   "sources": [
+    "weave/attack/README.md"
+   ]
+  },
+  {
+   "n": 8,
+   "title": "Fix the Earth first",
+   "strongest": "Climate and poverty are now. This takes centuries. Every hour and euro here is missing there.",
+   "verdict": "partly right",
+   "answer": "As help against climate change it is useless, because it comes centuries too late. Ordinary solar grew 30% in 2025 and made 8.7% of the world's electricity. But a study by a student takes no money from that work. It only does harm if it is sold as the answer.",
+   "sources": [
+    "https://dieselnet.com/news/2026/07energyreview.php"
+   ]
+  },
+  {
+   "n": 9,
+   "title": "Nothing like this has ever flown, and you will never see it",
+   "strongest": "It is a drawing. The jump from what has flown is absurd, and nobody alive will see the end.",
+   "verdict": "right",
+   "answer": "The spinning sail IKAROS had 196 square metres in 2010. Our first wheel has 144 times more. A wheel of the final kind is 50,000 km wide, 250,000 times wider than that first one. We guess ten years to the first small wheel and centuries for the rest.",
+   "sources": [
+    "live/arc_two/js/places.js",
+    "calc.py"
+   ]
+  },
+  {
+   "n": 10,
+   "title": "The radio field is dangerous",
+   "strongest": "You want to send a huge stream of energy at the ground where people, birds and planes are.",
+   "verdict": "partly right",
+   "answer": "In published plans the middle has about 230 watts on a square metre, and the limit for the public is 10. Such a field needs a fence. Our own weak field has about 3.4 in the middle, under the limit. Nobody has tested years of life under either.",
+   "sources": [
+    "power_home/site/index.html"
+   ]
+  },
+  {
+   "n": 11,
+   "title": "A student and an AI are not science",
+   "strongest": "Machines write convincing nonsense. No expert has read it. Nice pictures hide that.",
+   "verdict": "partly right",
+   "answer": "No human expert has checked a single number so far, and we have found several errors of our own. But the proof that the rings never cross was checked by a proof program, all programs are open, and the failed ideas are published. The older idea of such orbits is by Bob Jenkins. One outside expert would be worth more than ten new pages.",
+   "sources": [
+    "armor/purpose/numbers.md",
+    "https://burtleburtle.net/bob/scifi/itzuorb.html"
+   ]
+  },
+  {
+   "n": 12,
+   "title": "If it worked, we would see others doing it",
+   "strongest": "There are billions of older stars. We see no swarm. So nobody finds it worth doing, or it is impossible.",
+   "verdict": "partly right",
+   "answer": "No swarm has been confirmed. Of nine candidate stars checked again in 2026, two probably only have a distant galaxy behind them, and four show no obvious sign of that yet. That is no proof for anybody. But nobody can say what is missing in the sky without knowing what a swarm would look like.",
+   "sources": [
+    "https://arxiv.org/abs/2607.03619"
+   ]
+  }
+ ],
+ "ideas": [
+  {
+   "name": "Listen for the beat of a ring",
+   "cost": "0 to 100 euro (guess)",
+   "time": "3 to 6 months, one student with a laptop",
+   "why": "A finished ring of 7,708 wheels that crosses a star like the Sun dims it by 0.7 to 2.4% all the time, and makes it flicker by 44 to 160 millionths every 29.0 minutes. One wheel alone dims it by up to 1,360 millionths, like a planet 3.6 times as wide as the Earth.",
+   "steps": [
+    "Add the calculated flicker to real, free TESS star curves (pictures every 2 minutes)",
+    "See how often a program finds it again",
+    "Search 1,000 quiet stars for a steady beat of 5 minutes to 2 hours",
+    "Publish the program, the misses and the limit"
+   ],
+   "learn": "Whether we could already see one finished ring, and which stars surely have none that crosses in front of them.",
+   "limits": "Almost surely nothing is found. One ring crosses in front of its star for only 0.8% of viewers; with 100 rings of mixed tilt it is about 60%. Pulsing stars look alike. The usual half-hour pictures of Kepler wipe the beat out (1.4% is left). The noise figures are assumed.",
+   "exists": "Strange dips of built things: Arnold 2005 https://arxiv.org/abs/astro-ph/0503580, Wright and others 2016 https://arxiv.org/abs/1510.04606, simulator Yuti https://arxiv.org/abs/2406.17259. The beat of a full, even ring: not found in one search, titles only. Read Wright first.",
+   "mark": "slightly wow"
+  },
+  {
+   "name": "The better net: an open contest",
+   "cost": "0 to 50 euro (guess)",
+   "time": "1 to 2 months to set up, then open",
+   "why": "How much light can a swarm catch if no two orbits may cross? Ours: 78% with 10,000 rings, closest two rings 134,000 km apart. Nobody has shown that this is the best.",
+   "steps": [
+    "One small file with orbits goes in",
+    "A program that everybody can read gives two numbers: light and closest gap",
+    "A public list of the best",
+    "Pay nothing, promise nothing, credit everybody"
+   ],
+   "learn": "Whether the Weave is good or only our first try. Perhaps an upper limit.",
+   "limits": "Perhaps nobody comes. The score program must be checked first by a second one.",
+   "exists": "The space trajectory contest GTOC 11 had building a Dyson ring as its task (https://arxiv.org/abs/2205.10124). That was about flying asteroids there. A contest for orbits that never cross: not found in one search.",
+   "mark": "slightly wow"
+  },
+  {
+   "name": "25 years of heat in one year",
+   "cost": "500 to 900 euro (guess), lab oven borrowed",
+   "time": "12 months, first results after a week",
+   "why": "The hinges of our blinds must live 25 years at 200 C. Heat damage goes faster when it is hotter. If the usual rule holds, one year at 260 C counts like 9 to 63 years at 200 C. The wide range is the reason to measure.",
+   "steps": [
+    "200 folded strips of metal-coated polyimide film",
+    "Four temperatures: 200, 230, 260, 280 C, in a university oven with supervision, never at home",
+    "Each week take some out, fold them 100 times, photograph them, measure how well they mirror",
+    "Put every photo and number online"
+   ],
+   "learn": "How long a fold and its mirror last, and whether blinds with film hinges are a dead idea.",
+   "limits": "Air is not vacuum. No radiation, no dust. Three things at once in space can be worse than each alone.",
+   "exists": "Laboratories do such tests, so the method is old. A German space agency paper shot protons at the same kind of film but left strength out (https://elib.dlr.de/221623/1/1-s2.0-S0273117725014887-main.pdf). An open set with photos of folded, hot film: not found in one search.",
+   "mark": "useful, not wow"
+  }
+ ],
+ "tested_points": [
+  [
+   "Power for homes",
+   "fails: 0.5% arrives, panels win"
+  ],
+  [
+   "We will need it",
+   "fails: 0.07% of the sunlight is enough for ten billion rich people"
+  ],
+  [
+   "Growth forces us",
+   "fails: growth will not go on for ever, and power sent home warms the Earth too"
+  ],
+  [
+   "It helps satellites round the Earth now",
+   "fails: at 550 km the flattened Earth turns the closest point by 30 degrees in 7.5 days, and rings with other tilts turn at other speeds, so the pattern falls apart"
+  ],
+  [
+   "A classroom sail kit",
+   "dropped: lessons exist, https://www.teachengineering.org/activities/cub_space8_lesson01_activity2, and we already have a home test (gh/HOME-TEST.md)"
+  ],
+  [
+   "What we learn about film and hinges",
+   "survives, but laboratories learn it without us"
+  ],
+  [
+   "A clear question about orbits, answered in the open",
+   "survives"
+  ],
+  [
+   "A picture of what to look for at other stars",
+   "survives best: nothing has to be built"
+  ]
+ ]
+}

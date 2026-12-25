@@ -1,0 +1,17 @@
+J2..J3 i=53 e=0.01 a=6928.0 planes 60 deg apart
+  day     0  distance of the paths   41.802 km  linking number +1.000  height 480.6 to 607.8 km
+  day    15  distance of the paths   31.560 km  linking number +0.996  height 475.3 to 611.1 km
+  day    25  distance of the paths   13.574 km  linking number +1.080  height 472.8 to 611.9 km
+  day    28  distance of the paths    7.096 km  linking number +0.729  height 472.5 to 612.0 km
+  day    29  distance of the paths    4.950 km  linking number +0.878  height 472.4 to 612.0 km
+  day    30  distance of the paths    2.789 km  linking number +1.253  height 472.4 to 612.0 km
+  day    31  distance of the paths    0.621 km  linking number +0.283  height 472.3 to 612.0 km
+  day    35  distance of the paths    8.046 km  linking number -1.191  height 472.5 to 612.0 km
+  day    60  distance of the paths   41.845 km  linking number -1.000  height 479.7 to 608.6 km
+J2..J9 i=63.4349 e=0.01 a=6928.0 planes 60 deg apart
+  day     0  distance of the paths   32.353 km  linking number +0.996  height 480.6 to 609.9 km
+  day   120  distance of the paths   39.112 km  linking number +1.000  height 466.8 to 623.7 km
+  day   240  distance of the paths   46.173 km  linking number +1.000  height 452.9 to 637.5 km
+  day   365  distance of the paths   53.393 km  linking number +1.000  height 438.5 to 651.9 km
+J2..J9 i=63.4349 e=-0.01 a=6928.0 planes 60 deg apart
+  day     0  distance of the paths   36.819 km  linking number -0.998  height 472.1 to 619.1 km

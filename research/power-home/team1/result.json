@@ -1,0 +1,386 @@
+{
+ "computer": {
+  "wing_W_per_m2": 1531.6388970750002,
+  "wing_m2_per_MW": 652.8954062930361,
+  "wing_W_per_kg": 306.327779415,
+  "all_in_W_per_kg": 54.75108859001258,
+  "Y": 2399.740212900251,
+  "launch_only_price": {
+   "today": 1.500162384514594,
+   "target": 0.08334235469525521
+  },
+  "starlink_Y": 2134.330434782609,
+  "starlink_price": {
+   "today": 1.6867116456438838,
+   "target": 0.09370620253577132
+  }
+ },
+ "never_line_kWh_per_kg": 76.92307692307692,
+ "exchange_kWh_per_kg": {
+  "today": 34615.38461538462,
+  "target": 1923.076923076923
+ },
+ "tasks": [
+  {
+   "task": "bitcoin",
+   "kWh_per_kg": null,
+   "kWh_per_GB": 1875000000.0,
+   "Y": 2399.740212900251,
+   "ticket": 249.5729821288275,
+   "ticket_cheap_grid": 143.98441276121645,
+   "verdict": "at $200",
+   "wait_ok_wheel": false,
+   "mark": "150 TWh, 80 GB a year H; blocks every 600 s"
+  },
+  {
+   "task": "train a big model",
+   "kWh_per_kg": null,
+   "kWh_per_GB": 3100.0,
+   "Y": 2399.740212900251,
+   "ticket": 249.56524104416513,
+   "ticket_cheap_grid": 143.97667167655408,
+   "verdict": "at $200",
+   "wait_ok_wheel": true,
+   "mark": "310 GWh D (Epoch), 100 TB in and out G"
+  },
+  {
+   "task": "chat answer",
+   "kWh_per_kg": null,
+   "kWh_per_GB": 75.0,
+   "Y": 2399.740212900251,
+   "ticket": 249.25301677990606,
+   "ticket_cheap_grid": 143.66444741229503,
+   "verdict": "at $200",
+   "wait_ok_wheel": false,
+   "mark": "0.3 Wh H, 4 kB G"
+  },
+  {
+   "task": "make a video clip",
+   "kWh_per_kg": null,
+   "kWh_per_GB": 20.0,
+   "Y": 2399.740212900251,
+   "ticket": 248.37311203517598,
+   "ticket_cheap_grid": 142.78454266756495,
+   "verdict": "at $200",
+   "wait_ok_wheel": false,
+   "mark": "0.1 kWh, 5 MB G"
+  },
+  {
+   "task": "make a picture",
+   "kWh_per_kg": null,
+   "kWh_per_GB": 1.0,
+   "Y": 2399.740212900251,
+   "ticket": 225.57558001262362,
+   "ticket_cheap_grid": 119.98701064501255,
+   "verdict": "at $200",
+   "wait_ok_wheel": false,
+   "mark": "1 Wh, 1 MB G"
+  },
+  {
+   "task": "climate model",
+   "kWh_per_kg": null,
+   "kWh_per_GB": 1.0,
+   "Y": 2399.740212900251,
+   "ticket": 225.57558001262362,
+   "ticket_cheap_grid": 119.98701064501255,
+   "verdict": "at $200",
+   "wait_ok_wheel": true,
+   "mark": "1 kWh per GB G"
+  },
+  {
+   "task": "diamond, plasma",
+   "kWh_per_kg": 358333.3333333333,
+   "kWh_per_GB": null,
+   "Y": 744.2830188679246,
+   "ticket": 77.24499079498607,
+   "ticket_cheap_grid": 44.56441776633812,
+   "verdict": "not even at $200",
+   "wait_ok_wheel": true,
+   "mark": "215 kWh/carat D (worst machine); reactor 6 W/kg G"
+  },
+  {
+   "task": "diamond, press",
+   "kWh_per_kg": 90000.0,
+   "kWh_per_GB": null,
+   "Y": 130.1881188118812,
+   "ticket": 13.520007197509345,
+   "ticket_cheap_grid": 7.8000041524092385,
+   "verdict": "not even at $200",
+   "wait_ok_wheel": true,
+   "mark": "36 kWh/carat D; press 1 W/kg G"
+  },
+  {
+   "task": "chip wafer",
+   "kWh_per_kg": 49.36983870824278,
+   "kWh_per_GB": null,
+   "Y": 860.2149532710281,
+   "ticket": 4.85577824374093,
+   "ticket_cheap_grid": 2.801410525235152,
+   "verdict": "never",
+   "wait_ok_wheel": true,
+   "mark": "1000 kWh D; 20 kg of chemicals G (real: more)"
+  },
+  {
+   "task": "pure silicon",
+   "kWh_per_kg": 27.27272727272727,
+   "kWh_per_GB": null,
+   "Y": 1195.3636363636365,
+   "ticket": 2.7730943159004715,
+   "ticket_cheap_grid": 1.5998621053271953,
+   "verdict": "never",
+   "wait_ok_wheel": true,
+   "mark": "60 kWh/kg H"
+  },
+  {
+   "task": "lettuce under lamps",
+   "kWh_per_kg": 11.538461538461538,
+   "kWh_per_GB": null,
+   "Y": 1195.3636363636365,
+   "ticket": 1.1885275252481355,
+   "ticket_cheap_grid": 0.6856889568739244,
+   "verdict": "never",
+   "wait_ok_wheel": true,
+   "mark": "G"
+  },
+  {
+   "task": "hydrogen from water",
+   "kWh_per_kg": 5.2,
+   "kWh_per_GB": null,
+   "Y": 8766.000000000002,
+   "ticket": 0.5404793870850054,
+   "ticket_cheap_grid": 0.31181503101058006,
+   "verdict": "never",
+   "wait_ok_wheel": true,
+   "mark": "H"
+  },
+  {
+   "task": "aluminium",
+   "kWh_per_kg": 4.666666666666667,
+   "kWh_per_GB": null,
+   "Y": 1195.3636363636365,
+   "ticket": 0.4834459735865256,
+   "ticket_cheap_grid": 0.2789111386076109,
+   "verdict": "never",
+   "wait_ok_wheel": true,
+   "mark": "14 kWh/kg H, 2 kg alumina up, 1 down; machine G"
+  },
+  {
+   "task": "steel",
+   "kWh_per_kg": 1.5384615384615383,
+   "kWh_per_GB": null,
+   "Y": 1195.3636363636365,
+   "ticket": 0.15979434086832556,
+   "ticket_cheap_grid": 0.09218904280864937,
+   "verdict": "never",
+   "wait_ok_wheel": true,
+   "mark": "H/G"
+  },
+  {
+   "task": "stream a film",
+   "kWh_per_kg": null,
+   "kWh_per_GB": 0.01,
+   "Y": 2399.740212900251,
+   "ticket": 0.0,
+   "ticket_cheap_grid": 0.0,
+   "verdict": "never",
+   "wait_ok_wheel": false,
+   "mark": "0.01 kWh per GB at the server G"
+  }
+ ],
+ "firm": {
+  "chat answer": {
+   "p5": 118.61470531224347,
+   "p50": 237.5312437558841,
+   "p95": 478.1261581420937,
+   "over200": 0.6569,
+   "over3600": 0.0,
+   "under8": 0.0
+  },
+  "train a big model": {
+   "p5": 120.21109240519858,
+   "p50": 238.2309073855191,
+   "p95": 478.43200598992286,
+   "over200": 0.65375,
+   "over3600": 0.0,
+   "under8": 0.0
+  },
+  "make a picture": {
+   "p5": 98.49153447879384,
+   "p50": 209.15404658121486,
+   "p95": 438.540147077835,
+   "over200": 0.53885,
+   "over3600": 0.0,
+   "under8": 0.0
+  },
+  "make a video clip": {
+   "p5": 120.20659613734324,
+   "p50": 236.23321254583576,
+   "p95": 475.57394553983016,
+   "over200": 0.6469,
+   "over3600": 0.0,
+   "under8": 0.0
+  },
+  "bitcoin": {
+   "p5": 119.15188451503975,
+   "p50": 238.1176503487049,
+   "p95": 478.640822114922,
+   "over200": 0.65695,
+   "over3600": 0.0,
+   "under8": 0.0
+  },
+  "climate model": {
+   "p5": 99.77057033554043,
+   "p50": 209.67247729851817,
+   "p95": 435.58758745488547,
+   "over200": 0.53915,
+   "over3600": 0.0,
+   "under8": 0.0
+  },
+  "stream a film": {
+   "p5": 0.0,
+   "p50": 0.0,
+   "p95": 0.0,
+   "over200": 0.0,
+   "over3600": 0.0,
+   "under8": 1.0
+  },
+  "aluminium": {
+   "p5": 0.22494189238075502,
+   "p50": 0.4850705706696078,
+   "p95": 1.030295710628821,
+   "over200": 0.0,
+   "over3600": 0.0,
+   "under8": 1.0
+  },
+  "steel": {
+   "p5": 0.0742939014814283,
+   "p50": 0.15785073597184268,
+   "p95": 0.34056247739929674,
+   "over200": 0.0,
+   "over3600": 0.0,
+   "under8": 1.0
+  },
+  "pure silicon": {
+   "p5": 1.3006370579833908,
+   "p50": 2.765778431689939,
+   "p95": 5.898286714651336,
+   "over200": 0.0,
+   "over3600": 0.0,
+   "under8": 0.9998
+  },
+  "hydrogen from water": {
+   "p5": 0.25037662352431306,
+   "p50": 0.5420727641556726,
+   "p95": 1.1522708437427585,
+   "over200": 0.0,
+   "over3600": 0.0,
+   "under8": 1.0
+  },
+  "lettuce under lamps": {
+   "p5": 0.5543586615832785,
+   "p50": 1.1870723839019157,
+   "p95": 2.527966693172566,
+   "over200": 0.0,
+   "over3600": 0.0,
+   "under8": 1.0
+  },
+  "diamond, press": {
+   "p5": 5.74171345043589,
+   "p50": 13.470282779545029,
+   "p95": 31.23549952185426,
+   "over200": 0.0,
+   "over3600": 0.0,
+   "under8": 0.17075
+  },
+  "diamond, plasma": {
+   "p5": 33.589777839064205,
+   "p50": 76.24739985207442,
+   "p95": 172.52506695427846,
+   "over200": 0.0218,
+   "over3600": 0.0,
+   "under8": 0.0
+  },
+  "chip wafer": {
+   "p5": 2.3037343304632016,
+   "p50": 4.775389646634858,
+   "p95": 9.963625589221444,
+   "over200": 0.0,
+   "over3600": 0.0,
+   "under8": 0.8589
+  }
+ },
+ "T0_K": 330.98179448881893,
+ "address_AU": {
+  "people 20C": 1.2760655136698014,
+  "chips 77C": 0.8942771288411329,
+  "chips 100C": 0.7873911857559444,
+  "solar cells 125C": 0.6915794315991943,
+  "hot electronics 300C": 0.33365602271818434,
+  "electronics 500C": 0.18333662179248,
+  "melt aluminium 660C": 0.12584759633153178,
+  "melt silicon 1414C": 0.03849267096129254
+ },
+ "sheet_K": {
+  "0.43": 504.7425046566486,
+  "0.6": 427.2956593176805,
+  "1": 330.98179448881893,
+  "1.56": 264.9975184729467
+ },
+ "near_sun": {
+  "base": {
+   "at_1AU": 10.732490047590904,
+   "best": 9.370798074487482,
+   "best_r": 0.6000000000000001,
+   "gain": 1.1453122735416426,
+   "ceiling_if_cells_weigh_nothing": 1.2986290610681483
+  },
+  "heavy_sheet": {
+   "at_1AU": 15.668516079842352,
+   "best": 11.583440160532081,
+   "best_r": 0.6000000000000001,
+   "gain": 1.3526651722369345,
+   "ceiling_if_cells_weigh_nothing": 1.8958871832044448
+  },
+  "light_rest": {
+   "at_1AU": 11.209829860963245,
+   "best": 7.1247539416529735,
+   "best_r": 0.6000000000000001,
+   "gain": 1.573363789509693,
+   "ceiling_if_cells_weigh_nothing": 2.9454666357098214
+  },
+  "cells_W_per_m2": {
+   "1": 405,
+   "0.8": 584,
+   "0.7": 720,
+   "0.6": 904,
+   "0.43": 904,
+   "0.3": 904
+  },
+  "paper_2604_ceiling": [
+   1.2040816326530612,
+   1.4166666666666667
+  ],
+  "ticket_factor_GTO_only": 2.5
+ },
+ "one_wheel": {
+  "film_m2": 31415.926535897932,
+  "wing_m2": 13384.355829007241,
+  "wing_share_of_film": 0.42603727805746505,
+  "wing_t": 66.92177914503621,
+  "servers_t": 102.5,
+  "kWh_per_GB_needed": {
+   "267 Mbit/s at 53 M km": 170.6200582605077,
+   "6.25 Mbit/s at 390 M km": 7288.888888888889
+  },
+  "wait_min": [
+   7.227222062626628,
+   26.01799942545586
+  ]
+ },
+ "share": {
+  "data_centres_2030_of_electricity": 0.030303030303030304,
+  "power_share_of_Grok4": 0.037959183673469385,
+  "power_share_at_p": 0.06579591836734694,
+  "gpu_opex_share": 0.08860759493670885
+ }
+}

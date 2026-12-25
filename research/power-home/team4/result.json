@@ -1,0 +1,118 @@
+{
+ "energy_now_TW": 19.0,
+ "share_of_sun_percent": 0.0155,
+ "years_until": {
+  "1.0%": {
+   "heat=1% of sunlight": 419,
+   "heat=all absorbed sunlight": 881,
+   "whole Sun": 3079
+  },
+  "1.7%": {
+   "heat=1% of sunlight": 247,
+   "heat=all absorbed sunlight": 520,
+   "whole Sun": 1817
+  },
+  "2.3%": {
+   "heat=1% of sunlight": 183,
+   "heat=all absorbed sunlight": 386,
+   "whole Sun": 1347
+  }
+ },
+ "ten_billion_at_US_level_TW": 88.0,
+ "that_share_percent": 0.072,
+ "panels_land_million_km2 (all of it as electricity, 11 W/m2)": 8.0,
+ "launch_fuel_payback_days": {
+  "low orbit": 6.8,
+  "x6 with tankers": 40.9
+ },
+ "faster_than_200C": {
+  "0.8 eV": {
+   "230": 3.2,
+   "260": 9.1,
+   "280": 17.1
+  },
+  "1.0 eV": {
+   "230": 4.3,
+   "260": 15.8,
+   "280": 34.7
+  },
+  "1.2 eV": {
+   "230": 5.8,
+   "260": 27.4,
+   "280": 70.6
+  },
+  "1.5 eV": {
+   "230": 9.0,
+   "260": 62.8,
+   "280": 204.6
+  }
+ },
+ "earth 550 km": {
+  "node 50 deg (deg/day)": -4.795,
+  "node 60 deg": -3.73,
+  "closest point moves, 50 deg": 3.975,
+  "days until closest point is 30 deg off": 7.5
+ },
+ "earth 1200 km": {
+  "node 50 deg (deg/day)": -3.503,
+  "node 60 deg": -2.725,
+  "closest point moves, 50 deg": 2.905,
+  "days until closest point is 30 deg off": 10.3
+ },
+ "earth 35786 km": {
+  "node 50 deg (deg/day)": -0.009,
+  "node 60 deg": -0.007,
+  "closest point moves, 50 deg": 0.007,
+  "days until closest point is 30 deg off": 4196.4
+ },
+ "ring": {
+  "lap days": 155.1,
+  "beat minutes": 29.0,
+  "one wheel crosses in hours": 9.8,
+  "chance one ring is seen edge on %": 0.82
+ },
+ "light_curve": {
+  "b=0 h=1000": {
+   "one wheel ppm": 1359.0,
+   "full ring dip %": 2.44,
+   "ripple half height ppm": 77.99
+  },
+  "b=0 h=500": {
+   "one wheel ppm": 1359.0,
+   "full ring dip %": 2.44,
+   "ripple half height ppm": 77.69
+  },
+  "b=0.5 h=1000": {
+   "one wheel ppm": 1280.0,
+   "full ring dip %": 1.99,
+   "ripple half height ppm": 162.19
+  },
+  "b=0.5 h=500": {
+   "one wheel ppm": 1279.0,
+   "full ring dip %": 1.99,
+   "ripple half height ppm": 162.42
+  },
+  "b=0.9 h=1000": {
+   "one wheel ppm": 938.0,
+   "full ring dip %": 0.74,
+   "ripple half height ppm": 44.23
+  },
+  "b=0.9 h=500": {
+   "one wheel ppm": 937.0,
+   "full ring dip %": 0.74,
+   "ripple half height ppm": 44.25
+  }
+ },
+ "chance to see at least one ring cross, %": {
+  "1": 0.9,
+  "10": 9.5,
+  "60": 37.2,
+  "100": 60.2,
+  "300": 92.2,
+  "1000": 99.4
+ },
+ "smallest ripple at 1 sigma, ppm": {
+  "Kepler 4 yr, bright": 0.55,
+  "TESS 27 days": 11.11
+ }
+}

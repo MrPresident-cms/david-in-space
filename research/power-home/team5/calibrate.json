@@ -1,0 +1,109 @@
+{
+ "1 sectors": {
+  "stars": 900,
+  "score_quantiles": {
+   "0.5": 10.36,
+   "0.9": 12.55,
+   "0.99": 15.53,
+   "0.999": 16.13,
+   "1.0": 16.63
+  },
+  "tail_slope": 1.215,
+  "score_for_1_false_alarm_in_100_surveys_of_1000": 23.71,
+  "over_17": 0,
+  "over_17_not_explained": 0,
+  "top": [
+   [
+    16.6,
+    14.12,
+    []
+   ],
+   [
+    16.1,
+    4.98,
+    [
+     "where the star itself rings "
+    ]
+   ],
+   [
+    16.0,
+    34.65,
+    []
+   ],
+   [
+    16.0,
+    25.81,
+    []
+   ],
+   [
+    15.9,
+    13.13,
+    []
+   ],
+   [
+    15.8,
+    6.22,
+    [
+     "where the star itself rings "
+    ]
+   ]
+  ]
+ },
+ "3 sectors": {
+  "stars": 900,
+  "score_quantiles": {
+   "0.5": 10.73,
+   "0.9": 13.01,
+   "0.99": 15.93,
+   "0.999": 22.67,
+   "1.0": 23.95
+  },
+  "tail_slope": 1.441,
+  "score_for_1_false_alarm_in_100_surveys_of_1000": 26.32,
+  "over_17": 8,
+  "over_17_not_explained": 2,
+  "top": [
+   [
+    23.9,
+    9.45,
+    [
+     "where the star itself rings "
+    ]
+   ],
+   [
+    22.5,
+    10.2,
+    [
+     "where the star itself rings "
+    ]
+   ],
+   [
+    21.8,
+    4.18,
+    [
+     "where the star itself rings "
+    ]
+   ],
+   [
+    19.8,
+    5.04,
+    [
+     "where the star itself rings "
+    ]
+   ],
+   [
+    19.7,
+    5.16,
+    [
+     "where the star itself rings "
+    ]
+   ],
+   [
+    17.8,
+    40.14,
+    []
+   ]
+  ]
+ },
+ "seconds": 788
+}

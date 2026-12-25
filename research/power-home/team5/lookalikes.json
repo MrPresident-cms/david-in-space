@@ -1,0 +1,75 @@
+{
+ "ring, 50,000 km blocks, 0.565 au": {
+  "found": 11,
+  "still_open": 10,
+  "reasons": {
+   "second harmonic stronger than the first: looks like a double star (a few rings do this too)": 1
+  }
+ },
+ "pulsing star, one steady sine, 40 min, 200 ppm": {
+  "found": 12,
+  "still_open": 12,
+  "reasons": {}
+ },
+ "pulsing star with sawtooth shape, 60 min, 2000 ppm": {
+  "found": 12,
+  "still_open": 0,
+  "reasons": {
+   "on a line of the camera clock: one hour": 12,
+   "rise and fall differ: a ring must look the same backwards in time": 12
+  }
+ },
+ "sound waves of a star, 25 min, life 1 day": {
+  "found": 12,
+  "still_open": 0,
+  "reasons": {
+   "height changes from sector to sector": 12,
+   "not steady within a sector (height or beat drifts)": 12
+  }
+ },
+ "double star, 5 h, dips 1000 and 700 ppm": {
+  "found": 12,
+  "still_open": 0,
+  "reasons": {
+   "second harmonic stronger than the first: looks like a double star (a few rings do this too)": 12,
+   "strong peak at twice the period too: looks like a double star": 8
+  }
+ },
+ "camera line, steady in spacecraft time, 11 min": {
+  "found": 12,
+  "still_open": 5,
+  "reasons": {
+   "follows the clock of the spacecraft, not of the star": 7,
+   "not steady within a sector (height or beat drifts)": 5
+  }
+ },
+ "camera line, steady in spacecraft time, 29 min": {
+  "found": 12,
+  "still_open": 7,
+  "reasons": {
+   "follows the clock of the spacecraft, not of the star": 5,
+   "not steady within a sector (height or beat drifts)": 1
+  }
+ },
+ "camera line, height differs between sectors": {
+  "found": 12,
+  "still_open": 0,
+  "reasons": {
+   "height changes from sector to sector": 12
+  }
+ },
+ "drifting beat (0.3% in a month)": {
+  "found": 12,
+  "still_open": 0,
+  "reasons": {
+   "height changes from sector to sector": 12,
+   "not steady within a sector (height or beat drifts)": 12,
+   "follows the clock of the spacecraft, not of the star": 3
+  }
+ },
+ "touching double star, 3 h beat, 2%": {
+  "found": 12,
+  "still_open": 12,
+  "reasons": {}
+ }
+}

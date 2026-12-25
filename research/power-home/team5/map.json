@@ -1,0 +1,170 @@
+{
+ "0.1 au": {
+  "TESS 120 s, 1 sector, Tmag 6": {
+   "share of the possible map (log N, log size 0.1 km to 100,000 km), %": 13.4,
+   "smallest block radius km": 3162,
+   "largest N": 3162
+  },
+  "TESS 120 s, 1 sector, Tmag 8": {
+   "share of the possible map (log N, log size 0.1 km to 100,000 km), %": 12.1,
+   "smallest block radius km": 4217,
+   "largest N": 2371
+  },
+  "TESS 20 s, 1 sector, Tmag 6": {
+   "share of the possible map (log N, log size 0.1 km to 100,000 km), %": 14.0,
+   "smallest block radius km": 3162,
+   "largest N": 3162
+  },
+  "TESS 120 s, 26 sectors, Tmag 6": {
+   "share of the possible map (log N, log size 0.1 km to 100,000 km), %": 17.2,
+   "smallest block radius km": 1334,
+   "largest N": 3162
+  },
+  "TESS 200 s images, 1 sector, Tmag 8": {
+   "share of the possible map (log N, log size 0.1 km to 100,000 km), %": 12.0,
+   "smallest block radius km": 4217,
+   "largest N": 2371
+  },
+  "TESS 30 min images, 1 sector, Tmag 8": {
+   "share of the possible map (log N, log size 0.1 km to 100,000 km), %": 8.3,
+   "smallest block radius km": 4217,
+   "largest N": 237
+  },
+  "Kepler 1 min, 30 days, Kp 9.5": {
+   "share of the possible map (log N, log size 0.1 km to 100,000 km), %": 12.7,
+   "smallest block radius km": 4217,
+   "largest N": 3162
+  },
+  "Kepler 1 min, 4 years, Kp 9.5 (few stars)": {
+   "share of the possible map (log N, log size 0.1 km to 100,000 km), %": 17.8,
+   "smallest block radius km": 1334,
+   "largest N": 5623
+  },
+  "Kepler 30 min, 4 years, Kp 9.5": {
+   "share of the possible map (log N, log size 0.1 km to 100,000 km), %": 11.0,
+   "smallest block radius km": 1334,
+   "largest N": 237
+  },
+  "of the cells that one TESS sector sees (Tmag 6), %": {
+   "separate dips, the normal planet search looks there": 17,
+   "peak high enough for the 2023 TESS period catalogue (0.01 to 13 d, power>0.005)": 69,
+   "left over: too faint or faster than 14.4 min": 14,
+   "also >20% too bright at 22 micron (all heat, black)": 7,
+   "left over AND not bright at 22 micron": 13
+  },
+  "chance to be seen edge on, %": 4.65,
+  "block temperature K, black": 1048
+ },
+ "0.565 au": {
+  "TESS 120 s, 1 sector, Tmag 6": {
+   "share of the possible map (log N, log size 0.1 km to 100,000 km), %": 16.1,
+   "smallest block radius km": 3162,
+   "largest N": 17783
+  },
+  "TESS 120 s, 1 sector, Tmag 8": {
+   "share of the possible map (log N, log size 0.1 km to 100,000 km), %": 14.7,
+   "smallest block radius km": 4217,
+   "largest N": 13335
+  },
+  "TESS 20 s, 1 sector, Tmag 6": {
+   "share of the possible map (log N, log size 0.1 km to 100,000 km), %": 16.6,
+   "smallest block radius km": 3162,
+   "largest N": 17783
+  },
+  "TESS 120 s, 26 sectors, Tmag 6": {
+   "share of the possible map (log N, log size 0.1 km to 100,000 km), %": 21.0,
+   "smallest block radius km": 1334,
+   "largest N": 31623
+  },
+  "TESS 200 s images, 1 sector, Tmag 8": {
+   "share of the possible map (log N, log size 0.1 km to 100,000 km), %": 14.7,
+   "smallest block radius km": 4217,
+   "largest N": 13335
+  },
+  "TESS 30 min images, 1 sector, Tmag 8": {
+   "share of the possible map (log N, log size 0.1 km to 100,000 km), %": 12.8,
+   "smallest block radius km": 4217,
+   "largest N": 3162
+  },
+  "Kepler 1 min, 30 days, Kp 9.5": {
+   "share of the possible map (log N, log size 0.1 km to 100,000 km), %": 15.1,
+   "smallest block radius km": 4217,
+   "largest N": 13335
+  },
+  "Kepler 1 min, 4 years, Kp 9.5 (few stars)": {
+   "share of the possible map (log N, log size 0.1 km to 100,000 km), %": 21.1,
+   "smallest block radius km": 1334,
+   "largest N": 31623
+  },
+  "Kepler 30 min, 4 years, Kp 9.5": {
+   "share of the possible map (log N, log size 0.1 km to 100,000 km), %": 17.2,
+   "smallest block radius km": 1334,
+   "largest N": 3162
+  },
+  "of the cells that one TESS sector sees (Tmag 6), %": {
+   "separate dips, the normal planet search looks there": 47,
+   "peak high enough for the 2023 TESS period catalogue (0.01 to 13 d, power>0.005)": 45,
+   "left over: too faint or faster than 14.4 min": 8,
+   "also >20% too bright at 22 micron (all heat, black)": 7,
+   "left over AND not bright at 22 micron": 8
+  },
+  "chance to be seen edge on, %": 0.82,
+  "block temperature K, black": 441
+ },
+ "1.0 au": {
+  "TESS 120 s, 1 sector, Tmag 6": {
+   "share of the possible map (log N, log size 0.1 km to 100,000 km), %": 16.9,
+   "smallest block radius km": 3162,
+   "largest N": 31623
+  },
+  "TESS 120 s, 1 sector, Tmag 8": {
+   "share of the possible map (log N, log size 0.1 km to 100,000 km), %": 15.3,
+   "smallest block radius km": 4217,
+   "largest N": 23714
+  },
+  "TESS 20 s, 1 sector, Tmag 6": {
+   "share of the possible map (log N, log size 0.1 km to 100,000 km), %": 17.5,
+   "smallest block radius km": 3162,
+   "largest N": 31623
+  },
+  "TESS 120 s, 26 sectors, Tmag 6": {
+   "share of the possible map (log N, log size 0.1 km to 100,000 km), %": 22.0,
+   "smallest block radius km": 1334,
+   "largest N": 56234
+  },
+  "TESS 200 s images, 1 sector, Tmag 8": {
+   "share of the possible map (log N, log size 0.1 km to 100,000 km), %": 15.3,
+   "smallest block radius km": 4217,
+   "largest N": 23714
+  },
+  "TESS 30 min images, 1 sector, Tmag 8": {
+   "share of the possible map (log N, log size 0.1 km to 100,000 km), %": 14.1,
+   "smallest block radius km": 4217,
+   "largest N": 7499
+  },
+  "Kepler 1 min, 30 days, Kp 9.5": {
+   "share of the possible map (log N, log size 0.1 km to 100,000 km), %": 15.9,
+   "smallest block radius km": 4217,
+   "largest N": 31623
+  },
+  "Kepler 1 min, 4 years, Kp 9.5 (few stars)": {
+   "share of the possible map (log N, log size 0.1 km to 100,000 km), %": 22.1,
+   "smallest block radius km": 1334,
+   "largest N": 56234
+  },
+  "Kepler 30 min, 4 years, Kp 9.5": {
+   "share of the possible map (log N, log size 0.1 km to 100,000 km), %": 19.0,
+   "smallest block radius km": 1334,
+   "largest N": 7499
+  },
+  "of the cells that one TESS sector sees (Tmag 6), %": {
+   "separate dips, the normal planet search looks there": 44,
+   "peak high enough for the 2023 TESS period catalogue (0.01 to 13 d, power>0.005)": 39,
+   "left over: too faint or faster than 14.4 min": 17,
+   "also >20% too bright at 22 micron (all heat, black)": 7,
+   "left over AND not bright at 22 micron": 17
+  },
+  "chance to be seen edge on, %": 0.47,
+  "block temperature K, black": 331
+ }
+}
