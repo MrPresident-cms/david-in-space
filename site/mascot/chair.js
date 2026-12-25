@@ -6,7 +6,7 @@ import { FREE, stroke, bell, soft, mix } from './mind.js';
 const { sin, cos, PI, min, max, abs, hypot } = Math, R = PI / 180, F = Z.float, clamp = (x, a = 0, b = 1) => min(b, max(a, x));
 export const LEAN = 50, VIEW = qm(qa([1, 0, 0], 15 * R), qa([0, 1, 0], 27 * R));            // how far he leans back, and how the visitor sees the chair
 /** the line of the cloth from the feet to the head */
-const LINE = [[-.98, -.150], [-.80, -.135], [-.60, -.112], [-.40, -.095], [-.20, -.105], [-.02, -.145], [.12, -.215], [.25, -.235], [.37, -.180], [.50, -.055], [.64, .115], [.78, .285], [.90, .430]];
+const LINE = [[-.98, -.150], [-.80, -.135], [-.60, -.112], [-.40, -.095], [-.20, -.105], [-.02, -.145], [.12, -.215], [.25, -.235], [.37, -.180], [.50, -.055], [.64, .115], [.78, .270], [.90, .410]];
 const HALF = .30;
 const cubic = (L, u) => { const n = L.length - 1, i = min(n - 1, Math.floor(u * n)), f = u * n - i, a = L[max(0, i - 1)], b = L[i], c = L[i + 1], d = L[min(n, i + 2)]; return [0, 1].map(k => .5 * (2 * b[k] + (c[k] - a[k]) * f + (2 * a[k] - 5 * b[k] + 4 * c[k] - d[k]) * f * f + (3 * b[k] - a[k] - 3 * c[k] + d[k]) * f ** 3)); };
 /** height of the cloth at x (for tests) */
@@ -38,7 +38,7 @@ export function createChair(THREE, light) {
   const uni = { ...light, uCq: { value: new THREE.Vector4(0, 0, 0, 1) }, uCp: { value: new THREE.Vector3() }, uCap: { value: Array.from({ length: 18 }, () => new THREE.Vector4()) } }, mat = new THREE.ShaderMaterial({ vertexShader: VS, fragmentShader: FS, uniforms: uni, side: THREE.DoubleSide });
   const chair = new THREE.Mesh(join(parts), mat); chair.renderOrder = 10;
   // the drink: glass, juice, straw, a slice of orange. Its own space: y up, the middle of the glass is 0,0,0
-  const G = [], juice = new THREE.CylinderGeometry(.036, .030, .085, 16); juice.translate(0, -.012, 0); G.push(tag(juice, 2), tube([[-.012, -.05, 0], [.012, .075, 0], [.030, .135, 0], [.074, .160, 0]], .0062, false, 3, 24)); const sl = new THREE.CylinderGeometry(.034, .034, .008, 18); sl.rotateX(PI / 2); sl.translate(-.038, .062, 0); G.push(tag(sl, 4));
+  const G = [], juice = new THREE.CylinderGeometry(.036, .030, .085, 16); juice.translate(0, -.012, 0); G.push(tag(juice, 2), tube([[-.012, -.05, 0], [.012, .075, 0], [.028, .140, 0], [.062, .163, 0], [.106, .132, 0]], .0062, false, 3, 24)); const sl = new THREE.CylinderGeometry(.034, .034, .008, 18); sl.rotateX(PI / 2); sl.translate(-.038, .062, 0); G.push(tag(sl, 4));
   const own = { uCq: { value: new THREE.Vector4(0, 0, 0, 1) }, uCp: { value: new THREE.Vector3() } }, drink = new THREE.Mesh(join(G), new THREE.ShaderMaterial({ vertexShader: VS, fragmentShader: FS, uniforms: { ...uni, ...own }, side: THREE.DoubleSide })), shell = new THREE.CylinderGeometry(.043, .036, .125, 20, 1, true); tag(shell, 0); const glass = new THREE.Mesh(shell, new THREE.ShaderMaterial({ vertexShader: VS, fragmentShader: GFS, uniforms: { ...light, ...own }, side: THREE.DoubleSide, transparent: true, depthWrite: false, blending: THREE.CustomBlending, blendSrc: THREE.OneFactor, blendDst: THREE.OneMinusSrcAlphaFactor })); drink.renderOrder = 11; glass.renderOrder = 63;
   const group = new THREE.Group(); group.add(chair, drink, glass); for (const o of group.children) o.frustumCulled = false; group.visible = false;
   const C = { p: [0, 0, 0], q: VIEW, a: 0, va: 0, t: 0, goal: [0, 0, 0], held: false, cup: null, seen: false };
@@ -58,7 +58,7 @@ const body = lean => mq([0, 0, 1], [sin(lean * R), cos(lean * R), 0], [-cos(lean
 const hips = m => m.b.at(0, [0, -.035, 0]);
 /** sip, up: 0..1 how far the glass is at the straw or lifted; bob: the foot; doze 0..1 */
 export function lounge(m, K, sip, up, doze, t) {
-  const b = m.b, rest = m.loc([.24, 1.24, .27]), low = m.loc([.17, 1.13, .25]), mouth = sub(m.loc([.055, 1.585, .172]), qr(K.C.q, [.085, .150, -.01])), high = m.loc([.33, 1.66, .30]), k = soft(sip), u = soft(up), g = rest.map((v, i) => mix(mix(mix(v, low[i], doze), mouth[i], k), high[i], u)), bob = (1 - doze) * (.5 + .5 * sin(t * .5)) * sin(t * 4.4), br = sin(t * 1.5) * doze;
+  const b = m.b, rest = m.loc([.24, 1.24, .27]), low = m.loc([.17, 1.13, .25]), mouth = sub(m.loc([.070, 1.612, .085]), qr(K.C.q, [.085, .150, -.01])), high = m.loc([.33, 1.66, .30]), k = soft(sip), u = soft(up), g = rest.map((v, i) => mix(mix(mix(v, low[i], doze), mouth[i], k), high[i], u)), bob = (1 - doze) * (.5 + .5 * sin(t * .5)) * sin(t * 4.4), br = sin(t * 1.5) * doze;
   const q0 = nrm(m.inBody(qr(K.C.q, [-1, .15, -.25]))), q1 = nrm(m.inBody(qr(K.C.q, [-.25, 0, 1])));
   return m.S({ R: [...reach(b, 'R', m.loc([-.085, 1.69, -.215]), [1, .85, .25]), [-.8, .5, -.2], [0, 0, -1]], L: [...reach(b, 'L', g, [1, -.9, -.15]), [q0[0] * b.side.L, q0[1], q0[2]], [q1[0] * b.side.L, q1[1], q1[2]]],
     r: [[.03, -.765, .645], 22, 26, .05], l: [[-.16, .06 + .015 * bob, 1], 92 + 3 * bob, 14 + 24 * bob, .55], sp: [12, 0, 0], hd: [mix(mix(2, 10, k), 15, doze) + 2 * br, mix(-6 * sin(t * .37), -14, doze) * (1 - k), mix(3 * sin(t * .8), 11, doze)] });

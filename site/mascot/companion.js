@@ -31,13 +31,13 @@ async function make({ scene, THREE, quality = 0, size = (w, h) => clamp(Math.min
   THREE ||= await import('../vendor/three.module.min.js'); const [{ create }, { ROLES, rush, leave }] = await Promise.all([import('./mascot.js'), import('./roles.js')]);
   const box = document.createElement('div'), canvas = document.createElement('canvas'); box.className = 'david-box'; box.setAttribute('aria-hidden', 'true'); box.append(canvas); box.style.zIndex = z;
   const R = new THREE.WebGLRenderer({ canvas, alpha: true, antialias: false, stencil: false, depth: false, premultipliedAlpha: true, powerPreference: 'high-performance' }); R.toneMapping = THREE.NoToneMapping; R.outputColorSpace = THREE.LinearSRGBColorSpace; R.setPixelRatio(1); R.setClearColor(0, 0);
-  let S = scene(), W = innerWidth, H = innerHeight, raf = 0, last = 0, side = 0, dpr = 1, over = false, id = null, took = -1e9, ended = false, shown = true, slow = 0, frames = 0, key = null, since = 0, rest = 0, was = false, sy = scrollY, rushed = 0, front = 0, gone = false, turn = 0, list_ = [], K = null, cupOf = null, chairJob = null, settle = 0, sx = 0, sy_ = 0, asleep = false, strikes = 0, tired = null, naps = 0;
+  let S = scene(), W = innerWidth, H = innerHeight, raf = 0, last = 0, side = 0, dpr = 1, judge = !force || Q.has('judge'), over = false, id = null, took = -1e9, ended = false, shown = true, slow = 0, frames = 0, key = null, since = 0, rest = 0, was = false, sy = scrollY, rushed = 0, front = 0, gone = false, turn = 0, list_ = [], K = null, cupOf = null, chairJob = null, settle = 0, sx = 0, sy_ = 0, asleep = false, strikes = 0, tired = null, naps = 0;
   const px = () => size(innerWidth, innerHeight), W3 = new THREE.Scene(), cam = new THREE.PerspectiveCamera(28, 1, .1, 200), at = [0, 0];
   const mod = await create({ THREE, renderer: R, quality, base: undefined, things: () => S.things, size: () => ({ W: innerWidth, H: innerHeight, px: px(), names: avoid() }) }), m = mod.mind, L = mod.fig.light; W3.add(mod.group);
 
   /* ---- his room: the window without the column of text ---- */
   let list = [], bb = null, bbAt = -1e9;
-  function avoid() { const t = performance.now(); if (t - bbAt > 400) { bbAt = t; const r = btn.getBoundingClientRect(); bb = r.width ? { x0: r.left, y0: r.top, x1: r.right, y1: r.bottom } : null; } list = S.avoid.slice(); if (bb) list.push(bb); return list; }
+  function avoid() { const t = performance.now(); if (t - bbAt > 400) { bbAt = t; const r = btn.getBoundingClientRect(); bb = r.width ? { x0: r.left, y0: r.top, x1: r.right, y1: r.bottom } : null; } list = S.avoid.slice(); if (bb) list.push(bb); if (K && S.corner && !(m.mode === 'play' && m.pl?.kind === 'lounge')) { const q = m.ppm, c = S.corner; list.push({ x0: c.x - 1.0 * q, y0: c.y - .8 * q, x1: c.x + .95 * q, y1: c.y + .6 * q }); } return list; }      // the empty chair is no place to play
   const room = () => { const r = { x0: 0, y0: 0, x1: W, y1: H }; for (const b of S.avoid) { const w = b.x1 - b.x0, h = b.y1 - b.y0; if (h > .55 * H && w < .7 * W) { if (b.x0 < W - b.x1) r.x0 = Math.max(r.x0, b.x1); else r.x1 = Math.min(r.x1, b.x0); } else if (w > .7 * W) { if (H - b.y1 < b.y0) r.y1 = Math.min(r.y1, b.y0); else r.y0 = Math.max(r.y0, b.y1); } } return r; };
   /** a free place in the room; score says what he likes */
   const find = (score, n = 30) => { const r = room(), q = m.ppm, mx = .62 * q, my = .95 * q, w = Math.max(0, r.x1 - r.x0 - 2 * mx), h = Math.max(0, r.y1 - r.y0 - 2 * my), cx = (r.x0 + r.x1) / 2, cy = (r.y0 + r.y1) / 2; let best = -1e9, g = m.goal; for (let i = 0; i < n; i++) { const p = m.world(cx + (Math.random() - .5) * w, cy + (Math.random() - .5) * h, 0), v = score(p) - 5 * m.blocked(p); if (v > best) { best = v; g = p; } } return g; };
@@ -54,7 +54,8 @@ async function make({ scene, THREE, quality = 0, size = (w, h) => clamp(Math.min
     if (was && !role && m.mode !== 'play') { rest = turn < list_.length - 1 ? (turn++, .6) : list_[turn] === 'lounge' ? 4 : 9 + 8 * Math.random(); if (K && !K.C.calm && m.name !== 'drift') K.kick(Math.random() < .5 ? .24 : -.24); } if (m.mode !== 'play' || m.pl?.kind !== 'lounge') m.lying = m.cupOn = false; was = m.mode === 'play' && role; if (m.drag || m.mode === 'held' || m.mode === 'thrown' || m.mode === 'hit') rest = Math.max(rest, 5);
     if (m.still && list_.includes('lounge')) turn = list_.indexOf('lounge'); const a = ROLES[list_[turn]]; if (m.still && !role && a && list_[turn] === 'lounge' && K && !m.drag) { const p = { pt: 0 }; a.start(m, S.things[0], p); p.ph = 'lie'; m.body_ = 1; mod.body.place(K.at([.2, .1, 0]), K.C.q); m.enact('lounge', S.things[0], a.run); Object.assign(m.pl, p); was = true; settle = 90; return; }
     if (m.still && !m.pl?.run) { if (!m.drag && m.covers() && !K) { m.newGoal(); mod.body.place(m.goal); frames = 0; } return; } if (m.drag) return;
-    front = (m.mode === 'free' || m.mode === 'thrown') && m.covers() ? front + dt : 0; if (front > (m.mode === 'free' ? .35 : 1.3)) { front = 0; m.newGoal(true); m.enact('leave', S.things[0], leave); m.pl.to = m.goal; return; }
+    front = (m.mode === 'free' || m.mode === 'thrown') && m.covers() && !(list_[turn] === 'lounge' && m.chair && m.mode === 'free') ? front + dt : 0;      // on the way to his chair he leaves the words anyway
+    if (front > (m.mode === 'free' ? .35 : 1.3)) { front = 0; m.newGoal(true); m.enact('leave', S.things[0], leave); m.pl.to = m.goal; return; }
     if (m.mode !== 'free') return; if (Math.abs(rushed) > .75) { m.enact('rush', S.things[0], rush); return; }
     if (!a || since < .8 || rest > 0 || m.dizzy > .3 || m.name === 'wave' && m.at < 1.7) return; const p = { pt: 0 }, o = S.things[0]; if (a.start(m, o, p) === false) { if (turn < list_.length - 1) turn++; else rest = 4; return; } m.enact(list_[turn], p.o || o, a.run); Object.assign(m.pl, p, { o: p.o || o }); was = true;
   }
@@ -65,11 +66,12 @@ async function make({ scene, THREE, quality = 0, size = (w, h) => clamp(Math.min
   }
 
   /* ---- the beach chair: together with him in one picture while he lies on it, else a still picture of its own that the browser moves ---- */
-  const cbox = document.createElement('div'), cv = document.createElement('canvas'); cbox.className = 'david-box'; cbox.setAttribute('aria-hidden', 'true'); cbox.append(cv); cbox.style.cssText = `z-index:${z};opacity:0;transition:opacity .5s`; let snap = null, slide = 0, there = false;
+  const cbox = document.createElement('div'), cv = document.createElement('canvas'); cbox.className = 'david-box'; cbox.setAttribute('aria-hidden', 'true'); cbox.append(cv); cbox.style.cssText = `z-index:${z};opacity:0;transition:opacity .5s`; let snap = null, slide = 0, there = false, seatW = 0, seatH = 0;
   const getChair = () => chairJob ||= import('./chair.js').then(x => { K = x.createChair(THREE, L); ROLES.lounge = x.LOUNGE; cupOf = x.cup; W3.add(K.group); });
   function seat(dt) {
-    if (S.corner && !K) getChair().catch(e => console.warn('David', e)); m.chair = K && S.corner ? K : null; if (!m.chair) return; const g = m.world(S.corner.x, S.corner.y), C = K.C; C.calm = calm.matches; slide = C.calm ? 1 : Math.min(1, slide + dt / 2.2); const u = 1 - (1 - slide) ** 3, to = [g[0] + 2.6 * (1 - u), g[1] - .5 * (1 - u), 0];
-    if (there) { const d = [to[0] - C.goal[0], to[1] - C.goal[1], 0]; if (slide >= 1 && Math.hypot(...d) * m.ppm > 25 && m.lying) mod.body.shift(d); } C.goal = to; there = true; K.step(dt);
+    if (S.corner && !K) getChair().catch(e => console.warn('David', e)); m.chair = K && S.corner ? K : null; if (!m.chair) { slide = 0; there = false; return; } const g = m.world(S.corner.x, S.corner.y), C = K.C; C.calm = calm.matches; slide = C.calm ? 1 : Math.min(1, slide + dt / 2.2); const u = 1 - (1 - slide) ** 3, to = [g[0] + 2.6 * (1 - u), g[1] - .5 * (1 - u), 0];
+    // a new place in the same window: it glides there with him; another window: both are there at once
+    if (there && slide >= 1) { const d = [to[0] - C.goal[0], to[1] - C.goal[1], 0]; if (seatW === W && seatH === H && !C.calm) { const k = 1 - Math.exp(-dt * 2.6); to[0] = C.goal[0] + d[0] * k; to[1] = C.goal[1] + d[1] * k; } else if (m.lying) mod.body.shift(d); } C.goal = to; there = true; seatW = W; seatH = H; K.step(dt);
   }
   /* ---- the picture: only the square round him ---- */
   const target = new THREE.WebGLRenderTarget(4, 4, { type: THREE.HalfFloatType, format: THREE.RGBAFormat, samples: 4, depthBuffer: true }), tri = new THREE.BufferGeometry(); tri.setAttribute('position', new THREE.BufferAttribute(new Float32Array([-1, -1, 0, 3, -1, 0, -1, 3, 0]), 3));
@@ -94,9 +96,9 @@ void main(){vec4 q=texture2D(t,u);vec3 c=film(max(q.rgb,0.)*1.25);c=mix(c*12.92,
   /* ---- the clock: only while he is there and the tab is seen ---- */
   function tick(now) {
     raf = 0; if (ended) return; const raw = now - last; if (m.lying && !m.pl?.near && id === null && raw < 30 && !calm.matches) { raf = requestAnimationFrame(tick); count++; return; }      // while he only lies there, 30 pictures a second
-    if (base && !force && raw < 300) { slow += raw; frames += 1 + count; if (frames >= 45) { const mean = slow / frames; strikes = !S.busy && mean > Math.max(25, base * 1.5) ? strikes + 1 : 0; slow = frames = 0; if (strikes > 1) { strikes = 0; if (++naps > 2) return drop(); tired = S.place || ''; } } } count = 0;
+    if (base && judge && raw < 300) { slow += raw; frames += 1 + count; if (frames >= 45) { const mean = slow / frames; strikes = !S.busy && mean > Math.max(25, base * 1.5) ? strikes + 1 : 0; slow = frames = 0; if (strikes > 1) { strikes = 0; if (++naps > 2) return drop(); tired = S.place || ''; } } } count = 0;
     const dt = Math.min(.05, raw / 1000 || .016); last = now; const N = scene(); if (N.place !== undefined && N.place !== tired) tired = null; if (N.away || tired !== null) return sleep(true); if (asleep) sleep(false); step(dt); for (; settle > 0; settle--) step(1 / 60); draw();
-    if (!base && raw < 300 && !force) { slow += raw; if (++frames === 90) { if (slow / frames > 70) return drop(); slow = frames = 0; } } else if (!base || force) frames++;      // too much work for this machine: he goes, the page stays
+    if (!base && raw < 300 && judge) { slow += raw; if (++frames === 90) { if (slow / frames > 70) return drop(); slow = frames = 0; } } else if (!base || !judge) frames++;      // too much work for this machine: he goes, the page stays
     if (gone) { mod.group.visible = false; draw(); if (K) cbox.style.opacity = 0; return; } if (!document.hidden && (!calm.matches || mod.busy() || frames < 3)) raf = requestAnimationFrame(tick);
   }
   let count = 0; const sleep = yes => { asleep = yes; for (const b of [box, cbox]) b.style.display = yes ? 'none' : ''; };
