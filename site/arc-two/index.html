@@ -14,7 +14,7 @@
 <link rel="modulepreload" href="js/loops.js"><link rel="modulepreload" href="js/model.js"><link rel="modulepreload" href="js/camera.js"><link rel="modulepreload" href="js/sky.js"><link rel="modulepreload" href="js/stars.js"><link rel="modulepreload" href="js/post.js">
 <link rel="modulepreload" href="js/sun.js"><link rel="modulepreload" href="js/sun-data.js"><link rel="modulepreload" href="js/sun-field.js"><link rel="modulepreload" href="js/sun-bake.js"><link rel="modulepreload" href="js/sun-shader.js"><link rel="modulepreload" href="js/sun-plasma.js">
 <link rel="modulepreload" href="js/rings.js"><link rel="modulepreload" href="js/marks.js"><link rel="modulepreload" href="js/orbits.js"><link rel="modulepreload" href="js/scenes.js"><link rel="modulepreload" href="js/format.js"><link rel="modulepreload" href="js/dragbar.js"><link rel="modulepreload" href="js/places.js"><link rel="modulepreload" href="js/machine.js"><link rel="modulepreload" href="js/extra.js">
-<style>@media(min-width:761px) and (orientation:landscape){#loader>div{width:max(290px,min(520px,calc(61vw - 43vh - max(24px,(100vw - 1160px)/2))))!important}}</style><style>@media(max-width:1280px){#openSphere{display:none}}</style><style>@font-face{font-family:DISB;src:url(../fonts/bodoni-moda-500.woff2) format("woff2");font-weight:500;font-display:swap}.dis-back{display:inline-flex!important;align-items:center;gap:12px;min-height:44px;flex:none;color:#f3effa!important;text-decoration:none!important;border:0!important;background:none!important;padding:0!important;font:500 22px/1 DISB,Georgia,serif!important;letter-spacing:0;white-space:nowrap;pointer-events:auto;text-shadow:0 0 12px #000}.dis-back svg{flex:none;width:24px;height:14px;transition:transform .25s}.dis-back:hover svg{transform:translateX(-5px)}@media(max-width:760px){.dis-back span{display:none}.dis-back{min-width:38px;justify-content:center}}@media(max-width:1420px){.dis-back span{display:none}}</style></head>
+<style>@media(min-width:761px) and (orientation:landscape){#loader>div{width:max(290px,min(520px,calc(61vw - 43vh - max(24px,(100vw - 1160px)/2))))!important}}</style><style>@media(max-width:1280px){#openSphere{display:none}}</style><style>#opening{position:fixed;inset:0;z-index:60}.filming #loader{visibility:hidden}</style><style>@font-face{font-family:DISB;src:url(../fonts/bodoni-moda-500.woff2) format("woff2");font-weight:500;font-display:swap}.dis-back{display:inline-flex!important;align-items:center;gap:12px;min-height:44px;flex:none;color:#f3effa!important;text-decoration:none!important;border:0!important;background:none!important;padding:0!important;font:500 22px/1 DISB,Georgia,serif!important;letter-spacing:0;white-space:nowrap;pointer-events:auto;text-shadow:0 0 12px #000}.dis-back svg{flex:none;width:24px;height:14px;transition:transform .25s}.dis-back:hover svg{transform:translateX(-5px)}@media(max-width:760px){.dis-back span{display:none}.dis-back{min-width:38px;justify-content:center}}@media(max-width:1420px){.dis-back span{display:none}}</style></head>
 <body class="booting loading">
 <div id="boot" aria-hidden="true"><canvas id="bootSky"></canvas></div>
 <div id="loader" role="progressbar" aria-label="Loading Arc Two" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><div>
@@ -25,7 +25,7 @@
   <p class="lfact" aria-live="off"></p>
 </div></div>
 <script src="../boot.js"></script>
-<script src="js/loader.js"></script>
+
 <canvas id="view" tabindex="0" aria-label="Three-dimensional view. Drag to turn, scroll or pinch to come closer."></canvas>
 <div id="labels" aria-hidden="true"></div>
 <header>
@@ -48,6 +48,6 @@
 <div id="plan" hidden></div>
 <p id="fail" role="alert" hidden></p>
 <noscript><p id="nojs">This page draws in 3D and needs JavaScript. <a href="story/">Read the simple version</a> or <a href="science/">the research file</a>.</p></noscript>
-<script type="module" src="js/main.js"></script>
+<script src="film/play.js"></script><script>(function(){var d=document,b=d.body,seen=1;try{seen=sessionStorage.getItem('film-seen')}catch(e){}function add(s,m,f){var e=d.createElement('script');if(m)e.type='module';e.src=s;if(f)e.onload=f;b.appendChild(e)}function world(){b.classList.remove('filming');add('js/loader.js',0,function(){add('js/main.js',1)})}if(seen||location.hash||matchMedia('(prefers-reduced-motion:reduce)').matches)return world();b.classList.add('filming');var h=d.createElement('div');h.id='opening';b.appendChild(h);DISFilm.open(h,{base:'film/',skip:'Skip film',shown:function(){try{sessionStorage.setItem('film-seen','1')}catch(e){}},done:function(){world();setTimeout(function(){h.remove()},1500)}})})()</script>
 <script type="module" src="../mascot/at-arc-two.js"></script></body>
 </html>
