@@ -25,7 +25,7 @@ window.DISFilm = (function () {
     v.addEventListener('playing', function () { clearTimeout(late); el.style.opacity = 1; if (o.shown) o.shown(); wake(); }, { once: true });
     var late = setTimeout(function () { if (o.skip) stop('late'); else el.style.opacity = 1; }, 12000);                 // a very slow line: do not let anybody wait in front of a black screen
     var begin = function () { if (over) return; if (o.auto === false) { el.style.opacity = 1; face(); return; } v.play().catch(function () { v.muted = true; q('.fsound').hidden = false; face(); v.play().catch(function () { el.style.opacity = 1; face(); }); }); };
-    var src = base + 'hls-932acea1/film.m3u8';
+    var src = base + 'hls-4ef5332d/film.m3u8';
     if (window.MediaSource || window.ManagedMediaSource) script(base + 'hls.js').then(function () { if (!window.Hls || !Hls.isSupported()) throw 0; hls = new Hls({ maxBufferLength: 40, startLevel: -1, capLevelToPlayerSize: true }); hls.on(Hls.Events.MANIFEST_PARSED, begin); hls.on(Hls.Events.ERROR, function (e, d) { if (d.fatal) { if (d.type === 'networkError' && v.currentTime > 0) hls.startLoad(); else stop('error'); } }); hls.loadSource(src); hls.attachMedia(v); }).catch(function () { v.src = src; begin(); });
     else { v.src = src; begin(); }
     return { stop: stop, video: v };
