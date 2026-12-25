@@ -100,6 +100,11 @@ export const ROLES = {
       const k = soft((t - 1.3) / .3) * (1 - soft((t - 5.4) / .4)), h1 = m.loc([-.13, 1.79, .15]), sky = m.S({ ...Z.stand, hd: [-15, -22, 0], sp: [-6, 0, 0] }), hi = m.S({ ...Z.stand, R: [...reach(b, 'R', h1, [1, .1, .1]), [-.72, .45, .25], [.1, .5, .85]], hd: [-9, -12, 0], sp: [-5, 0, 0] }); return { want: m.B(sky, hi, k), face: look([-N[0] * .15 + .25, .1, 1], up), kf: 50, hand: [2, 1] };
     }
   },
+  /* the Sun: he comes too near, it is too hot (the same as on the hub) */
+  hot: {
+    start(m, o, p) { const a = spot(m, o, [-20, -35, 10, 30, -50, 45, -70, 60, 85, 120, 150], .5, 2.3, .4); if (a === null) return false; p.a = a; go(p, 'come'); },
+    run(m, p, dt) { p.pt += dt; const o = now(m, p), q = come(m, p, at(m, o, p.a, .7), .5); if (q) return q; p.run = null; p.kind = 'hot'; p.t = 0; m.from = m.cur; m.fade = 0; return m.play(dt); }
+  },
   /* he looks at the thing from near, with the hand over the eyes */
   peer: {
     start(m, o, p) { const a = side(m, o); if (a === null) return false; p.a = a; go(p, 'come'); },
